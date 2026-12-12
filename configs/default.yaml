@@ -1,0 +1,48 @@
+# Global protocol shared by every previous-work experiment (frozen before official training).
+seed: 42
+datasets: [Toronto3D, ParisLille3D]
+models: [RandLANet, PointNet2_MSG, DGCNN, KPConv]
+queue_order:   # run order of the 8-experiment matrix
+  - [Toronto3D, RandLANet]
+  - [Toronto3D, PointNet2_MSG]
+  - [Toronto3D, DGCNN]
+  - [Toronto3D, KPConv]
+  - [ParisLille3D, RandLANet]
+  - [ParisLille3D, PointNet2_MSG]
+  - [ParisLille3D, DGCNN]
+  - [ParisLille3D, KPConv]
+input:
+  features: xyz_relative_to_patch_centre   # XYZ only for every model (no RGB / intensity)
+train:
+  min_epochs: 50
+  max_epochs: 100
+  extension_max_epochs: 200
+  early_stopping: true
+  patience: 20          # validation epochs (validation runs every epoch)
+  min_delta: 0.001      # on 0-1 mIoU scale
+  monitor: val_mIoU
+  monitor_mode: max
+  # Epoch extension (validation-only, decided once at epoch 100): extend to 200 epochs iff the
+  # best val mIoU was reached within the last `ext_window` epochs AND it improved by at least
+  # `ext_min_gain` over the best value available `ext_window` epochs earlier.
+  ext_window: 10
+  ext_min_gain: 0.005
+  mixed_precision: bf16   # torch.autocast bfloat16 (Ampere); no GradScaler needed
+  grad_clip_norm: 100.0   # safety guard only (KPConv original value)
+  loss: weighted_cross_entropy   # weights = 1/sqrt(train class frequency), normalised; ignore 255
+  save_best_checkpoint: true
+  save_last_checkpoint: true
+  resume_training: true
+  heartbeat_every_steps: 25
+augmentation:   # training only, identical for all models
+  rotation: z_uniform_0_2pi
+  scale_min: 0.9
+  scale_max: 1.1
+  flip_x_prob: 0.5
+  jitter_sigma: 0.01
+eval:
+  coverage_seed: 0
+  latency_warmup_batches: 5
+  latency_batches: 30
+export:
+  splits: [train, validation, heldout]   # sub-resolution logits (fp16) + uncertainty summaries

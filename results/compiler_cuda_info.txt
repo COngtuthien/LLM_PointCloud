@@ -1,0 +1,5 @@
+gcc: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+gcc-12: gcc-12 (Ubuntu 12.4.0-2ubuntu1~24.04.1) 12.4.0
+nvcc: Build cuda_12.0.r12.0/compiler.32267302_0
+driver_version, name, compute_cap
+580.178.04, NVIDIA GeForce RTX 3090, 8.6

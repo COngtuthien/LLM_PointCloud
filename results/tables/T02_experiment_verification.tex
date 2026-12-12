@@ -1,0 +1,18 @@
+\begin{table}
+\caption{T02. Experiment verification (all checks recomputed independently from saved artifacts).}
+\label{tab:t02}
+\begin{tabular}{lllrrrrrrrlllrr}
+\toprule
+dataset & model & status & epochs & history\_checks\_ok & stopping\_rule\_replayed & checkpoints\_ok & eval\_reproduces\_best\_score & val\_cm\_exact & heldout\_cm\_exact & sklearn\_max\_abs\_diff & fp16\_argmax\_agreement & fp16\_dmIoU & all\_classes\_predicted\_val & all\_checks\_passed \\
+\midrule
+Toronto-3D & RandLA-Net & COMPLETED & 60 & True & True & True & True & True & True & 0.00e+00 & 1.00e+00 & 4.68e-05 & False & True \\
+Toronto-3D & PointNet++ MSG & COMPLETED & 80 & True & True & True & True & True & True & 0.00e+00 & 1.00e+00 & 1.04e-04 & True & True \\
+Toronto-3D & DGCNN & COMPLETED & 117 & True & True & True & True & True & True & 0.00e+00 & 1.00e+00 & 9.37e-05 & True & True \\
+Toronto-3D & KPConv (rigid) & COMPLETED & 66 & True & True & True & True & True & True & 0.00e+00 & 1.00e+00 & 3.21e-05 & False & True \\
+Paris-Lille-3D & RandLA-Net & COMPLETED & 93 & True & True & True & True & True & True & 2.22e-16 & 1.00e+00 & 4.27e-05 & True & True \\
+Paris-Lille-3D & PointNet++ MSG & COMPLETED & 100 & True & True & True & True & True & True & 2.22e-16 & 1.00e+00 & 3.95e-05 & True & True \\
+Paris-Lille-3D & DGCNN & COMPLETED & 100 & True & True & True & True & True & True & 0.00e+00 & 1.00e+00 & 1.67e-04 & True & True \\
+Paris-Lille-3D & KPConv (rigid) & COMPLETED & 65 & True & True & True & True & True & True & 2.22e-16 & 1.00e+00 & 1.10e-04 & True & True \\
+\bottomrule
+\end{tabular}
+\end{table}

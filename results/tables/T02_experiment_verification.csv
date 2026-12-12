@@ -1,0 +1,9 @@
+dataset,model,status,epochs,history_checks_ok,stopping_rule_replayed,checkpoints_ok,eval_reproduces_best_score,val_cm_exact,heldout_cm_exact,sklearn_max_abs_diff,fp16_argmax_agreement,fp16_dmIoU,all_classes_predicted_val,all_checks_passed
+Toronto-3D,RandLA-Net,COMPLETED,60,True,True,True,True,True,True,0.0,0.9999376840849414,4.682411650103191e-05,False,True
+Toronto-3D,PointNet++ MSG,COMPLETED,80,True,True,True,True,True,True,0.0,0.9996825616634621,0.00010445312342133306,True,True
+Toronto-3D,DGCNN,COMPLETED,117,True,True,True,True,True,True,0.0,0.9996569961598483,9.371279559822199e-05,True,True
+Toronto-3D,KPConv (rigid),COMPLETED,66,True,True,True,True,True,True,0.0,0.9999121185813276,3.214651118788048e-05,False,True
+Paris-Lille-3D,RandLA-Net,COMPLETED,93,True,True,True,True,True,True,2.220446049250313e-16,0.9999726853392601,4.274953451111063e-05,True,True
+Paris-Lille-3D,PointNet++ MSG,COMPLETED,100,True,True,True,True,True,True,2.220446049250313e-16,0.9999691890626854,3.9500690400706695e-05,True,True
+Paris-Lille-3D,DGCNN,COMPLETED,100,True,True,True,True,True,True,0.0,0.9999300744685059,0.00016688821946275745,True,True
+Paris-Lille-3D,KPConv (rigid),COMPLETED,65,True,True,True,True,True,True,2.220446049250313e-16,0.9999274522610748,0.00010989506265335347,True,True

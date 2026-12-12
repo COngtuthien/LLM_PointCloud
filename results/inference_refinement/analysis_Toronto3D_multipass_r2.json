@@ -1,0 +1,1331 @@
+{
+  "dataset": "Toronto3D",
+  "protocol": "multipass_r2",
+  "baseline": {
+    "OA": 0.9377028618588976,
+    "mIoU": 0.7665899486482488,
+    "mAcc": 0.8320631269443766,
+    "macro_F1": 0.8217600466877009
+  },
+  "topk": {
+    "top1_acc": 0.9377028618588976,
+    "top2_acc": 0.995037621710844,
+    "top3_acc": 0.9984296588772563,
+    "n_points": 3986395.0,
+    "n_errors": 248341.0,
+    "error_rate": 0.06229713814110242,
+    "conditional_on_error": {
+      "gt_rank2": 0.9203433987943996,
+      "gt_within_top2": 0.9203433987943996,
+      "gt_rank3": 0.054449325725514516,
+      "gt_within_top3": 0.9747927245199142,
+      "gt_outside_top3": 0.025207275480085833
+    },
+    "per_class": {
+      "Road": {
+        "support": 2627304,
+        "top1_acc": 0.9723541699019222,
+        "top2_acc": 0.999265026049517,
+        "top3_acc": 0.9995877903737063,
+        "errors": 72634,
+        "top2_recovery_among_errors": 0.9734146542941322,
+        "top3_recovery_among_errors": 0.9850896274472011,
+        "competitors": [
+          {
+            "class": "Road_marking",
+            "share_of_class_errors": 0.7279097943112042
+          },
+          {
+            "class": "Car",
+            "share_of_class_errors": 0.16629952914612992
+          },
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.03737918880964838
+          }
+        ]
+      },
+      "Road_marking": {
+        "support": 116884,
+        "top1_acc": 0.06499606447417954,
+        "top2_acc": 0.9988022312720304,
+        "top3_acc": 1.0,
+        "errors": 109287,
+        "top2_recovery_among_errors": 0.9987189693193153,
+        "top3_recovery_among_errors": 1.0,
+        "competitors": [
+          {
+            "class": "Road",
+            "share_of_class_errors": 0.9999908497808523
+          },
+          {
+            "class": "Car",
+            "share_of_class_errors": 9.150219147748588e-06
+          }
+        ]
+      },
+      "Natural": {
+        "support": 433453,
+        "top1_acc": 0.9502091345543807,
+        "top2_acc": 0.9835437752189972,
+        "top3_acc": 0.9970123635088464,
+        "errors": 21582,
+        "top2_recovery_among_errors": 0.6694930960986006,
+        "top3_recovery_among_errors": 0.9399962932073024,
+        "competitors": [
+          {
+            "class": "Building",
+            "share_of_class_errors": 0.7404781762579927
+          },
+          {
+            "class": "Fence",
+            "share_of_class_errors": 0.13321286257066073
+          },
+          {
+            "class": "Pole",
+            "share_of_class_errors": 0.042859790566212586
+          }
+        ]
+      },
+      "Building": {
+        "support": 506175,
+        "top1_acc": 0.9376440954215439,
+        "top2_acc": 0.9872534202597916,
+        "top3_acc": 0.9954442633476565,
+        "errors": 31563,
+        "top2_recovery_among_errors": 0.7955834363019991,
+        "top3_recovery_among_errors": 0.9269397712511485,
+        "competitors": [
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.4328802712036245
+          },
+          {
+            "class": "Fence",
+            "share_of_class_errors": 0.28241928840731234
+          },
+          {
+            "class": "Road",
+            "share_of_class_errors": 0.26271266989829867
+          }
+        ]
+      },
+      "Utility_line": {
+        "support": 37232,
+        "top1_acc": 0.9615384615384616,
+        "top2_acc": 0.9975827245380318,
+        "top3_acc": 0.9983884830253545,
+        "errors": 1432,
+        "top2_recovery_among_errors": 0.9371508379888268,
+        "top3_recovery_among_errors": 0.9581005586592178,
+        "competitors": [
+          {
+            "class": "Pole",
+            "share_of_class_errors": 0.8498603351955307
+          },
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.10754189944134078
+          },
+          {
+            "class": "Building",
+            "share_of_class_errors": 0.04259776536312849
+          }
+        ]
+      },
+      "Pole": {
+        "support": 51356,
+        "top1_acc": 0.9495287794999611,
+        "top2_acc": 0.9920165121894229,
+        "top3_acc": 0.9976244255783161,
+        "errors": 2592,
+        "top2_recovery_among_errors": 0.841820987654321,
+        "top3_recovery_among_errors": 0.9529320987654321,
+        "competitors": [
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.4895833333333333
+          },
+          {
+            "class": "Utility_line",
+            "share_of_class_errors": 0.29398148148148145
+          },
+          {
+            "class": "Road",
+            "share_of_class_errors": 0.17476851851851852
+          }
+        ]
+      },
+      "Car": {
+        "support": 172687,
+        "top1_acc": 0.9861020227347744,
+        "top2_acc": 0.993433205742181,
+        "top3_acc": 0.9992529837219941,
+        "errors": 2400,
+        "top2_recovery_among_errors": 0.5275,
+        "top3_recovery_among_errors": 0.94625,
+        "competitors": [
+          {
+            "class": "Road",
+            "share_of_class_errors": 0.5720833333333334
+          },
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.27208333333333334
+          },
+          {
+            "class": "Building",
+            "share_of_class_errors": 0.12875
+          }
+        ]
+      },
+      "Fence": {
+        "support": 41304,
+        "top1_acc": 0.8341322874297888,
+        "top2_acc": 0.9396668603525082,
+        "top3_acc": 0.9693734263025373,
+        "errors": 6851,
+        "top2_recovery_among_errors": 0.6362574806597577,
+        "top3_recovery_among_errors": 0.8153554225660488,
+        "competitors": [
+          {
+            "class": "Building",
+            "share_of_class_errors": 0.6334841628959276
+          },
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.19602977667493796
+          },
+          {
+            "class": "Car",
+            "share_of_class_errors": 0.11501970515253247
+          }
+        ]
+      }
+    },
+    "confused_pairs": [
+      {
+        "true": "Road_marking",
+        "pred": "Road",
+        "points": 109286,
+        "share_of_all_errors": 0.44006426647231023,
+        "share_of_true_class": 0.9349953800349065
+      },
+      {
+        "true": "Road",
+        "pred": "Road_marking",
+        "points": 52871,
+        "share_of_all_errors": 0.2128967830523353,
+        "share_of_true_class": 0.020123670500254254
+      },
+      {
+        "true": "Natural",
+        "pred": "Building",
+        "points": 15981,
+        "share_of_all_errors": 0.06435103345802747,
+        "share_of_true_class": 0.03686904923947925
+      },
+      {
+        "true": "Building",
+        "pred": "Natural",
+        "points": 13663,
+        "share_of_all_errors": 0.05501709343201485,
+        "share_of_true_class": 0.026992640885069395
+      },
+      {
+        "true": "Road",
+        "pred": "Car",
+        "points": 12079,
+        "share_of_all_errors": 0.04863876685686214,
+        "share_of_true_class": 0.004597488528164232
+      },
+      {
+        "true": "Building",
+        "pred": "Fence",
+        "points": 8914,
+        "share_of_all_errors": 0.0358941938705248,
+        "share_of_true_class": 0.017610510199041834
+      },
+      {
+        "true": "Building",
+        "pred": "Road",
+        "points": 8292,
+        "share_of_all_errors": 0.033389573207807006,
+        "share_of_true_class": 0.01638168617572974
+      },
+      {
+        "true": "Fence",
+        "pred": "Building",
+        "points": 4340,
+        "share_of_all_errors": 0.017475970540506803,
+        "share_of_true_class": 0.10507456904900252
+      },
+      {
+        "true": "Natural",
+        "pred": "Fence",
+        "points": 2875,
+        "share_of_all_errors": 0.011576823802755083,
+        "share_of_true_class": 0.006632783715881537
+      },
+      {
+        "true": "Road",
+        "pred": "Natural",
+        "points": 2715,
+        "share_of_all_errors": 0.010932548391123495,
+        "share_of_true_class": 0.0010333787030355071
+      },
+      {
+        "true": "Road",
+        "pred": "Building",
+        "points": 2584,
+        "share_of_all_errors": 0.010405047897850133,
+        "share_of_true_class": 0.0009835177048411604
+      },
+      {
+        "true": "Road",
+        "pred": "Fence",
+        "points": 1701,
+        "share_of_all_errors": 0.0068494529699083114,
+        "share_of_true_class": 0.0006474317399128536
+      },
+      {
+        "true": "Car",
+        "pred": "Road",
+        "points": 1373,
+        "share_of_all_errors": 0.005528688376063557,
+        "share_of_true_class": 0.007950801160481101
+      },
+      {
+        "true": "Fence",
+        "pred": "Natural",
+        "points": 1343,
+        "share_of_all_errors": 0.005407886736382635,
+        "share_of_true_class": 0.032515010652721284
+      },
+      {
+        "true": "Pole",
+        "pred": "Natural",
+        "points": 1269,
+        "share_of_all_errors": 0.005109909358503026,
+        "share_of_true_class": 0.024709868369810734
+      },
+      {
+        "true": "Utility_line",
+        "pred": "Pole",
+        "points": 1217,
+        "share_of_all_errors": 0.00490051984972276,
+        "share_of_true_class": 0.032686935969058875
+      },
+      {
+        "true": "Natural",
+        "pred": "Pole",
+        "points": 925,
+        "share_of_all_errors": 0.0037247172234951137,
+        "share_of_true_class": 0.002134026065109712
+      },
+      {
+        "true": "Natural",
+        "pred": "Utility_line",
+        "points": 806,
+        "share_of_all_errors": 0.0032455373860941204,
+        "share_of_true_class": 0.0018594864956523545
+      },
+      {
+        "true": "Fence",
+        "pred": "Car",
+        "points": 788,
+        "share_of_all_errors": 0.003173056402285567,
+        "share_of_true_class": 0.019078055394150688
+      },
+      {
+        "true": "Pole",
+        "pred": "Utility_line",
+        "points": 762,
+        "share_of_all_errors": 0.0030683616478954343,
+        "share_of_true_class": 0.014837604174779967
+      },
+      {
+        "true": "Road",
+        "pred": "Pole",
+        "points": 658,
+        "share_of_all_errors": 0.0026495826303349025,
+        "share_of_true_class": 0.000250446845892215
+      },
+      {
+        "true": "Natural",
+        "pred": "Road",
+        "points": 658,
+        "share_of_all_errors": 0.0026495826303349025,
+        "share_of_true_class": 0.0015180423252348005
+      },
+      {
+        "true": "Car",
+        "pred": "Natural",
+        "points": 653,
+        "share_of_all_errors": 0.0026294490237214153,
+        "share_of_true_class": 0.0037814079809134447
+      },
+      {
+        "true": "Pole",
+        "pred": "Road",
+        "points": 453,
+        "share_of_all_errors": 0.0018241047591819313,
+        "share_of_true_class": 0.008820780434613288
+      },
+      {
+        "true": "Fence",
+        "pred": "Road",
+        "points": 380,
+        "share_of_all_errors": 0.0015301541026250195,
+        "share_of_true_class": 0.009200077474336626
+      },
+      {
+        "true": "Natural",
+        "pred": "Car",
+        "points": 337,
+        "share_of_all_errors": 0.0013570050857490306,
+        "share_of_true_class": 0.0007774776042615924
+      },
+      {
+        "true": "Building",
+        "pred": "Utility_line",
+        "points": 313,
+        "share_of_all_errors": 0.0012603637740042925,
+        "share_of_true_class": 0.0006183632143033536
+      },
+      {
+        "true": "Car",
+        "pred": "Building",
+        "points": 309,
+        "share_of_all_errors": 0.0012442568887135028,
+        "share_of_true_class": 0.0017893645728977862
+      },
+      {
+        "true": "Building",
+        "pred": "Pole",
+        "points": 275,
+        "share_of_all_errors": 0.0011073483637417906,
+        "share_of_true_class": 0.0005432903640045438
+      },
+      {
+        "true": "Utility_line",
+        "pred": "Natural",
+        "points": 154,
+        "share_of_all_errors": 0.0006201150836954027,
+        "share_of_true_class": 0.00413622690159003
+      },
+      {
+        "true": "Building",
+        "pred": "Car",
+        "points": 106,
+        "share_of_all_errors": 0.0004268324602059265,
+        "share_of_true_class": 0.000209413740307206
+      },
+      {
+        "true": "Pole",
+        "pred": "Fence",
+        "points": 67,
+        "share_of_all_errors": 0.00026979032862072715,
+        "share_of_true_class": 0.0013046187397772412
+      },
+      {
+        "true": "Utility_line",
+        "pred": "Building",
+        "points": 61,
+        "share_of_all_errors": 0.00024563000068454264,
+        "share_of_true_class": 0.0016383755908895574
+      },
+      {
+        "true": "Car",
+        "pred": "Fence",
+        "points": 48,
+        "share_of_all_errors": 0.00019328262348947616,
+        "share_of_true_class": 0.00027795954530451046
+      },
+      {
+        "true": "Pole",
+        "pred": "Building",
+        "points": 36,
+        "share_of_all_errors": 0.00014496196761710714,
+        "share_of_true_class": 0.000700989173611652
+      },
+      {
+        "true": "Road",
+        "pred": "Utility_line",
+        "points": 26,
+        "share_of_all_errors": 0.00010469475439013292,
+        "share_of_true_class": 9.896075977503936e-06
+      },
+      {
+        "true": "Car",
+        "pred": "Utility_line",
+        "points": 16,
+        "share_of_all_errors": 6.442754116315872e-05,
+        "share_of_true_class": 9.265318176817016e-05
+      },
+      {
+        "true": "Pole",
+        "pred": "Car",
+        "points": 5,
+        "share_of_all_errors": 2.01336066134871e-05,
+        "share_of_true_class": 9.735960744606277e-05
+      },
+      {
+        "true": "Road_marking",
+        "pred": "Car",
+        "points": 1,
+        "share_of_all_errors": 4.02672132269742e-06,
+        "share_of_true_class": 8.55549091406865e-06
+      },
+      {
+        "true": "Car",
+        "pred": "Road_marking",
+        "points": 1,
+        "share_of_all_errors": 4.02672132269742e-06,
+        "share_of_true_class": 5.790823860510635e-06
+      }
+    ],
+    "recoverable_top2_pairs": [
+      {
+        "pred_top1": "Road",
+        "true_top2": "Road_marking",
+        "points": 109147.0,
+        "share_of_all_errors": 0.4395045522084553
+      },
+      {
+        "pred_top1": "Road_marking",
+        "true_top2": "Road",
+        "points": 52869.0,
+        "share_of_all_errors": 0.2128887296096899
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Natural",
+        "points": 12329.0,
+        "share_of_all_errors": 0.049645447187536496
+      },
+      {
+        "pred_top1": "Car",
+        "true_top2": "Road",
+        "points": 11812.0,
+        "share_of_all_errors": 0.04756363226370192
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Building",
+        "points": 9376.0,
+        "share_of_all_errors": 0.03775453912161101
+      },
+      {
+        "pred_top1": "Fence",
+        "true_top2": "Building",
+        "points": 8257.0,
+        "share_of_all_errors": 0.033248637961512596
+      },
+      {
+        "pred_top1": "Road",
+        "true_top2": "Building",
+        "points": 7090.0,
+        "share_of_all_errors": 0.028549454177924708
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Fence",
+        "points": 3651.0,
+        "share_of_all_errors": 0.014701559549168281
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Road",
+        "points": 2170.0,
+        "share_of_all_errors": 0.008737985270253401
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Road",
+        "points": 1911.0,
+        "share_of_all_errors": 0.007695064447674769
+      },
+      {
+        "pred_top1": "Fence",
+        "true_top2": "Road",
+        "points": 1464.0,
+        "share_of_all_errors": 0.005895120016429023
+      },
+      {
+        "pred_top1": "Pole",
+        "true_top2": "Utility_line",
+        "points": 1194.0,
+        "share_of_all_errors": 0.004807905259300719
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Pole",
+        "points": 1094.0,
+        "share_of_all_errors": 0.0044052331270309775
+      },
+      {
+        "pred_top1": "Road",
+        "true_top2": "Car",
+        "points": 779.0,
+        "share_of_all_errors": 0.00313681591038129
+      },
+      {
+        "pred_top1": "Utility_line",
+        "true_top2": "Pole",
+        "points": 755.0,
+        "share_of_all_errors": 0.0030401745986365523
+      },
+      {
+        "pred_top1": "Utility_line",
+        "true_top2": "Natural",
+        "points": 609.0,
+        "share_of_all_errors": 0.0024522732855227288
+      },
+      {
+        "pred_top1": "Pole",
+        "true_top2": "Natural",
+        "points": 502.0,
+        "share_of_all_errors": 0.002021414103994105
+      },
+      {
+        "pred_top1": "Road",
+        "true_top2": "Natural",
+        "points": 482.0,
+        "share_of_all_errors": 0.0019408796775401565
+      },
+      {
+        "pred_top1": "Pole",
+        "true_top2": "Road",
+        "points": 476.0,
+        "share_of_all_errors": 0.001916719349603972
+      },
+      {
+        "pred_top1": "Fence",
+        "true_top2": "Natural",
+        "points": 356.0,
+        "share_of_all_errors": 0.0014335127908802815
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Fence",
+        "points": 299.0,
+        "share_of_all_errors": 0.0012039896754865286
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Car",
+        "points": 283.0,
+        "share_of_all_errors": 0.00113956213432337
+      },
+      {
+        "pred_top1": "Road",
+        "true_top2": "Pole",
+        "points": 281.0,
+        "share_of_all_errors": 0.0011315086916779751
+      },
+      {
+        "pred_top1": "Road",
+        "true_top2": "Fence",
+        "points": 219.0,
+        "share_of_all_errors": 0.000881851969670735
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Car",
+        "points": 192.0,
+        "share_of_all_errors": 0.0007731304939579047
+      },
+      {
+        "pred_top1": "Car",
+        "true_top2": "Fence",
+        "points": 190.0,
+        "share_of_all_errors": 0.0007650770513125098
+      },
+      {
+        "pred_top1": "Pole",
+        "true_top2": "Building",
+        "points": 172.0,
+        "share_of_all_errors": 0.0006925960675039563
+      },
+      {
+        "pred_top1": "Car",
+        "true_top2": "Natural",
+        "points": 171.0,
+        "share_of_all_errors": 0.0006885693461812589
+      },
+      {
+        "pred_top1": "Utility_line",
+        "true_top2": "Building",
+        "points": 146.0,
+        "share_of_all_errors": 0.0005879013131138233
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Utility_line",
+        "points": 123.0,
+        "share_of_all_errors": 0.0004952867226917827
+      },
+      {
+        "pred_top1": "Car",
+        "true_top2": "Building",
+        "points": 70.0,
+        "share_of_all_errors": 0.0002818704925888194
+      },
+      {
+        "pred_top1": "Fence",
+        "true_top2": "Pole",
+        "points": 35.0,
+        "share_of_all_errors": 0.0001409352462944097
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Utility_line",
+        "points": 25.0,
+        "share_of_all_errors": 0.0001006680330674355
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Pole",
+        "points": 17.0,
+        "share_of_all_errors": 6.845426248585614e-05
+      },
+      {
+        "pred_top1": "Fence",
+        "true_top2": "Car",
+        "points": 12.0,
+        "share_of_all_errors": 4.832065587236904e-05
+      },
+      {
+        "pred_top1": "Utility_line",
+        "true_top2": "Road",
+        "points": 1.0,
+        "share_of_all_errors": 4.02672132269742e-06
+      }
+    ],
+    "confused_unordered_pairs": [
+      {
+        "pair": "Road / Road_marking",
+        "points": 162157,
+        "share_of_all_errors": 0.6529610495246455
+      },
+      {
+        "pair": "Building / Natural",
+        "points": 29644,
+        "share_of_all_errors": 0.11936812689004232
+      },
+      {
+        "pair": "Car / Road",
+        "points": 13452,
+        "share_of_all_errors": 0.054167455232925696
+      },
+      {
+        "pair": "Building / Fence",
+        "points": 13254,
+        "share_of_all_errors": 0.0533701644110316
+      },
+      {
+        "pair": "Building / Road",
+        "points": 10876,
+        "share_of_all_errors": 0.04379462110565714
+      },
+      {
+        "pair": "Fence / Natural",
+        "points": 4218,
+        "share_of_all_errors": 0.016984710539137717
+      },
+      {
+        "pair": "Natural / Road",
+        "points": 3373,
+        "share_of_all_errors": 0.013582131021458398
+      },
+      {
+        "pair": "Natural / Pole",
+        "points": 2194,
+        "share_of_all_errors": 0.008834626581998139
+      },
+      {
+        "pair": "Fence / Road",
+        "points": 2081,
+        "share_of_all_errors": 0.00837960707253333
+      },
+      {
+        "pair": "Pole / Utility_line",
+        "points": 1979,
+        "share_of_all_errors": 0.007968881497618194
+      },
+      {
+        "pair": "Pole / Road",
+        "points": 1111,
+        "share_of_all_errors": 0.004473687389516833
+      },
+      {
+        "pair": "Car / Natural",
+        "points": 990,
+        "share_of_all_errors": 0.003986454109470446
+      },
+      {
+        "pair": "Natural / Utility_line",
+        "points": 960,
+        "share_of_all_errors": 0.0038656524697895235
+      },
+      {
+        "pair": "Car / Fence",
+        "points": 836,
+        "share_of_all_errors": 0.003366339025775043
+      },
+      {
+        "pair": "Building / Car",
+        "points": 415,
+        "share_of_all_errors": 0.0016710893489194293
+      },
+      {
+        "pair": "Building / Utility_line",
+        "points": 374,
+        "share_of_all_errors": 0.0015059937746888352
+      },
+      {
+        "pair": "Building / Pole",
+        "points": 311,
+        "share_of_all_errors": 0.0012523103313588975
+      },
+      {
+        "pair": "Fence / Pole",
+        "points": 67,
+        "share_of_all_errors": 0.00026979032862072715
+      },
+      {
+        "pair": "Road / Utility_line",
+        "points": 26,
+        "share_of_all_errors": 0.00010469475439013292
+      },
+      {
+        "pair": "Car / Utility_line",
+        "points": 16,
+        "share_of_all_errors": 6.442754116315872e-05
+      },
+      {
+        "pair": "Car / Pole",
+        "points": 5,
+        "share_of_all_errors": 2.01336066134871e-05
+      },
+      {
+        "pair": "Car / Road_marking",
+        "points": 2,
+        "share_of_all_errors": 8.05344264539484e-06
+      }
+    ]
+  },
+  "uncertainty": {
+    "confidence": {
+      "AUROC_error_detection": 0.848114315682774,
+      "AUPRC_error_detection": 0.31513411158694854,
+      "AURC": 0.014377098370210869,
+      "AURC_optimal": 0.0019820659758070305,
+      "E_AURC": 0.012395032394403838
+    },
+    "margin": {
+      "AUROC_error_detection": 0.8454417221542434,
+      "AUPRC_error_detection": 0.3141623965467125,
+      "AURC": 0.014615008433968034,
+      "AURC_optimal": 0.0019820659758070305,
+      "E_AURC": 0.012632942458161003
+    },
+    "entropy": {
+      "AUROC_error_detection": 0.8508358152333683,
+      "AUPRC_error_detection": 0.2881787683241125,
+      "AURC": 0.01408483896524892,
+      "AURC_optimal": 0.0019820659758070305,
+      "E_AURC": 0.012102772989441889
+    },
+    "combined_rank": {
+      "AUROC_error_detection": 0.8496628013918479,
+      "AUPRC_error_detection": 0.31562019662190577,
+      "AURC": 0.014245169124067722,
+      "AURC_optimal": 0.0019820659758070305,
+      "E_AURC": 0.012263103148260691
+    },
+    "error_base_rate": 0.06229713814110242,
+    "per_class_by_true_label": {
+      "Road": {
+        "mean_conf": 0.8393361818838037,
+        "mean_margin": 0.6812041744211779,
+        "mean_nentropy": 0.18435680696875067,
+        "mean_conf_correct": 0.8456906467389417,
+        "mean_conf_error": 0.6158380855174271,
+        "mean_nentropy_error": 0.32399561550341566
+      },
+      "Road_marking": {
+        "mean_conf": 0.6899960351027623,
+        "mean_margin": 0.380485276503477,
+        "mean_nentropy": 0.2782894500960683,
+        "mean_conf_correct": 0.5579516662568407,
+        "mean_conf_error": 0.6991749957304899,
+        "mean_nentropy_error": 0.2748539417146509
+      },
+      "Natural": {
+        "mean_conf": 0.9424253736049552,
+        "mean_margin": 0.9044068890652645,
+        "mean_nentropy": 0.08190650128274125,
+        "mean_conf_correct": 0.9559909862543392,
+        "mean_conf_error": 0.6835391514052298,
+        "mean_nentropy_error": 0.38100924673223563
+      },
+      "Building": {
+        "mean_conf": 0.9506154310897867,
+        "mean_margin": 0.913051723771262,
+        "mean_nentropy": 0.06501689969532992,
+        "mean_conf_correct": 0.9658103572054179,
+        "mean_conf_error": 0.7221297271455516,
+        "mean_nentropy_error": 0.31583465806954586
+      },
+      "Utility_line": {
+        "mean_conf": 0.9788536684132142,
+        "mean_margin": 0.9596382266568475,
+        "mean_nentropy": 0.029271297449571725,
+        "mean_conf_correct": 0.985899690394628,
+        "mean_conf_error": 0.8027031188778704,
+        "mean_nentropy_error": 0.2219195142659058
+      },
+      "Pole": {
+        "mean_conf": 0.9272220299400541,
+        "mean_margin": 0.8654004446045057,
+        "mean_nentropy": 0.10471064772735862,
+        "mean_conf_correct": 0.9385973556652774,
+        "mean_conf_error": 0.7132149374767862,
+        "mean_nentropy_error": 0.3032092636512269
+      },
+      "Car": {
+        "mean_conf": 0.9900098031026764,
+        "mean_margin": 0.9828714917504813,
+        "mean_nentropy": 0.01398164150875133,
+        "mean_conf_correct": 0.9941558931807485,
+        "mean_conf_error": 0.695832619300733,
+        "mean_nentropy_error": 0.3816719358965444
+      },
+      "Fence": {
+        "mean_conf": 0.8653718885434776,
+        "mean_margin": 0.7553890624510908,
+        "mean_nentropy": 0.1597219368611003,
+        "mean_conf_correct": 0.9061486790611882,
+        "mean_conf_error": 0.6603094504020838,
+        "mean_nentropy_error": 0.39372653895681836
+      }
+    },
+    "mean_conf_correct": 0.8823857995246239,
+    "mean_conf_error": 0.6759985105987049,
+    "mean_margin_correct": 0.7692140357475098,
+    "mean_margin_error": 0.3790103145895569,
+    "mean_nentropy_correct": 0.14026031418569188,
+    "mean_nentropy_error": 0.3079629680988075
+  },
+  "calibration": {
+    "ECE_15": 0.06922260108727614,
+    "MCE_15": 0.17248027307653013,
+    "ECE_overconfidence_part": 0.0005241006521084363,
+    "NLL": 0.2296999412857316,
+    "Brier": 0.11816591932062133,
+    "mean_confidence": 0.8695284620758383,
+    "accuracy": 0.9377028618588976,
+    "by_predicted_class": {
+      "Road": {
+        "mean_conf": 0.8394101972083197,
+        "precision": 0.9549768383529362,
+        "share": 0.6710604443362989
+      },
+      "Road_marking": {
+        "mean_conf": 0.5921858663036063,
+        "precision": 0.1256346226992343,
+        "share": 0.015168843027346763
+      },
+      "Natural": {
+        "mean_conf": 0.945601540686866,
+        "precision": 0.9541383655957819,
+        "share": 0.10828530539497466
+      },
+      "Building": {
+        "mean_conf": 0.9523316065144936,
+        "precision": 0.9531835243601923,
+        "share": 0.12490558512139414
+      },
+      "Utility_line": {
+        "mean_conf": 0.9701933226344777,
+        "precision": 0.9490231423799804,
+        "share": 0.009462935810425208
+      },
+      "Pole": {
+        "mean_conf": 0.9238184847432216,
+        "precision": 0.9406817261135438,
+        "share": 0.013003979786247975
+      },
+      "Car": {
+        "mean_conf": 0.9691176601837945,
+        "precision": 0.9274739519506762,
+        "share": 0.046057402741073075
+      },
+      "Fence": {
+        "mean_conf": 0.8357330657570589,
+        "precision": 0.7169045736401848,
+        "share": 0.012055503782239341
+      }
+    },
+    "temperature_scaling": {
+      "temperature": 0.6855674791293475,
+      "fit_subset": "first half of each validation window along the scene principal axis",
+      "eval_subset": "second half",
+      "fit_points": 2168006.0,
+      "eval_points": 1818389.0,
+      "before": {
+        "ECE_15": 0.08031869301277193,
+        "MCE_15": 0.2017774324851801,
+        "NLL": 0.22026807368288703,
+        "Brier": 0.10920498078901514,
+        "accuracy": 0.949237484388654,
+        "AUROC_margin": 0.8290875504622219
+      },
+      "after": {
+        "ECE_15": 0.03945147661065747,
+        "MCE_15": 0.13523896541629066,
+        "NLL": 0.19828964321422615,
+        "Brier": 0.09190999303391699,
+        "accuracy": 0.949237484388654,
+        "AUROC_margin": 0.8280506230712735
+      }
+    }
+  },
+  "label": "THEORETICAL UPPER BOUND - NOT ACTUAL LLM PERFORMANCE (oracle and simulation sections)",
+  "selection": [
+    {
+      "score": "margin",
+      "budget": 0.02,
+      "selected_points": 79736,
+      "selected_pct": 2.0002031911037417,
+      "selected_voxels": 30651,
+      "error_rate_selected": 0.47584528945520216,
+      "errors_captured_pct": 15.278186042578552,
+      "top2_recovery_among_selected_errors": 0.9267566285382953,
+      "top3_recovery_among_selected_errors": 0.9693479521374729,
+      "recoverable_errors_top2": 35163,
+      "recoverable_errors_top3": 36779,
+      "correct_points_selected": 41794,
+      "oracle_top2_OA": 0.9465236134402135,
+      "oracle_top2_mIoU": 0.785226246577575,
+      "oracle_top2_dOA_pp": 0.88207515813159,
+      "oracle_top2_dmIoU_pp": 1.8636297929326195,
+      "oracle_top2_corrected_points": 35163,
+      "oracle_top2_errors_recovered_pct": 14.159160187000937,
+      "oracle_top2_dOA_pp_excl_nongeom": 0.7065029933059797,
+      "oracle_top2_dmIoU_pp_excl_nongeom": 1.2577936938161782,
+      "oracle_top3_OA": 0.9469289922348387,
+      "oracle_top3_mIoU": 0.7873022078781265,
+      "oracle_top3_dOA_pp": 0.9226130375941111,
+      "oracle_top3_dmIoU_pp": 2.071225922987774,
+      "oracle_top3_corrected_points": 36779,
+      "oracle_top3_errors_recovered_pct": 14.809878352748841,
+      "oracle_top3_dOA_pp_excl_nongeom": 0.746990702125605,
+      "oracle_top3_dmIoU_pp_excl_nongeom": 1.4651507148298215
+    },
+    {
+      "score": "margin",
+      "budget": 0.05,
+      "selected_points": 199327,
+      "selected_pct": 5.000181868580509,
+      "selected_voxels": 70629,
+      "error_rate_selected": 0.39498913845088723,
+      "errors_captured_pct": 31.703182317861327,
+      "top2_recovery_among_selected_errors": 0.9372300970380532,
+      "top3_recovery_among_selected_errors": 0.9744068485495098,
+      "recoverable_errors_top2": 73790,
+      "recoverable_errors_top3": 76717,
+      "correct_points_selected": 120595,
+      "oracle_top2_OA": 0.956213320556543,
+      "oracle_top2_mIoU": 0.8133423841982241,
+      "oracle_top2_dOA_pp": 1.8510458697645338,
+      "oracle_top2_dmIoU_pp": 4.675243554997532,
+      "oracle_top2_corrected_points": 73790,
+      "oracle_top2_errors_recovered_pct": 29.713176640184262,
+      "oracle_top2_dOA_pp_excl_nongeom": 1.2681884258835319,
+      "oracle_top2_dmIoU_pp_excl_nongeom": 2.490829606546474,
+      "oracle_top3_OA": 0.9569475679153722,
+      "oracle_top3_mIoU": 0.8172514436550287,
+      "oracle_top3_dOA_pp": 1.9244706056474548,
+      "oracle_top3_dmIoU_pp": 5.0661495006779855,
+      "oracle_top3_corrected_points": 76717,
+      "oracle_top3_errors_recovered_pct": 30.891797971337798,
+      "oracle_top3_dOA_pp_excl_nongeom": 1.3415379058021037,
+      "oracle_top3_dmIoU_pp_excl_nongeom": 2.8813272934978484
+    },
+    {
+      "score": "margin",
+      "budget": 0.1,
+      "selected_points": 398647,
+      "selected_pct": 10.000188139910872,
+      "selected_voxels": 129764,
+      "error_rate_selected": 0.31453391095380123,
+      "errors_captured_pct": 50.49025332103841,
+      "top2_recovery_among_selected_errors": 0.9459118894950075,
+      "top3_recovery_among_selected_errors": 0.9784748141767953,
+      "recoverable_errors_top2": 118606,
+      "recoverable_errors_top3": 122689,
+      "correct_points_selected": 273259,
+      "oracle_top2_OA": 0.9674555582173869,
+      "oracle_top2_mIoU": 0.8533178010436084,
+      "oracle_top2_dOA_pp": 2.9752696358489317,
+      "oracle_top2_dmIoU_pp": 8.672785239535962,
+      "oracle_top2_corrected_points": 118606,
+      "oracle_top2_errors_recovered_pct": 47.75933091998502,
+      "oracle_top2_dOA_pp_excl_nongeom": 1.721279501905848,
+      "oracle_top2_dmIoU_pp_excl_nongeom": 3.6496903040582396,
+      "oracle_top3_OA": 0.9684797918921733,
+      "oracle_top3_mIoU": 0.8588001540937245,
+      "oracle_top3_dOA_pp": 3.077693003327564,
+      "oracle_top3_dmIoU_pp": 9.221020544547564,
+      "oracle_top3_corrected_points": 122689,
+      "oracle_top3_errors_recovered_pct": 49.403441236042376,
+      "oracle_top3_dOA_pp_excl_nongeom": 1.823602528098689,
+      "oracle_top3_dmIoU_pp_excl_nongeom": 4.197284758079345
+    },
+    {
+      "score": "margin",
+      "budget": 0.2,
+      "selected_points": 797281,
+      "selected_pct": 20.0000501706429,
+      "selected_voxels": 244885,
+      "error_rate_selected": 0.22362629988674007,
+      "errors_captured_pct": 71.79362247876911,
+      "top2_recovery_among_selected_errors": 0.9506374338869165,
+      "top3_recovery_among_selected_errors": 0.9811265725519229,
+      "recoverable_errors_top2": 169492,
+      "recoverable_errors_top3": 174928,
+      "correct_points_selected": 618988,
+      "oracle_top2_OA": 0.9802204748902204,
+      "oracle_top2_mIoU": 0.9034901342808402,
+      "oracle_top2_dOA_pp": 4.251761303132273,
+      "oracle_top2_dmIoU_pp": 13.690018563259143,
+      "oracle_top2_corrected_points": 169492,
+      "oracle_top2_errors_recovered_pct": 68.24970504266311,
+      "oracle_top2_dOA_pp_excl_nongeom": 2.2756149352986754,
+      "oracle_top2_dmIoU_pp_excl_nongeom": 4.984258513661199,
+      "oracle_top3_OA": 0.9815841129642195,
+      "oracle_top3_mIoU": 0.9109762924942051,
+      "oracle_top3_dOA_pp": 4.388125110532193,
+      "oracle_top3_dmIoU_pp": 14.438634384595627,
+      "oracle_top3_corrected_points": 174928,
+      "oracle_top3_errors_recovered_pct": 70.43863075368142,
+      "oracle_top3_dOA_pp_excl_nongeom": 2.4118784014128036,
+      "oracle_top3_dmIoU_pp_excl_nongeom": 5.732007121262317
+    },
+    {
+      "score": "random",
+      "budget": 0.02,
+      "selected_points": 79729,
+      "selected_pct": 2.0000275938535945,
+      "selected_voxels": 33363,
+      "error_rate_selected": 0.0586737573530334,
+      "errors_captured_pct": 1.883700234757853,
+      "top2_recovery_among_selected_errors": 0.9166310389055152,
+      "top3_recovery_among_selected_errors": 0.970286447199658,
+      "recoverable_errors_top2": 4288,
+      "recoverable_errors_top3": 4539,
+      "correct_points_selected": 75051,
+      "oracle_top2_OA": 0.9387785204426555,
+      "oracle_top2_mIoU": 0.7695988064687262,
+      "oracle_top2_dOA_pp": 0.10756585837579102,
+      "oracle_top2_dmIoU_pp": 0.30088578204774397,
+      "oracle_top2_corrected_points": 4288,
+      "oracle_top2_errors_recovered_pct": 1.7266581031726538,
+      "oracle_top2_dOA_pp_excl_nongeom": 0.057696239334026345,
+      "oracle_top2_dmIoU_pp_excl_nongeom": 0.14520305225750318,
+      "oracle_top3_OA": 0.938841484599494,
+      "oracle_top3_mIoU": 0.7698702026238542,
+      "oracle_top3_dOA_pp": 0.11386227405963956,
+      "oracle_top3_dmIoU_pp": 0.3280253975605385,
+      "oracle_top3_corrected_points": 4539,
+      "oracle_top3_errors_recovered_pct": 1.827728808372359,
+      "oracle_top3_dOA_pp_excl_nongeom": 0.06399265501787488,
+      "oracle_top3_dmIoU_pp_excl_nongeom": 0.17234248154422982
+    },
+    {
+      "score": "random",
+      "budget": 0.05,
+      "selected_points": 199332,
+      "selected_pct": 5.000307295187757,
+      "selected_voxels": 84209,
+      "error_rate_selected": 0.06041679208556579,
+      "errors_captured_pct": 4.849380488924503,
+      "top2_recovery_among_selected_errors": 0.917794569459437,
+      "top3_recovery_among_selected_errors": 0.9725981898198124,
+      "recoverable_errors_top2": 11053,
+      "recoverable_errors_top3": 11713,
+      "correct_points_selected": 187289,
+      "oracle_top2_OA": 0.9404755424387197,
+      "oracle_top2_mIoU": 0.7744489281154086,
+      "oracle_top2_dOA_pp": 0.2772680579822051,
+      "oracle_top2_dmIoU_pp": 0.7858979467159743,
+      "oracle_top2_corrected_points": 11053,
+      "oracle_top2_errors_recovered_pct": 4.450735077977458,
+      "oracle_top2_dOA_pp_excl_nongeom": 0.14755186076642612,
+      "oracle_top2_dmIoU_pp_excl_nongeom": 0.3775230667615759,
+      "oracle_top3_OA": 0.9406411055602869,
+      "oracle_top3_mIoU": 0.7751623412750082,
+      "oracle_top3_dOA_pp": 0.2938243701389287,
+      "oracle_top3_dmIoU_pp": 0.8572392626759351,
+      "oracle_top3_corrected_points": 11713,
+      "oracle_top3_errors_recovered_pct": 4.716498685275488,
+      "oracle_top3_dOA_pp_excl_nongeom": 0.16385731970866013,
+      "oracle_top3_dmIoU_pp_excl_nongeom": 0.448073327615095
+    },
+    {
+      "score": "random",
+      "budget": 0.1,
+      "selected_points": 398642,
+      "selected_pct": 10.000062713303624,
+      "selected_voxels": 168802,
+      "error_rate_selected": 0.061378379598737716,
+      "errors_captured_pct": 9.852581732376047,
+      "top2_recovery_among_selected_errors": 0.9160944907634462,
+      "top3_recovery_among_selected_errors": 0.973475559914991,
+      "recoverable_errors_top2": 22415,
+      "recoverable_errors_top3": 23819,
+      "correct_points_selected": 374174,
+      "oracle_top2_OA": 0.9433257366618211,
+      "oracle_top2_mIoU": 0.7826368314191662,
+      "oracle_top2_dOA_pp": 0.562287480292345,
+      "oracle_top2_dmIoU_pp": 1.604688277091737,
+      "oracle_top2_corrected_points": 22415,
+      "oracle_top2_errors_recovered_pct": 9.025895844826268,
+      "oracle_top2_dOA_pp_excl_nongeom": 0.296182390355193,
+      "oracle_top2_dmIoU_pp_excl_nongeom": 0.7547427824496022,
+      "oracle_top3_OA": 0.9436779345749732,
+      "oracle_top3_mIoU": 0.7841781764152579,
+      "oracle_top3_dOA_pp": 0.5975072716075558,
+      "oracle_top3_dmIoU_pp": 1.758822776700908,
+      "oracle_top3_corrected_points": 23819,
+      "oracle_top3_errors_recovered_pct": 9.591247518532985,
+      "oracle_top3_dOA_pp_excl_nongeom": 0.3309255605628558,
+      "oracle_top3_dmIoU_pp_excl_nongeom": 0.9073483973514151
+    },
+    {
+      "score": "random",
+      "budget": 0.2,
+      "selected_points": 797287,
+      "selected_pct": 20.000200682571595,
+      "selected_voxels": 337721,
+      "error_rate_selected": 0.06197266479950131,
+      "errors_captured_pct": 19.89603005544795,
+      "top2_recovery_among_selected_errors": 0.9200161910544424,
+      "top3_recovery_among_selected_errors": 0.9745395668892937,
+      "recoverable_errors_top2": 45458,
+      "recoverable_errors_top3": 48152,
+      "correct_points_selected": 747877,
+      "oracle_top2_OA": 0.9491061472834478,
+      "oracle_top2_mIoU": 0.7999981568433092,
+      "oracle_top2_dOA_pp": 1.1403285424550158,
+      "oracle_top2_dmIoU_pp": 3.3408208195060407,
+      "oracle_top2_corrected_points": 45458,
+      "oracle_top2_errors_recovered_pct": 18.30466978871793,
+      "oracle_top2_dOA_pp_excl_nongeom": 0.5916373063883484,
+      "oracle_top2_dmIoU_pp_excl_nongeom": 1.5353628909151928,
+      "oracle_top3_OA": 0.9497819458432996,
+      "oracle_top3_mIoU": 0.8030123719202488,
+      "oracle_top3_dOA_pp": 1.207908398440194,
+      "oracle_top3_dmIoU_pp": 3.642242327199996,
+      "oracle_top3_corrected_points": 48152,
+      "oracle_top3_errors_recovered_pct": 19.389468513052616,
+      "oracle_top3_dOA_pp_excl_nongeom": 0.658564944015827,
+      "oracle_top3_dmIoU_pp_excl_nongeom": 1.834611847951051
+    },
+    {
+      "score": "all",
+      "budget": 1.0,
+      "selected_points": 3986395,
+      "selected_pct": 100.0,
+      "selected_voxels": 1685189,
+      "error_rate_selected": 0.06229713814110242,
+      "errors_captured_pct": 100.0,
+      "top2_recovery_among_selected_errors": 0.9203433987943996,
+      "top3_recovery_among_selected_errors": 0.9747927245199142,
+      "recoverable_errors_top2": 228559,
+      "recoverable_errors_top3": 242081,
+      "correct_points_selected": 3738054,
+      "oracle_top2_OA": 0.995037621710844,
+      "oracle_top2_mIoU": 0.9702699132990175,
+      "oracle_top2_dOA_pp": 5.7334759851946355,
+      "oracle_top2_dmIoU_pp": 20.367996465076864,
+      "oracle_top2_corrected_points": 228559,
+      "oracle_top2_errors_recovered_pct": 92.03433987943997,
+      "oracle_top2_dOA_pp_excl_nongeom": 2.9954884049372854,
+      "oracle_top2_dmIoU_pp_excl_nongeom": 8.19841340705516,
+      "oracle_top3_OA": 0.9984296588772563,
+      "oracle_top3_mIoU": 0.9895016477838902,
+      "oracle_top3_dOA_pp": 6.07267970183587,
+      "oracle_top3_dmIoU_pp": 22.291169913564136,
+      "oracle_top3_corrected_points": 242081,
+      "oracle_top3_errors_recovered_pct": 97.47927245199142,
+      "oracle_top3_dOA_pp_excl_nongeom": 3.3311801765755766,
+      "oracle_top3_dmIoU_pp_excl_nongeom": 10.104945474385518
+    }
+  ],
+  "per_class_oracle_margin10_top2": {
+    "Road": 3.6064233732533646,
+    "Road_marking": 39.79069009622383,
+    "Natural": 2.3810762719759127,
+    "Building": 3.299174577785946,
+    "Utility_line": 2.229550447097084,
+    "Pole": 3.0647653106385953,
+    "Car": 3.726028203113252,
+    "Fence": 11.284573636199669
+  },
+  "simulation_margin10": [
+    {
+      "k": 2,
+      "s": 0.25,
+      "dmIoU_pp": -3.6264527409604064
+    },
+    {
+      "k": 2,
+      "s": 0.5,
+      "dmIoU_pp": -0.5127549697180989
+    },
+    {
+      "k": 2,
+      "s": 0.75,
+      "dmIoU_pp": 3.2858945778432957
+    },
+    {
+      "k": 2,
+      "s": 0.9,
+      "dmIoU_pp": 6.185784448679388
+    },
+    {
+      "k": 2,
+      "s": 1.0,
+      "dmIoU_pp": 8.605458908933706
+    },
+    {
+      "k": 3,
+      "s": 0.25,
+      "dmIoU_pp": -8.439264089034848
+    },
+    {
+      "k": 3,
+      "s": 0.5,
+      "dmIoU_pp": -3.8303069419563185
+    },
+    {
+      "k": 3,
+      "s": 0.75,
+      "dmIoU_pp": 1.8201223449334725
+    },
+    {
+      "k": 3,
+      "s": 0.9,
+      "dmIoU_pp": 5.967735096596439
+    },
+    {
+      "k": 3,
+      "s": 1.0,
+      "dmIoU_pp": 9.190622190470876
+    }
+  ]
+}

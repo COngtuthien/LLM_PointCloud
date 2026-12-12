@@ -1,0 +1,16 @@
+\begin{table}
+\caption{R03. HELD-OUT (L002, Lille2), evaluated once after freezing 'multipass_r2' on validation; local evaluation, NOT an official benchmark score; never used for any decision.}
+\label{tab:r03}
+\begin{tabular}{lllllllllllllllllllllllllllllllllllll}
+\toprule
+dataset & split & protocol & OA & mIoU & mAcc & macro\_F1 & top1 & top2 & top3 & top2\_rec\_err & top3\_rec\_err & ECE15 & AUROC\_margin & AUROC\_conf & AUROC\_entropy & block\_direct\_cov & voxel\_direct\_cov & raw\_share\_voxel\_direct & forward\_inputs & e2e\_s & gpu\_fwd\_s & peak\_GPU\_GB & d\_OA\_pp & d\_mIoU\_pp & d\_mAcc\_pp & d\_macro\_F1\_pp & d\_top1\_pp & d\_top2\_pp & d\_top3\_pp & d\_top2\_rec\_err\_pp & d\_top3\_rec\_err\_pp & d\_ECE15\_pp & d\_AUROC\_margin\_pp & d\_voxel\_direct\_cov\_pp & forward\_inputs\_ratio & e2e\_time\_ratio \\
+\midrule
+Toronto-3D & heldout & single\_pass & 0.9400 & 0.6698 & 0.7688 & 0.7434 & 0.9400 & 0.9925 & 0.9969 & 0.8753 & 0.9490 & 0.0700 & 0.8272 & 0.8314 & 0.8364 & 0.2500 & 0.4989 & 0.4936 & 655.0000 & 4.0856 & 2.4287 & 0.6848 & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a \\
+Toronto-3D & heldout & multipass\_r2 & 0.9430 & 0.6805 & 0.7787 & 0.7525 & 0.9430 & 0.9926 & 0.9969 & 0.8707 & 0.9455 & 0.0698 & 0.8351 & 0.8392 & 0.8448 & 1.0000 & 1.0000 & 1.0000 & 5240.0000 & 24.0307 & 21.8993 & 0.6858 & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a \\
+Paris-Lille-3D & heldout & single\_pass & 0.9829 & 0.7845 & 0.9158 & 0.8640 & 0.9829 & 0.9956 & 0.9984 & 0.7405 & 0.9072 & 0.0075 & 0.9774 & 0.9777 & 0.9777 & 0.2500 & 0.4986 & 0.4897 & 855.0000 & 5.1450 & 3.2972 & 0.7545 & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a \\
+Paris-Lille-3D & heldout & multipass\_r2 & 0.9835 & 0.8004 & 0.9246 & 0.8732 & 0.9835 & 0.9959 & 0.9987 & 0.7530 & 0.9205 & 0.0069 & 0.9791 & 0.9794 & 0.9796 & 1.0000 & 1.0000 & 1.0000 & 6840.0000 & 31.2039 & 28.6616 & 0.7556 & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a \\
+Toronto-3D & heldout & multipass\_r2 - single\_pass & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & 0.2971 & 1.0646 & 0.9890 & 0.9046 & 0.2971 & 0.0112 & -0.0044 & -0.4531 & -0.3430 & -0.0136 & 0.7925 & 50.1114 & 8.0000 & 5.8818 \\
+Paris-Lille-3D & heldout & multipass\_r2 - single\_pass & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & n/a & 0.0684 & 1.5856 & 0.8812 & 0.9123 & 0.0684 & 0.0384 & 0.0282 & 1.2527 & 1.3300 & -0.0577 & 0.1695 & 50.1361 & 8.0000 & 6.0649 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,29 @@
+# Stage 03 — PointNet++ MSG multi-pass coverage inference (inference protocol only; weights frozen, no training).
+# Written BEFORE any multi-pass validation result was computed; the freezing rule below is applied to validation only.
+model: PointNet2_MSG
+checkpoints:
+  Toronto3D: outputs/previous_work/Toronto3D/PointNet2_MSG/checkpoints/best.pth
+  ParisLille3D: outputs/previous_work/ParisLille3D/PointNet2_MSG/checkpoints/best.pth
+blocks:            # identical to the original evaluation (frozen run config)
+  M: 16384         # block = 16,384 nearest 0.06 m voxels of a greedy coverage centre
+  N: 4096          # points per forward pass (model input size used in training)
+  coverage_seed: 0 # greedy coverage centres (CoveragePatches)
+  input: XYZ relative to the block centre (no other features); bf16 autocast; eval mode; torch.no_grad
+protocols:
+  single_pass:    "reference: 1 random 4,096-subset per block, nearest-neighbour propagation to the 16,384 block points, mean logits over overlapping blocks"
+  multipass_r1:   "1 label-independent random permutation per block split into 4 disjoint 4,096-subsets (4 forward passes/block); every block point predicted directly once per block; mean of direct logits only"
+  multipass_r2:   "2 independent permutations per block (8 forward passes/block); every block point predicted directly twice per block; mean of direct logits only"
+partition_seed: 20261212       # numpy default_rng([partition_seed, block_id, r]); uses no labels
+incomplete_blocks: "k < M: partition the k unique points; last subset filled to N with already-used block points that are forwarded but not aggregated"
+aggregation: mean of logits (label-independent)
+ranking: torch.topk of fp32 logits (official convention; bf16 outputs create exact ties for ~0.04 % of voxels)
+freezing_rule: >
+  Validation only. Candidates: multipass_r1 and multipass_r2. Freeze multipass_r2 only if its full-resolution validation
+  mIoU exceeds multipass_r1 by >= 0.20 pp on BOTH datasets; otherwise freeze multipass_r1 (half the forward passes).
+  Held-out scenes are evaluated once afterwards (single_pass reference + frozen protocol) for reporting only.
+forward_batch_inputs: 16
+
+# Post-hoc diagnostic control (added after freezing; validation only; NOT a candidate protocol):
+#   propagated_x8: 8 independent random 4,096-subsets per block (seed [20261213, block, r]), each NN-propagated to the
+#   whole block like the reference, logits averaged. Compute-matched to multipass_r2. Outcome is recorded in
+#   results/inference_refinement/INFERENCE_REFINEMENT_REPORT.md; it did not change the frozen protocol.

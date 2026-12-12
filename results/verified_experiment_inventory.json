@@ -1,0 +1,513 @@
+{
+  "created": "2026-12-12T10:52:41+07:00",
+  "note": "Verified by src/analysis/verify_runs.py (independent recomputation). Held-out metrics are local evaluations, not official benchmark scores.",
+  "runs": [
+    {
+      "run": 1,
+      "dataset": "Toronto3D",
+      "model": "RandLANet",
+      "seed": 42,
+      "status": "COMPLETED",
+      "model_validity": "ACCEPTABLE_APPROXIMATE_REIMPLEMENTATION",
+      "config_path": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/RandLANet/config.yaml",
+      "best_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/RandLANet/checkpoints/best.pth",
+      "last_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/RandLANet/checkpoints/last.pth",
+      "epochs": 60,
+      "best_epoch": 40,
+      "stop_reason": "early_stopping",
+      "best_val_mIoU_voxel": 0.736965727165011,
+      "val_full_resolution": {
+        "OA": 0.9503340737684048,
+        "mIoU": 0.7500876774871925,
+        "mAcc": 0.8058156094405408,
+        "macro_F1": 0.8011024590640045,
+        "top2_acc": 0.9946595859165989,
+        "top3_acc": 0.9977653995652713,
+        "n_points": 3986395
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9510926538505362,
+        "mIoU": 0.6842697963835507,
+        "mAcc": 0.7632255208636609,
+        "macro_F1": 0.74108836564548,
+        "top2_acc": 0.9943204107366815,
+        "top3_acc": 0.9976366500666132,
+        "n_points": 9987518
+      },
+      "final_evaluation_status": "COMPLETE (validation + held-out + train export)",
+      "prediction_splits": [
+        "train",
+        "validation",
+        "heldout"
+      ],
+      "prediction_coverage": {
+        "validation_voxels": 1877530,
+        "heldout_voxels": 4255054,
+        "train_voxels": 10251576,
+        "coverage": "100% of split voxels; raw points via raw_to_sub"
+      },
+      "uncertainty_fields": [
+        "logits (fp16)",
+        "top3_idx",
+        "top3_prob",
+        "max_prob",
+        "margin_top2",
+        "entropy",
+        "correct"
+      ],
+      "evaluation_verification": "PASSED",
+      "training_hours": 2.167191913061672,
+      "peak_gpu_mem_gb": 4.85782784,
+      "artifact_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/RandLANet",
+      "limitations": [
+        "single seed (42)",
+        "approximate re-implementation",
+        "XYZ-only input",
+        "never predicts Road_marking on validation"
+      ]
+    },
+    {
+      "run": 2,
+      "dataset": "Toronto3D",
+      "model": "PointNet2_MSG",
+      "seed": 42,
+      "status": "COMPLETED",
+      "model_validity": "ACCEPTABLE_APPROXIMATE_REIMPLEMENTATION",
+      "config_path": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/PointNet2_MSG/config.yaml",
+      "best_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/PointNet2_MSG/checkpoints/best.pth",
+      "last_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/PointNet2_MSG/checkpoints/last.pth",
+      "epochs": 80,
+      "best_epoch": 60,
+      "stop_reason": "early_stopping",
+      "best_val_mIoU_voxel": 0.74098851317381,
+      "val_full_resolution": {
+        "OA": 0.9348167956261233,
+        "mIoU": 0.7621375184022978,
+        "mAcc": 0.8311272413907721,
+        "macro_F1": 0.8201814825645839,
+        "top2_acc": 0.9943477753709805,
+        "top3_acc": 0.9980513722297966,
+        "n_points": 3986395
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9400116225072135,
+        "mIoU": 0.6698317436454275,
+        "mAcc": 0.7687802900200571,
+        "macro_F1": 0.7434239557011662,
+        "top2_acc": 0.9925171599190109,
+        "top3_acc": 0.9969382783590478,
+        "n_points": 9987518
+      },
+      "final_evaluation_status": "COMPLETE (validation + held-out + train export)",
+      "prediction_splits": [
+        "train",
+        "validation",
+        "heldout"
+      ],
+      "prediction_coverage": {
+        "validation_voxels": 1877530,
+        "heldout_voxels": 4255054,
+        "train_voxels": 10251576,
+        "coverage": "100% of split voxels; raw points via raw_to_sub"
+      },
+      "uncertainty_fields": [
+        "logits (fp16)",
+        "top3_idx",
+        "top3_prob",
+        "max_prob",
+        "margin_top2",
+        "entropy",
+        "correct"
+      ],
+      "evaluation_verification": "PASSED",
+      "training_hours": 1.2019693428940244,
+      "peak_gpu_mem_gb": 1.48186624,
+      "artifact_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/PointNet2_MSG",
+      "limitations": [
+        "single seed (42)",
+        "approximate re-implementation",
+        "XYZ-only input"
+      ]
+    },
+    {
+      "run": 3,
+      "dataset": "Toronto3D",
+      "model": "DGCNN",
+      "seed": 42,
+      "status": "COMPLETED",
+      "model_validity": "ACCEPTABLE_APPROXIMATE_REIMPLEMENTATION",
+      "config_path": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/DGCNN/config.yaml",
+      "best_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/DGCNN/checkpoints/best.pth",
+      "last_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/DGCNN/checkpoints/last.pth",
+      "epochs": 117,
+      "best_epoch": 115,
+      "stop_reason": "early_stopping",
+      "best_val_mIoU_voxel": 0.743150909787004,
+      "val_full_resolution": {
+        "OA": 0.948257761712023,
+        "mIoU": 0.7554198358089221,
+        "mAcc": 0.8141364430725675,
+        "macro_F1": 0.8079889294761535,
+        "top2_acc": 0.9944353231428396,
+        "top3_acc": 0.9975659712597472,
+        "n_points": 3986395
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9464610727109578,
+        "mIoU": 0.6926018999682917,
+        "mAcc": 0.7898819686403558,
+        "macro_F1": 0.7604505297059512,
+        "top2_acc": 0.9932080222533767,
+        "top3_acc": 0.9964531728503518,
+        "n_points": 9987518
+      },
+      "final_evaluation_status": "COMPLETE (validation + held-out + train export)",
+      "prediction_splits": [
+        "train",
+        "validation",
+        "heldout"
+      ],
+      "prediction_coverage": {
+        "validation_voxels": 1877530,
+        "heldout_voxels": 4255054,
+        "train_voxels": 10251576,
+        "coverage": "100% of split voxels; raw points via raw_to_sub"
+      },
+      "uncertainty_fields": [
+        "logits (fp16)",
+        "top3_idx",
+        "top3_prob",
+        "max_prob",
+        "margin_top2",
+        "entropy",
+        "correct"
+      ],
+      "evaluation_verification": "PASSED",
+      "training_hours": 2.680660054485003,
+      "peak_gpu_mem_gb": 5.3831168,
+      "artifact_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/DGCNN",
+      "limitations": [
+        "single seed (42)",
+        "approximate re-implementation",
+        "XYZ-only input"
+      ]
+    },
+    {
+      "run": 4,
+      "dataset": "Toronto3D",
+      "model": "KPConv",
+      "seed": 42,
+      "status": "COMPLETED",
+      "model_validity": "ACCEPTABLE_WITH_LIMITATIONS",
+      "config_path": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/KPConv/config.yaml",
+      "best_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/KPConv/checkpoints/best.pth",
+      "last_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/KPConv/checkpoints/last.pth",
+      "epochs": 66,
+      "best_epoch": 46,
+      "stop_reason": "early_stopping",
+      "best_val_mIoU_voxel": 0.715926669919267,
+      "val_full_resolution": {
+        "OA": 0.945270099927378,
+        "mIoU": 0.7291857245852464,
+        "mAcc": 0.7823876677345707,
+        "macro_F1": 0.7896810140555641,
+        "top2_acc": 0.9920695264769297,
+        "top3_acc": 0.9980977800744784,
+        "n_points": 3986395
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9461092335453113,
+        "mIoU": 0.6734774148495126,
+        "mAcc": 0.740863024340771,
+        "macro_F1": 0.7429268113933751,
+        "top2_acc": 0.9892124349613187,
+        "top3_acc": 0.9961565025464785,
+        "n_points": 9987518
+      },
+      "final_evaluation_status": "COMPLETE (validation + held-out + train export)",
+      "prediction_splits": [
+        "train",
+        "validation",
+        "heldout"
+      ],
+      "prediction_coverage": {
+        "validation_voxels": 1877530,
+        "heldout_voxels": 4255054,
+        "train_voxels": 10251576,
+        "coverage": "100% of split voxels; raw points via raw_to_sub"
+      },
+      "uncertainty_fields": [
+        "logits (fp16)",
+        "top3_idx",
+        "top3_prob",
+        "max_prob",
+        "margin_top2",
+        "entropy",
+        "correct"
+      ],
+      "evaluation_verification": "PASSED",
+      "training_hours": 1.6633165534337362,
+      "peak_gpu_mem_gb": 5.94314496,
+      "artifact_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/KPConv",
+      "limitations": [
+        "single seed (42)",
+        "approximate re-implementation",
+        "XYZ-only input",
+        "never predicts Road_marking on validation"
+      ]
+    },
+    {
+      "run": 5,
+      "dataset": "ParisLille3D",
+      "model": "RandLANet",
+      "seed": 42,
+      "status": "COMPLETED",
+      "model_validity": "ACCEPTABLE_APPROXIMATE_REIMPLEMENTATION",
+      "config_path": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/RandLANet/config.yaml",
+      "best_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/RandLANet/checkpoints/best.pth",
+      "last_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/RandLANet/checkpoints/last.pth",
+      "epochs": 93,
+      "best_epoch": 73,
+      "stop_reason": "early_stopping",
+      "best_val_mIoU_voxel": 0.8379854306376893,
+      "val_full_resolution": {
+        "OA": 0.9855527082159538,
+        "mIoU": 0.8567164144319765,
+        "mAcc": 0.9272595373228795,
+        "macro_F1": 0.918042435635346,
+        "top2_acc": 0.9967573424255504,
+        "top3_acc": 0.9982613187168776,
+        "n_points": 13838649
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9803172847033679,
+        "mIoU": 0.7351115240070871,
+        "mAcc": 0.8830942214647997,
+        "macro_F1": 0.825707226528174,
+        "top2_acc": 0.9914912324514739,
+        "top3_acc": 0.9940966178475944,
+        "n_points": 21222580
+      },
+      "final_evaluation_status": "COMPLETE (validation + held-out + train export)",
+      "prediction_splits": [
+        "train",
+        "validation",
+        "heldout"
+      ],
+      "prediction_coverage": {
+        "validation_voxels": 4576297,
+        "heldout_voxels": 5558814,
+        "train_voxels": 25244246,
+        "coverage": "100% of split voxels; raw points via raw_to_sub"
+      },
+      "uncertainty_fields": [
+        "logits (fp16)",
+        "top3_idx",
+        "top3_prob",
+        "max_prob",
+        "margin_top2",
+        "entropy",
+        "correct"
+      ],
+      "evaluation_verification": "PASSED",
+      "training_hours": 3.7209675163030624,
+      "peak_gpu_mem_gb": 4.863072768,
+      "artifact_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/RandLANet",
+      "limitations": [
+        "single seed (42)",
+        "approximate re-implementation",
+        "XYZ-only input"
+      ]
+    },
+    {
+      "run": 6,
+      "dataset": "ParisLille3D",
+      "model": "PointNet2_MSG",
+      "seed": 42,
+      "status": "COMPLETED",
+      "model_validity": "ACCEPTABLE_APPROXIMATE_REIMPLEMENTATION",
+      "config_path": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/PointNet2_MSG/config.yaml",
+      "best_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/PointNet2_MSG/checkpoints/best.pth",
+      "last_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/PointNet2_MSG/checkpoints/last.pth",
+      "epochs": 100,
+      "best_epoch": 82,
+      "stop_reason": "max_epochs",
+      "best_val_mIoU_voxel": 0.8836887108610039,
+      "val_full_resolution": {
+        "OA": 0.9863784391091934,
+        "mIoU": 0.8990396013795107,
+        "mAcc": 0.9418733090276413,
+        "macro_F1": 0.9442816444083714,
+        "top2_acc": 0.9982845868841677,
+        "top3_acc": 0.9995644806078975,
+        "n_points": 13838649
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9828592942045689,
+        "mIoU": 0.7845227080874797,
+        "mAcc": 0.9157598810654748,
+        "macro_F1": 0.8640377679421697,
+        "top2_acc": 0.9955523786457632,
+        "top3_acc": 0.9984094770758315,
+        "n_points": 21222580
+      },
+      "final_evaluation_status": "COMPLETE (validation + held-out + train export)",
+      "prediction_splits": [
+        "train",
+        "validation",
+        "heldout"
+      ],
+      "prediction_coverage": {
+        "validation_voxels": 4576297,
+        "heldout_voxels": 5558814,
+        "train_voxels": 25244246,
+        "coverage": "100% of split voxels; raw points via raw_to_sub"
+      },
+      "uncertainty_fields": [
+        "logits (fp16)",
+        "top3_idx",
+        "top3_prob",
+        "max_prob",
+        "margin_top2",
+        "entropy",
+        "correct"
+      ],
+      "evaluation_verification": "PASSED",
+      "training_hours": 1.7543594440486696,
+      "peak_gpu_mem_gb": 1.479614976,
+      "artifact_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/PointNet2_MSG",
+      "limitations": [
+        "single seed (42)",
+        "approximate re-implementation",
+        "XYZ-only input"
+      ]
+    },
+    {
+      "run": 7,
+      "dataset": "ParisLille3D",
+      "model": "DGCNN",
+      "seed": 42,
+      "status": "COMPLETED",
+      "model_validity": "ACCEPTABLE_APPROXIMATE_REIMPLEMENTATION",
+      "config_path": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/DGCNN/config.yaml",
+      "best_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/DGCNN/checkpoints/best.pth",
+      "last_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/DGCNN/checkpoints/last.pth",
+      "epochs": 100,
+      "best_epoch": 100,
+      "stop_reason": "max_epochs",
+      "best_val_mIoU_voxel": 0.7824266546172246,
+      "val_full_resolution": {
+        "OA": 0.9791285262022326,
+        "mIoU": 0.7914707372898807,
+        "mAcc": 0.8967863202110501,
+        "macro_F1": 0.873980488968264,
+        "top2_acc": 0.9951148410513194,
+        "top3_acc": 0.9984867019894789,
+        "n_points": 13838649
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9803365095101538,
+        "mIoU": 0.7149821317886353,
+        "mAcc": 0.8807810520359259,
+        "macro_F1": 0.8153378250730676,
+        "top2_acc": 0.9937082107830434,
+        "top3_acc": 0.9972256436305105,
+        "n_points": 21222580
+      },
+      "final_evaluation_status": "COMPLETE (validation + held-out + train export)",
+      "prediction_splits": [
+        "train",
+        "validation",
+        "heldout"
+      ],
+      "prediction_coverage": {
+        "validation_voxels": 4576297,
+        "heldout_voxels": 5558814,
+        "train_voxels": 25244246,
+        "coverage": "100% of split voxels; raw points via raw_to_sub"
+      },
+      "uncertainty_fields": [
+        "logits (fp16)",
+        "top3_idx",
+        "top3_prob",
+        "max_prob",
+        "margin_top2",
+        "entropy",
+        "correct"
+      ],
+      "evaluation_verification": "PASSED",
+      "training_hours": 2.564397925535838,
+      "peak_gpu_mem_gb": 5.383380992,
+      "artifact_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/DGCNN",
+      "limitations": [
+        "single seed (42)",
+        "approximate re-implementation",
+        "XYZ-only input",
+        "max-epoch stop with best epoch at the last epoch (possibly under-trained)"
+      ]
+    },
+    {
+      "run": 8,
+      "dataset": "ParisLille3D",
+      "model": "KPConv",
+      "seed": 42,
+      "status": "COMPLETED",
+      "model_validity": "ACCEPTABLE_WITH_LIMITATIONS",
+      "config_path": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/KPConv/config.yaml",
+      "best_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/KPConv/checkpoints/best.pth",
+      "last_checkpoint": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/KPConv/checkpoints/last.pth",
+      "epochs": 65,
+      "best_epoch": 45,
+      "stop_reason": "early_stopping",
+      "best_val_mIoU_voxel": 0.8000830652004987,
+      "val_full_resolution": {
+        "OA": 0.9659739906691759,
+        "mIoU": 0.8229231181919251,
+        "mAcc": 0.9030921442462287,
+        "macro_F1": 0.8985844268114241,
+        "top2_acc": 0.9884734413019652,
+        "top3_acc": 0.997141411708614,
+        "n_points": 13838649
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9580824291862724,
+        "mIoU": 0.7053892921588435,
+        "mAcc": 0.8709013944046864,
+        "macro_F1": 0.7930989728024451,
+        "top2_acc": 0.9823288214722244,
+        "top3_acc": 0.9955657134994897,
+        "n_points": 21222580
+      },
+      "final_evaluation_status": "COMPLETE (validation + held-out + train export)",
+      "prediction_splits": [
+        "train",
+        "validation",
+        "heldout"
+      ],
+      "prediction_coverage": {
+        "validation_voxels": 4576297,
+        "heldout_voxels": 5558814,
+        "train_voxels": 25244246,
+        "coverage": "100% of split voxels; raw points via raw_to_sub"
+      },
+      "uncertainty_fields": [
+        "logits (fp16)",
+        "top3_idx",
+        "top3_prob",
+        "max_prob",
+        "margin_top2",
+        "entropy",
+        "correct"
+      ],
+      "evaluation_verification": "PASSED",
+      "training_hours": 1.4921149275700252,
+      "peak_gpu_mem_gb": 3.703002624,
+      "artifact_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/KPConv",
+      "limitations": [
+        "single seed (42)",
+        "approximate re-implementation",
+        "XYZ-only input"
+      ]
+    }
+  ]
+}

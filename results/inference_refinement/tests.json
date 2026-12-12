@@ -1,0 +1,86 @@
+{
+  "partition": {
+    "k16384_N4096_R1": {
+      "shape_ok": true,
+      "every_point_exactly_R_times": true,
+      "fill_ups_not_aggregated": true,
+      "deterministic": true,
+      "label_independent": "partition uses only (seed, block id, r) and k"
+    },
+    "k16384_N4096_R2": {
+      "shape_ok": true,
+      "every_point_exactly_R_times": true,
+      "fill_ups_not_aggregated": true,
+      "deterministic": true,
+      "label_independent": "partition uses only (seed, block id, r) and k"
+    },
+    "k10000_N4096_R1": {
+      "shape_ok": true,
+      "every_point_exactly_R_times": true,
+      "fill_ups_not_aggregated": true,
+      "deterministic": true,
+      "label_independent": "partition uses only (seed, block id, r) and k"
+    },
+    "k10000_N4096_R2": {
+      "shape_ok": true,
+      "every_point_exactly_R_times": true,
+      "fill_ups_not_aggregated": true,
+      "deterministic": true,
+      "label_independent": "partition uses only (seed, block id, r) and k"
+    },
+    "k3000_N4096_R1": {
+      "shape_ok": true,
+      "every_point_exactly_R_times": true,
+      "fill_ups_not_aggregated": true,
+      "deterministic": true,
+      "label_independent": "partition uses only (seed, block id, r) and k"
+    }
+  },
+  "coverage_synthetic": {
+    "R1": {
+      "blocks": 11,
+      "all_points_directly_covered": true,
+      "block_points_aggregated_exactly_R_times_per_block": true,
+      "xyz_relative_to_block_centre": true,
+      "incomplete_blocks_tested": "scene sizes 10000 (<M) and 3000 (<N)",
+      "deterministic_getitem": true
+    },
+    "R2": {
+      "blocks": 11,
+      "all_points_directly_covered": true,
+      "block_points_aggregated_exactly_R_times_per_block": true,
+      "xyz_relative_to_block_centre": true,
+      "incomplete_blocks_tested": "scene sizes 10000 (<M) and 3000 (<N)",
+      "deterministic_getitem": true
+    }
+  },
+  "aggregation": {
+    "counts_exact_incl_duplicates": true,
+    "mean_equals_true_logits": true
+  },
+  "metrics": {
+    "weighted_cm_equals_expanded_sklearn": true,
+    "mIoU_matches": true
+  },
+  "real_model_Toronto3D": {
+    "input_shape": [
+      12,
+      4096,
+      3
+    ],
+    "output_shape": [
+      12,
+      4096,
+      8
+    ],
+    "deterministic_forward_bitwise": true,
+    "finite_logits": true,
+    "probabilities_sum_to_1": true,
+    "model_in_eval_mode": true,
+    "grad_disabled": true,
+    "state_dict_unchanged": true,
+    "checkpoint_file_unchanged": true
+  },
+  "all_passed": true,
+  "seconds": 2.194237232208252
+}

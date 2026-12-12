@@ -1,0 +1,18 @@
+\begin{table}
+\caption{R01. PointNet++ MSG validation (full resolution): single-pass reference vs multi-pass coverage inference (same frozen weights; multi-pass uses 4x / 8x forward passes).}
+\label{tab:r01}
+\begin{tabular}{lllllllllllllllllllrlll}
+\toprule
+dataset & split & protocol & OA & mIoU & mAcc & macro\_F1 & top1 & top2 & top3 & top2\_rec\_err & top3\_rec\_err & ECE15 & AUROC\_margin & AUROC\_conf & AUROC\_entropy & block\_direct\_cov & voxel\_direct\_cov & raw\_share\_voxel\_direct & forward\_inputs & e2e\_s & gpu\_fwd\_s & peak\_GPU\_GB \\
+\midrule
+Toronto-3D & validation & single\_pass & 0.9348 & 0.7621 & 0.8311 & 0.8202 & 0.9348 & 0.9943 & 0.9981 & 0.9133 & 0.9701 & 0.0644 & 0.8436 & 0.8467 & 0.8498 & 0.2500 & 0.4934 & 0.4802 & 285 & 2.0935 & 0.8776 & 0.5975 \\
+Toronto-3D & validation & multipass\_r1 & 0.9354 & 0.7597 & 0.8296 & 0.8187 & 0.9354 & 0.9947 & 0.9982 & 0.9174 & 0.9723 & 0.0685 & 0.8448 & 0.8478 & 0.8503 & 1.0000 & 1.0000 & 1.0000 & 1140 & 5.5125 & 4.5324 & 0.5978 \\
+Toronto-3D & validation & multipass\_r2 & 0.9377 & 0.7666 & 0.8321 & 0.8218 & 0.9377 & 0.9950 & 0.9984 & 0.9203 & 0.9748 & 0.0692 & 0.8454 & 0.8481 & 0.8508 & 1.0000 & 1.0000 & 1.0000 & 2280 & 10.5714 & 9.3032 & 0.5984 \\
+Toronto-3D & validation & propagated\_x8 & 0.9389 & 0.7733 & 0.8333 & 0.8249 & 0.9389 & 0.9950 & 0.9984 & 0.9186 & 0.9732 & 0.0685 & 0.8469 & 0.8497 & 0.8527 & 0.8998 & 0.9821 & 0.9801 & 2280 & 11.4263 & 9.5115 & 0.5964 \\
+Paris-Lille-3D & validation & single\_pass & 0.9864 & 0.8990 & 0.9419 & 0.9443 & 0.9864 & 0.9983 & 0.9996 & 0.8741 & 0.9680 & 0.0050 & 0.9745 & 0.9744 & 0.9743 & 0.2500 & 0.5010 & 0.4916 & 709 & 4.2877 & 2.6782 & 0.7155 \\
+Paris-Lille-3D & validation & multipass\_r1 & 0.9878 & 0.8988 & 0.9412 & 0.9443 & 0.9878 & 0.9984 & 0.9995 & 0.8689 & 0.9621 & 0.0037 & 0.9707 & 0.9708 & 0.9708 & 1.0000 & 1.0000 & 1.0000 & 2836 & 13.1233 & 11.6725 & 0.7159 \\
+Paris-Lille-3D & validation & multipass\_r2 & 0.9883 & 0.9054 & 0.9425 & 0.9481 & 0.9883 & 0.9987 & 0.9996 & 0.8891 & 0.9681 & 0.0033 & 0.9732 & 0.9732 & 0.9730 & 1.0000 & 1.0000 & 1.0000 & 5672 & 25.8468 & 23.7057 & 0.7162 \\
+Paris-Lille-3D & validation & propagated\_x8 & 0.9884 & 0.9121 & 0.9457 & 0.9521 & 0.9884 & 0.9989 & 0.9997 & 0.9049 & 0.9751 & 0.0036 & 0.9732 & 0.9730 & 0.9727 & 0.8998 & 0.9835 & 0.9825 & 5672 & 27.2162 & 24.0732 & 0.7170 \\
+\bottomrule
+\end{tabular}
+\end{table}

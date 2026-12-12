@@ -1,0 +1,350 @@
+{
+  "created": "2026-12-12T05:27:43+07:00",
+  "note": "local validation / local held-out results of adapted baselines, single seed; not official benchmark scores",
+  "experiments": [
+    {
+      "run": 1,
+      "dataset": "Toronto3D",
+      "model": "RandLANet",
+      "seed": 42,
+      "status": "COMPLETED",
+      "failure_reason": null,
+      "trainable_parameters": 4984040,
+      "epochs": 60,
+      "best_epoch": 40,
+      "val_subsampled": {
+        "OA": 0.9477310682988146,
+        "mIoU": 0.736965727165011,
+        "mAcc": 0.7966608777920192,
+        "macro_F1": 0.793032149526479,
+        "top2_acc": 0.9896247903533458,
+        "top3_acc": 0.9954414835089835
+      },
+      "val_full_resolution": {
+        "OA": 0.9503340737684048,
+        "mIoU": 0.7500876774871925,
+        "mAcc": 0.8058156094405408,
+        "macro_F1": 0.8011024590640045,
+        "top2_acc": 0.9946595859165989,
+        "top3_acc": 0.9977653995652713
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9510926538505362,
+        "mIoU": 0.6842697963835507,
+        "mAcc": 0.7632255208636609,
+        "macro_F1": 0.74108836564548,
+        "top2_acc": 0.9943204107366815,
+        "top3_acc": 0.9976366500666132
+      },
+      "inference_latency": {
+        "protocol": "GPU forward only (bf16 autocast), torch.cuda.synchronize before/after, batch_size=4, 16 batches after 5 warm-up batches, data loading excluded",
+        "ms_per_batch_mean": 57.28854569315445,
+        "ms_per_batch_std": 10.464572767098433,
+        "points_per_second": 4361360.494962886,
+        "input_points_per_batch_mean": 249856.0
+      },
+      "exp_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/RandLANet"
+    },
+    {
+      "run": 2,
+      "dataset": "Toronto3D",
+      "model": "PointNet2_MSG",
+      "seed": 42,
+      "status": "COMPLETED",
+      "failure_reason": null,
+      "trainable_parameters": 1882336,
+      "epochs": 80,
+      "best_epoch": 60,
+      "val_subsampled": {
+        "OA": 0.9349279337771769,
+        "mIoU": 0.74098851317381,
+        "mAcc": 0.8213307297617092,
+        "macro_F1": 0.8066392059435776,
+        "top2_acc": 0.9888829409048664,
+        "top3_acc": 0.9961400089496717
+      },
+      "val_full_resolution": {
+        "OA": 0.9348167956261233,
+        "mIoU": 0.7621375184022978,
+        "mAcc": 0.8311272413907721,
+        "macro_F1": 0.8201814825645839,
+        "top2_acc": 0.9943477753709805,
+        "top3_acc": 0.9980513722297966
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9400116225072135,
+        "mIoU": 0.6698317436454275,
+        "mAcc": 0.7687802900200571,
+        "macro_F1": 0.7434239557011662,
+        "top2_acc": 0.9925171599190109,
+        "top3_acc": 0.9969382783590478
+      },
+      "inference_latency": {
+        "protocol": "GPU forward only (bf16 autocast), torch.cuda.synchronize before/after, batch_size=16, 13 batches after 5 warm-up batches, data loading excluded",
+        "ms_per_batch_mean": 67.37330007868317,
+        "ms_per_batch_std": 1.2978676362698087,
+        "points_per_second": 958699.798812522,
+        "input_points_per_batch_mean": 64590.769230769234
+      },
+      "exp_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/PointNet2_MSG"
+    },
+    {
+      "run": 3,
+      "dataset": "Toronto3D",
+      "model": "DGCNN",
+      "seed": 42,
+      "status": "COMPLETED",
+      "failure_reason": null,
+      "trainable_parameters": 981504,
+      "epochs": 117,
+      "best_epoch": 115,
+      "val_subsampled": {
+        "OA": 0.9475702353383842,
+        "mIoU": 0.743150909787004,
+        "mAcc": 0.8063491933430769,
+        "macro_F1": 0.8008626305111166,
+        "top2_acc": 0.9902129285961003,
+        "top3_acc": 0.9954788727211868
+      },
+      "val_full_resolution": {
+        "OA": 0.948257761712023,
+        "mIoU": 0.7554198358089221,
+        "mAcc": 0.8141364430725675,
+        "macro_F1": 0.8079889294761535,
+        "top2_acc": 0.9944353231428396,
+        "top3_acc": 0.9975659712597472
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9464610727109578,
+        "mIoU": 0.6926018999682917,
+        "mAcc": 0.7898819686403558,
+        "macro_F1": 0.7604505297059512,
+        "top2_acc": 0.9932080222533767,
+        "top3_acc": 0.9964531728503518
+      },
+      "inference_latency": {
+        "protocol": "GPU forward only (bf16 autocast), torch.cuda.synchronize before/after, batch_size=16, 13 batches after 5 warm-up batches, data loading excluded",
+        "ms_per_batch_mean": 88.75990755712756,
+        "ms_per_batch_std": 4.813088272822115,
+        "points_per_second": 727702.0786574995,
+        "input_points_per_batch_mean": 64590.769230769234
+      },
+      "exp_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/DGCNN"
+    },
+    {
+      "run": 4,
+      "dataset": "Toronto3D",
+      "model": "KPConv",
+      "seed": 42,
+      "status": "COMPLETED",
+      "failure_reason": null,
+      "trainable_parameters": 18341000,
+      "epochs": 66,
+      "best_epoch": 46,
+      "val_subsampled": {
+        "OA": 0.9431951040310319,
+        "mIoU": 0.715926669919267,
+        "mAcc": 0.7750944877663988,
+        "macro_F1": 0.7799431198396121,
+        "top2_acc": 0.9883666136887247,
+        "top3_acc": 0.9965121206330291
+      },
+      "val_full_resolution": {
+        "OA": 0.945270099927378,
+        "mIoU": 0.7291857245852464,
+        "mAcc": 0.7823876677345707,
+        "macro_F1": 0.7896810140555641,
+        "top2_acc": 0.9920695264769297,
+        "top3_acc": 0.9980977800744784
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9461092335453113,
+        "mIoU": 0.6734774148495126,
+        "mAcc": 0.740863024340771,
+        "macro_F1": 0.7429268113933751,
+        "top2_acc": 0.9892124349613187,
+        "top3_acc": 0.9961565025464785
+      },
+      "inference_latency": {
+        "protocol": "GPU forward only (bf16 autocast), torch.cuda.synchronize before/after, batch_size=6, 30 batches after 5 warm-up batches, data loading excluded",
+        "ms_per_batch_mean": 64.27555207628757,
+        "ms_per_batch_std": 9.789489042902838,
+        "points_per_second": 1529415.1014576217,
+        "input_points_per_batch_mean": 98304.0
+      },
+      "exp_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/KPConv"
+    },
+    {
+      "run": 5,
+      "dataset": "ParisLille3D",
+      "model": "RandLANet",
+      "seed": 42,
+      "status": "COMPLETED",
+      "failure_reason": null,
+      "trainable_parameters": 4984073,
+      "epochs": 93,
+      "best_epoch": 73,
+      "val_subsampled": {
+        "OA": 0.9771022690558883,
+        "mIoU": 0.8379854306376893,
+        "mAcc": 0.9208530495154584,
+        "macro_F1": 0.9056371105353135,
+        "top2_acc": 0.9953589461359302,
+        "top3_acc": 0.9976540484152003
+      },
+      "val_full_resolution": {
+        "OA": 0.9855527082159538,
+        "mIoU": 0.8567164144319765,
+        "mAcc": 0.9272595373228795,
+        "macro_F1": 0.918042435635346,
+        "top2_acc": 0.9967573424255504,
+        "top3_acc": 0.9982613187168776
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9803172847033679,
+        "mIoU": 0.7351115240070871,
+        "mAcc": 0.8830942214647997,
+        "macro_F1": 0.825707226528174,
+        "top2_acc": 0.9914912324514739,
+        "top3_acc": 0.9940966178475944
+      },
+      "inference_latency": {
+        "protocol": "GPU forward only (bf16 autocast), torch.cuda.synchronize before/after, batch_size=4, 30 batches after 5 warm-up batches, data loading excluded",
+        "ms_per_batch_mean": 60.13205759227276,
+        "ms_per_batch_std": 0.6434686306950842,
+        "points_per_second": 4359471.644517395,
+        "input_points_per_batch_mean": 262144.0
+      },
+      "exp_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/RandLANet"
+    },
+    {
+      "run": 6,
+      "dataset": "ParisLille3D",
+      "model": "PointNet2_MSG",
+      "seed": 42,
+      "status": "COMPLETED",
+      "failure_reason": null,
+      "trainable_parameters": 1882465,
+      "epochs": 100,
+      "best_epoch": 82,
+      "val_subsampled": {
+        "OA": 0.9795181661919621,
+        "mIoU": 0.8836887108610039,
+        "mAcc": 0.9339911047648418,
+        "macro_F1": 0.9351089210270105,
+        "top2_acc": 0.9972685707104003,
+        "top3_acc": 0.9992914404631239
+      },
+      "val_full_resolution": {
+        "OA": 0.9863784391091934,
+        "mIoU": 0.8990396013795107,
+        "mAcc": 0.9418733090276413,
+        "macro_F1": 0.9442816444083714,
+        "top2_acc": 0.9982845868841677,
+        "top3_acc": 0.9995644806078975
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9828592942045689,
+        "mIoU": 0.7845227080874797,
+        "mAcc": 0.9157598810654748,
+        "macro_F1": 0.8640377679421697,
+        "top2_acc": 0.9955523786457632,
+        "top3_acc": 0.9984094770758315
+      },
+      "inference_latency": {
+        "protocol": "GPU forward only (bf16 autocast), torch.cuda.synchronize before/after, batch_size=16, 30 batches after 5 warm-up batches, data loading excluded",
+        "ms_per_batch_mean": 68.31692870085439,
+        "ms_per_batch_std": 2.315054504530283,
+        "points_per_second": 959293.710157383,
+        "input_points_per_batch_mean": 65536.0
+      },
+      "exp_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/PointNet2_MSG"
+    },
+    {
+      "run": 7,
+      "dataset": "ParisLille3D",
+      "model": "DGCNN",
+      "seed": 42,
+      "status": "COMPLETED",
+      "failure_reason": null,
+      "trainable_parameters": 981760,
+      "epochs": 100,
+      "best_epoch": 100,
+      "val_subsampled": {
+        "OA": 0.9705402660995229,
+        "mIoU": 0.7824266546172246,
+        "mAcc": 0.8950843951210293,
+        "macro_F1": 0.8675324301969443,
+        "top2_acc": 0.9924019146873001,
+        "top3_acc": 0.9976316214289188
+      },
+      "val_full_resolution": {
+        "OA": 0.9791285262022326,
+        "mIoU": 0.7914707372898807,
+        "mAcc": 0.8967863202110501,
+        "macro_F1": 0.873980488968264,
+        "top2_acc": 0.9951148410513194,
+        "top3_acc": 0.9984867019894789
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9803365095101538,
+        "mIoU": 0.7149821317886353,
+        "mAcc": 0.8807810520359259,
+        "macro_F1": 0.8153378250730676,
+        "top2_acc": 0.9937082107830434,
+        "top3_acc": 0.9972256436305105
+      },
+      "inference_latency": {
+        "protocol": "GPU forward only (bf16 autocast), torch.cuda.synchronize before/after, batch_size=16, 30 batches after 5 warm-up batches, data loading excluded",
+        "ms_per_batch_mean": 90.63936361732581,
+        "ms_per_batch_std": 0.21193479485007125,
+        "points_per_second": 723041.2635804596,
+        "input_points_per_batch_mean": 65536.0
+      },
+      "exp_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/DGCNN"
+    },
+    {
+      "run": 8,
+      "dataset": "ParisLille3D",
+      "model": "KPConv",
+      "seed": 42,
+      "status": "COMPLETED",
+      "failure_reason": null,
+      "trainable_parameters": 18341129,
+      "epochs": 65,
+      "best_epoch": 45,
+      "val_subsampled": {
+        "OA": 0.9428604799419474,
+        "mIoU": 0.8000830652004987,
+        "mAcc": 0.8893195276525874,
+        "macro_F1": 0.8837860138138164,
+        "top2_acc": 0.9803299786854811,
+        "top3_acc": 0.9963379618043998
+      },
+      "val_full_resolution": {
+        "OA": 0.9659739906691759,
+        "mIoU": 0.8229231181919251,
+        "mAcc": 0.9030921442462287,
+        "macro_F1": 0.8985844268114241,
+        "top2_acc": 0.9884734413019652,
+        "top3_acc": 0.997141411708614
+      },
+      "heldout_full_resolution": {
+        "OA": 0.9580824291862724,
+        "mIoU": 0.7053892921588435,
+        "mAcc": 0.8709013944046864,
+        "macro_F1": 0.7930989728024451,
+        "top2_acc": 0.9823288214722244,
+        "top3_acc": 0.9955657134994897
+      },
+      "inference_latency": {
+        "protocol": "GPU forward only (bf16 autocast), torch.cuda.synchronize before/after, batch_size=6, 30 batches after 5 warm-up batches, data loading excluded",
+        "ms_per_batch_mean": 48.29309289343655,
+        "ms_per_batch_std": 5.482019389368638,
+        "points_per_second": 2035570.598406638,
+        "input_points_per_batch_mean": 98304.0
+      },
+      "exp_dir": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/ParisLille3D/KPConv"
+    }
+  ]
+}

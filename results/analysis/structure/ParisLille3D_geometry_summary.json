@@ -1,0 +1,155 @@
+{
+  "dataset": "ParisLille3D",
+  "best_val_model_for_viz": "PointNet2_MSG",
+  "viz": {
+    "representative": {
+      "scene_index": 0,
+      "centre_xy_local": [
+        248.3683319091797,
+        243.79147338867188
+      ],
+      "n_voxels": 80000,
+      "size_m": 30
+    },
+    "failure": {
+      "scene_index": 2,
+      "centre_xy_local": [
+        39.23666763305664,
+        283.2433166503906
+      ],
+      "n_voxels": 80000,
+      "size_m": 30
+    }
+  },
+  "descriptor_definitions": "Task 14 \u2014 spatial / structural failure analysis on VALIDATION voxels (exploratory, CPU only).\n\nUnit of analysis: 0.06 m voxels of the validation windows (the resolution at which every model predicts);\nvoxel label = majority raw label (voxels whose majority is 'unlabelled' are skipped).\nGeometric descriptors use XYZ only (k = 20 nearest voxels of the scene, labels never used as input):\neigenvalues l1>=l2>=l3 of the local covariance (normalised to sum 1), linearity (l1-l2)/l1,\nplanarity (l2-l3)/l1, scattering l3/l1, verticality 1-|n_z| (n = eigenvector of l3), local density\n(k / volume of the k-NN ball), neighbourhood radius r_k, relative height above a local ground estimate\n(minimum z over the 3x3 neighbourhood of 2 m x 2 m cells) and the local vertical extent.\nGround-truth labels are used only afterwards, to evaluate where errors/uncertainty occur.\n\nOutputs: results/analysis/structure/<ds>_<model>.json, results/analysis/viz/<ds>_*.npz\nUsage: python -m src.analysis.structural_analysis\n",
+  "segment_size_median_by_class": {
+    "Ground": 522571.0,
+    "Building": 293693.0,
+    "Pole": 937.0,
+    "Bollard": 71.0,
+    "Trash_can": 569.0,
+    "Barrier": 15081.0,
+    "Pedestrian": 914.0,
+    "Car": 3291.0,
+    "Natural": 15102.0
+  },
+  "class_descriptor_medians": {
+    "Ground": {
+      "linearity": 0.2640959918498993,
+      "planarity": 0.7005361914634705,
+      "scattering": 0.019059810787439346,
+      "verticality": 0.0013069588458165526,
+      "log_density": 3.3113889694213867,
+      "r_k": 0.13259203732013702,
+      "rel_height": 0.16275596618652344,
+      "vert_extent": 0.03663063049316406,
+      "l1": 0.5648379921913147,
+      "l2": 0.41530635952949524,
+      "l3": 0.011102013289928436
+    },
+    "Building": {
+      "linearity": 0.3323518633842468,
+      "planarity": 0.529605507850647,
+      "scattering": 0.09110334515571594,
+      "verticality": 0.8763434886932373,
+      "log_density": 3.3001859188079834,
+      "r_k": 0.13373707234859467,
+      "rel_height": 5.783431053161621,
+      "vert_extent": 0.20978927612304688,
+      "l1": 0.5613510012626648,
+      "l2": 0.36859139800071716,
+      "l3": 0.05310804769396782
+    },
+    "Pole": {
+      "linearity": 0.5529779195785522,
+      "planarity": 0.3009643852710724,
+      "scattering": 0.09783411771059036,
+      "verticality": 0.9132921695709229,
+      "log_density": 3.2386512756347656,
+      "r_k": 0.14020495116710663,
+      "rel_height": 3.625995635986328,
+      "vert_extent": 0.22846603393554688,
+      "l1": 0.6369399428367615,
+      "l2": 0.2814079523086548,
+      "l3": 0.06345883756875992
+    },
+    "Bollard": {
+      "linearity": 0.7835736274719238,
+      "planarity": 0.11611654609441757,
+      "scattering": 0.05362512916326523,
+      "verticality": 0.9477843046188354,
+      "log_density": 2.9890689849853516,
+      "r_k": 0.16980776190757751,
+      "rel_height": 0.6952347755432129,
+      "vert_extent": 0.2851753234863281,
+      "l1": 0.77988201379776,
+      "l2": 0.16909679770469666,
+      "l3": 0.04039793461561203
+    },
+    "Trash_can": {
+      "linearity": 0.37373074889183044,
+      "planarity": 0.47009921073913574,
+      "scattering": 0.09993596374988556,
+      "verticality": 0.8074933290481567,
+      "log_density": 3.3004770278930664,
+      "r_k": 0.1337072104215622,
+      "rel_height": 0.8902955055236816,
+      "vert_extent": 0.19373297691345215,
+      "l1": 0.5708760619163513,
+      "l2": 0.3500361442565918,
+      "l3": 0.059748683124780655
+    },
+    "Barrier": {
+      "linearity": 0.3638489246368408,
+      "planarity": 0.5320740938186646,
+      "scattering": 0.05775069817900658,
+      "verticality": 0.9253124594688416,
+      "log_density": 3.2326619625091553,
+      "r_k": 0.1408509612083435,
+      "rel_height": 1.816270351409912,
+      "vert_extent": 0.23305749893188477,
+      "l1": 0.5795241594314575,
+      "l2": 0.36417239904403687,
+      "l3": 0.03503662347793579
+    },
+    "Pedestrian": {
+      "linearity": 0.37725764513015747,
+      "planarity": 0.31826791167259216,
+      "scattering": 0.25421661138534546,
+      "verticality": 0.6631482839584351,
+      "log_density": 3.172335386276245,
+      "r_k": 0.14752602577209473,
+      "rel_height": 1.1171188354492188,
+      "vert_extent": 0.22997283935546875,
+      "l1": 0.5326868295669556,
+      "l2": 0.3232150971889496,
+      "l3": 0.13763050734996796
+    },
+    "Car": {
+      "linearity": 0.35220691561698914,
+      "planarity": 0.5410171151161194,
+      "scattering": 0.06223931163549423,
+      "verticality": 0.5871703624725342,
+      "log_density": 3.2890143394470215,
+      "r_k": 0.13488873839378357,
+      "rel_height": 1.0186843872070312,
+      "vert_extent": 0.18796825408935547,
+      "l1": 0.5746375918388367,
+      "l2": 0.3679580092430115,
+      "l3": 0.037498872727155685
+    },
+    "Natural": {
+      "linearity": 0.4685758352279663,
+      "planarity": 0.28806793689727783,
+      "scattering": 0.19485387206077576,
+      "verticality": 0.4552993178367615,
+      "log_density": 2.748326301574707,
+      "r_k": 0.20427021384239197,
+      "rel_height": 6.358187675476074,
+      "vert_extent": 0.25753021240234375,
+      "l1": 0.5742202997207642,
+      "l2": 0.30024635791778564,
+      "l3": 0.11433196812868118
+    }
+  }
+}

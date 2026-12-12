@@ -1,0 +1,11 @@
+# DGCNN sem-seg (official S3DIS settings: 4096 points, k 20, SGD lr 0.1 momentum 0.9,
+# wd 1e-4, cosine annealing to 1e-3 over 100 epochs; batch 32 on 2 GPUs -> 16 on one 3090).
+kind: dense
+patch: {M: 16384, N: 4096}
+batch_size: 16
+accum_steps: 1
+steps_per_epoch: 500
+num_workers: 6
+optimizer: {name: sgd, lr: 0.1, momentum: 0.9, weight_decay: 0.0001}
+scheduler: {name: cosine, t_max: 100, min_lr: 0.001}
+arch: {k: 20, emb_dims: 1024, dropout: 0.5}

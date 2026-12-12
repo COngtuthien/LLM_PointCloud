@@ -1,0 +1,18 @@
+{
+  "rule": "freeze multipass_r2 only if val mIoU(r2) - mIoU(r1) >= 0.2 pp on both datasets",
+  "validation_mIoU": {
+    "Toronto3D/single_pass": 0.7621375184022978,
+    "Toronto3D/multipass_r1": 0.7597014464432432,
+    "Toronto3D/multipass_r2": 0.7665899486482488,
+    "ParisLille3D/single_pass": 0.8990396013795107,
+    "ParisLille3D/multipass_r1": 0.8987644884141504,
+    "ParisLille3D/multipass_r2": 0.9053975020637854
+  },
+  "gain_r2_minus_r1_pp": {
+    "Toronto3D": 0.6888502205005587,
+    "ParisLille3D": 0.6633013649635089
+  },
+  "frozen_protocol": "multipass_r2",
+  "decided": "2026-12-12T11:26:59+07:00",
+  "heldout_used": false
+}

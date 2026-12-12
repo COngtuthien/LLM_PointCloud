@@ -1,0 +1,269 @@
+{
+  "created": "2026-12-12T10:52:41+07:00",
+  "tables": [
+    {
+      "table_id": "T01",
+      "name": "dataset_statistics",
+      "caption": "Dataset statistics and frozen split protocol (raw = original points; 0.06 m voxel grid; validation = 15% window per training scene by voxels + 5 m buffer along the principal axis).",
+      "files": [
+        "tables/T01_dataset_statistics.csv",
+        "tables/T01_dataset_statistics.md",
+        "tables/T01_dataset_statistics.tex"
+      ],
+      "rows": 11
+    },
+    {
+      "table_id": "T01b",
+      "name": "class_distribution",
+      "caption": "Class distribution (labelled raw points) per split.",
+      "files": [
+        "tables/T01b_class_distribution.csv",
+        "tables/T01b_class_distribution.md",
+        "tables/T01b_class_distribution.tex"
+      ],
+      "rows": 17
+    },
+    {
+      "table_id": "T02",
+      "name": "experiment_verification",
+      "caption": "Experiment verification (all checks recomputed independently from saved artifacts).",
+      "files": [
+        "tables/T02_experiment_verification.csv",
+        "tables/T02_experiment_verification.md",
+        "tables/T02_experiment_verification.tex"
+      ],
+      "rows": 8
+    },
+    {
+      "table_id": "T03",
+      "name": "architecture_reproduction",
+      "caption": "Architecture reproduction (approximate re-implementations; not exact paper reproductions).",
+      "files": [
+        "tables/T03_architecture_reproduction.csv",
+        "tables/T03_architecture_reproduction.md",
+        "tables/T03_architecture_reproduction.tex"
+      ],
+      "rows": 4
+    },
+    {
+      "table_id": "T04",
+      "name": "training_configurations",
+      "caption": "Actual training configuration of every run (XYZ-only, voxel 0.06 m, bf16, weighted CE, min 50 / max 100 (ext. 200) epochs, patience 20, min delta 0.001).",
+      "files": [
+        "tables/T04_training_configurations.csv",
+        "tables/T04_training_configurations.md",
+        "tables/T04_training_configurations.tex"
+      ],
+      "rows": 8
+    },
+    {
+      "table_id": "T05",
+      "name": "validation_performance",
+      "caption": "Validation performance (local spatial validation windows, full raw-point resolution). Model selection split.",
+      "files": [
+        "tables/T05_validation_performance.csv",
+        "tables/T05_validation_performance.md",
+        "tables/T05_validation_performance.tex"
+      ],
+      "rows": 8
+    },
+    {
+      "table_id": "T06",
+      "name": "heldout_performance",
+      "caption": "HELD-OUT performance (Toronto-3D L002, Paris-Lille-3D Lille2; local evaluation, NOT official benchmark scores; never used for any decision).",
+      "files": [
+        "tables/T06_heldout_performance.csv",
+        "tables/T06_heldout_performance.md",
+        "tables/T06_heldout_performance.tex"
+      ],
+      "rows": 8
+    },
+    {
+      "table_id": "T07a",
+      "name": "per_class_IoU_validation_Toronto3D",
+      "caption": "Per-class IoU, validation, Toronto-3D (full resolution).",
+      "files": [
+        "tables/T07a_per_class_IoU_validation_Toronto3D.csv",
+        "tables/T07a_per_class_IoU_validation_Toronto3D.md",
+        "tables/T07a_per_class_IoU_validation_Toronto3D.tex"
+      ],
+      "rows": 4
+    },
+    {
+      "table_id": "T06a",
+      "name": "per_class_IoU_HELDOUT_Toronto3D",
+      "caption": "Per-class IoU, HELD-OUT Toronto-3D (local, not official; reporting only).",
+      "files": [
+        "tables/T06a_per_class_IoU_HELDOUT_Toronto3D.csv",
+        "tables/T06a_per_class_IoU_HELDOUT_Toronto3D.md",
+        "tables/T06a_per_class_IoU_HELDOUT_Toronto3D.tex"
+      ],
+      "rows": 4
+    },
+    {
+      "table_id": "T07b",
+      "name": "per_class_IoU_validation_ParisLille3D",
+      "caption": "Per-class IoU, validation, Paris-Lille-3D (full resolution).",
+      "files": [
+        "tables/T07b_per_class_IoU_validation_ParisLille3D.csv",
+        "tables/T07b_per_class_IoU_validation_ParisLille3D.md",
+        "tables/T07b_per_class_IoU_validation_ParisLille3D.tex"
+      ],
+      "rows": 4
+    },
+    {
+      "table_id": "T06b",
+      "name": "per_class_IoU_HELDOUT_ParisLille3D",
+      "caption": "Per-class IoU, HELD-OUT Paris-Lille-3D (local, not official; reporting only).",
+      "files": [
+        "tables/T06b_per_class_IoU_HELDOUT_ParisLille3D.csv",
+        "tables/T06b_per_class_IoU_HELDOUT_ParisLille3D.md",
+        "tables/T06b_per_class_IoU_HELDOUT_ParisLille3D.tex"
+      ],
+      "rows": 4
+    },
+    {
+      "table_id": "T08",
+      "name": "per_class_precision_recall_F1",
+      "caption": "Per-class precision, recall, F1 and IoU (validation, full resolution).",
+      "files": [
+        "tables/T08_per_class_precision_recall_F1.csv",
+        "tables/T08_per_class_precision_recall_F1.md",
+        "tables/T08_per_class_precision_recall_F1.tex"
+      ],
+      "rows": 68
+    },
+    {
+      "table_id": "T09",
+      "name": "topk_accuracy",
+      "caption": "Top-k accuracy (validation, full resolution; train/val voxel-level columns compare the training region (in-sample) with validation).",
+      "files": [
+        "tables/T09_topk_accuracy.csv",
+        "tables/T09_topk_accuracy.md",
+        "tables/T09_topk_accuracy.tex"
+      ],
+      "rows": 8
+    },
+    {
+      "table_id": "T10",
+      "name": "conditional_error_recovery",
+      "caption": "Where is the true class when the top-1 prediction is wrong? (fractions of validation errors).",
+      "files": [
+        "tables/T10_conditional_error_recovery.csv",
+        "tables/T10_conditional_error_recovery.md",
+        "tables/T10_conditional_error_recovery.tex"
+      ],
+      "rows": 8
+    },
+    {
+      "table_id": "T11",
+      "name": "confused_pairs",
+      "caption": "Most confused semantic pairs (validation; top-5 unordered pairs and top-3 rank-2-recoverable directed pairs per run).",
+      "files": [
+        "tables/T11_confused_pairs.csv",
+        "tables/T11_confused_pairs.md",
+        "tables/T11_confused_pairs.tex"
+      ],
+      "rows": 64
+    },
+    {
+      "table_id": "T12",
+      "name": "error_detection",
+      "caption": "Error detection by uncertainty scores (validation): confidence = 1-max p, margin = 1-(p1-p2), entropy = H/ln C; AURC = area under risk-coverage.",
+      "files": [
+        "tables/T12_error_detection.csv",
+        "tables/T12_error_detection.md",
+        "tables/T12_error_detection.tex"
+      ],
+      "rows": 32
+    },
+    {
+      "table_id": "T13",
+      "name": "calibration",
+      "caption": "Calibration (validation; 15 equal-width bins; temperature fitted on the first half of each validation window, evaluated on the second half).",
+      "files": [
+        "tables/T13_calibration.csv",
+        "tables/T13_calibration.md",
+        "tables/T13_calibration.tex"
+      ],
+      "rows": 8
+    },
+    {
+      "table_id": "T14",
+      "name": "uncertainty_selection_budgets",
+      "caption": "Uncertainty-selection budgets vs matched random selection (validation).",
+      "files": [
+        "tables/T14_uncertainty_selection_budgets.csv",
+        "tables/T14_uncertainty_selection_budgets.md",
+        "tables/T14_uncertainty_selection_budgets.tex"
+      ],
+      "rows": 280
+    },
+    {
+      "table_id": "T14b",
+      "name": "uncertainty_thresholds",
+      "caption": "Threshold-based selection policies (validation; analytical grid, preliminary).",
+      "files": [
+        "tables/T14b_uncertainty_thresholds.csv",
+        "tables/T14b_uncertainty_thresholds.md",
+        "tables/T14b_uncertainty_thresholds.tex"
+      ],
+      "rows": 216
+    },
+    {
+      "table_id": "T15",
+      "name": "oracle_refinement",
+      "caption": "THEORETICAL UPPER BOUND - NOT ACTUAL LLM PERFORMANCE. Ideal candidate oracle (validation): an error is fixed iff the true class is in the top-k of a selected point.",
+      "files": [
+        "tables/T15_oracle_refinement.csv",
+        "tables/T15_oracle_refinement.md",
+        "tables/T15_oracle_refinement.tex"
+      ],
+      "rows": 48
+    },
+    {
+      "table_id": "T16",
+      "name": "per_class_oracle",
+      "caption": "THEORETICAL UPPER BOUND - per-class IoU change (pp) under oracle candidate correction (validation).",
+      "files": [
+        "tables/T16_per_class_oracle.csv",
+        "tables/T16_per_class_oracle.md",
+        "tables/T16_per_class_oracle.tex"
+      ],
+      "rows": 68
+    },
+    {
+      "table_id": "T17",
+      "name": "computational_efficiency",
+      "caption": "Computational efficiency (recorded measurements; forward latency = GPU forward only, bf16, after warm-up, data loading excluded; val inference = full coverage inference of the validation split incl. data pipeline; RTX 3090 shared server).",
+      "files": [
+        "tables/T17_computational_efficiency.csv",
+        "tables/T17_computational_efficiency.md",
+        "tables/T17_computational_efficiency.tex"
+      ],
+      "rows": 8
+    },
+    {
+      "table_id": "T18",
+      "name": "structural_ambiguity",
+      "caption": "Structural and spatial failure analysis (validation voxels; uncertain set = 10% smallest top-2 margin; regions = 0.25 m connectivity).",
+      "files": [
+        "tables/T18_structural_ambiguity.csv",
+        "tables/T18_structural_ambiguity.md",
+        "tables/T18_structural_ambiguity.tex"
+      ],
+      "rows": 8
+    },
+    {
+      "table_id": "T19",
+      "name": "simulated_imperfect_reasoning",
+      "caption": "HYPOTHETICAL SIMULATION (expected values) of a candidate-restricted reasoner with assumed success rate s; not measured performance.",
+      "files": [
+        "tables/T19_simulated_imperfect_reasoning.csv",
+        "tables/T19_simulated_imperfect_reasoning.md",
+        "tables/T19_simulated_imperfect_reasoning.tex"
+      ],
+      "rows": 320
+    }
+  ]
+}

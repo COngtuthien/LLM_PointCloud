@@ -1,0 +1,20 @@
+{
+  "started": "2026-12-12T11:25:27+07:00",
+  "checkpoint_sha256_before": {
+    "Toronto3D/best.pth": "03fe65f0d60e821d0e2abc24ae7fc9481b09ea54f2136942ea1ca00f9ac4412e",
+    "Toronto3D/last.pth": "aa0548506ef981ec50a3e7123ec0e8f723c79770e5708cee7f4698acb2b401c8",
+    "ParisLille3D/best.pth": "5b64cd8b15ee114054533cabdab8cbd7c6115a56f7422377ed9aa114fda1f7d9",
+    "ParisLille3D/last.pth": "668be69277700b74eed99b8a4163e901f383317d5dd078e6f6112a46fcaea7ca"
+  },
+  "config": "<REMOTE_PROJECT_ROOT>/configs/inference/PointNet2_MSG_multipass.yaml",
+  "tests": "<REMOTE_PROJECT_ROOT>/results/inference_refinement/tests.json",
+  "checkpoint_sha256_after": {
+    "Toronto3D/best.pth": "03fe65f0d60e821d0e2abc24ae7fc9481b09ea54f2136942ea1ca00f9ac4412e",
+    "Toronto3D/last.pth": "aa0548506ef981ec50a3e7123ec0e8f723c79770e5708cee7f4698acb2b401c8",
+    "ParisLille3D/best.pth": "5b64cd8b15ee114054533cabdab8cbd7c6115a56f7422377ed9aa114fda1f7d9",
+    "ParisLille3D/last.pth": "668be69277700b74eed99b8a4163e901f383317d5dd078e6f6112a46fcaea7ca"
+  },
+  "checkpoints_unchanged": true,
+  "frozen_protocol": "multipass_r2",
+  "finished": "2026-12-12T11:28:40+07:00"
+}

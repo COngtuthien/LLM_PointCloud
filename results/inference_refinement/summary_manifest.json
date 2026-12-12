@@ -1,0 +1,98 @@
+{
+  "frozen_protocol": "multipass_r2",
+  "tables": [
+    {
+      "table_id": "R01",
+      "name": "overall_validation",
+      "caption": "PointNet++ MSG validation (full resolution): single-pass reference vs multi-pass coverage inference (same frozen weights; multi-pass uses 4x / 8x forward passes).",
+      "rows": 8
+    },
+    {
+      "table_id": "R02",
+      "name": "delta_validation",
+      "caption": "Absolute differences multi-pass minus single-pass on validation (percentage points; ratios for compute). Single seed: not a significance test.",
+      "rows": 6
+    },
+    {
+      "table_id": "R03",
+      "name": "heldout_reporting",
+      "caption": "HELD-OUT (L002, Lille2), evaluated once after freezing 'multipass_r2' on validation; local evaluation, NOT an official benchmark score; never used for any decision.",
+      "rows": 6
+    },
+    {
+      "table_id": "R04",
+      "name": "per_class_iou_validation",
+      "caption": "Per-class IoU on validation by inference protocol.",
+      "rows": 17
+    },
+    {
+      "table_id": "R05",
+      "name": "coverage",
+      "caption": "Direct prediction coverage at block, voxel (0.06 m sub-sampled scene) and raw level. Raw points are never predicted directly: they inherit their voxel's prediction (raw_to_sub reprojection).",
+      "rows": 12
+    },
+    {
+      "table_id": "R06",
+      "name": "inference_efficiency",
+      "caption": "Inference computation (RTX 3090 shared; bf16; forward batch 16 inputs of 4,096 points; end-to-end includes KNN block extraction and data loading). Multi-pass uses a larger inference budget.",
+      "rows": 12
+    },
+    {
+      "table_id": "R07",
+      "name": "topk_uncertainty_calibration",
+      "caption": "Top-k ambiguity, error detection and calibration on validation (full resolution, from exported fp16 logits).",
+      "rows": 8
+    },
+    {
+      "table_id": "R08",
+      "name": "selection_oracle_validation",
+      "caption": "THEORETICAL UPPER BOUND - NOT ACTUAL LLM PERFORMANCE. Top-2 margin budgets vs random selection and ideal candidate oracle, validation, by inference protocol.",
+      "rows": 72
+    },
+    {
+      "table_id": "R09",
+      "name": "simulation_margin10",
+      "caption": "HYPOTHETICAL imperfect candidate reasoner (success rate s) at a 10% margin budget; expected dmIoU (pp).",
+      "rows": 80
+    }
+  ],
+  "figures": [
+    {
+      "figure_id": "RF1",
+      "png": "figures/RF1_per_class_iou_change.png",
+      "pdf": "figures/RF1_per_class_iou_change.pdf",
+      "description": "Per-class IoU change (multi-pass minus single-pass), validation."
+    },
+    {
+      "figure_id": "RF2",
+      "png": "figures/RF2_direct_coverage.png",
+      "pdf": "figures/RF2_direct_coverage.pdf",
+      "description": "Distribution of direct (non-propagated) predictions per voxel, validation."
+    },
+    {
+      "figure_id": "RF3",
+      "png": "figures/RF3_oracle_vs_budget.png",
+      "pdf": "figures/RF3_oracle_vs_budget.pdf",
+      "description": "Theoretical top-2 oracle gain vs budget (margin vs random), validation."
+    },
+    {
+      "figure_id": "RF4",
+      "png": "figures/RF4_accuracy_vs_compute.png",
+      "pdf": "figures/RF4_accuracy_vs_compute.pdf",
+      "description": "Validation mIoU vs number of forward passes."
+    },
+    {
+      "figure_id": "RF5",
+      "png": "figures/RF5_maps_Toronto3D.png",
+      "pdf": "figures/RF5_maps_Toronto3D.pdf",
+      "description": "Toronto-3D validation crop (24 m, chosen geometrically at the centre of the largest validation window): GT / single / multi / changes / direct coverage."
+    },
+    {
+      "figure_id": "RF5",
+      "png": "figures/RF5_maps_ParisLille3D.png",
+      "pdf": "figures/RF5_maps_ParisLille3D.pdf",
+      "description": "Paris-Lille-3D validation crop (24 m, chosen geometrically at the centre of the largest validation window): GT / single / multi / changes / direct coverage."
+    }
+  ],
+  "oracle_label": "THEORETICAL UPPER BOUND - NOT ACTUAL LLM PERFORMANCE"
+}

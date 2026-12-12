@@ -1,0 +1,16 @@
+\begin{table}
+\caption{R02. Absolute differences multi-pass minus single-pass on validation (percentage points; ratios for compute). Single seed: not a significance test.}
+\label{tab:r02}
+\begin{tabular}{lllllllllllllllll}
+\toprule
+dataset & split & protocol & d\_OA\_pp & d\_mIoU\_pp & d\_mAcc\_pp & d\_macro\_F1\_pp & d\_top1\_pp & d\_top2\_pp & d\_top3\_pp & d\_top2\_rec\_err\_pp & d\_top3\_rec\_err\_pp & d\_ECE15\_pp & d\_AUROC\_margin\_pp & d\_voxel\_direct\_cov\_pp & forward\_inputs\_ratio & e2e\_time\_ratio \\
+\midrule
+Toronto-3D & validation & multipass\_r1 - single\_pass & 0.0607 & -0.2436 & -0.1480 & -0.1531 & 0.0607 & 0.0318 & 0.0162 & 0.4102 & 0.2232 & 0.4094 & 0.1176 & 50.6601 & 4.0000 & 2.6331 \\
+Toronto-3D & validation & multipass\_r2 - single\_pass & 0.2886 & 0.4452 & 0.0936 & 0.1579 & 0.2886 & 0.0690 & 0.0378 & 0.7056 & 0.4687 & 0.4820 & 0.1829 & 50.6601 & 8.0000 & 5.0496 \\
+Toronto-3D & validation & propagated\_x8 - single\_pass & 0.4043 & 1.1189 & 0.2139 & 0.4704 & 0.4043 & 0.0674 & 0.0312 & 0.5290 & 0.3123 & 0.4093 & 0.3282 & 48.8730 & 8.0000 & 5.4580 \\
+Paris-Lille-3D & validation & multipass\_r1 - single\_pass & 0.1373 & -0.0275 & -0.0695 & -0.0021 & 0.1373 & 0.0110 & -0.0028 & -0.5144 & -0.5879 & -0.1373 & -0.3735 & 49.8973 & 4.0000 & 3.0606 \\
+Paris-Lille-3D & validation & multipass\_r2 - single\_pass & 0.1948 & 0.6358 & 0.0589 & 0.3777 & 0.1948 & 0.0420 & 0.0063 & 1.5005 & 0.0087 & -0.1682 & -0.1273 & 49.8973 & 8.0000 & 6.0281 \\
+Paris-Lille-3D & validation & propagated\_x8 - single\_pass & 0.2009 & 1.3032 & 0.3805 & 0.7776 & 0.2009 & 0.0611 & 0.0147 & 3.0805 & 0.7119 & -0.1420 & -0.1327 & 48.2488 & 8.0000 & 6.3475 \\
+\bottomrule
+\end{tabular}
+\end{table}

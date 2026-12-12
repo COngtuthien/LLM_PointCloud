@@ -1,0 +1,11 @@
+# PointNet++ MSG (yanx27 sem-seg settings: 4096 points, batch 16, Adam 1e-3, wd 1e-4,
+# lr x0.7 every 10 epochs, min 1e-5). Block: 16384-NN neighbourhood, 4096 random points.
+kind: dense
+patch: {M: 16384, N: 4096}
+batch_size: 16
+accum_steps: 1
+steps_per_epoch: 500
+num_workers: 6
+optimizer: {name: adam, lr: 0.001, weight_decay: 0.0001}
+scheduler: {name: step, step_size: 10, gamma: 0.7, min_lr: 1.0e-5}
+arch: {radii_scale: 5.0, npoints: [1024, 256, 64, 16], dropout: 0.5}

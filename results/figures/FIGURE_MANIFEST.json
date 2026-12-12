@@ -1,0 +1,526 @@
+{
+  "created": "2026-12-12T10:52:41+07:00",
+  "figures": [
+    {
+      "figure_id": "A1",
+      "filename": "figures/A1_class_distribution.png",
+      "vector": "figures/A1_class_distribution.pdf",
+      "dataset": "both",
+      "model": "-",
+      "split": "train/validation/heldout",
+      "description": "Class distribution per split (log scale).",
+      "finding": "Strong class imbalance; minority classes <1% (Toronto: Road marking, Utility line, Pole, Fence; Paris: Pole, Bollard, Trash can, Pedestrian).",
+      "sources": [
+        "datasets/processed/*/<scene>/meta.json"
+      ]
+    },
+    {
+      "figure_id": "A2",
+      "filename": "figures/A2_split_point_counts.png",
+      "vector": "figures/A2_split_point_counts.pdf",
+      "dataset": "both",
+      "model": "-",
+      "split": "all",
+      "description": "Raw point counts per scene and split.",
+      "finding": "Validation windows hold 6% (Toronto) / 14% (Paris) of the training-pool raw points.",
+      "sources": [
+        "datasets/processed/*/<scene>/meta.json"
+      ]
+    },
+    {
+      "figure_id": "A3",
+      "filename": "figures/A3_validation_windows_gt_Toronto3D.png",
+      "vector": "figures/A3_validation_windows_gt_Toronto3D.pdf",
+      "dataset": "Toronto3D",
+      "model": "-",
+      "split": "validation",
+      "description": "Top-down ground truth of the validation windows (random 300k voxel subsample).",
+      "finding": "Validation windows are contiguous street segments.",
+      "sources": [
+        "results/analysis/viz/Toronto3D_overview_*.npz"
+      ]
+    },
+    {
+      "figure_id": "A3",
+      "filename": "figures/A3_validation_windows_gt_ParisLille3D.png",
+      "vector": "figures/A3_validation_windows_gt_ParisLille3D.pdf",
+      "dataset": "ParisLille3D",
+      "model": "-",
+      "split": "validation",
+      "description": "Top-down ground truth of the validation windows (random 300k voxel subsample).",
+      "finding": "Validation windows are contiguous street segments.",
+      "sources": [
+        "results/analysis/viz/ParisLille3D_overview_*.npz"
+      ]
+    },
+    {
+      "figure_id": "B1",
+      "filename": "figures/B1_validation_overall.png",
+      "vector": "figures/B1_validation_overall.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Validation mIoU / OA / macro-F1 (full resolution, single seed).",
+      "finding": "Best validation mIoU: PointNet++ MSG (Toronto), PointNet++ MSG (Paris); differences on Toronto are small (single seed).",
+      "sources": [
+        "outputs/previous_work/*/*/metrics/validation_metrics.json"
+      ]
+    },
+    {
+      "figure_id": "B3",
+      "filename": "figures/B3_heldout_overall.png",
+      "vector": "figures/B3_heldout_overall.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "HELD-OUT",
+      "description": "Held-out L002 / Lille2 (reporting only; never used for decisions).",
+      "finding": "See T06.",
+      "sources": [
+        "outputs/previous_work/*/*/metrics/heldout_metrics.json"
+      ]
+    },
+    {
+      "figure_id": "B2",
+      "filename": "figures/B2_per_class_IoU_Toronto3D.png",
+      "vector": "figures/B2_per_class_IoU_Toronto3D.pdf",
+      "dataset": "Toronto3D",
+      "model": "all",
+      "split": "validation",
+      "description": "Per-class IoU heatmap.",
+      "finding": "Hardest class on average: Road_marking.",
+      "sources": [
+        "metrics/validation_metrics.json"
+      ]
+    },
+    {
+      "figure_id": "B2",
+      "filename": "figures/B2_per_class_IoU_ParisLille3D.png",
+      "vector": "figures/B2_per_class_IoU_ParisLille3D.pdf",
+      "dataset": "ParisLille3D",
+      "model": "all",
+      "split": "validation",
+      "description": "Per-class IoU heatmap.",
+      "finding": "Hardest class on average: Bollard.",
+      "sources": [
+        "metrics/validation_metrics.json"
+      ]
+    },
+    {
+      "figure_id": "C1",
+      "filename": "figures/C1_convergence_Toronto3D.png",
+      "vector": "figures/C1_convergence_Toronto3D.pdf",
+      "dataset": "Toronto3D",
+      "model": "all",
+      "split": "train/validation",
+      "description": "Training curves (dots = selected best epoch).",
+      "finding": "All losses finite; best epochs: RandLA-Net 40/60, PointNet++ MSG 60/80, DGCNN 115/117, KPConv (rigid) 46/66",
+      "sources": [
+        "outputs/previous_work/*/*/training_history.csv"
+      ]
+    },
+    {
+      "figure_id": "C1",
+      "filename": "figures/C1_convergence_ParisLille3D.png",
+      "vector": "figures/C1_convergence_ParisLille3D.pdf",
+      "dataset": "ParisLille3D",
+      "model": "all",
+      "split": "train/validation",
+      "description": "Training curves (dots = selected best epoch).",
+      "finding": "All losses finite; best epochs: RandLA-Net 73/93, PointNet++ MSG 82/100, DGCNN 100/100, KPConv (rigid) 45/65",
+      "sources": [
+        "outputs/previous_work/*/*/training_history.csv"
+      ]
+    },
+    {
+      "figure_id": "D1",
+      "filename": "figures/D1_confusion_matrices.png",
+      "vector": "figures/D1_confusion_matrices.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Row-normalised confusion matrices (% of true class; full resolution; values <5% hidden).",
+      "finding": "Toronto: Road marking is absorbed by Road; Paris: small street furniture (Bollard, Pole, Barrier, Trash can) confused with Building/Ground.",
+      "sources": [
+        "verification/run_*.json (cm_full)"
+      ]
+    },
+    {
+      "figure_id": "D2",
+      "filename": "figures/D2_confused_pairs.png",
+      "vector": "figures/D2_confused_pairs.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Most frequently confused class pairs.",
+      "finding": "A few pairs dominate the errors.",
+      "sources": [
+        "uncertainty/*.json (topk.confused_unordered_pairs)"
+      ]
+    },
+    {
+      "figure_id": "D4",
+      "filename": "figures/D4_gt_vs_pred_representative_Toronto3D.png",
+      "vector": "figures/D4_gt_vs_pred_representative_Toronto3D.pdf",
+      "dataset": "Toronto3D",
+      "model": "all",
+      "split": "validation",
+      "description": "Top-down 30 m x 30 m representative crop: ground truth vs predictions (voxels, coloured by class).",
+      "finding": "Qualitative only.",
+      "sources": [
+        "results/analysis/viz/Toronto3D_representative.npz"
+      ]
+    },
+    {
+      "figure_id": "D3",
+      "filename": "figures/D3_errors_uncertainty_representative_Toronto3D.png",
+      "vector": "figures/D3_errors_uncertainty_representative_Toronto3D.pdf",
+      "dataset": "Toronto3D",
+      "model": "PointNet2_MSG",
+      "split": "validation",
+      "description": "representative crop: correct vs incorrect predictions and top-2 margin uncertainty (PointNet++ MSG).",
+      "finding": "Errors and uncertainty form spatially coherent patches along object boundaries.",
+      "sources": [
+        "results/analysis/viz/Toronto3D_representative.npz"
+      ]
+    },
+    {
+      "figure_id": "D4",
+      "filename": "figures/D4_gt_vs_pred_failure_Toronto3D.png",
+      "vector": "figures/D4_gt_vs_pred_failure_Toronto3D.pdf",
+      "dataset": "Toronto3D",
+      "model": "all",
+      "split": "validation",
+      "description": "Top-down 30 m x 30 m failure crop: ground truth vs predictions (voxels, coloured by class).",
+      "finding": "Qualitative only.",
+      "sources": [
+        "results/analysis/viz/Toronto3D_failure.npz"
+      ]
+    },
+    {
+      "figure_id": "D5",
+      "filename": "figures/D5_errors_uncertainty_failure_Toronto3D.png",
+      "vector": "figures/D5_errors_uncertainty_failure_Toronto3D.pdf",
+      "dataset": "Toronto3D",
+      "model": "PointNet2_MSG",
+      "split": "validation",
+      "description": "failure crop: correct vs incorrect predictions and top-2 margin uncertainty (PointNet++ MSG).",
+      "finding": "Errors and uncertainty form spatially coherent patches along object boundaries.",
+      "sources": [
+        "results/analysis/viz/Toronto3D_failure.npz"
+      ]
+    },
+    {
+      "figure_id": "D4",
+      "filename": "figures/D4_gt_vs_pred_representative_ParisLille3D.png",
+      "vector": "figures/D4_gt_vs_pred_representative_ParisLille3D.pdf",
+      "dataset": "ParisLille3D",
+      "model": "all",
+      "split": "validation",
+      "description": "Top-down 30 m x 30 m representative crop: ground truth vs predictions (voxels, coloured by class).",
+      "finding": "Qualitative only.",
+      "sources": [
+        "results/analysis/viz/ParisLille3D_representative.npz"
+      ]
+    },
+    {
+      "figure_id": "D3",
+      "filename": "figures/D3_errors_uncertainty_representative_ParisLille3D.png",
+      "vector": "figures/D3_errors_uncertainty_representative_ParisLille3D.pdf",
+      "dataset": "ParisLille3D",
+      "model": "PointNet2_MSG",
+      "split": "validation",
+      "description": "representative crop: correct vs incorrect predictions and top-2 margin uncertainty (PointNet++ MSG).",
+      "finding": "Errors and uncertainty form spatially coherent patches along object boundaries.",
+      "sources": [
+        "results/analysis/viz/ParisLille3D_representative.npz"
+      ]
+    },
+    {
+      "figure_id": "D4",
+      "filename": "figures/D4_gt_vs_pred_failure_ParisLille3D.png",
+      "vector": "figures/D4_gt_vs_pred_failure_ParisLille3D.pdf",
+      "dataset": "ParisLille3D",
+      "model": "all",
+      "split": "validation",
+      "description": "Top-down 30 m x 30 m failure crop: ground truth vs predictions (voxels, coloured by class).",
+      "finding": "Qualitative only.",
+      "sources": [
+        "results/analysis/viz/ParisLille3D_failure.npz"
+      ]
+    },
+    {
+      "figure_id": "D5",
+      "filename": "figures/D5_errors_uncertainty_failure_ParisLille3D.png",
+      "vector": "figures/D5_errors_uncertainty_failure_ParisLille3D.pdf",
+      "dataset": "ParisLille3D",
+      "model": "PointNet2_MSG",
+      "split": "validation",
+      "description": "failure crop: correct vs incorrect predictions and top-2 margin uncertainty (PointNet++ MSG).",
+      "finding": "Errors and uncertainty form spatially coherent patches along object boundaries.",
+      "sources": [
+        "results/analysis/viz/ParisLille3D_failure.npz"
+      ]
+    },
+    {
+      "figure_id": "E1",
+      "filename": "figures/E1_topk_accuracy.png",
+      "vector": "figures/E1_topk_accuracy.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Top-1/2/3 accuracy (full resolution).",
+      "finding": "Top-2 accuracy >= 0.99 for every run.",
+      "sources": [
+        "uncertainty/*.json"
+      ]
+    },
+    {
+      "figure_id": "E2",
+      "filename": "figures/E2_conditional_topk_recovery.png",
+      "vector": "figures/E2_conditional_topk_recovery.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Conditional top-k recovery among incorrect predictions.",
+      "finding": "The true class is ranked 2nd for the large majority of errors.",
+      "sources": [
+        "uncertainty/*.json"
+      ]
+    },
+    {
+      "figure_id": "E3",
+      "filename": "figures/E3_uncertainty_distributions_Toronto3D.png",
+      "vector": "figures/E3_uncertainty_distributions_Toronto3D.pdf",
+      "dataset": "Toronto3D",
+      "model": "PointNet2_MSG",
+      "split": "validation",
+      "description": "Confidence / margin / entropy distributions of correct vs incorrect predictions (best validation model).",
+      "finding": "Errors concentrate at low confidence/margin but overlap strongly with correct points.",
+      "sources": [
+        "uncertainty/Toronto3D_PointNet2_MSG_curves.npz"
+      ]
+    },
+    {
+      "figure_id": "E3",
+      "filename": "figures/E3_uncertainty_distributions_ParisLille3D.png",
+      "vector": "figures/E3_uncertainty_distributions_ParisLille3D.pdf",
+      "dataset": "ParisLille3D",
+      "model": "PointNet2_MSG",
+      "split": "validation",
+      "description": "Confidence / margin / entropy distributions of correct vs incorrect predictions (best validation model).",
+      "finding": "Errors concentrate at low confidence/margin but overlap strongly with correct points.",
+      "sources": [
+        "uncertainty/ParisLille3D_PointNet2_MSG_curves.npz"
+      ]
+    },
+    {
+      "figure_id": "E4",
+      "filename": "figures/E4_reliability_diagrams.png",
+      "vector": "figures/E4_reliability_diagrams.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Reliability diagrams (15 bins, bins with <0.01% of points hidden).",
+      "finding": "Models are mostly UNDER-confident (accuracy above the diagonal).",
+      "sources": [
+        "uncertainty/*_curves.npz"
+      ]
+    },
+    {
+      "figure_id": "E5",
+      "filename": "figures/E5_risk_coverage.png",
+      "vector": "figures/E5_risk_coverage.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Risk-coverage curves using the top-2 margin.",
+      "finding": "Abstaining on the most uncertain points reduces risk steeply.",
+      "sources": [
+        "uncertainty/*_curves.npz"
+      ]
+    },
+    {
+      "figure_id": "E6",
+      "filename": "figures/E6_error_detection_auroc.png",
+      "vector": "figures/E6_error_detection_auroc.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Error-detection AUROC by score.",
+      "finding": "The three scores are nearly equivalent; differences are small.",
+      "sources": [
+        "uncertainty/*.json"
+      ]
+    },
+    {
+      "figure_id": "F1",
+      "filename": "figures/F1_error_capture.png",
+      "vector": "figures/F1_error_capture.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Error capture vs budget (solid: margin-ranked; dotted: random).",
+      "finding": "Uncertainty selection captures errors far above the random baseline.",
+      "sources": [
+        "uncertainty/*.json"
+      ]
+    },
+    {
+      "figure_id": "F2",
+      "filename": "figures/F2_candidate_recovery.png",
+      "vector": "figures/F2_candidate_recovery.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Candidate recovery vs budget (solid: margin-ranked; dotted: random).",
+      "finding": "Uncertainty selection captures errors far above the random baseline.",
+      "sources": [
+        "uncertainty/*.json"
+      ]
+    },
+    {
+      "figure_id": "F3",
+      "filename": "figures/F3_oracle_dmIoU_vs_budget.png",
+      "vector": "figures/F3_oracle_dmIoU_vs_budget.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation (THEORETICAL ORACLE)",
+      "description": "Oracle top-2 dmIoU_pp vs budget.",
+      "finding": "Gains grow with budget; on Toronto most of the gain comes from Road marking (not separable from XYZ).",
+      "sources": [
+        "uncertainty/*.json"
+      ]
+    },
+    {
+      "figure_id": "F4",
+      "filename": "figures/F4_oracle_dOA_vs_budget.png",
+      "vector": "figures/F4_oracle_dOA_vs_budget.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation (THEORETICAL ORACLE)",
+      "description": "Oracle top-2 dOA_pp vs budget.",
+      "finding": "Gains grow with budget; on Toronto most of the gain comes from Road marking (not separable from XYZ).",
+      "sources": [
+        "uncertainty/*.json"
+      ]
+    },
+    {
+      "figure_id": "F5",
+      "filename": "figures/F5_per_class_oracle_gain.png",
+      "vector": "figures/F5_per_class_oracle_gain.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation (THEORETICAL ORACLE)",
+      "description": "Per-class oracle IoU gain at a 10% margin budget.",
+      "finding": "Gains concentrate in a few ambiguous minority classes.",
+      "sources": [
+        "uncertainty/*.json (per_class_oracle)"
+      ]
+    },
+    {
+      "figure_id": "F6",
+      "filename": "figures/F6_simulated_success_rate.png",
+      "vector": "figures/F6_simulated_success_rate.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation (SIMULATION)",
+      "description": "Expected mIoU change of a hypothetical candidate-restricted reasoner vs assumed success rate.",
+      "finding": "Break-even requires a high success rate (see T19).",
+      "sources": [
+        "uncertainty/*.json (simulation)"
+      ]
+    },
+    {
+      "figure_id": "G1",
+      "filename": "figures/G1_spatial_error_clusters_Toronto3D.png",
+      "vector": "figures/G1_spatial_error_clusters_Toronto3D.pdf",
+      "dataset": "Toronto3D",
+      "model": "PointNet2_MSG",
+      "split": "validation",
+      "description": "Spatial distribution of errors in the validation windows (best validation model).",
+      "finding": "Errors form coherent clusters.",
+      "sources": [
+        "results/analysis/viz/Toronto3D_overview_*.npz"
+      ]
+    },
+    {
+      "figure_id": "G2",
+      "filename": "figures/G2_descriptor_distributions_Toronto3D.png",
+      "vector": "figures/G2_descriptor_distributions_Toronto3D.pdf",
+      "dataset": "Toronto3D",
+      "model": "-",
+      "split": "validation",
+      "description": "Label-free geometric descriptors per (ground-truth) class.",
+      "finding": "Descriptors separate vertical/linear structures from planar ground but not painted road markings.",
+      "sources": [
+        "structure/Toronto3D_descriptor_hist.npz"
+      ]
+    },
+    {
+      "figure_id": "G1",
+      "filename": "figures/G1_spatial_error_clusters_ParisLille3D.png",
+      "vector": "figures/G1_spatial_error_clusters_ParisLille3D.pdf",
+      "dataset": "ParisLille3D",
+      "model": "PointNet2_MSG",
+      "split": "validation",
+      "description": "Spatial distribution of errors in the validation windows (best validation model).",
+      "finding": "Errors form coherent clusters.",
+      "sources": [
+        "results/analysis/viz/ParisLille3D_overview_*.npz"
+      ]
+    },
+    {
+      "figure_id": "G2",
+      "filename": "figures/G2_descriptor_distributions_ParisLille3D.png",
+      "vector": "figures/G2_descriptor_distributions_ParisLille3D.pdf",
+      "dataset": "ParisLille3D",
+      "model": "-",
+      "split": "validation",
+      "description": "Label-free geometric descriptors per (ground-truth) class.",
+      "finding": "Descriptors separate vertical/linear structures from planar ground but not painted road markings.",
+      "sources": [
+        "structure/ParisLille3D_descriptor_hist.npz"
+      ]
+    },
+    {
+      "figure_id": "G3",
+      "filename": "figures/G3_error_vs_structure.png",
+      "vector": "figures/G3_error_vs_structure.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Voxel error rate vs GT segment size, local density and height above ground.",
+      "finding": "Small segments and sparse / low-height (0.3-3 m) structures are hardest.",
+      "sources": [
+        "structure/*.json"
+      ]
+    },
+    {
+      "figure_id": "H1",
+      "filename": "figures/H1_efficiency.png",
+      "vector": "figures/H1_efficiency.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "-",
+      "description": "Parameters, training time, peak GPU memory and forward throughput (recorded).",
+      "finding": "KPConv is largest; PointNet++ cheapest; RandLA-Net fastest per point.",
+      "sources": [
+        "verification/run_*.json",
+        "metrics/validation_metrics.json"
+      ]
+    },
+    {
+      "figure_id": "H2",
+      "filename": "figures/H2_accuracy_efficiency.png",
+      "vector": "figures/H2_accuracy_efficiency.pdf",
+      "dataset": "both",
+      "model": "all",
+      "split": "validation",
+      "description": "Accuracy vs training cost (marker area ~ parameters).",
+      "finding": "No monotonic relation between model size and accuracy.",
+      "sources": [
+        "T17"
+      ]
+    }
+  ]
+}

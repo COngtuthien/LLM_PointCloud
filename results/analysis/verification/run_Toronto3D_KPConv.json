@@ -1,0 +1,603 @@
+{
+  "dataset": "Toronto3D",
+  "model": "KPConv",
+  "status_json": {
+    "status": "COMPLETED",
+    "dataset": "Toronto3D",
+    "model": "KPConv",
+    "seed": 42,
+    "epoch": 66,
+    "max_epochs": 100,
+    "best_val_mIoU": 0.715926669919267,
+    "best_epoch": 46,
+    "heartbeat": "2026-12-11T19:38:34+07:00",
+    "pid": 413676,
+    "finished": "2026-12-11T19:38:34+07:00",
+    "latest_train_loss": 0.31580121816694734,
+    "latest_val_mIoU": 0.6960657995275457
+  },
+  "registry": {
+    "run": 4,
+    "dataset": "Toronto3D",
+    "model": "KPConv",
+    "seed": 42,
+    "status": "COMPLETED",
+    "attempts": [
+      {
+        "tag": "preflight",
+        "start": "2026-12-11T17:54:05+07:00",
+        "overrides": [],
+        "end": "2026-12-11T17:55:02+07:00",
+        "returncode": 0
+      },
+      {
+        "tag": "train",
+        "start": "2026-12-11T17:55:02+07:00",
+        "overrides": [],
+        "end": "2026-12-11T19:38:35+07:00",
+        "returncode": 0
+      }
+    ],
+    "overrides": [],
+    "oom_reductions": 0,
+    "crash_retries": 0,
+    "preflight_passed": true,
+    "preflight": {
+      "train_seconds_per_step": 0.41781073808670044,
+      "gpu_peak_mem_gb_overall": 2.83980288,
+      "trainable_parameters": 18341000,
+      "seconds": 46.7
+    },
+    "start_time": "2026-12-11T17:55:02+07:00",
+    "finish_time": "2026-12-11T19:38:35+07:00",
+    "best_val_mIoU": 0.715926669919267,
+    "epochs": 66,
+    "val_full_res_mIoU": 0.7291857245852464
+  },
+  "config": {
+    "seed": 42,
+    "dataset": "Toronto3D",
+    "model": "KPConv",
+    "input": {
+      "features": "xyz_relative_to_patch_centre"
+    },
+    "train": {
+      "min_epochs": 50,
+      "max_epochs": 100,
+      "extension_max_epochs": 200,
+      "early_stopping": true,
+      "patience": 20,
+      "min_delta": 0.001,
+      "monitor": "val_mIoU",
+      "monitor_mode": "max",
+      "ext_window": 10,
+      "ext_min_gain": 0.005,
+      "mixed_precision": "bf16",
+      "grad_clip_norm": 100.0,
+      "loss": "weighted_cross_entropy",
+      "save_best_checkpoint": true,
+      "save_last_checkpoint": true,
+      "resume_training": true,
+      "heartbeat_every_steps": 25
+    },
+    "model_cfg": {
+      "kind": "kpconv",
+      "patch": {
+        "M": 16384,
+        "N": 16384
+      },
+      "batch_size": 6,
+      "accum_steps": 1,
+      "steps_per_epoch": 500,
+      "num_workers": 8,
+      "optimizer": {
+        "name": "sgd",
+        "lr": 0.01,
+        "momentum": 0.98,
+        "weight_decay": 0.001
+      },
+      "scheduler": {
+        "name": "exp",
+        "gamma": 0.98477
+      },
+      "pipeline": {
+        "first_subsampling_dl": 0.06,
+        "conv_radius": 2.5,
+        "num_layers": 5,
+        "max_neighbors": 40
+      },
+      "arch": {
+        "first_features_dim": 128,
+        "KP_extent": 1.2
+      }
+    },
+    "augmentation": {
+      "rotation": "z_uniform_0_2pi",
+      "scale_min": 0.9,
+      "scale_max": 1.1,
+      "flip_x_prob": 0.5,
+      "jitter_sigma": 0.01
+    },
+    "config_hash_run": "c872b123e0101069",
+    "config_hash_frozen_now": "c872b123e0101069",
+    "matches_frozen_config": true
+  },
+  "model_summary": {
+    "model": "KPConv",
+    "dataset": "Toronto3D",
+    "trainable_parameters": 18341000,
+    "input_pipeline": "kpconv",
+    "input_features": "XYZ relative to patch centre",
+    "num_classes": 8,
+    "class_names": [
+      "Road",
+      "Road_marking",
+      "Natural",
+      "Building",
+      "Utility_line",
+      "Pole",
+      "Car",
+      "Fence"
+    ],
+    "ignore_label": 255,
+    "patch": {
+      "M": 16384,
+      "N": 16384
+    },
+    "per_module_parameters": {
+      "enc": 14141568,
+      "dec": 4181760,
+      "head": 17672
+    },
+    "config_hash": "c872b123e0101069"
+  },
+  "history_len": 66,
+  "history_checks": {
+    "epochs_contiguous": true,
+    "losses_finite": true,
+    "val_metrics_in_range": true,
+    "max_abs_epoch_delta_val_mIoU": 0.18882261754644225,
+    "epoch_of_max_val_mIoU_drop": 47,
+    "max_val_mIoU_drop": -0.16919857796293558,
+    "max_train_loss_increase_ratio": 1.224258720436417,
+    "train_loss_first_last": [
+      0.9309524791836739,
+      0.31580121816694734
+    ],
+    "val_loss_min_epoch": 65,
+    "val_loss_at_best_mIoU_vs_min": null
+  },
+  "replay": {
+    "best_epoch": 46,
+    "best": 0.715926669919267,
+    "stop_epoch": 66,
+    "reason": "early_stopping",
+    "extended": false,
+    "max_epochs": 100,
+    "extension_check": null
+  },
+  "timings": {
+    "training_wall_hours": 1.6633165534337362,
+    "mean_epoch_seconds": 90.72635746002197,
+    "mean_train_seconds_per_epoch": 84.03335370439471,
+    "mean_val_seconds_per_epoch": 6.555945515632629,
+    "hours_to_best_epoch": 1.1555965583191978,
+    "final_evaluation_minutes": 1.0734117666666667,
+    "peak_gpu_mem_gb": 5.94314496
+  },
+  "consistency": {
+    "replay_best_epoch_matches": true,
+    "replay_best_score_matches": true,
+    "replay_stop_epoch_matches": true,
+    "seed_is_42": true,
+    "no_resume_or_adjustment": true,
+    "final_eval_reproduces_best_score": true,
+    "best_ckpt_epoch_matches": true,
+    "last_ckpt_epoch_matches": true,
+    "ckpt_history_len_matches": true,
+    "checkpoints_readable": true,
+    "checkpoints_finite": true
+  },
+  "checkpoints": {
+    "best.pth": {
+      "path": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/KPConv/checkpoints/best.pth",
+      "size_bytes": 147011332,
+      "readable": true,
+      "strict_load": true,
+      "all_tensors_finite": true,
+      "trainable_parameters": 18341000,
+      "state_epoch": 46,
+      "state_best_epoch": 46,
+      "state_best_score": 0.715926669919267,
+      "stop_reason": null,
+      "extended": false,
+      "optimizer_updates": 23000,
+      "adjustments": [],
+      "seed": 42,
+      "config_hash": "c872b123e0101069",
+      "saved_at": "2026-12-11T19:06:14+07:00",
+      "history_len": 46,
+      "params_match_summary": true
+    },
+    "last.pth": {
+      "path": "<REMOTE_PROJECT_ROOT>/outputs/previous_work/Toronto3D/KPConv/checkpoints/last.pth",
+      "size_bytes": 147015236,
+      "readable": true,
+      "strict_load": true,
+      "all_tensors_finite": true,
+      "trainable_parameters": 18341000,
+      "state_epoch": 66,
+      "state_best_epoch": 46,
+      "state_best_score": 0.715926669919267,
+      "stop_reason": "early_stopping (no improvement > 0.001 for 20 epochs)",
+      "extended": false,
+      "optimizer_updates": 33000,
+      "adjustments": [],
+      "seed": 42,
+      "config_hash": "c872b123e0101069",
+      "saved_at": "2026-12-11T19:37:27+07:00",
+      "history_len": 66,
+      "params_match_summary": true
+    }
+  },
+  "validation": {
+    "split": "validation",
+    "manifest_checkpoint": "best.pth",
+    "scenes": [
+      "L001",
+      "L003",
+      "L004"
+    ],
+    "n_voxels": 1877530,
+    "n_raw_labelled": 3986395,
+    "sub_index_equals_split_voxels": true,
+    "no_duplicate_indices": true,
+    "labels_equal_sub_labels": true,
+    "logits_finite": true,
+    "fp16_argmax_agreement_voxels": 0.9999121185813276,
+    "fp16_argmax_disagree_voxels": 165,
+    "fp16_max_prob_abs_diff_max": 0.0008609890937805176,
+    "fp16_max_prob_abs_diff_mean": 0.00012456859985832125,
+    "fp16_top3_set_agreement_voxels": 0.9999009336734965,
+    "cm_full_exact_match": true,
+    "cm_full_max_abs_diff": 0,
+    "cm_sub_exact_match": true,
+    "sklearn_cm_equals_official": true,
+    "diff_independent_vs_official_full": {
+      "OA": 0.0,
+      "mIoU": 0.0,
+      "mAcc": 0.0,
+      "macro_F1": 0.0
+    },
+    "diff_sklearn_vs_official_full": {
+      "OA": 0.0,
+      "mIoU": 0.0,
+      "mAcc": 0.0,
+      "macro_F1": 0.0
+    },
+    "diff_sub_independent_vs_official": {
+      "OA": 0.0,
+      "mIoU": 0.0,
+      "mAcc": 0.0,
+      "macro_F1": 0.0
+    },
+    "fp16_reconstructed_full_metrics": {
+      "OA": 0.9452693473677345,
+      "mIoU": 0.7291535780740586,
+      "mAcc": 0.7823163480901927,
+      "macro_F1": 0.7896448416649182
+    },
+    "diff_fp16_vs_official_full": {
+      "OA": 7.525596434909687e-07,
+      "mIoU": 3.214651118788048e-05,
+      "mAcc": 7.131964437800953e-05,
+      "macro_F1": 3.6172390645905494e-05
+    },
+    "diff_top2_full": 0.0,
+    "diff_top3_full": 0.0,
+    "n_points_match": true,
+    "official_full": {
+      "OA": 0.945270099927378,
+      "mIoU": 0.7291857245852464,
+      "mAcc": 0.7823876677345707,
+      "macro_F1": 0.7896810140555641,
+      "top2_acc": 0.9920695264769297,
+      "top3_acc": 0.9980977800744784,
+      "n_points": 3986395
+    },
+    "official_sub": {
+      "OA": 0.9431951040310319,
+      "mIoU": 0.715926669919267,
+      "mAcc": 0.7750944877663988,
+      "macro_F1": 0.7799431198396121,
+      "n_points": 1684978
+    },
+    "predicted_class_share_full": [
+      0.6903846708617686,
+      0.0,
+      0.10532097295927774,
+      0.13415353972699645,
+      0.009423050149320376,
+      0.013735216906503244,
+      0.03911052467204078,
+      0.00787202472409282
+    ],
+    "all_classes_predicted": false,
+    "max_predicted_class_share": 0.6903846708617686,
+    "cm_full": [
+      [
+        2617080,
+        0,
+        582,
+        3916,
+        47,
+        306,
+        2611,
+        2762
+      ],
+      [
+        116884,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3115,
+        0,
+        408308,
+        13771,
+        837,
+        4165,
+        1450,
+        1807
+      ],
+      [
+        11713,
+        0,
+        7998,
+        483224,
+        430,
+        493,
+        429,
+        1888
+      ],
+      [
+        0,
+        0,
+        138,
+        51,
+        35405,
+        1638,
+        0,
+        0
+      ],
+      [
+        624,
+        0,
+        442,
+        1385,
+        709,
+        48152,
+        2,
+        42
+      ],
+      [
+        2251,
+        0,
+        421,
+        18713,
+        133,
+        0,
+        151169,
+        0
+      ],
+      [
+        479,
+        0,
+        1962,
+        13729,
+        3,
+        0,
+        249,
+        24882
+      ]
+    ],
+    "passed": true
+  },
+  "heldout": {
+    "split": "heldout",
+    "manifest_checkpoint": "best.pth",
+    "scenes": [
+      "L002"
+    ],
+    "n_voxels": 4255054,
+    "n_raw_labelled": 9987518,
+    "sub_index_equals_split_voxels": true,
+    "no_duplicate_indices": true,
+    "labels_equal_sub_labels": true,
+    "logits_finite": true,
+    "fp16_argmax_agreement_voxels": 0.9999302006508025,
+    "fp16_argmax_disagree_voxels": 297,
+    "fp16_max_prob_abs_diff_max": 0.0008750557899475098,
+    "fp16_max_prob_abs_diff_mean": 0.00012439425336197019,
+    "fp16_top3_set_agreement_voxels": 0.9998839027659814,
+    "cm_full_exact_match": true,
+    "cm_full_max_abs_diff": 0,
+    "sklearn_cm_equals_official": true,
+    "diff_independent_vs_official_full": {
+      "OA": 0.0,
+      "mIoU": 0.0,
+      "mAcc": 0.0,
+      "macro_F1": 0.0
+    },
+    "diff_sklearn_vs_official_full": {
+      "OA": 0.0,
+      "mIoU": 0.0,
+      "mAcc": 0.0,
+      "macro_F1": 0.0
+    },
+    "diff_sub_independent_vs_official": {
+      "OA": 0.0,
+      "mIoU": 0.0,
+      "mAcc": 0.0,
+      "macro_F1": 0.0
+    },
+    "fp16_reconstructed_full_metrics": {
+      "OA": 0.9461198467927667,
+      "mIoU": 0.6735635566715793,
+      "mAcc": 0.7408047999414353,
+      "macro_F1": 0.7430054348598908
+    },
+    "diff_fp16_vs_official_full": {
+      "OA": 1.061324745543768e-05,
+      "mIoU": 8.614182206667653e-05,
+      "mAcc": 5.822439933567125e-05,
+      "macro_F1": 7.862346651565932e-05
+    },
+    "diff_top2_full": 0.0,
+    "diff_top3_full": 0.0,
+    "n_points_match": true,
+    "official_full": {
+      "OA": 0.9461092335453113,
+      "mIoU": 0.6734774148495126,
+      "mAcc": 0.740863024340771,
+      "macro_F1": 0.7429268113933751,
+      "top2_acc": 0.9892124349613187,
+      "top3_acc": 0.9961565025464785,
+      "n_points": 9987518
+    },
+    "official_sub": {
+      "OA": 0.9474737481665143,
+      "mIoU": 0.6696801242827196,
+      "mAcc": 0.7368102026225016,
+      "macro_F1": 0.7415518270765016,
+      "n_points": 4073525
+    },
+    "predicted_class_share_full": [
+      0.6636905185051982,
+      0.0,
+      0.18397663964160066,
+      0.09474756390927155,
+      0.00887547837210406,
+      0.0160829747691068,
+      0.03140950534457109,
+      0.00121731945814766
+    ],
+    "all_classes_predicted": false,
+    "max_predicted_class_share": 0.6636905185051982,
+    "cm_full": [
+      [
+        6283275,
+        0,
+        2695,
+        12938,
+        115,
+        770,
+        5370,
+        300
+      ],
+      [
+        296098,
+        0,
+        0,
+        12,
+        4,
+        0,
+        26,
+        0
+      ],
+      [
+        22928,
+        0,
+        1810667,
+        49552,
+        4373,
+        29933,
+        2839,
+        1361
+      ],
+      [
+        16848,
+        0,
+        11915,
+        844389,
+        1825,
+        857,
+        4212,
+        3668
+      ],
+      [
+        130,
+        0,
+        3472,
+        810,
+        77596,
+        3024,
+        9,
+        0
+      ],
+      [
+        2899,
+        0,
+        5032,
+        15693,
+        4690,
+        125890,
+        29,
+        13
+      ],
+      [
+        5632,
+        0,
+        2144,
+        14390,
+        41,
+        144,
+        300651,
+        1
+      ],
+      [
+        811,
+        0,
+        1545,
+        8509,
+        0,
+        11,
+        567,
+        6815
+      ]
+    ],
+    "passed": true
+  },
+  "train_export": {
+    "sub_index_equals_train_voxels": true,
+    "n_voxels": 10251576,
+    "diff_vs_official": {
+      "OA": 0.0,
+      "mIoU": 0.0,
+      "mAcc": 0.0,
+      "macro_F1": 0.0
+    },
+    "train_sub_metrics": {
+      "OA": 0.9457543300418902,
+      "mIoU": 0.7253350447996787,
+      "mAcc": 0.7744825551926143,
+      "macro_F1": 0.7880797705505
+    },
+    "train_sub_IoU": [
+      0.9233035118970613,
+      0.0,
+      0.9252113478062425,
+      0.9155080242373723,
+      0.8476001328646164,
+      0.772924530434193,
+      0.8721391769674723,
+      0.5459936341904724
+    ]
+  },
+  "all_checks_passed": true
+}

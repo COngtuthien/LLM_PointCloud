@@ -1,0 +1,113 @@
+# =====================================================================================================================
+# LLM_PointCloud — public repository. Exclusions apply to Git tracking only; nothing listed here is deleted locally.
+# =====================================================================================================================
+
+# ---- Original datasets and archives (never redistributed; see README "Datasets") ----------------------------------
+/Toronto_3D/
+/Paris-Lille-3D/
+/datasets/
+/data/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.ply
+*.las
+*.laz
+*.pcd
+
+# ---- Model checkpoints and serialized weights -----------------------------------------------------------------------
+/checkpoints/
+/weights/
+/pretrained/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# ---- Large training / inference artifacts, environments, caches, backups ------------------------------------------
+/outputs/
+/predictions/
+/cache/
+/caches/
+/llm_cache/
+/environments/
+/venv/
+/.venv/
+/tmp/
+/temp/
+/backups/
+/runs/
+/wandb/
+/tensorboard/
+*.npy
+*.npz
+*.memmap
+*.h5
+*.hdf5
+*.log
+
+# ---- Development-generated files ------------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Sensitive files and local agent configuration ------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+token.json
+api_keys.json
+id_rsa
+id_ed25519
+.ssh/
+.claude/
+/CLAUDE.md
+
+# ---- Private infrastructure configuration, operational scripts and logs (kept locally) -----------------------------
+/scripts/env_vars.sh
+/scripts/transfer_chunked.sh
+/scripts/transfer_all.sh
+/scripts/sync_to_remote.sh
+/scripts/assemble_partial_zip.sh
+/scripts/prepare_paris_early.sh
+/research_logs/*
+!/research_logs/.gitkeep
+/results/SYNC_MANIFEST.json
+/results/inference_refinement/SYNC_MANIFEST_STAGE03.json
+/results/analysis/logs/
+
+# ---- Unpublished research planning (kept locally) -------------------------------------------------------------------
+/results/UGL_NET_*.md
+
+# ---- Dataset-licence restrictions -----------------------------------------------------------------------------------
+# Paris-Lille-3D is CC BY-NC-ND 3.0 FR: figures that render its point geometry, and any table with point coordinates,
+# are not redistributed (regenerate locally from the licensed data). Metric charts are kept.
+/results/analysis/viz/
+/results/analysis/uncertainty/*_examples.csv
+/results/figures/A3_validation_windows_gt_ParisLille3D.*
+/results/figures/D3_errors_uncertainty_representative_ParisLille3D.*
+/results/figures/D4_gt_vs_pred_failure_ParisLille3D.*
+/results/figures/D4_gt_vs_pred_representative_ParisLille3D.*
+/results/figures/D5_errors_uncertainty_failure_ParisLille3D.*
+/results/figures/G1_spatial_error_clusters_ParisLille3D.*
+/results/inference_refinement/figures/RF5_maps_ParisLille3D.*

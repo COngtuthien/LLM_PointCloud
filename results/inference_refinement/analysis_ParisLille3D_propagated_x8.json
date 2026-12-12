@@ -1,0 +1,1525 @@
+{
+  "dataset": "ParisLille3D",
+  "protocol": "propagated_x8",
+  "baseline": {
+    "OA": 0.9883877392944933,
+    "mIoU": 0.9120712514378781,
+    "mAcc": 0.9456787986029881,
+    "macro_F1": 0.9520572843884322
+  },
+  "topk": {
+    "top1_acc": 0.9883877392944933,
+    "top2_acc": 0.9988953401448364,
+    "top3_acc": 0.9997113880119367,
+    "n_points": 13838649.0,
+    "n_errors": 160698.0,
+    "error_rate": 0.01161226070550673,
+    "conditional_on_error": {
+      "gt_rank2": 0.904871249175472,
+      "gt_within_top2": 0.904871249175472,
+      "gt_rank3": 0.0702746767227968,
+      "gt_within_top3": 0.9751459258982688,
+      "gt_outside_top3": 0.02485407410173124
+    },
+    "per_class": {
+      "Ground": {
+        "support": 8105518,
+        "top1_acc": 0.9972866632336145,
+        "top2_acc": 0.9998369012319755,
+        "top3_acc": 0.999927456826325,
+        "errors": 21993,
+        "top2_recovery_among_errors": 0.9398899649888601,
+        "top3_recovery_among_errors": 0.9732642204337744,
+        "competitors": [
+          {
+            "class": "Barrier",
+            "share_of_class_errors": 0.3768471786477516
+          },
+          {
+            "class": "Building",
+            "share_of_class_errors": 0.256081480471059
+          },
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.2059746282908198
+          }
+        ]
+      },
+      "Building": {
+        "support": 3674253,
+        "top1_acc": 0.989842289031267,
+        "top2_acc": 0.9992752268284193,
+        "top3_acc": 0.9999159012729935,
+        "errors": 37322,
+        "top2_recovery_among_errors": 0.9286479824232357,
+        "top3_recovery_among_errors": 0.9917207009270671,
+        "competitors": [
+          {
+            "class": "Ground",
+            "share_of_class_errors": 0.5038047264348106
+          },
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.25188896629333907
+          },
+          {
+            "class": "Barrier",
+            "share_of_class_errors": 0.18254648732650983
+          }
+        ]
+      },
+      "Pole": {
+        "support": 84353,
+        "top1_acc": 0.9795620784085924,
+        "top2_acc": 0.9922587222742523,
+        "top3_acc": 0.9970955389849798,
+        "errors": 1724,
+        "top2_recovery_among_errors": 0.62122969837587,
+        "top3_recovery_among_errors": 0.8578886310904872,
+        "competitors": [
+          {
+            "class": "Building",
+            "share_of_class_errors": 0.39327146171693733
+          },
+          {
+            "class": "Trash_can",
+            "share_of_class_errors": 0.3660092807424594
+          },
+          {
+            "class": "Ground",
+            "share_of_class_errors": 0.17749419953596288
+          }
+        ]
+      },
+      "Bollard": {
+        "support": 10603,
+        "top1_acc": 0.8031689144581722,
+        "top2_acc": 0.839762331415637,
+        "top3_acc": 0.8946524568518344,
+        "errors": 2087,
+        "top2_recovery_among_errors": 0.1859127934834691,
+        "top3_recovery_among_errors": 0.46478198370867274,
+        "competitors": [
+          {
+            "class": "Barrier",
+            "share_of_class_errors": 0.5007187350263537
+          },
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.25682798275035934
+          },
+          {
+            "class": "Pole",
+            "share_of_class_errors": 0.12074748442740776
+          }
+        ]
+      },
+      "Trash_can": {
+        "support": 31954,
+        "top1_acc": 0.9832571821994116,
+        "top2_acc": 0.9980597108343243,
+        "top3_acc": 0.9992176253364211,
+        "errors": 535,
+        "top2_recovery_among_errors": 0.8841121495327103,
+        "top3_recovery_among_errors": 0.9532710280373832,
+        "competitors": [
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.491588785046729
+          },
+          {
+            "class": "Ground",
+            "share_of_class_errors": 0.2542056074766355
+          },
+          {
+            "class": "Building",
+            "share_of_class_errors": 0.2
+          }
+        ]
+      },
+      "Barrier": {
+        "support": 432795,
+        "top1_acc": 0.8626116290622581,
+        "top2_acc": 0.9908155131182199,
+        "top3_acc": 0.9993322473688467,
+        "errors": 59461,
+        "top2_recovery_among_errors": 0.9331494593094634,
+        "top3_recovery_among_errors": 0.9951396713812415,
+        "competitors": [
+          {
+            "class": "Building",
+            "share_of_class_errors": 0.8522056473991355
+          },
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.08588822925951464
+          },
+          {
+            "class": "Ground",
+            "share_of_class_errors": 0.053884058458485394
+          }
+        ]
+      },
+      "Pedestrian": {
+        "support": 31728,
+        "top1_acc": 0.930786686838124,
+        "top2_acc": 0.9573247604639435,
+        "top3_acc": 0.9672213817448311,
+        "errors": 2196,
+        "top2_recovery_among_errors": 0.38342440801457195,
+        "top3_recovery_among_errors": 0.5264116575591985,
+        "competitors": [
+          {
+            "class": "Building",
+            "share_of_class_errors": 0.40209471766848814
+          },
+          {
+            "class": "Barrier",
+            "share_of_class_errors": 0.27231329690346084
+          },
+          {
+            "class": "Ground",
+            "share_of_class_errors": 0.2058287795992714
+          }
+        ]
+      },
+      "Car": {
+        "support": 403591,
+        "top1_acc": 0.9965360971874992,
+        "top2_acc": 0.9997472688935085,
+        "top3_acc": 0.9999578781489181,
+        "errors": 1398,
+        "top2_recovery_among_errors": 0.927038626609442,
+        "top3_recovery_among_errors": 0.9878397711015737,
+        "competitors": [
+          {
+            "class": "Ground",
+            "share_of_class_errors": 0.765379113018598
+          },
+          {
+            "class": "Pedestrian",
+            "share_of_class_errors": 0.16165951359084407
+          },
+          {
+            "class": "Natural",
+            "share_of_class_errors": 0.0357653791130186
+          }
+        ]
+      },
+      "Natural": {
+        "support": 1063854,
+        "top1_acc": 0.968057647007954,
+        "top2_acc": 0.9967504939587575,
+        "top3_acc": 0.9996578477873843,
+        "errors": 33982,
+        "top2_recovery_among_errors": 0.8982696721793891,
+        "top3_recovery_among_errors": 0.9892884468247896,
+        "competitors": [
+          {
+            "class": "Barrier",
+            "share_of_class_errors": 0.45185686539932907
+          },
+          {
+            "class": "Ground",
+            "share_of_class_errors": 0.3794950267788829
+          },
+          {
+            "class": "Building",
+            "share_of_class_errors": 0.11385439350244247
+          }
+        ]
+      }
+    },
+    "confused_pairs": [
+      {
+        "true": "Barrier",
+        "pred": "Building",
+        "points": 50673,
+        "share_of_all_errors": 0.3153306201695105,
+        "share_of_true_class": 0.1170831456001109
+      },
+      {
+        "true": "Building",
+        "pred": "Ground",
+        "points": 18803,
+        "share_of_all_errors": 0.1170083012856414,
+        "share_of_true_class": 0.0051175027958063855
+      },
+      {
+        "true": "Natural",
+        "pred": "Barrier",
+        "points": 15355,
+        "share_of_all_errors": 0.0955519048152435,
+        "share_of_true_class": 0.014433371496464741
+      },
+      {
+        "true": "Natural",
+        "pred": "Ground",
+        "points": 12896,
+        "share_of_all_errors": 0.08024990976863433,
+        "share_of_true_class": 0.01212196410409699
+      },
+      {
+        "true": "Building",
+        "pred": "Natural",
+        "points": 9401,
+        "share_of_all_errors": 0.058501039216418374,
+        "share_of_true_class": 0.002558615315820658
+      },
+      {
+        "true": "Ground",
+        "pred": "Barrier",
+        "points": 8288,
+        "share_of_all_errors": 0.05157500404485432,
+        "share_of_true_class": 0.001022513305133614
+      },
+      {
+        "true": "Building",
+        "pred": "Barrier",
+        "points": 6813,
+        "share_of_all_errors": 0.04239629615801068,
+        "share_of_true_class": 0.0018542544566201619
+      },
+      {
+        "true": "Ground",
+        "pred": "Building",
+        "points": 5632,
+        "share_of_all_errors": 0.035047106995731124,
+        "share_of_true_class": 0.0006948352961525716
+      },
+      {
+        "true": "Barrier",
+        "pred": "Natural",
+        "points": 5107,
+        "share_of_all_errors": 0.03178010927329525,
+        "share_of_true_class": 0.011800043900692014
+      },
+      {
+        "true": "Ground",
+        "pred": "Natural",
+        "points": 4530,
+        "share_of_all_errors": 0.028189523205018108,
+        "share_of_true_class": 0.000558878531884082
+      },
+      {
+        "true": "Natural",
+        "pred": "Building",
+        "points": 3869,
+        "share_of_all_errors": 0.02407621750115123,
+        "share_of_true_class": 0.0036367772269503148
+      },
+      {
+        "true": "Barrier",
+        "pred": "Ground",
+        "points": 3204,
+        "share_of_all_errors": 0.019938020386065788,
+        "share_of_true_class": 0.00740304301112536
+      },
+      {
+        "true": "Building",
+        "pred": "Pole",
+        "points": 1886,
+        "share_of_all_errors": 0.011736300389550586,
+        "share_of_true_class": 0.0005133016153215361
+      },
+      {
+        "true": "Ground",
+        "pred": "Trash_can",
+        "points": 1408,
+        "share_of_all_errors": 0.008761776748932781,
+        "share_of_true_class": 0.0001737088240381429
+      },
+      {
+        "true": "Natural",
+        "pred": "Pole",
+        "points": 1099,
+        "share_of_all_errors": 0.006838915232299095,
+        "share_of_true_class": 0.001033036488089531
+      },
+      {
+        "true": "Car",
+        "pred": "Ground",
+        "points": 1070,
+        "share_of_all_errors": 0.006658452500964542,
+        "share_of_true_class": 0.0026511988622144695
+      },
+      {
+        "true": "Bollard",
+        "pred": "Barrier",
+        "points": 1045,
+        "share_of_all_errors": 0.006502881180848548,
+        "share_of_true_class": 0.09855701216636802
+      },
+      {
+        "true": "Pedestrian",
+        "pred": "Building",
+        "points": 883,
+        "share_of_all_errors": 0.005494779026496907,
+        "share_of_true_class": 0.027830307614725165
+      },
+      {
+        "true": "Ground",
+        "pred": "Bollard",
+        "points": 787,
+        "share_of_all_errors": 0.00489738515725149,
+        "share_of_true_class": 9.709434979972902e-05
+      },
+      {
+        "true": "Natural",
+        "pred": "Car",
+        "points": 726,
+        "share_of_all_errors": 0.004517791136168465,
+        "share_of_true_class": 0.0006824244680191079
+      },
+      {
+        "true": "Pole",
+        "pred": "Building",
+        "points": 678,
+        "share_of_all_errors": 0.004219094201545756,
+        "share_of_true_class": 0.008037651298708997
+      },
+      {
+        "true": "Pole",
+        "pred": "Trash_can",
+        "points": 631,
+        "share_of_all_errors": 0.003926620119727688,
+        "share_of_true_class": 0.0074804689815418535
+      },
+      {
+        "true": "Ground",
+        "pred": "Car",
+        "points": 623,
+        "share_of_all_errors": 0.00387683729729057,
+        "share_of_true_class": 7.686121972710443e-05
+      },
+      {
+        "true": "Pedestrian",
+        "pred": "Barrier",
+        "points": 598,
+        "share_of_all_errors": 0.0037212659771745757,
+        "share_of_true_class": 0.01884770549672214
+      },
+      {
+        "true": "Bollard",
+        "pred": "Natural",
+        "points": 536,
+        "share_of_all_errors": 0.003335449103286911,
+        "share_of_true_class": 0.05055173064227105
+      },
+      {
+        "true": "Ground",
+        "pred": "Pedestrian",
+        "points": 528,
+        "share_of_all_errors": 0.0032856662808497927,
+        "share_of_true_class": 6.514080901430359e-05
+      },
+      {
+        "true": "Pedestrian",
+        "pred": "Ground",
+        "points": 452,
+        "share_of_all_errors": 0.0028127294676971713,
+        "share_of_true_class": 0.014246091780131115
+      },
+      {
+        "true": "Building",
+        "pred": "Trash_can",
+        "points": 419,
+        "share_of_all_errors": 0.002607375325144059,
+        "share_of_true_class": 0.0001140367851642225
+      },
+      {
+        "true": "Barrier",
+        "pred": "Trash_can",
+        "points": 369,
+        "share_of_all_errors": 0.002296232684912071,
+        "share_of_true_class": 0.0008525976501576959
+      },
+      {
+        "true": "Pole",
+        "pred": "Ground",
+        "points": 306,
+        "share_of_all_errors": 0.0019041929582197662,
+        "share_of_true_class": 0.0036276125330456533
+      },
+      {
+        "true": "Trash_can",
+        "pred": "Natural",
+        "points": 263,
+        "share_of_all_errors": 0.0016366102876202565,
+        "share_of_true_class": 0.008230581460849972
+      },
+      {
+        "true": "Pedestrian",
+        "pred": "Natural",
+        "points": 263,
+        "share_of_all_errors": 0.0016366102876202565,
+        "share_of_true_class": 0.008289208270297528
+      },
+      {
+        "true": "Bollard",
+        "pred": "Pole",
+        "points": 252,
+        "share_of_all_errors": 0.0015681589067692192,
+        "share_of_true_class": 0.023766858436291616
+      },
+      {
+        "true": "Bollard",
+        "pred": "Ground",
+        "points": 243,
+        "share_of_all_errors": 0.0015121532315274615,
+        "share_of_true_class": 0.022918042063566915
+      },
+      {
+        "true": "Car",
+        "pred": "Pedestrian",
+        "points": 226,
+        "share_of_all_errors": 0.0014063647338485856,
+        "share_of_true_class": 0.0005599728437948319
+      },
+      {
+        "true": "Ground",
+        "pred": "Pole",
+        "points": 197,
+        "share_of_all_errors": 0.0012259020025140325,
+        "share_of_true_class": 2.4304430636018574e-05
+      },
+      {
+        "true": "Trash_can",
+        "pred": "Ground",
+        "points": 136,
+        "share_of_all_errors": 0.0008463079814310072,
+        "share_of_true_class": 0.004256118169869187
+      },
+      {
+        "true": "Trash_can",
+        "pred": "Building",
+        "points": 107,
+        "share_of_all_errors": 0.0006658452500964543,
+        "share_of_true_class": 0.003348563560117669
+      },
+      {
+        "true": "Pole",
+        "pred": "Natural",
+        "points": 69,
+        "share_of_all_errors": 0.00042937684352014336,
+        "share_of_true_class": 0.0008179910613730395
+      },
+      {
+        "true": "Car",
+        "pred": "Natural",
+        "points": 50,
+        "share_of_all_errors": 0.00031114264023198796,
+        "share_of_true_class": 0.00012388779729974157
+      },
+      {
+        "true": "Barrier",
+        "pred": "Pedestrian",
+        "points": 48,
+        "share_of_all_errors": 0.0002986969346227084,
+        "share_of_true_class": 0.00011090701140262711
+      },
+      {
+        "true": "Barrier",
+        "pred": "Pole",
+        "points": 42,
+        "share_of_all_errors": 0.00026135981779486987,
+        "share_of_true_class": 9.704363497729873e-05
+      },
+      {
+        "true": "Natural",
+        "pred": "Trash_can",
+        "points": 37,
+        "share_of_all_errors": 0.00023024555377167109,
+        "share_of_true_class": 3.477920842521624e-05
+      },
+      {
+        "true": "Pole",
+        "pred": "Barrier",
+        "points": 35,
+        "share_of_all_errors": 0.00021779984816239158,
+        "share_of_true_class": 0.00041492300214574467
+      },
+      {
+        "true": "Car",
+        "pred": "Building",
+        "points": 35,
+        "share_of_all_errors": 0.00021779984816239158,
+        "share_of_true_class": 8.67214581098191e-05
+      },
+      {
+        "true": "Trash_can",
+        "pred": "Barrier",
+        "points": 29,
+        "share_of_all_errors": 0.00018046273133455302,
+        "share_of_true_class": 0.0009075546097515178
+      },
+      {
+        "true": "Barrier",
+        "pred": "Bollard",
+        "points": 18,
+        "share_of_all_errors": 0.00011201135048351566,
+        "share_of_true_class": 4.159012927598517e-05
+      },
+      {
+        "true": "Bollard",
+        "pred": "Trash_can",
+        "points": 11,
+        "share_of_all_errors": 6.845138085103735e-05,
+        "share_of_true_class": 0.0010374422333301896
+      },
+      {
+        "true": "Car",
+        "pred": "Bollard",
+        "points": 9,
+        "share_of_all_errors": 5.600567524175783e-05,
+        "share_of_true_class": 2.229980351395348e-05
+      },
+      {
+        "true": "Car",
+        "pred": "Barrier",
+        "points": 8,
+        "share_of_all_errors": 4.9782822437118075e-05,
+        "share_of_true_class": 1.982204756795865e-05
+      },
+      {
+        "true": "Pole",
+        "pred": "Bollard",
+        "points": 5,
+        "share_of_all_errors": 3.111426402319879e-05,
+        "share_of_true_class": 5.927471459224924e-05
+      }
+    ],
+    "recoverable_top2_pairs": [
+      {
+        "pred_top1": "Building",
+        "true_top2": "Barrier",
+        "points": 47701.0,
+        "share_of_all_errors": 0.29683630163412117
+      },
+      {
+        "pred_top1": "Ground",
+        "true_top2": "Building",
+        "points": 17747.0,
+        "share_of_all_errors": 0.1104369687239418
+      },
+      {
+        "pred_top1": "Barrier",
+        "true_top2": "Natural",
+        "points": 13695.0,
+        "share_of_all_errors": 0.0852219691595415
+      },
+      {
+        "pred_top1": "Ground",
+        "true_top2": "Natural",
+        "points": 11467.0,
+        "share_of_all_errors": 0.07135745311080412
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Building",
+        "points": 8424.0,
+        "share_of_all_errors": 0.05242131202628533
+      },
+      {
+        "pred_top1": "Barrier",
+        "true_top2": "Ground",
+        "points": 7949.0,
+        "share_of_all_errors": 0.04946545694408144
+      },
+      {
+        "pred_top1": "Barrier",
+        "true_top2": "Building",
+        "points": 6524.0,
+        "share_of_all_errors": 0.04059789169746979
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Ground",
+        "points": 5403.0,
+        "share_of_all_errors": 0.03362207370346862
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Barrier",
+        "points": 4805.0,
+        "share_of_all_errors": 0.029900807726294044
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Ground",
+        "points": 3953.0,
+        "share_of_all_errors": 0.024598937136740967
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Natural",
+        "points": 3568.0,
+        "share_of_all_errors": 0.02220313880695466
+      },
+      {
+        "pred_top1": "Ground",
+        "true_top2": "Barrier",
+        "points": 2563.0,
+        "share_of_all_errors": 0.015949171738291704
+      },
+      {
+        "pred_top1": "Pole",
+        "true_top2": "Building",
+        "points": 1585.0,
+        "share_of_all_errors": 0.009863221695354018
+      },
+      {
+        "pred_top1": "Trash_can",
+        "true_top2": "Ground",
+        "points": 1366.0,
+        "share_of_all_errors": 0.00850041693113791
+      },
+      {
+        "pred_top1": "Pole",
+        "true_top2": "Natural",
+        "points": 1098.0,
+        "share_of_all_errors": 0.006832692379494455
+      },
+      {
+        "pred_top1": "Ground",
+        "true_top2": "Car",
+        "points": 991.0,
+        "share_of_all_errors": 0.0061668471293980015
+      },
+      {
+        "pred_top1": "Car",
+        "true_top2": "Natural",
+        "points": 697.0,
+        "share_of_all_errors": 0.004337328404833912
+      },
+      {
+        "pred_top1": "Bollard",
+        "true_top2": "Ground",
+        "points": 693.0,
+        "share_of_all_errors": 0.004312436993615353
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Pole",
+        "points": 625.0,
+        "share_of_all_errors": 0.0038892830028998495
+      },
+      {
+        "pred_top1": "Car",
+        "true_top2": "Ground",
+        "points": 596.0,
+        "share_of_all_errors": 0.0037088202715652966
+      },
+      {
+        "pred_top1": "Pedestrian",
+        "true_top2": "Ground",
+        "points": 518.0,
+        "share_of_all_errors": 0.003223437752803395
+      },
+      {
+        "pred_top1": "Trash_can",
+        "true_top2": "Building",
+        "points": 379.0,
+        "share_of_all_errors": 0.0023584612129584686
+      },
+      {
+        "pred_top1": "Trash_can",
+        "true_top2": "Barrier",
+        "points": 354.0,
+        "share_of_all_errors": 0.002202889892842475
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Pedestrian",
+        "points": 318.0,
+        "share_of_all_errors": 0.0019788671918754435
+      },
+      {
+        "pred_top1": "Ground",
+        "true_top2": "Pedestrian",
+        "points": 314.0,
+        "share_of_all_errors": 0.0019539757806568843
+      },
+      {
+        "pred_top1": "Ground",
+        "true_top2": "Pole",
+        "points": 248.0,
+        "share_of_all_errors": 0.0015432674955506603
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Trash_can",
+        "points": 237.0,
+        "share_of_all_errors": 0.001474816114699623
+      },
+      {
+        "pred_top1": "Pedestrian",
+        "true_top2": "Car",
+        "points": 214.0,
+        "share_of_all_errors": 0.0013316905001929085
+      },
+      {
+        "pred_top1": "Barrier",
+        "true_top2": "Bollard",
+        "points": 198.0,
+        "share_of_all_errors": 0.0012321248553186722
+      },
+      {
+        "pred_top1": "Pole",
+        "true_top2": "Ground",
+        "points": 193.0,
+        "share_of_all_errors": 0.0012010105912954735
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Pedestrian",
+        "points": 187.0,
+        "share_of_all_errors": 0.001163673474467635
+      },
+      {
+        "pred_top1": "Trash_can",
+        "true_top2": "Pole",
+        "points": 118.0,
+        "share_of_all_errors": 0.0007342966309474916
+      },
+      {
+        "pred_top1": "Pole",
+        "true_top2": "Bollard",
+        "points": 117.0,
+        "share_of_all_errors": 0.0007280737781428518
+      },
+      {
+        "pred_top1": "Ground",
+        "true_top2": "Trash_can",
+        "points": 115.0,
+        "share_of_all_errors": 0.0007156280725335723
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Trash_can",
+        "points": 94.0,
+        "share_of_all_errors": 0.0005849481636361374
+      },
+      {
+        "pred_top1": "Ground",
+        "true_top2": "Bollard",
+        "points": 73.0,
+        "share_of_all_errors": 0.00045426825473870243
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Pole",
+        "points": 64.0,
+        "share_of_all_errors": 0.0003982625794969446
+      },
+      {
+        "pred_top1": "Natural",
+        "true_top2": "Car",
+        "points": 47.0,
+        "share_of_all_errors": 0.0002924740818180687
+      },
+      {
+        "pred_top1": "Pole",
+        "true_top2": "Barrier",
+        "points": 42.0,
+        "share_of_all_errors": 0.00026135981779486987
+      },
+      {
+        "pred_top1": "Building",
+        "true_top2": "Car",
+        "points": 31.0,
+        "share_of_all_errors": 0.00019290843694383253
+      },
+      {
+        "pred_top1": "Barrier",
+        "true_top2": "Trash_can",
+        "points": 27.0,
+        "share_of_all_errors": 0.0001680170257252735
+      },
+      {
+        "pred_top1": "Barrier",
+        "true_top2": "Pedestrian",
+        "points": 23.0,
+        "share_of_all_errors": 0.00014312561450671447
+      },
+      {
+        "pred_top1": "Bollard",
+        "true_top2": "Barrier",
+        "points": 18.0,
+        "share_of_all_errors": 0.00011201135048351566
+      },
+      {
+        "pred_top1": "Barrier",
+        "true_top2": "Pole",
+        "points": 11.0,
+        "share_of_all_errors": 6.845138085103735e-05
+      },
+      {
+        "pred_top1": "Barrier",
+        "true_top2": "Car",
+        "points": 8.0,
+        "share_of_all_errors": 4.9782822437118075e-05
+      },
+      {
+        "pred_top1": "Bollard",
+        "true_top2": "Pole",
+        "points": 5.0,
+        "share_of_all_errors": 3.111426402319879e-05
+      },
+      {
+        "pred_top1": "Bollard",
+        "true_top2": "Car",
+        "points": 5.0,
+        "share_of_all_errors": 3.111426402319879e-05
+      },
+      {
+        "pred_top1": "Pedestrian",
+        "true_top2": "Barrier",
+        "points": 3.0,
+        "share_of_all_errors": 1.8668558413919276e-05
+      }
+    ],
+    "confused_unordered_pairs": [
+      {
+        "pair": "Barrier / Building",
+        "points": 57486,
+        "share_of_all_errors": 0.3577269163275212
+      },
+      {
+        "pair": "Building / Ground",
+        "points": 24435,
+        "share_of_all_errors": 0.1520554082813725
+      },
+      {
+        "pair": "Barrier / Natural",
+        "points": 20462,
+        "share_of_all_errors": 0.12733201408853875
+      },
+      {
+        "pair": "Ground / Natural",
+        "points": 17426,
+        "share_of_all_errors": 0.10843943297365244
+      },
+      {
+        "pair": "Building / Natural",
+        "points": 13270,
+        "share_of_all_errors": 0.0825772567175696
+      },
+      {
+        "pair": "Barrier / Ground",
+        "points": 11492,
+        "share_of_all_errors": 0.07151302443092011
+      },
+      {
+        "pair": "Building / Pole",
+        "points": 2564,
+        "share_of_all_errors": 0.015955394591096343
+      },
+      {
+        "pair": "Car / Ground",
+        "points": 1693,
+        "share_of_all_errors": 0.010535289798255113
+      },
+      {
+        "pair": "Ground / Trash_can",
+        "points": 1544,
+        "share_of_all_errors": 0.009608084730363788
+      },
+      {
+        "pair": "Natural / Pole",
+        "points": 1168,
+        "share_of_all_errors": 0.007268292075819239
+      },
+      {
+        "pair": "Barrier / Bollard",
+        "points": 1063,
+        "share_of_all_errors": 0.006614892531332064
+      },
+      {
+        "pair": "Bollard / Ground",
+        "points": 1030,
+        "share_of_all_errors": 0.006409538388778952
+      },
+      {
+        "pair": "Ground / Pedestrian",
+        "points": 980,
+        "share_of_all_errors": 0.0060983957485469635
+      },
+      {
+        "pair": "Building / Pedestrian",
+        "points": 883,
+        "share_of_all_errors": 0.005494779026496907
+      },
+      {
+        "pair": "Car / Natural",
+        "points": 776,
+        "share_of_all_errors": 0.004828933776400453
+      },
+      {
+        "pair": "Barrier / Pedestrian",
+        "points": 646,
+        "share_of_all_errors": 0.0040199629117972846
+      },
+      {
+        "pair": "Pole / Trash_can",
+        "points": 631,
+        "share_of_all_errors": 0.003926620119727688
+      },
+      {
+        "pair": "Bollard / Natural",
+        "points": 536,
+        "share_of_all_errors": 0.003335449103286911
+      },
+      {
+        "pair": "Building / Trash_can",
+        "points": 526,
+        "share_of_all_errors": 0.003273220575240513
+      },
+      {
+        "pair": "Ground / Pole",
+        "points": 503,
+        "share_of_all_errors": 0.003130094960733799
+      },
+      {
+        "pair": "Barrier / Trash_can",
+        "points": 398,
+        "share_of_all_errors": 0.002476695416246624
+      },
+      {
+        "pair": "Natural / Trash_can",
+        "points": 300,
+        "share_of_all_errors": 0.0018668558413919276
+      },
+      {
+        "pair": "Natural / Pedestrian",
+        "points": 263,
+        "share_of_all_errors": 0.0016366102876202565
+      },
+      {
+        "pair": "Bollard / Pole",
+        "points": 257,
+        "share_of_all_errors": 0.001599273170792418
+      },
+      {
+        "pair": "Car / Pedestrian",
+        "points": 226,
+        "share_of_all_errors": 0.0014063647338485856
+      },
+      {
+        "pair": "Barrier / Pole",
+        "points": 77,
+        "share_of_all_errors": 0.00047915966595726145
+      },
+      {
+        "pair": "Building / Car",
+        "points": 35,
+        "share_of_all_errors": 0.00021779984816239158
+      },
+      {
+        "pair": "Bollard / Trash_can",
+        "points": 11,
+        "share_of_all_errors": 6.845138085103735e-05
+      },
+      {
+        "pair": "Bollard / Car",
+        "points": 9,
+        "share_of_all_errors": 5.600567524175783e-05
+      },
+      {
+        "pair": "Barrier / Car",
+        "points": 8,
+        "share_of_all_errors": 4.9782822437118075e-05
+      }
+    ]
+  },
+  "uncertainty": {
+    "confidence": {
+      "AUROC_error_detection": 0.9729727701537683,
+      "AUPRC_error_detection": 0.35073639453917704,
+      "AURC": 0.0004018860649059515,
+      "AURC_optimal": 6.768480034737706e-05,
+      "E_AURC": 0.00033420126455857444
+    },
+    "margin": {
+      "AUROC_error_detection": 0.9731548843491663,
+      "AUPRC_error_detection": 0.3447587973962024,
+      "AURC": 0.0003994596697709186,
+      "AURC_optimal": 6.768480034737706e-05,
+      "E_AURC": 0.00033177486942354153
+    },
+    "entropy": {
+      "AUROC_error_detection": 0.9727315776523352,
+      "AUPRC_error_detection": 0.3395295784930142,
+      "AURC": 0.0004048425265882312,
+      "AURC_optimal": 6.768480034737706e-05,
+      "E_AURC": 0.0003371577262408541
+    },
+    "combined_rank": {
+      "AUROC_error_detection": 0.9730304700153994,
+      "AUPRC_error_detection": 0.35074517896149826,
+      "AURC": 0.0004010993040515038,
+      "AURC_optimal": 6.768480034737706e-05,
+      "E_AURC": 0.0003334145037041267
+    },
+    "error_base_rate": 0.01161226070550673,
+    "per_class_by_true_label": {
+      "Ground": {
+        "mean_conf": 0.9967466922558391,
+        "mean_margin": 0.9938127613152838,
+        "mean_nentropy": 0.004480751601583559,
+        "mean_conf_correct": 0.9975012391099903,
+        "mean_conf_error": 0.7194130697758467,
+        "mean_nentropy_error": 0.27336938134693073
+      },
+      "Building": {
+        "mean_conf": 0.9919161356661584,
+        "mean_margin": 0.9853280157624438,
+        "mean_nentropy": 0.011743902331957948,
+        "mean_conf_correct": 0.9941822919471117,
+        "mean_conf_error": 0.7710851504819825,
+        "mean_nentropy_error": 0.2537152639524925
+      },
+      "Pole": {
+        "mean_conf": 0.9797589909107108,
+        "mean_margin": 0.9654166275237254,
+        "mean_nentropy": 0.03264031155660442,
+        "mean_conf_correct": 0.9847889554806578,
+        "mean_conf_error": 0.7386795579349912,
+        "mean_nentropy_error": 0.331281715562122
+      },
+      "Bollard": {
+        "mean_conf": 0.8979218812536588,
+        "mean_margin": 0.839509911256883,
+        "mean_nentropy": 0.13895603398488743,
+        "mean_conf_correct": 0.9474726829970034,
+        "mean_conf_error": 0.6957299178390338,
+        "mean_nentropy_error": 0.38262484420550996
+      },
+      "Trash_can": {
+        "mean_conf": 0.9721366171685165,
+        "mean_margin": 0.9517392990661255,
+        "mean_nentropy": 0.04055484721481631,
+        "mean_conf_correct": 0.9779382026276342,
+        "mean_conf_error": 0.6314263114862353,
+        "mean_nentropy_error": 0.38394449177050144
+      },
+      "Barrier": {
+        "mean_conf": 0.9480594726073852,
+        "mean_margin": 0.8998869848051786,
+        "mean_nentropy": 0.06137457261508965,
+        "mean_conf_correct": 0.9650214207602457,
+        "mean_conf_error": 0.8415615672290699,
+        "mean_nentropy_error": 0.16644822230562684
+      },
+      "Pedestrian": {
+        "mean_conf": 0.9456534193639902,
+        "mean_margin": 0.9126209984798843,
+        "mean_nentropy": 0.08113374261899907,
+        "mean_conf_correct": 0.9683758654361347,
+        "mean_conf_error": 0.640079977923838,
+        "mean_nentropy_error": 0.4575221722373885
+      },
+      "Car": {
+        "mean_conf": 0.9958130077417143,
+        "mean_margin": 0.9924343203043424,
+        "mean_nentropy": 0.006551307432104833,
+        "mean_conf_correct": 0.99666769285248,
+        "mean_conf_error": 0.7499271931822208,
+        "mean_nentropy_error": 0.2656038356112399
+      },
+      "Natural": {
+        "mean_conf": 0.9742787727960995,
+        "mean_margin": 0.9528562184035886,
+        "mean_nentropy": 0.03349402885050989,
+        "mean_conf_correct": 0.9818435825906915,
+        "mean_conf_error": 0.7450166401147955,
+        "mean_nentropy_error": 0.2739939906596816
+      }
+    },
+    "mean_conf_correct": 0.9943130087325712,
+    "mean_conf_error": 0.780812693772804,
+    "mean_margin_correct": 0.9894573277739195,
+    "mean_margin_error": 0.5934826394122277,
+    "mean_nentropy_correct": 0.008390476634552878,
+    "mean_nentropy_error": 0.23423145468712234
+  },
+  "calibration": {
+    "ECE_15": 0.003608138023754407,
+    "MCE_15": 0.08876786528578917,
+    "ECE_overconfidence_part": 0.003527093071905878,
+    "NLL": 0.0382927086806988,
+    "Brier": 0.0181253576097068,
+    "mean_confidence": 0.9918337874145505,
+    "accuracy": 0.9883877392944933,
+    "by_predicted_class": {
+      "Ground": {
+        "mean_conf": 0.9965795051297299,
+        "precision": 0.9954301603261322,
+        "share": 0.5868083654697795
+      },
+      "Building": {
+        "mean_conf": 0.9914588799824179,
+        "precision": 0.9832710970669469,
+        "share": 0.2672810040922347
+      },
+      "Pole": {
+        "mean_conf": 0.9763137379895588,
+        "precision": 0.959630683467859,
+        "share": 0.006222066908409918
+      },
+      "Bollard": {
+        "mean_conf": 0.9237351895144871,
+        "precision": 0.9122656668452062,
+        "share": 0.0006745600672435582
+      },
+      "Trash_can": {
+        "mean_conf": 0.9562987741403359,
+        "precision": 0.9161660931941448,
+        "share": 0.0024781320777772457
+      },
+      "Barrier": {
+        "mean_conf": 0.9450270949200495,
+        "precision": 0.920664356789682,
+        "share": 0.029302354586780835
+      },
+      "Pedestrian": {
+        "mean_conf": 0.9591928638054621,
+        "precision": 0.9735610206369091,
+        "share": 0.0021919769769433418
+      },
+      "Car": {
+        "mean_conf": 0.9955666939607911,
+        "precision": 0.9966571013673917,
+        "share": 0.029160505479978574
+      },
+      "Natural": {
+        "mean_conf": 0.9770762609590774,
+        "precision": 0.9807454782490279,
+        "share": 0.07588103434085221
+      }
+    },
+    "temperature_scaling": {
+      "temperature": 1.0160789503154468,
+      "fit_subset": "first half of each validation window along the scene principal axis",
+      "eval_subset": "second half",
+      "fit_points": 7338428.0,
+      "eval_points": 6500221.0,
+      "before": {
+        "ECE_15": 0.00666913016754706,
+        "MCE_15": 0.13104012038754653,
+        "NLL": 0.04882716126242332,
+        "Brier": 0.021554453651836374,
+        "accuracy": 0.9866501462027214,
+        "AUROC_margin": 0.9675868933053154
+      },
+      "after": {
+        "ECE_15": 0.006518616336352299,
+        "MCE_15": 0.13145730354334617,
+        "NLL": 0.048374913622338485,
+        "Brier": 0.021513421179300548,
+        "accuracy": 0.9866501462027214,
+        "AUROC_margin": 0.9675733958151193
+      }
+    }
+  },
+  "label": "THEORETICAL UPPER BOUND - NOT ACTUAL LLM PERFORMANCE (oracle and simulation sections)",
+  "selection": [
+    {
+      "score": "margin",
+      "budget": 0.02,
+      "selected_points": 276773,
+      "selected_pct": 2.000000144522778,
+      "selected_voxels": 136601,
+      "error_rate_selected": 0.35230676402683786,
+      "errors_captured_pct": 60.67841541276183,
+      "top2_recovery_among_selected_errors": 0.8935482878503522,
+      "top3_recovery_among_selected_errors": 0.9679824426463198,
+      "recoverable_errors_top2": 87129,
+      "recoverable_errors_top3": 94387,
+      "correct_points_selected": 179264,
+      "oracle_top2_OA": 0.994683801865341,
+      "oracle_top2_mIoU": 0.9512860785489177,
+      "oracle_top2_dOA_pp": 0.6296062570847694,
+      "oracle_top2_dmIoU_pp": 3.921482711103952,
+      "oracle_top2_corrected_points": 87129,
+      "oracle_top2_errors_recovered_pct": 54.21909420154576,
+      "oracle_top3_OA": 0.995208275027425,
+      "oracle_top3_mIoU": 0.9581308674672011,
+      "oracle_top3_dOA_pp": 0.6820535732931732,
+      "oracle_top3_dmIoU_pp": 4.605961602932296,
+      "oracle_top3_corrected_points": 94387,
+      "oracle_top3_errors_recovered_pct": 58.73564076715329
+    },
+    {
+      "score": "margin",
+      "budget": 0.05,
+      "selected_points": 691935,
+      "selected_pct": 5.00001842665422,
+      "selected_voxels": 328742,
+      "error_rate_selected": 0.1931799952307659,
+      "errors_captured_pct": 83.17962886905873,
+      "top2_recovery_among_selected_errors": 0.9031256546069366,
+      "top3_recovery_among_selected_errors": 0.9731573749887782,
+      "recoverable_errors_top2": 120719,
+      "recoverable_errors_top3": 130080,
+      "correct_points_selected": 558267,
+      "oracle_top2_OA": 0.9971110619251923,
+      "oracle_top2_mIoU": 0.9636391765158956,
+      "oracle_top2_dOA_pp": 0.8723322630698971,
+      "oracle_top2_dmIoU_pp": 5.156792507801744,
+      "oracle_top2_corrected_points": 120719,
+      "oracle_top2_errors_recovered_pct": 75.12165677233071,
+      "oracle_top3_OA": 0.9977875007885524,
+      "oracle_top3_mIoU": 0.9748220384410384,
+      "oracle_top3_dOA_pp": 0.9399761494059078,
+      "oracle_top3_dmIoU_pp": 6.275078700316028,
+      "oracle_top3_corrected_points": 130080,
+      "oracle_top3_errors_recovered_pct": 80.94686928275398
+    },
+    {
+      "score": "margin",
+      "budget": 0.1,
+      "selected_points": 1383865,
+      "selected_pct": 10.00000072261389,
+      "selected_voxels": 648029,
+      "error_rate_selected": 0.10662600759467145,
+      "errors_captured_pct": 91.82192684414242,
+      "top2_recovery_among_selected_errors": 0.9050123343001979,
+      "top3_recovery_among_selected_errors": 0.9735422483667218,
+      "recoverable_errors_top2": 133540,
+      "recoverable_errors_top3": 143652,
+      "correct_points_selected": 1236309,
+      "oracle_top2_OA": 0.9980375251948366,
+      "oracle_top2_mIoU": 0.9667062993231154,
+      "oracle_top2_dOA_pp": 0.9649785900343266,
+      "oracle_top2_dmIoU_pp": 5.463504788523721,
+      "oracle_top2_corrected_points": 133540,
+      "oracle_top2_errors_recovered_pct": 83.09997635315935,
+      "oracle_top3_OA": 0.9987682323614104,
+      "oracle_top3_mIoU": 0.9790457257687899,
+      "oracle_top3_dOA_pp": 1.038049306691713,
+      "oracle_top3_dmIoU_pp": 6.697447433091175,
+      "oracle_top3_corrected_points": 143652,
+      "oracle_top3_errors_recovered_pct": 89.39252510921106
+    },
+    {
+      "score": "margin",
+      "budget": 0.2,
+      "selected_points": 2767733,
+      "selected_pct": 20.00002312364451,
+      "selected_voxels": 1311021,
+      "error_rate_selected": 0.05700044043265734,
+      "errors_captured_pct": 98.17297041655776,
+      "top2_recovery_among_selected_errors": 0.9064033163879768,
+      "top3_recovery_among_selected_errors": 0.9747277544655875,
+      "recoverable_errors_top2": 142996,
+      "recoverable_errors_top3": 153775,
+      "correct_points_selected": 2609971,
+      "oracle_top2_OA": 0.9987208288901611,
+      "oracle_top2_mIoU": 0.9689011917884974,
+      "oracle_top2_dOA_pp": 1.033308959566781,
+      "oracle_top2_dmIoU_pp": 5.6829940350619275,
+      "oracle_top2_corrected_points": 142996,
+      "oracle_top2_errors_recovered_pct": 88.9843059652267,
+      "oracle_top3_OA": 0.9994997344032643,
+      "oracle_top3_mIoU": 0.9818508668515668,
+      "oracle_top3_dOA_pp": 1.1111995108771033,
+      "oracle_top3_dmIoU_pp": 6.97796154136886,
+      "oracle_top3_corrected_points": 153775,
+      "oracle_top3_errors_recovered_pct": 95.69191900334789
+    },
+    {
+      "score": "random",
+      "budget": 0.02,
+      "selected_points": 276774,
+      "selected_pct": 2.000007370661688,
+      "selected_voxels": 89941,
+      "error_rate_selected": 0.011905019980200453,
+      "errors_captured_pct": 2.0504299991288004,
+      "top2_recovery_among_selected_errors": 0.9092564491654022,
+      "top3_recovery_among_selected_errors": 0.975113808801214,
+      "recoverable_errors_top2": 2996,
+      "recoverable_errors_top3": 3213,
+      "correct_points_selected": 273479,
+      "oracle_top2_OA": 0.9886042344162352,
+      "oracle_top2_mIoU": 0.9130486326857361,
+      "oracle_top2_dOA_pp": 0.02164951217419331,
+      "oracle_top2_dmIoU_pp": 0.09773812478579558,
+      "oracle_top2_corrected_points": 2996,
+      "oracle_top2_errors_recovered_pct": 1.864366700270072,
+      "oracle_top3_OA": 0.9886199151376699,
+      "oracle_top3_mIoU": 0.9134454536366589,
+      "oracle_top3_dOA_pp": 0.023217584317658524,
+      "oracle_top3_dmIoU_pp": 0.13742021987807052,
+      "oracle_top3_corrected_points": 3213,
+      "oracle_top3_errors_recovered_pct": 1.9994026061307546
+    },
+    {
+      "score": "random",
+      "budget": 0.05,
+      "selected_points": 691933,
+      "selected_pct": 5.0000039743764,
+      "selected_voxels": 225496,
+      "error_rate_selected": 0.011728014128535566,
+      "errors_captured_pct": 5.049845050965165,
+      "top2_recovery_among_selected_errors": 0.906962415280345,
+      "top3_recovery_among_selected_errors": 0.9786814540973506,
+      "recoverable_errors_top2": 7360,
+      "recoverable_errors_top3": 7942,
+      "correct_points_selected": 683818,
+      "oracle_top2_OA": 0.9889195831182653,
+      "oracle_top2_mIoU": 0.9151521370844399,
+      "oracle_top2_dOA_pp": 0.05318438237720269,
+      "oracle_top2_dmIoU_pp": 0.3080885646561726,
+      "oracle_top2_corrected_points": 7360,
+      "oracle_top2_errors_recovered_pct": 4.580019664214863,
+      "oracle_top3_OA": 0.9889616392467213,
+      "oracle_top3_mIoU": 0.9160075614259614,
+      "oracle_top3_dOA_pp": 0.05738999522280075,
+      "oracle_top3_dmIoU_pp": 0.3936309988083253,
+      "oracle_top3_corrected_points": 7942,
+      "oracle_top3_errors_recovered_pct": 4.9421896974448964
+    },
+    {
+      "score": "random",
+      "budget": 0.1,
+      "selected_points": 1383866,
+      "selected_pct": 10.0000079487528,
+      "selected_voxels": 450895,
+      "error_rate_selected": 0.011663701543357522,
+      "errors_captured_pct": 10.044306711969035,
+      "top2_recovery_among_selected_errors": 0.9071928628957314,
+      "top3_recovery_among_selected_errors": 0.9765194225884394,
+      "recoverable_errors_top2": 14643,
+      "recoverable_errors_top3": 15762,
+      "correct_points_selected": 1367725,
+      "oracle_top2_OA": 0.9894458628150768,
+      "oracle_top2_mIoU": 0.9178325579196217,
+      "oracle_top2_dOA_pp": 0.10581235205835426,
+      "oracle_top2_dmIoU_pp": 0.5761306481743556,
+      "oracle_top2_corrected_points": 14643,
+      "oracle_top2_errors_recovered_pct": 9.112123361834,
+      "oracle_top3_OA": 0.9895267233094791,
+      "oracle_top3_mIoU": 0.9192054340715033,
+      "oracle_top3_dOA_pp": 0.11389840149858,
+      "oracle_top3_dmIoU_pp": 0.7134182633625197,
+      "oracle_top3_corrected_points": 15762,
+      "oracle_top3_errors_recovered_pct": 9.808460590673189
+    },
+    {
+      "score": "random",
+      "budget": 0.2,
+      "selected_points": 2767731,
+      "selected_pct": 20.000008671366693,
+      "selected_voxels": 900856,
+      "error_rate_selected": 0.011635885134790917,
+      "errors_captured_pct": 20.040697457342343,
+      "top2_recovery_among_selected_errors": 0.9048284427883869,
+      "top3_recovery_among_selected_errors": 0.976028566992703,
+      "recoverable_errors_top2": 29140,
+      "recoverable_errors_top3": 31433,
+      "correct_points_selected": 2735526,
+      "oracle_top2_OA": 0.9904934361728518,
+      "oracle_top2_mIoU": 0.9232943518238478,
+      "oracle_top2_dOA_pp": 0.21056968783584873,
+      "oracle_top2_dmIoU_pp": 1.122310038596963,
+      "oracle_top2_corrected_points": 29140,
+      "oracle_top2_errors_recovered_pct": 18.133393072720256,
+      "oracle_top3_OA": 0.990659131538057,
+      "oracle_top3_mIoU": 0.925606137491823,
+      "oracle_top3_dOA_pp": 0.22713922435636524,
+      "oracle_top3_dmIoU_pp": 1.3534886053944817,
+      "oracle_top3_corrected_points": 31433,
+      "oracle_top3_errors_recovered_pct": 19.560293220824153
+    },
+    {
+      "score": "all",
+      "budget": 1.0,
+      "selected_points": 13838649,
+      "selected_pct": 100.0,
+      "selected_voxels": 4503899,
+      "error_rate_selected": 0.01161226070550673,
+      "errors_captured_pct": 100.0,
+      "top2_recovery_among_selected_errors": 0.904871249175472,
+      "top3_recovery_among_selected_errors": 0.9751459258982688,
+      "recoverable_errors_top2": 145411,
+      "recoverable_errors_top3": 156704,
+      "correct_points_selected": 13677951,
+      "oracle_top2_OA": 0.9988953401448364,
+      "oracle_top2_mIoU": 0.9695890089292559,
+      "oracle_top2_dOA_pp": 1.050760085034308,
+      "oracle_top2_dmIoU_pp": 5.751775749137778,
+      "oracle_top2_corrected_points": 145411,
+      "oracle_top2_errors_recovered_pct": 90.4871249175472,
+      "oracle_top3_OA": 0.9997113880119367,
+      "oracle_top3_mIoU": 0.9826895105854005,
+      "oracle_top3_dOA_pp": 1.1323648717443402,
+      "oracle_top3_dmIoU_pp": 7.06182591475224,
+      "oracle_top3_corrected_points": 156704,
+      "oracle_top3_errors_recovered_pct": 97.51459258982688
+    }
+  ],
+  "per_class_oracle_margin10_top2": {
+    "Ground": 0.6358746033928164,
+    "Building": 2.176358358922026,
+    "Pole": 4.6304100766723195,
+    "Bollard": 8.649306123659173,
+    "Trash_can": 7.582915386321387,
+    "Barrier": 15.76783195676218,
+    "Pedestrian": 4.746852035454041,
+    "Car": 0.6340264262310047,
+    "Natural": 4.347968129298563
+  },
+  "simulation_margin10": [
+    {
+      "k": 2,
+      "s": 0.25,
+      "dmIoU_pp": -34.989033683185276
+    },
+    {
+      "k": 2,
+      "s": 0.5,
+      "dmIoU_pp": -25.40333260851668
+    },
+    {
+      "k": 2,
+      "s": 0.75,
+      "dmIoU_pp": -12.726890227641263
+    },
+    {
+      "k": 2,
+      "s": 0.9,
+      "dmIoU_pp": -2.7708984174128592
+    },
+    {
+      "k": 2,
+      "s": 1.0,
+      "dmIoU_pp": 5.347009324176799
+    },
+    {
+      "k": 3,
+      "s": 0.25,
+      "dmIoU_pp": -37.461304399965975
+    },
+    {
+      "k": 3,
+      "s": 0.5,
+      "dmIoU_pp": -28.366638854731686
+    },
+    {
+      "k": 3,
+      "s": 0.75,
+      "dmIoU_pp": -15.455899083174673
+    },
+    {
+      "k": 3,
+      "s": 0.9,
+      "dmIoU_pp": -4.091235385374925
+    },
+    {
+      "k": 3,
+      "s": 1.0,
+      "dmIoU_pp": 6.580532850302012
+    }
+  ]
+}

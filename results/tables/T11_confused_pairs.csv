@@ -1,0 +1,65 @@
+dataset,model,pair,raw_points,share_of_errors
+Toronto-3D,RandLA-Net,Road / Road_marking,116884.0,0.5906125728260815
+Toronto-3D,RandLA-Net,Building / Natural,22786.0,0.11513721368549239
+Toronto-3D,RandLA-Net,Building / Fence,15410.0,0.0778664295134485
+Toronto-3D,RandLA-Net,Building / Road,12611.0,0.06372313709241396
+Toronto-3D,RandLA-Net,Car / Road,5849.0,0.029554882947706706
+Toronto-3D,RandLA-Net,[recoverable] pred Road -> true Road_marking (rank 2),116743.0,0.5899001025755042
+Toronto-3D,RandLA-Net,[recoverable] pred Building -> true Natural (rank 2),14772.0,0.07464262795409872
+Toronto-3D,RandLA-Net,[recoverable] pred Road -> true Building (rank 2),9386.0,0.04742727497814586
+Toronto-3D,PointNet++ MSG,Road / Road_marking,166265.0,0.6439363131823657
+Toronto-3D,PointNet++ MSG,Building / Natural,33964.0,0.13154093128996402
+Toronto-3D,PointNet++ MSG,Car / Road,15250.0,0.05906251331327144
+Toronto-3D,PointNet++ MSG,Building / Fence,12414.0,0.04807882231284929
+Toronto-3D,PointNet++ MSG,Building / Road,10342.0,0.040054066405629724
+Toronto-3D,PointNet++ MSG,[recoverable] pred Road -> true Road_marking (rank 2),108260.0,0.41928575024883713
+Toronto-3D,PointNet++ MSG,[recoverable] pred Road_marking -> true Road (rank 2),57679.0,0.22338798068171695
+Toronto-3D,PointNet++ MSG,[recoverable] pred Building -> true Natural (rank 2),14144.0,0.05477902874117451
+Toronto-3D,DGCNN,Road / Road_marking,123830.0,0.6046534339217267
+Toronto-3D,DGCNN,Building / Natural,24177.0,0.11805464000585952
+Toronto-3D,DGCNN,Building / Road,12133.0,0.05924461046412266
+Toronto-3D,DGCNN,Building / Fence,11315.0,0.05525037232354305
+Toronto-3D,DGCNN,Car / Road,5872.0,0.02867257501403843
+Toronto-3D,DGCNN,[recoverable] pred Road -> true Road_marking (rank 2),116218.0,0.5674845577284602
+Toronto-3D,DGCNN,[recoverable] pred Building -> true Natural (rank 2),9208.0,0.044962035205937646
+Toronto-3D,DGCNN,[recoverable] pred Road -> true Building (rank 2),8558.0,0.04178812959300764
+Toronto-3D,KPConv (rigid),Road / Road_marking,116884.0,0.5357277085682333
+Toronto-3D,KPConv (rigid),Building / Natural,21778.0,0.0998175801409858
+Toronto-3D,KPConv (rigid),Building / Car,19143.0,0.08774028545499546
+Toronto-3D,KPConv (rigid),Building / Fence,15635.0,0.07166167074590472
+Toronto-3D,KPConv (rigid),Building / Road,15622.0,0.0716020863698448
+Toronto-3D,KPConv (rigid),[recoverable] pred Road -> true Road_marking (rank 2),116154.0,0.532381816681792
+Toronto-3D,KPConv (rigid),[recoverable] pred Road -> true Building (rank 2),11414.0,0.05231508218060483
+Toronto-3D,KPConv (rigid),[recoverable] pred Building -> true Fence (rank 2),11303.0,0.05180632327732402
+Paris-Lille-3D,RandLA-Net,Barrier / Natural,52407.0,0.2620284492887678
+Paris-Lille-3D,RandLA-Net,Barrier / Building,32151.0,0.16075098122546935
+Paris-Lille-3D,RandLA-Net,Building / Ground,23292.0,0.11645708857278568
+Paris-Lille-3D,RandLA-Net,Building / Natural,21859.0,0.10929226769330767
+Paris-Lille-3D,RandLA-Net,Ground / Natural,16259.0,0.08129296767580811
+Paris-Lille-3D,RandLA-Net,[recoverable] pred Barrier -> true Natural (rank 2),34789.0,0.1739406514837129
+Paris-Lille-3D,RandLA-Net,[recoverable] pred Building -> true Barrier (rank 2),25410.0,0.12704682382940427
+Paris-Lille-3D,RandLA-Net,[recoverable] pred Ground -> true Building (rank 2),14699.0,0.07349316267093323
+Paris-Lille-3D,PointNet++ MSG,Barrier / Building,64471.0,0.341854373462289
+Paris-Lille-3D,PointNet++ MSG,Barrier / Natural,29278.0,0.15524518537371682
+Paris-Lille-3D,PointNet++ MSG,Building / Ground,28070.0,0.1488398235344023
+Paris-Lille-3D,PointNet++ MSG,Ground / Natural,17894.0,0.09488207347077289
+Paris-Lille-3D,PointNet++ MSG,Building / Natural,15070.0,0.07990794943581912
+Paris-Lille-3D,PointNet++ MSG,[recoverable] pred Building -> true Barrier (rank 2),48137.0,0.2552441248833461
+Paris-Lille-3D,PointNet++ MSG,[recoverable] pred Ground -> true Building (rank 2),19459.0,0.10318041062187155
+Paris-Lille-3D,PointNet++ MSG,[recoverable] pred Barrier -> true Natural (rank 2),17326.0,0.09187028081785018
+Paris-Lille-3D,DGCNN,Barrier / Building,81866.0,0.28332629626296957
+Paris-Lille-3D,DGCNN,Barrier / Natural,57323.0,0.1983865497359368
+Paris-Lille-3D,DGCNN,Building / Ground,25158.0,0.08706817190755366
+Paris-Lille-3D,DGCNN,Building / Natural,22441.0,0.07766503083621161
+Paris-Lille-3D,DGCNN,Ground / Natural,16920.0,0.05855765437140504
+Paris-Lille-3D,DGCNN,[recoverable] pred Building -> true Barrier (rank 2),71236.0,0.24653741529559156
+Paris-Lille-3D,DGCNN,[recoverable] pred Barrier -> true Natural (rank 2),23011.0,0.07963771777425539
+Paris-Lille-3D,DGCNN,[recoverable] pred Natural -> true Barrier (rank 2),12720.0,0.044022066406871875
+Paris-Lille-3D,KPConv (rigid),Building / Natural,136856.0,0.2906418900982214
+Paris-Lille-3D,KPConv (rigid),Barrier / Building,125563.0,0.2666588797451553
+Paris-Lille-3D,KPConv (rigid),Barrier / Natural,54384.0,0.11549561985664986
+Paris-Lille-3D,KPConv (rigid),Building / Ground,53858.0,0.11437855057074595
+Paris-Lille-3D,KPConv (rigid),Ground / Natural,20392.0,0.04330661003451022
+Paris-Lille-3D,KPConv (rigid),[recoverable] pred Natural -> true Building (rank 2),87331.0,0.18546535704804884
+Paris-Lille-3D,KPConv (rigid),[recoverable] pred Barrier -> true Building (rank 2),55369.0,0.11758747013538624
+Paris-Lille-3D,KPConv (rigid),[recoverable] pred Ground -> true Building (rank 2),42119.0,0.08944836740111495

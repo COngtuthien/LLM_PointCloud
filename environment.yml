@@ -1,0 +1,12 @@
+# Conda description of the environment used for all experiments (Python 3.10, PyTorch 2.4.1 + CUDA 12.1).
+# Exact package versions of the original runs: results/pip_freeze.txt. Alternative: scripts/setup_env.sh.
+name: lidar-pt24
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.4.1
+      - -r requirements.txt

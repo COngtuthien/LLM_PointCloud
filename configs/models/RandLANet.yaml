@@ -1,0 +1,12 @@
+# RandLA-Net, official Semantic3D / Toronto-3D settings (num_points 65536, batch 4, k 16,
+# 5 layers, ratios [4,4,4,4,2], Adam 1e-2, x0.95 per epoch, 500 steps per epoch).
+kind: randla
+patch: {M: 65536, N: 65536}
+batch_size: 4
+accum_steps: 1
+steps_per_epoch: 500
+num_workers: 8
+optimizer: {name: adam, lr: 0.01, weight_decay: 0.0}
+scheduler: {name: exp, gamma: 0.95}
+pipeline: {k_n: 16, sub_sampling_ratio: [4, 4, 4, 4, 2]}
+arch: {d_out: [16, 64, 128, 256, 512], dropout: 0.5}

@@ -1,0 +1,426 @@
+{
+  "Toronto3D": {
+    "PointNet2_MSG": {
+      "patches": 8,
+      "input_points": 4096,
+      "levels": [
+        {
+          "level": 1,
+          "npoint": 1024,
+          "radius_m": 0.25,
+          "nsample": 16,
+          "share_groups_radius_active": 0.8602294921875,
+          "share_slots_padded": 0.439117431640625,
+          "median_dist_kth_neighbour_m": 0.31659308075904846,
+          "median_effective_radius_m": 0.23711121082305908
+        },
+        {
+          "level": 1,
+          "npoint": 1024,
+          "radius_m": 0.5,
+          "nsample": 32,
+          "share_groups_radius_active": 0.3785400390625,
+          "share_slots_padded": 0.19721603393554688,
+          "median_dist_kth_neighbour_m": 0.44666072726249695,
+          "median_effective_radius_m": 0.4320850372314453
+        },
+        {
+          "level": 2,
+          "npoint": 256,
+          "radius_m": 0.5,
+          "nsample": 16,
+          "share_groups_radius_active": 0.9794921875,
+          "share_slots_padded": 0.4964599609375,
+          "median_dist_kth_neighbour_m": 0.666138768196106,
+          "median_effective_radius_m": 0.477410227060318
+        },
+        {
+          "level": 2,
+          "npoint": 256,
+          "radius_m": 1.0,
+          "nsample": 32,
+          "share_groups_radius_active": 0.4443359375,
+          "share_slots_padded": 0.209747314453125,
+          "median_dist_kth_neighbour_m": 0.9430762529373169,
+          "median_effective_radius_m": 0.9112934470176697
+        },
+        {
+          "level": 3,
+          "npoint": 64,
+          "radius_m": 1.0,
+          "nsample": 16,
+          "share_groups_radius_active": 0.994140625,
+          "share_slots_padded": 0.5609130859375,
+          "median_dist_kth_neighbour_m": 1.472638726234436,
+          "median_effective_radius_m": 0.9472940564155579
+        },
+        {
+          "level": 3,
+          "npoint": 64,
+          "radius_m": 2.0,
+          "nsample": 32,
+          "share_groups_radius_active": 0.544921875,
+          "share_slots_padded": 0.25360107421875,
+          "median_dist_kth_neighbour_m": 2.111947774887085,
+          "median_effective_radius_m": 1.884303092956543
+        },
+        {
+          "level": 4,
+          "npoint": 16,
+          "radius_m": 2.0,
+          "nsample": 16,
+          "share_groups_radius_active": 1.0,
+          "share_slots_padded": 0.63720703125,
+          "median_dist_kth_neighbour_m": 3.4023940563201904,
+          "median_effective_radius_m": 1.8519281148910522
+        },
+        {
+          "level": 4,
+          "npoint": 16,
+          "radius_m": 4.0,
+          "nsample": 32,
+          "share_groups_radius_active": 0.78125,
+          "share_slots_padded": 0.3583984375,
+          "median_dist_kth_neighbour_m": 5.052382469177246,
+          "median_effective_radius_m": 3.8969459533691406
+        }
+      ]
+    },
+    "KPConv": {
+      "patches": 4,
+      "max_neighbors": 40,
+      "layers": [
+        {
+          "layer": 0,
+          "grid_dl_m": 0.06,
+          "radius_m": 0.15,
+          "points_per_patch_mean": 16384.0,
+          "neighbours_median_uncapped": 19.0,
+          "neighbours_p90_uncapped": 30.0,
+          "share_rows_truncated_at_cap": 0.0084686279296875,
+          "share_neighbours_dropped_by_cap": 0.0016059094811766484,
+          "share_slots_shadow": 0.5413330078125
+        },
+        {
+          "layer": 1,
+          "grid_dl_m": 0.12,
+          "radius_m": 0.3,
+          "points_per_patch_mean": 5930.5,
+          "neighbours_median_uncapped": 21.0,
+          "neighbours_p90_uncapped": 31.0,
+          "share_rows_truncated_at_cap": 0.01985498693196189,
+          "share_neighbours_dropped_by_cap": 0.003523294372578633,
+          "share_slots_shadow": 0.4882271730882725
+        },
+        {
+          "layer": 2,
+          "grid_dl_m": 0.24,
+          "radius_m": 0.6,
+          "points_per_patch_mean": 2080.0,
+          "neighbours_median_uncapped": 23.0,
+          "neighbours_p90_uncapped": 40.0,
+          "share_rows_truncated_at_cap": 0.09735576923076923,
+          "share_neighbours_dropped_by_cap": 0.025736445883212927,
+          "share_slots_shadow": 0.38325721153846154
+        },
+        {
+          "layer": 3,
+          "grid_dl_m": 0.48,
+          "radius_m": 1.2,
+          "points_per_patch_mean": 628.75,
+          "neighbours_median_uncapped": 26.0,
+          "neighbours_p90_uncapped": 50.0,
+          "share_rows_truncated_at_cap": 0.19761431411530814,
+          "share_neighbours_dropped_by_cap": 0.07560233786984737,
+          "share_slots_shadow": 0.344403578528827
+        },
+        {
+          "layer": 4,
+          "grid_dl_m": 0.96,
+          "radius_m": 2.4,
+          "points_per_patch_mean": 183.5,
+          "neighbours_median_uncapped": 25.0,
+          "neighbours_p90_uncapped": 49.0,
+          "share_rows_truncated_at_cap": 0.16348773841961853,
+          "share_neighbours_dropped_by_cap": 0.07241169922072664,
+          "share_slots_shadow": 0.37564713896457763
+        }
+      ]
+    },
+    "DGCNN": {
+      "graphs_built": 3,
+      "layer2_edges_shared_with_xyz_graph": 0.324310302734375,
+      "layer3_edges_shared_with_xyz_graph": 0.249786376953125,
+      "layer1_median_spatial_dist_to_neighbours_m": 0.24834467470645905,
+      "layer1_p90_spatial_dist_to_neighbours_m": 0.4680488407611847,
+      "layer2_median_spatial_dist_to_neighbours_m": 0.7876823544502258,
+      "layer2_p90_spatial_dist_to_neighbours_m": 3.487980842590332,
+      "layer3_median_spatial_dist_to_neighbours_m": 1.1317988634109497,
+      "layer3_p90_spatial_dist_to_neighbours_m": 4.263795375823975
+    },
+    "RandLANet": {
+      "layers": [
+        {
+          "layer": 0,
+          "points": 65536,
+          "median_dist_16th_neighbour_m": 0.13693058490753174,
+          "p90_dist_16th_neighbour_m": 0.20840662717819214
+        },
+        {
+          "layer": 1,
+          "points": 16384,
+          "median_dist_16th_neighbour_m": 0.277728408575058,
+          "p90_dist_16th_neighbour_m": 0.43425565361976626
+        },
+        {
+          "layer": 2,
+          "points": 4096,
+          "median_dist_16th_neighbour_m": 0.5602202415466309,
+          "p90_dist_16th_neighbour_m": 0.9446554481983185
+        },
+        {
+          "layer": 3,
+          "points": 1024,
+          "median_dist_16th_neighbour_m": 1.1161056756973267,
+          "p90_dist_16th_neighbour_m": 2.0157441377639773
+        },
+        {
+          "layer": 4,
+          "points": 256,
+          "median_dist_16th_neighbour_m": 2.2236249446868896,
+          "p90_dist_16th_neighbour_m": 4.114760160446167
+        }
+      ],
+      "patch_extent_m": 20.15771484375
+    },
+    "patch_extent": {
+      "dense_16384": {
+        "M": 16384,
+        "N": 4096,
+        "median_xy_extent_m": 12.051994323730469
+      },
+      "kpconv_16384": {
+        "M": 16384,
+        "N": 16384,
+        "median_xy_extent_m": 12.051994323730469
+      },
+      "randla_65536": {
+        "M": 65536,
+        "N": 65536,
+        "median_xy_extent_m": 19.41802978515625
+      }
+    }
+  },
+  "ParisLille3D": {
+    "PointNet2_MSG": {
+      "patches": 8,
+      "input_points": 4096,
+      "levels": [
+        {
+          "level": 1,
+          "npoint": 1024,
+          "radius_m": 0.25,
+          "nsample": 16,
+          "share_groups_radius_active": 0.5211181640625,
+          "share_slots_padded": 0.24859619140625,
+          "median_dist_kth_neighbour_m": 0.2541371285915375,
+          "median_effective_radius_m": 0.22751548886299133
+        },
+        {
+          "level": 1,
+          "npoint": 1024,
+          "radius_m": 0.5,
+          "nsample": 32,
+          "share_groups_radius_active": 0.21923828125,
+          "share_slots_padded": 0.08884429931640625,
+          "median_dist_kth_neighbour_m": 0.3603767156600952,
+          "median_effective_radius_m": 0.3591732680797577
+        },
+        {
+          "level": 2,
+          "npoint": 256,
+          "radius_m": 0.5,
+          "nsample": 16,
+          "share_groups_radius_active": 0.56201171875,
+          "share_slots_padded": 0.276275634765625,
+          "median_dist_kth_neighbour_m": 0.5430179238319397,
+          "median_effective_radius_m": 0.46056079864501953
+        },
+        {
+          "level": 2,
+          "npoint": 256,
+          "radius_m": 1.0,
+          "nsample": 32,
+          "share_groups_radius_active": 0.24072265625,
+          "share_slots_padded": 0.0857696533203125,
+          "median_dist_kth_neighbour_m": 0.7604456543922424,
+          "median_effective_radius_m": 0.7510114312171936
+        },
+        {
+          "level": 3,
+          "npoint": 64,
+          "radius_m": 1.0,
+          "nsample": 16,
+          "share_groups_radius_active": 0.64453125,
+          "share_slots_padded": 0.3173828125,
+          "median_dist_kth_neighbour_m": 1.1949907541275024,
+          "median_effective_radius_m": 0.9390406608581543
+        },
+        {
+          "level": 3,
+          "npoint": 64,
+          "radius_m": 2.0,
+          "nsample": 32,
+          "share_groups_radius_active": 0.294921875,
+          "share_slots_padded": 0.1092529296875,
+          "median_dist_kth_neighbour_m": 1.7443488836288452,
+          "median_effective_radius_m": 1.7097152471542358
+        },
+        {
+          "level": 4,
+          "npoint": 16,
+          "radius_m": 2.0,
+          "nsample": 16,
+          "share_groups_radius_active": 0.828125,
+          "share_slots_padded": 0.431640625,
+          "median_dist_kth_neighbour_m": 2.7779507637023926,
+          "median_effective_radius_m": 1.876163363456726
+        },
+        {
+          "level": 4,
+          "npoint": 16,
+          "radius_m": 4.0,
+          "nsample": 32,
+          "share_groups_radius_active": 0.5703125,
+          "share_slots_padded": 0.185546875,
+          "median_dist_kth_neighbour_m": 4.189523220062256,
+          "median_effective_radius_m": 3.8133814334869385
+        }
+      ]
+    },
+    "KPConv": {
+      "patches": 4,
+      "max_neighbors": 40,
+      "layers": [
+        {
+          "layer": 0,
+          "grid_dl_m": 0.06,
+          "radius_m": 0.15,
+          "points_per_patch_mean": 16384.0,
+          "neighbours_median_uncapped": 27.0,
+          "neighbours_p90_uncapped": 39.0,
+          "share_rows_truncated_at_cap": 0.0443878173828125,
+          "share_neighbours_dropped_by_cap": 0.0034031133968095957,
+          "share_slots_shadow": 0.352288818359375
+        },
+        {
+          "layer": 1,
+          "grid_dl_m": 0.12,
+          "radius_m": 0.3,
+          "points_per_patch_mean": 4475.0,
+          "neighbours_median_uncapped": 22.0,
+          "neighbours_p90_uncapped": 37.0,
+          "share_rows_truncated_at_cap": 0.046145251396648046,
+          "share_neighbours_dropped_by_cap": 0.004066584163057134,
+          "share_slots_shadow": 0.4065460893854749
+        },
+        {
+          "layer": 2,
+          "grid_dl_m": 0.24,
+          "radius_m": 0.6,
+          "points_per_patch_mean": 1360.25,
+          "neighbours_median_uncapped": 27.0,
+          "neighbours_p90_uncapped": 42.0,
+          "share_rows_truncated_at_cap": 0.1334313545304172,
+          "share_neighbours_dropped_by_cap": 0.023849543451596785,
+          "share_slots_shadow": 0.30887704466090793
+        },
+        {
+          "layer": 3,
+          "grid_dl_m": 0.48,
+          "radius_m": 1.2,
+          "points_per_patch_mean": 391.5,
+          "neighbours_median_uncapped": 31.0,
+          "neighbours_p90_uncapped": 50.0,
+          "share_rows_truncated_at_cap": 0.22988505747126436,
+          "share_neighbours_dropped_by_cap": 0.07438877755511022,
+          "share_slots_shadow": 0.26264367816091955
+        },
+        {
+          "layer": 4,
+          "grid_dl_m": 0.96,
+          "radius_m": 2.4,
+          "points_per_patch_mean": 112.5,
+          "neighbours_median_uncapped": 28.0,
+          "neighbours_p90_uncapped": 45.10000000000002,
+          "share_rows_truncated_at_cap": 0.16,
+          "share_neighbours_dropped_by_cap": 0.05963864645536671,
+          "share_slots_shadow": 0.3176111111111111
+        }
+      ]
+    },
+    "DGCNN": {
+      "graphs_built": 3,
+      "layer2_edges_shared_with_xyz_graph": 0.27459716796875,
+      "layer3_edges_shared_with_xyz_graph": 0.21198730170726776,
+      "layer1_median_spatial_dist_to_neighbours_m": 0.201584130525589,
+      "layer1_p90_spatial_dist_to_neighbours_m": 0.3627232313156128,
+      "layer2_median_spatial_dist_to_neighbours_m": 0.8442337512969971,
+      "layer2_p90_spatial_dist_to_neighbours_m": 3.4561614990234375,
+      "layer3_median_spatial_dist_to_neighbours_m": 1.0995572805404663,
+      "layer3_p90_spatial_dist_to_neighbours_m": 4.175995826721191
+    },
+    "RandLANet": {
+      "layers": [
+        {
+          "layer": 0,
+          "points": 65536,
+          "median_dist_16th_neighbour_m": 0.12019053101539612,
+          "p90_dist_16th_neighbour_m": 0.1360652670264244
+        },
+        {
+          "layer": 1,
+          "points": 16384,
+          "median_dist_16th_neighbour_m": 0.23121123015880585,
+          "p90_dist_16th_neighbour_m": 0.28776276111602783
+        },
+        {
+          "layer": 2,
+          "points": 4096,
+          "median_dist_16th_neighbour_m": 0.4589129090309143,
+          "p90_dist_16th_neighbour_m": 0.5815058946609497
+        },
+        {
+          "layer": 3,
+          "points": 1024,
+          "median_dist_16th_neighbour_m": 0.920243501663208,
+          "p90_dist_16th_neighbour_m": 1.189389204978943
+        },
+        {
+          "layer": 4,
+          "points": 256,
+          "median_dist_16th_neighbour_m": 1.9221651554107666,
+          "p90_dist_16th_neighbour_m": 2.487526059150696
+        }
+      ],
+      "patch_extent_m": 15.232513427734375
+    },
+    "patch_extent": {
+      "dense_16384": {
+        "M": 16384,
+        "N": 4096,
+        "median_xy_extent_m": 7.404705047607422
+      },
+      "kpconv_16384": {
+        "M": 16384,
+        "N": 16384,
+        "median_xy_extent_m": 7.404705047607422
+      },
+      "randla_65536": {
+        "M": 65536,
+        "N": 65536,
+        "median_xy_extent_m": 13.039047241210938
+      }
+    }
+  }
+}

@@ -1,0 +1,738 @@
+{
+  "dataset": "ParisLille3D",
+  "model": "KPConv",
+  "unit": "validation voxels (0.06 m), majority label",
+  "n_labelled_voxels": 4503503,
+  "voxel_error_rate": 0.05714484924291157,
+  "error_clustering": {
+    "P_error": 0.05714484924291157,
+    "P_neighbour_error_given_error": 0.8809726075569648,
+    "P_neighbour_error_given_correct": 0.007183446843977051,
+    "enrichment_ratio": 15.416483186649469
+  },
+  "uncertainty_clustering": {
+    "P_uncertain": 0.10000015543455838,
+    "P_neighbour_uncertain_given_uncertain": 0.8790822325252969,
+    "enrichment_ratio": 8.790808661298348
+  },
+  "boundary": {
+    "share_voxels_at_gt_boundary": 0.022574649112035675,
+    "error_rate_boundary": 0.2623321693798259,
+    "error_rate_interior": 0.05240583592581099,
+    "share_of_errors_at_boundary": 0.10363237899841463,
+    "mean_uncertainty_boundary": 0.3168751895427704,
+    "mean_uncertainty_interior": 0.09679574519395828,
+    "share_uncertain_at_boundary": 0.08481828618122308
+  },
+  "segment_size": [
+    {
+      "bin": "<10",
+      "voxels": 116943,
+      "share": 0.025967119373518793,
+      "error_rate": 0.15247599257758054,
+      "mean_uncertainty_1mmargin": 0.15521182119846344,
+      "share_of_errors": 0.06928642481892505
+    },
+    {
+      "bin": "10-100",
+      "voxels": 130647,
+      "share": 0.029010083928000047,
+      "error_rate": 0.14390686353303175,
+      "mean_uncertainty_1mmargin": 0.16929499804973602,
+      "share_of_errors": 0.0730555814604122
+    },
+    {
+      "bin": "100-1k",
+      "voxels": 152977,
+      "share": 0.03396844634054868,
+      "error_rate": 0.21237179445276086,
+      "mean_uncertainty_1mmargin": 0.27123314142227173,
+      "share_of_errors": 0.12623954739034474
+    },
+    {
+      "bin": "1k-10k",
+      "voxels": 358329,
+      "share": 0.07956672838898964,
+      "error_rate": 0.18990369185859923,
+      "mean_uncertainty_1mmargin": 0.23767654597759247,
+      "share_of_errors": 0.26441605272156427
+    },
+    {
+      "bin": ">10k",
+      "voxels": 3744607,
+      "share": 0.8314876219689429,
+      "error_rate": 0.032095223877966365,
+      "mean_uncertainty_1mmargin": 0.07780970633029938,
+      "share_of_errors": 0.4670023936087538
+    }
+  ],
+  "density_quintiles": [
+    {
+      "bin": "Q1 (sparsest)",
+      "voxels": 900701,
+      "share": 0.20000008881974765,
+      "error_rate": 0.11459740801886531,
+      "mean_uncertainty_1mmargin": 0.14945590496063232,
+      "share_of_errors": 0.40107712393919615
+    },
+    {
+      "bin": "Q2",
+      "voxels": 900699,
+      "share": 0.1999996447210094,
+      "error_rate": 0.07075948790883525,
+      "mean_uncertainty_1mmargin": 0.11948243528604507,
+      "share_of_errors": 0.247649134259691
+    },
+    {
+      "bin": "Q3",
+      "voxels": 900697,
+      "share": 0.19999920062227114,
+      "error_rate": 0.04299892194600404,
+      "mean_uncertainty_1mmargin": 0.08434013277292252,
+      "share_of_errors": 0.15049037893624298
+    },
+    {
+      "bin": "Q4",
+      "voxels": 900704,
+      "share": 0.20000075496785502,
+      "error_rate": 0.03499373823142786,
+      "mean_uncertainty_1mmargin": 0.08385500311851501,
+      "share_of_errors": 0.12247427647735397
+    },
+    {
+      "bin": "Q5 (densest)",
+      "voxels": 900702,
+      "share": 0.20000031086911677,
+      "error_rate": 0.0223747699016989,
+      "mean_uncertainty_1mmargin": 0.07168643921613693,
+      "share_of_errors": 0.07830908638751594
+    }
+  ],
+  "relative_height": [
+    {
+      "bin": "<0.3 m",
+      "voxels": 1671572,
+      "share": 0.3711715080460699,
+      "error_rate": 0.008318516940939427,
+      "mean_uncertainty_1mmargin": 0.011720520444214344,
+      "share_of_errors": 0.05403105474214306
+    },
+    {
+      "bin": "0.3-1 m",
+      "voxels": 355780,
+      "share": 0.07900072454709145,
+      "error_rate": 0.1442886053178931,
+      "mean_uncertainty_1mmargin": 0.21027317643165588,
+      "share_of_errors": 0.19947387236159034
+    },
+    {
+      "bin": "1-3 m",
+      "voxels": 600434,
+      "share": 0.13332599090086095,
+      "error_rate": 0.16995206800414367,
+      "mean_uncertainty_1mmargin": 0.2312168926000595,
+      "share_of_errors": 0.39651916441294416
+    },
+    {
+      "bin": "3-8 m",
+      "voxels": 1127001,
+      "share": 0.25024986105260727,
+      "error_rate": 0.05237706088991935,
+      "mean_uncertainty_1mmargin": 0.11737725138664246,
+      "share_of_errors": 0.22937066741272655
+    },
+    {
+      "bin": ">8 m",
+      "voxels": 748716,
+      "share": 0.1662519154533704,
+      "error_rate": 0.04145497091019826,
+      "mean_uncertainty_1mmargin": 0.12391473352909088,
+      "share_of_errors": 0.12060524107059592
+    }
+  ],
+  "class_geometry_median": {
+    "Ground": {
+      "linearity": 0.2640959918498993,
+      "planarity": 0.7005361914634705,
+      "scattering": 0.019059810787439346,
+      "verticality": 0.0013069588458165526,
+      "log_density": 3.3113889694213867,
+      "r_k": 0.13259203732013702,
+      "rel_height": 0.16275596618652344,
+      "vert_extent": 0.03663063049316406,
+      "l1": 0.5648379921913147,
+      "l2": 0.41530635952949524,
+      "l3": 0.011102013289928436
+    },
+    "Building": {
+      "linearity": 0.3323518633842468,
+      "planarity": 0.529605507850647,
+      "scattering": 0.09110334515571594,
+      "verticality": 0.8763434886932373,
+      "log_density": 3.3001859188079834,
+      "r_k": 0.13373707234859467,
+      "rel_height": 5.783431053161621,
+      "vert_extent": 0.20978927612304688,
+      "l1": 0.5613510012626648,
+      "l2": 0.36859139800071716,
+      "l3": 0.05310804769396782
+    },
+    "Pole": {
+      "linearity": 0.5529779195785522,
+      "planarity": 0.3009643852710724,
+      "scattering": 0.09783411771059036,
+      "verticality": 0.9132921695709229,
+      "log_density": 3.2386512756347656,
+      "r_k": 0.14020495116710663,
+      "rel_height": 3.625995635986328,
+      "vert_extent": 0.22846603393554688,
+      "l1": 0.6369399428367615,
+      "l2": 0.2814079523086548,
+      "l3": 0.06345883756875992
+    },
+    "Bollard": {
+      "linearity": 0.7835736274719238,
+      "planarity": 0.11611654609441757,
+      "scattering": 0.05362512916326523,
+      "verticality": 0.9477843046188354,
+      "log_density": 2.9890689849853516,
+      "r_k": 0.16980776190757751,
+      "rel_height": 0.6952347755432129,
+      "vert_extent": 0.2851753234863281,
+      "l1": 0.77988201379776,
+      "l2": 0.16909679770469666,
+      "l3": 0.04039793461561203
+    },
+    "Trash_can": {
+      "linearity": 0.37373074889183044,
+      "planarity": 0.47009921073913574,
+      "scattering": 0.09993596374988556,
+      "verticality": 0.8074933290481567,
+      "log_density": 3.3004770278930664,
+      "r_k": 0.1337072104215622,
+      "rel_height": 0.8902955055236816,
+      "vert_extent": 0.19373297691345215,
+      "l1": 0.5708760619163513,
+      "l2": 0.3500361442565918,
+      "l3": 0.059748683124780655
+    },
+    "Barrier": {
+      "linearity": 0.3638489246368408,
+      "planarity": 0.5320740938186646,
+      "scattering": 0.05775069817900658,
+      "verticality": 0.9253124594688416,
+      "log_density": 3.2326619625091553,
+      "r_k": 0.1408509612083435,
+      "rel_height": 1.816270351409912,
+      "vert_extent": 0.23305749893188477,
+      "l1": 0.5795241594314575,
+      "l2": 0.36417239904403687,
+      "l3": 0.03503662347793579
+    },
+    "Pedestrian": {
+      "linearity": 0.37725764513015747,
+      "planarity": 0.31826791167259216,
+      "scattering": 0.25421661138534546,
+      "verticality": 0.6631482839584351,
+      "log_density": 3.172335386276245,
+      "r_k": 0.14752602577209473,
+      "rel_height": 1.1171188354492188,
+      "vert_extent": 0.22997283935546875,
+      "l1": 0.5326868295669556,
+      "l2": 0.3232150971889496,
+      "l3": 0.13763050734996796
+    },
+    "Car": {
+      "linearity": 0.35220691561698914,
+      "planarity": 0.5410171151161194,
+      "scattering": 0.06223931163549423,
+      "verticality": 0.5871703624725342,
+      "log_density": 3.2890143394470215,
+      "r_k": 0.13488873839378357,
+      "rel_height": 1.0186843872070312,
+      "vert_extent": 0.18796825408935547,
+      "l1": 0.5746375918388367,
+      "l2": 0.3679580092430115,
+      "l3": 0.037498872727155685
+    },
+    "Natural": {
+      "linearity": 0.4685758352279663,
+      "planarity": 0.28806793689727783,
+      "scattering": 0.19485387206077576,
+      "verticality": 0.4552993178367615,
+      "log_density": 2.748326301574707,
+      "r_k": 0.20427021384239197,
+      "rel_height": 6.358187675476074,
+      "vert_extent": 0.25753021240234375,
+      "l1": 0.5742202997207642,
+      "l2": 0.30024635791778564,
+      "l3": 0.11433196812868118
+    }
+  },
+  "pair_separability": [
+    {
+      "pair": "Building / Natural",
+      "errors_with_pair_as_top2": 56873,
+      "uncertain_voxels_of_pair": 123418,
+      "model_prob_AUC_uncertain": 0.892968376126808,
+      "best_descriptors_uncertain": [
+        [
+          "verticality",
+          0.6453336654498976
+        ],
+        [
+          "planarity",
+          0.6147931717014011
+        ],
+        [
+          "l3",
+          0.6119133627046289
+        ]
+      ],
+      "descriptors": {
+        "linearity": {
+          "AUC_uncertain_voxels": 0.5546653144016227,
+          "AUC_all_voxels": 0.6754515551006717,
+          "median_a_uncertain": 0.38521653413772583,
+          "median_b_uncertain": 0.4301323890686035
+        },
+        "planarity": {
+          "AUC_uncertain_voxels": 0.6147931717014011,
+          "AUC_all_voxels": 0.7725180717793851,
+          "median_a_uncertain": 0.41100046038627625,
+          "median_b_uncertain": 0.3266809582710266
+        },
+        "scattering": {
+          "AUC_uncertain_voxels": 0.6025350858109049,
+          "AUC_all_voxels": 0.7001787377413123,
+          "median_a_uncertain": 0.14510516822338104,
+          "median_b_uncertain": 0.20399285852909088
+        },
+        "verticality": {
+          "AUC_uncertain_voxels": 0.6453336654498976,
+          "AUC_all_voxels": 0.7399949318859554,
+          "median_a_uncertain": 0.7819257974624634,
+          "median_b_uncertain": 0.5091937780380249
+        },
+        "log_density": {
+          "AUC_uncertain_voxels": 0.530206647001235,
+          "AUC_all_voxels": 0.8068237082298729,
+          "median_a_uncertain": 3.069580078125,
+          "median_b_uncertain": 3.0304999351501465
+        },
+        "r_k": {
+          "AUC_uncertain_voxels": 0.5302066441947741,
+          "AUC_all_voxels": 0.8068237088514293,
+          "median_a_uncertain": 0.15963219106197357,
+          "median_b_uncertain": 0.1644928753376007
+        },
+        "rel_height": {
+          "AUC_uncertain_voxels": 0.5468236351030763,
+          "AUC_all_voxels": 0.5558865592291056,
+          "median_a_uncertain": 5.277713775634766,
+          "median_b_uncertain": 4.446576118469238
+        },
+        "vert_extent": {
+          "AUC_uncertain_voxels": 0.5465724302052859,
+          "AUC_all_voxels": 0.6839997206499703,
+          "median_a_uncertain": 0.22795867919921875,
+          "median_b_uncertain": 0.20686721801757812
+        },
+        "l1": {
+          "AUC_uncertain_voxels": 0.510093041751043,
+          "AUC_all_voxels": 0.5396444035952583,
+          "median_a_uncertain": 0.5635393857955933,
+          "median_b_uncertain": 0.5588974952697754
+        },
+        "l2": {
+          "AUC_uncertain_voxels": 0.5921076360204521,
+          "AUC_all_voxels": 0.7435833767170255,
+          "median_a_uncertain": 0.3376433849334717,
+          "median_b_uncertain": 0.3146560490131378
+        },
+        "l3": {
+          "AUC_uncertain_voxels": 0.6119133627046289,
+          "AUC_all_voxels": 0.7227986040092804,
+          "median_a_uncertain": 0.08452440053224564,
+          "median_b_uncertain": 0.11657704412937164
+        }
+      }
+    },
+    {
+      "pair": "Building / Barrier",
+      "errors_with_pair_as_top2": 35023,
+      "uncertain_voxels_of_pair": 95020,
+      "model_prob_AUC_uncertain": 0.8029429773486244,
+      "best_descriptors_uncertain": [
+        [
+          "rel_height",
+          0.7051159677601229
+        ],
+        [
+          "scattering",
+          0.6250477387507701
+        ],
+        [
+          "l3",
+          0.6203937150296307
+        ]
+      ],
+      "descriptors": {
+        "linearity": {
+          "AUC_uncertain_voxels": 0.5356782387477819,
+          "AUC_all_voxels": 0.5443819694282179,
+          "median_a_uncertain": 0.35404178500175476,
+          "median_b_uncertain": 0.37694767117500305
+        },
+        "planarity": {
+          "AUC_uncertain_voxels": 0.5207482432232795,
+          "AUC_all_voxels": 0.506775436396119,
+          "median_a_uncertain": 0.5405948162078857,
+          "median_b_uncertain": 0.561972439289093
+        },
+        "scattering": {
+          "AUC_uncertain_voxels": 0.6250477387507701,
+          "AUC_all_voxels": 0.589040075835436,
+          "median_a_uncertain": 0.05916118994355202,
+          "median_b_uncertain": 0.0282426830381155
+        },
+        "verticality": {
+          "AUC_uncertain_voxels": 0.5767140008340778,
+          "AUC_all_voxels": 0.5846600030034735,
+          "median_a_uncertain": 0.931065022945404,
+          "median_b_uncertain": 0.9510045647621155
+        },
+        "log_density": {
+          "AUC_uncertain_voxels": 0.5338558173700134,
+          "AUC_all_voxels": 0.5783639808019477,
+          "median_a_uncertain": 3.2265257835388184,
+          "median_b_uncertain": 3.229360342025757
+        },
+        "r_k": {
+          "AUC_uncertain_voxels": 0.5338558148458439,
+          "AUC_all_voxels": 0.5783639726147216,
+          "median_a_uncertain": 0.14151589572429657,
+          "median_b_uncertain": 0.14120835065841675
+        },
+        "rel_height": {
+          "AUC_uncertain_voxels": 0.7051159677601229,
+          "AUC_all_voxels": 0.8419308416839401,
+          "median_a_uncertain": 2.3002262115478516,
+          "median_b_uncertain": 1.276193618774414
+        },
+        "vert_extent": {
+          "AUC_uncertain_voxels": 0.524755540001707,
+          "AUC_all_voxels": 0.5910829310814383,
+          "median_a_uncertain": 0.2342090606689453,
+          "median_b_uncertain": 0.23779869079589844
+        },
+        "l1": {
+          "AUC_uncertain_voxels": 0.5812098850182026,
+          "AUC_all_voxels": 0.5784790683429365,
+          "median_a_uncertain": 0.5772829651832581,
+          "median_b_uncertain": 0.5964297652244568
+        },
+        "l2": {
+          "AUC_uncertain_voxels": 0.5015100165884573,
+          "AUC_all_voxels": 0.514430938130209,
+          "median_a_uncertain": 0.367745965719223,
+          "median_b_uncertain": 0.36950191855430603
+        },
+        "l3": {
+          "AUC_uncertain_voxels": 0.6203937150296307,
+          "AUC_all_voxels": 0.5847535813615046,
+          "median_a_uncertain": 0.035250261425971985,
+          "median_b_uncertain": 0.01770351454615593
+        }
+      }
+    },
+    {
+      "pair": "Ground / Building",
+      "errors_with_pair_as_top2": 26992,
+      "uncertain_voxels_of_pair": 27404,
+      "model_prob_AUC_uncertain": 0.8069444052713796,
+      "best_descriptors_uncertain": [
+        [
+          "rel_height",
+          0.842561362884219
+        ],
+        [
+          "l3",
+          0.7112029795142717
+        ],
+        [
+          "scattering",
+          0.7089893620558213
+        ]
+      ],
+      "descriptors": {
+        "linearity": {
+          "AUC_uncertain_voxels": 0.5116463339844255,
+          "AUC_all_voxels": 0.6186338851634913,
+          "median_a_uncertain": 0.3710606098175049,
+          "median_b_uncertain": 0.3548148274421692
+        },
+        "planarity": {
+          "AUC_uncertain_voxels": 0.6258416197810259,
+          "AUC_all_voxels": 0.7399237061647082,
+          "median_a_uncertain": 0.4080301821231842,
+          "median_b_uncertain": 0.5032609701156616
+        },
+        "scattering": {
+          "AUC_uncertain_voxels": 0.7089893620558213,
+          "AUC_all_voxels": 0.79391387398424,
+          "median_a_uncertain": 0.1873210221529007,
+          "median_b_uncertain": 0.10190469771623611
+        },
+        "verticality": {
+          "AUC_uncertain_voxels": 0.5797730460605526,
+          "AUC_all_voxels": 0.9818116607144244,
+          "median_a_uncertain": 0.38681700825691223,
+          "median_b_uncertain": 0.21756906807422638
+        },
+        "log_density": {
+          "AUC_uncertain_voxels": 0.6347965170877132,
+          "AUC_all_voxels": 0.5429186296006264,
+          "median_a_uncertain": 3.30121111869812,
+          "median_b_uncertain": 3.1315293312072754
+        },
+        "r_k": {
+          "AUC_uncertain_voxels": 0.6347965105558451,
+          "AUC_all_voxels": 0.542918632872595,
+          "median_a_uncertain": 0.1336318850517273,
+          "median_b_uncertain": 0.15221965312957764
+        },
+        "rel_height": {
+          "AUC_uncertain_voxels": 0.842561362884219,
+          "AUC_all_voxels": 0.9930489821791644,
+          "median_a_uncertain": 0.28307056427001953,
+          "median_b_uncertain": 0.9661169052124023
+        },
+        "vert_extent": {
+          "AUC_uncertain_voxels": 0.5574828630886861,
+          "AUC_all_voxels": 0.9863477271062797,
+          "median_a_uncertain": 0.16260528564453125,
+          "median_b_uncertain": 0.15467453002929688
+        },
+        "l1": {
+          "AUC_uncertain_voxels": 0.5917949036770878,
+          "AUC_all_voxels": 0.5317054514883044,
+          "median_a_uncertain": 0.5446516871452332,
+          "median_b_uncertain": 0.566032886505127
+        },
+        "l2": {
+          "AUC_uncertain_voxels": 0.5822544505177609,
+          "AUC_all_voxels": 0.7091706796132464,
+          "median_a_uncertain": 0.3382273316383362,
+          "median_b_uncertain": 0.3598058819770813
+        },
+        "l3": {
+          "AUC_uncertain_voxels": 0.7112029795142717,
+          "AUC_all_voxels": 0.7994117114645288,
+          "median_a_uncertain": 0.10340172052383423,
+          "median_b_uncertain": 0.0594954676926136
+        }
+      }
+    },
+    {
+      "pair": "Barrier / Natural",
+      "errors_with_pair_as_top2": 24019,
+      "uncertain_voxels_of_pair": 58965,
+      "model_prob_AUC_uncertain": 0.7707364408803579,
+      "best_descriptors_uncertain": [
+        [
+          "l3",
+          0.5591714962916772
+        ],
+        [
+          "scattering",
+          0.5584670414646006
+        ],
+        [
+          "rel_height",
+          0.5557157481551818
+        ]
+      ],
+      "descriptors": {
+        "linearity": {
+          "AUC_uncertain_voxels": 0.5214427925380825,
+          "AUC_all_voxels": 0.6296348614210723,
+          "median_a_uncertain": 0.3856319487094879,
+          "median_b_uncertain": 0.3670385479927063
+        },
+        "planarity": {
+          "AUC_uncertain_voxels": 0.5554659383778969,
+          "AUC_all_voxels": 0.7712839535745364,
+          "median_a_uncertain": 0.44728678464889526,
+          "median_b_uncertain": 0.5044309496879578
+        },
+        "scattering": {
+          "AUC_uncertain_voxels": 0.5584670414646006,
+          "AUC_all_voxels": 0.7779975033916868,
+          "median_a_uncertain": 0.10979758203029633,
+          "median_b_uncertain": 0.08412980288267136
+        },
+        "verticality": {
+          "AUC_uncertain_voxels": 0.5493206558278216,
+          "AUC_all_voxels": 0.8116734146577828,
+          "median_a_uncertain": 0.8782562017440796,
+          "median_b_uncertain": 0.8516924381256104
+        },
+        "log_density": {
+          "AUC_uncertain_voxels": 0.5413454000129673,
+          "AUC_all_voxels": 0.7940490777658775,
+          "median_a_uncertain": 3.226315498352051,
+          "median_b_uncertain": 3.2129526138305664
+        },
+        "r_k": {
+          "AUC_uncertain_voxels": 0.5413454069168094,
+          "AUC_all_voxels": 0.7940490795161838,
+          "median_a_uncertain": 0.14153873920440674,
+          "median_b_uncertain": 0.1429978758096695
+        },
+        "rel_height": {
+          "AUC_uncertain_voxels": 0.5557157481551818,
+          "AUC_all_voxels": 0.8932869456245036,
+          "median_a_uncertain": 2.261362075805664,
+          "median_b_uncertain": 1.5912208557128906
+        },
+        "vert_extent": {
+          "AUC_uncertain_voxels": 0.5179363126677233,
+          "AUC_all_voxels": 0.6234507201363375,
+          "median_a_uncertain": 0.22623252868652344,
+          "median_b_uncertain": 0.22865962982177734
+        },
+        "l1": {
+          "AUC_uncertain_voxels": 0.5142793399681989,
+          "AUC_all_voxels": 0.5259882366220049,
+          "median_a_uncertain": 0.5711584091186523,
+          "median_b_uncertain": 0.5727701187133789
+        },
+        "l2": {
+          "AUC_uncertain_voxels": 0.5441890080485408,
+          "AUC_all_voxels": 0.7171363092371116,
+          "median_a_uncertain": 0.34395256638526917,
+          "median_b_uncertain": 0.3582034409046173
+        },
+        "l3": {
+          "AUC_uncertain_voxels": 0.5591714962916772,
+          "AUC_all_voxels": 0.7936862401796495,
+          "median_a_uncertain": 0.06494386494159698,
+          "median_b_uncertain": 0.05019431561231613
+        }
+      }
+    },
+    {
+      "pair": "Ground / Natural",
+      "errors_with_pair_as_top2": 10188,
+      "uncertain_voxels_of_pair": 11418,
+      "model_prob_AUC_uncertain": 0.6969245323134742,
+      "best_descriptors_uncertain": [
+        [
+          "verticality",
+          0.5632876342072892
+        ],
+        [
+          "vert_extent",
+          0.5558057860309934
+        ],
+        [
+          "rel_height",
+          0.5457629791457388
+        ]
+      ],
+      "descriptors": {
+        "linearity": {
+          "AUC_uncertain_voxels": 0.516086092367497,
+          "AUC_all_voxels": 0.7776983898592291,
+          "median_a_uncertain": 0.44031596183776855,
+          "median_b_uncertain": 0.447503924369812
+        },
+        "planarity": {
+          "AUC_uncertain_voxels": 0.5136481055392437,
+          "AUC_all_voxels": 0.9321811722384679,
+          "median_a_uncertain": 0.33090078830718994,
+          "median_b_uncertain": 0.31993767619132996
+        },
+        "scattering": {
+          "AUC_uncertain_voxels": 0.5104694296174065,
+          "AUC_all_voxels": 0.933751274862108,
+          "median_a_uncertain": 0.19597934186458588,
+          "median_b_uncertain": 0.19324342906475067
+        },
+        "verticality": {
+          "AUC_uncertain_voxels": 0.5632876342072892,
+          "AUC_all_voxels": 0.9826084059389876,
+          "median_a_uncertain": 0.23285703361034393,
+          "median_b_uncertain": 0.34013962745666504
+        },
+        "log_density": {
+          "AUC_uncertain_voxels": 0.5436665349664165,
+          "AUC_all_voxels": 0.8544031331720027,
+          "median_a_uncertain": 2.892465591430664,
+          "median_b_uncertain": 2.800774574279785
+        },
+        "r_k": {
+          "AUC_uncertain_voxels": 0.5436665177506975,
+          "AUC_all_voxels": 0.8544031342555221,
+          "median_a_uncertain": 0.18287678062915802,
+          "median_b_uncertain": 0.19621050357818604
+        },
+        "rel_height": {
+          "AUC_uncertain_voxels": 0.5457629791457388,
+          "AUC_all_voxels": 0.9942169673900914,
+          "median_a_uncertain": 0.7584800720214844,
+          "median_b_uncertain": 0.894073486328125
+        },
+        "vert_extent": {
+          "AUC_uncertain_voxels": 0.5558057860309934,
+          "AUC_all_voxels": 0.9945291675420976,
+          "median_a_uncertain": 0.2078399658203125,
+          "median_b_uncertain": 0.2162637710571289
+        },
+        "l1": {
+          "AUC_uncertain_voxels": 0.5154049180144422,
+          "AUC_all_voxels": 0.5175641856929581,
+          "median_a_uncertain": 0.5652770400047302,
+          "median_b_uncertain": 0.5702016949653625
+        },
+        "l2": {
+          "AUC_uncertain_voxels": 0.5161370681114098,
+          "AUC_all_voxels": 0.8947899259871701,
+          "median_a_uncertain": 0.31481027603149414,
+          "median_b_uncertain": 0.3094175457954407
+        },
+        "l3": {
+          "AUC_uncertain_voxels": 0.5086742433045917,
+          "AUC_all_voxels": 0.9463994854799963,
+          "median_a_uncertain": 0.11328693479299545,
+          "median_b_uncertain": 0.11211054027080536
+        }
+      }
+    }
+  ],
+  "regions": {
+    "uncertain_definition": "10% labelled validation voxels with the smallest top-2 margin (margin <= 0.6586)",
+    "link_distance_m": 0.25,
+    "n_uncertain_voxels": 450351,
+    "n_regions": 5651,
+    "n_singletons": 1985,
+    "size_median": 3.0,
+    "size_p90": 44.0,
+    "size_max": 40851,
+    "share_voxels_in_regions_ge10": 0.9761164069803331,
+    "share_voxels_in_regions_ge100": 0.9122551076826741,
+    "n_regions_ge10": 1406,
+    "n_regions_ge100": 378,
+    "request_reduction_factor_all_regions": 79.694036453725,
+    "request_reduction_factor_regions_ge10": 312.6564722617354,
+    "candidate_pair_consistency": 0.6653587979154038,
+    "errors_in_uncertain_set": 188498,
+    "share_of_all_voxel_errors": 0.7324520501103546,
+    "original_correct_in_set": 261853,
+    "point_level_top2_oracle_correct": 382300,
+    "region_level_top2_oracle_correct": 356418,
+    "region_oracle_retains_share_of_point_oracle_gain": 0.7851171054488696,
+    "labelled_voxels_in_set": 450351
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "created": "2026-12-12T10:52:41+07:00",
+  "status_all_runs": "COMPLETED (8/8), all verification checks passed",
+  "best_validation_model": {
+    "Toronto3D": "PointNet2_MSG",
+    "ParisLille3D": "PointNet2_MSG"
+  },
+  "label_oracle": "THEORETICAL UPPER BOUND - NOT ACTUAL LLM PERFORMANCE",
+  "runs": {
+    "Toronto3D/RandLANet": {
+      "validation": {
+        "OA": 0.9503340737684048,
+        "mIoU": 0.7500876774871925,
+        "mAcc": 0.8058156094405408,
+        "macro_F1": 0.8011024590640045,
+        "top2_acc": 0.9946595859165989,
+        "top3_acc": 0.9977653995652713,
+        "n_points": 3986395
+      },
+      "heldout": {
+        "OA": 0.9510926538505362,
+        "mIoU": 0.6842697963835507,
+        "mAcc": 0.7632255208636609,
+        "macro_F1": 0.74108836564548,
+        "top2_acc": 0.9943204107366815,
+        "top3_acc": 0.9976366500666132,
+        "n_points": 9987518
+      },
+      "topk": {
+        "top1_acc": 0.9503553962916369,
+        "top2_acc": 0.9946613418891003,
+        "top3_acc": 0.9977621384734829
+      },
+      "conditional_on_error": {
+        "gt_rank2": 0.8924624689873322,
+        "gt_within_top2": 0.8924624689873322,
+        "gt_rank3": 0.0624598919672769,
+        "gt_within_top3": 0.954922360954609,
+        "gt_outside_top3": 0.04507763904539097
+      },
+      "AUROC": {
+        "confidence": 0.7785505794388019,
+        "margin": 0.7735609390855415,
+        "entropy": 0.7840459912447693
+      },
+      "ECE": 0.0662810647649115,
+      "temperature": 0.7126296888374554,
+      "margin10": {
+        "errors_captured_pct": 37.08685568182393,
+        "top2_recovery_among_selected_errors": 0.8708921467109925,
+        "oracle_top2_dmIoU_pp": 7.403657304795419,
+        "oracle_top3_dmIoU_pp": 8.127187404074455,
+        "oracle_top2_dOA_pp": 1.603453747057182,
+        "oracle_top2_dmIoU_pp_excl_nongeom": 3.269492933200757
+      },
+      "random10": {
+        "errors_captured_pct": 9.841184822867769,
+        "oracle_top2_dmIoU_pp": 1.9454855462966991
+      },
+      "global_oracle": {
+        "oracle_top2_dmIoU_pp": 20.872429329181273,
+        "oracle_top3_dmIoU_pp": 23.36995048096603,
+        "oracle_top2_dOA_pp": 4.430594559746337,
+        "oracle_top3_dOA_pp": 4.740674218184604,
+        "oracle_top2_dmIoU_pp_excl_nongeom": 7.857354533877814
+      },
+      "regions": {
+        "n_regions": 5962,
+        "request_reduction_factor_all_regions": 28.265347198926534,
+        "candidate_pair_consistency": 0.902734425996036,
+        "region_oracle_retains_share_of_point_oracle_gain": 0.4397197158763678
+      }
+    },
+    "Toronto3D/PointNet2_MSG": {
+      "validation": {
+        "OA": 0.9348167956261233,
+        "mIoU": 0.7621375184022978,
+        "mAcc": 0.8311272413907721,
+        "macro_F1": 0.8201814825645839,
+        "top2_acc": 0.9943477753709805,
+        "top3_acc": 0.9980513722297966,
+        "n_points": 3986395
+      },
+      "heldout": {
+        "OA": 0.9400116225072135,
+        "mIoU": 0.6698317436454275,
+        "mAcc": 0.7687802900200571,
+        "macro_F1": 0.7434239557011662,
+        "top2_acc": 0.9925171599190109,
+        "top3_acc": 0.9969382783590478,
+        "n_points": 9987518
+      },
+      "topk": {
+        "top1_acc": 0.935229449163969,
+        "top2_acc": 0.994348527930624,
+        "top3_acc": 0.9980543824683705
+      },
+      "conditional_on_error": {
+        "gt_rank2": 0.9127462713157579,
+        "gt_within_top2": 0.9127462713157579,
+        "gt_rank3": 0.05721511535586617,
+        "gt_within_top3": 0.969961386671624,
+        "gt_outside_top3": 0.030038613328375985
+      },
+      "AUROC": {
+        "confidence": 0.8454484020033723,
+        "margin": 0.842243379927113,
+        "entropy": 0.8486863429587849
+      },
+      "ECE": 0.06481240286566624,
+      "temperature": 0.7131936386278468,
+      "margin10": {
+        "errors_captured_pct": 49.44558696519378,
+        "top2_recovery_among_selected_errors": 0.9366878412143903,
+        "oracle_top2_dmIoU_pp": 8.335187269637201,
+        "oracle_top3_dmIoU_pp": 8.965432420443708,
+        "oracle_top2_dOA_pp": 2.999853250869511,
+        "oracle_top2_dmIoU_pp_excl_nongeom": 3.665967349483401
+      },
+      "random10": {
+        "errors_captured_pct": 9.81599606508108,
+        "oracle_top2_dmIoU_pp": 1.5902762207301357
+      },
+      "global_oracle": {
+        "oracle_top2_dmIoU_pp": 20.513005819933227,
+        "oracle_top3_dmIoU_pp": 22.587719878960133,
+        "oracle_top2_dOA_pp": 5.9119078766655,
+        "oracle_top3_dOA_pp": 6.282493330440153,
+        "oracle_top2_dmIoU_pp_excl_nongeom": 8.442334588795886
+      },
+      "regions": {
+        "n_regions": 12389,
+        "request_reduction_factor_all_regions": 13.600613447413028,
+        "candidate_pair_consistency": 0.9528540398105616,
+        "region_oracle_retains_share_of_point_oracle_gain": 0.6434031961756513
+      }
+    },
+    "Toronto3D/DGCNN": {
+      "validation": {
+        "OA": 0.948257761712023,
+        "mIoU": 0.7554198358089221,
+        "mAcc": 0.8141364430725675,
+        "macro_F1": 0.8079889294761535,
+        "top2_acc": 0.9944353231428396,
+        "top3_acc": 0.9975659712597472,
+        "n_points": 3986395
+      },
+      "heldout": {
+        "OA": 0.9464610727109578,
+        "mIoU": 0.6926018999682917,
+        "mAcc": 0.7898819686403558,
+        "macro_F1": 0.7604505297059512,
+        "top2_acc": 0.9932080222533767,
+        "top3_acc": 0.9964531728503518,
+        "n_points": 9987518
+      },
+      "topk": {
+        "top1_acc": 0.9486265159373318,
+        "top2_acc": 0.9944383333814135,
+        "top3_acc": 0.9975684797918922
+      },
+      "conditional_on_error": {
+        "gt_rank2": 0.8917405210088137,
+        "gt_within_top2": 0.8917405210088137,
+        "gt_rank3": 0.06092922190483166,
+        "gt_within_top3": 0.9526697429136454,
+        "gt_outside_top3": 0.04733025708635463
+      },
+      "AUROC": {
+        "confidence": 0.8038195475152874,
+        "margin": 0.7986412152192542,
+        "entropy": 0.8111263689240175
+      },
+      "ECE": 0.07203925160918674,
+      "temperature": 0.6765543228067787,
+      "margin10": {
+        "errors_captured_pct": 41.60257818794404,
+        "top2_recovery_among_selected_errors": 0.9049413145539906,
+        "oracle_top2_dmIoU_pp": 8.650844324218564,
+        "oracle_top3_dmIoU_pp": 9.301937105140045,
+        "oracle_top2_dOA_pp": 1.9341033690840947,
+        "oracle_top2_dmIoU_pp_excl_nongeom": 3.5438072783391616
+      },
+      "random10": {
+        "errors_captured_pct": 9.91235137576601,
+        "oracle_top2_dmIoU_pp": 1.945119091660985
+      },
+      "global_oracle": {
+        "oracle_top2_dmIoU_pp": 21.130368132311904,
+        "oracle_top3_dmIoU_pp": 22.974895419881324,
+        "oracle_top2_dOA_pp": 4.58118174440817,
+        "oracle_top3_dOA_pp": 4.8941963854560395,
+        "oracle_top2_dmIoU_pp_excl_nongeom": 8.174018791420979
+      },
+      "regions": {
+        "n_regions": 6227,
+        "request_reduction_factor_all_regions": 27.06054279749478,
+        "candidate_pair_consistency": 0.956054977270839,
+        "region_oracle_retains_share_of_point_oracle_gain": 0.48826724910394265
+      }
+    },
+    "Toronto3D/KPConv": {
+      "validation": {
+        "OA": 0.945270099927378,
+        "mIoU": 0.7291857245852464,
+        "mAcc": 0.7823876677345707,
+        "macro_F1": 0.7896810140555641,
+        "top2_acc": 0.9920695264769297,
+        "top3_acc": 0.9980977800744784,
+        "n_points": 3986395
+      },
+      "heldout": {
+        "OA": 0.9461092335453113,
+        "mIoU": 0.6734774148495126,
+        "mAcc": 0.740863024340771,
+        "macro_F1": 0.7429268113933751,
+        "top2_acc": 0.9892124349613187,
+        "top3_acc": 0.9961565025464785,
+        "n_points": 9987518
+      },
+      "topk": {
+        "top1_acc": 0.9452693473677345,
+        "top2_acc": 0.9920687739172862,
+        "top3_acc": 0.9980980309276928
+      },
+      "conditional_on_error": {
+        "gt_rank2": 0.8550862140087452,
+        "gt_within_top2": 0.8550862140087452,
+        "gt_rank3": 0.11016234450769555,
+        "gt_within_top3": 0.9652485585164408,
+        "gt_outside_top3": 0.03475144148355924
+      },
+      "AUROC": {
+        "confidence": 0.7911924048077803,
+        "margin": 0.7949828872307486,
+        "entropy": 0.7843936384481938
+      },
+      "ECE": 0.007361448078906126,
+      "temperature": 0.9667854671535299,
+      "margin10": {
+        "errors_captured_pct": 38.42504743833017,
+        "top2_recovery_among_selected_errors": 0.7102999940359038,
+        "oracle_top2_dmIoU_pp": 7.565196615675152,
+        "oracle_top3_dmIoU_pp": 10.182032137190866,
+        "oracle_top2_dOA_pp": 1.4937807216796162,
+        "oracle_top2_dmIoU_pp_excl_nongeom": 7.382920492373124
+      },
+      "random10": {
+        "errors_captured_pct": 9.962049335863378,
+        "oracle_top2_dmIoU_pp": 2.14467500809572
+      },
+      "global_oracle": {
+        "oracle_top2_dmIoU_pp": 22.18629249819889,
+        "oracle_top3_dmIoU_pp": 25.56799178722381,
+        "oracle_top2_dOA_pp": 4.6799426549551715,
+        "oracle_top3_dOA_pp": 5.282868355995829,
+        "oracle_top2_dmIoU_pp_excl_nongeom": 9.237553511026642
+      },
+      "regions": {
+        "n_regions": 17109,
+        "request_reduction_factor_all_regions": 9.84850078905839,
+        "candidate_pair_consistency": 0.7901933554107468,
+        "region_oracle_retains_share_of_point_oracle_gain": 0.5831524608435502
+      }
+    },
+    "ParisLille3D/RandLANet": {
+      "validation": {
+        "OA": 0.9855527082159538,
+        "mIoU": 0.8567164144319765,
+        "mAcc": 0.9272595373228795,
+        "macro_F1": 0.918042435635346,
+        "top2_acc": 0.9967573424255504,
+        "top3_acc": 0.9982613187168776,
+        "n_points": 13838649
+      },
+      "heldout": {
+        "OA": 0.9803172847033679,
+        "mIoU": 0.7351115240070871,
+        "mAcc": 0.8830942214647997,
+        "macro_F1": 0.825707226528174,
+        "top2_acc": 0.9914912324514739,
+        "top3_acc": 0.9940966178475944,
+        "n_points": 21222580
+      },
+      "topk": {
+        "top1_acc": 0.9855473608731604,
+        "top2_acc": 0.9967563307661029,
+        "top3_acc": 0.9982611741940994
+      },
+      "conditional_on_error": {
+        "gt_rank2": 0.7755656108597285,
+        "gt_within_top2": 0.7755656108597285,
+        "gt_rank3": 0.1041223969400765,
+        "gt_within_top3": 0.879688007799805,
+        "gt_outside_top3": 0.12031199220019495
+      },
+      "AUROC": {
+        "confidence": 0.9811964349073673,
+        "margin": 0.9811761682672407,
+        "entropy": 0.9801357524030638
+      },
+      "ECE": 0.0016024037822436384,
+      "temperature": 0.8692607721438769,
+      "margin10": {
+        "errors_captured_pct": 96.79508012299692,
+        "top2_recovery_among_selected_errors": 0.7774425992406828,
+        "oracle_top2_dmIoU_pp": 6.345510633000428,
+        "oracle_top3_dmIoU_pp": 9.15351356565125,
+        "oracle_top2_dOA_pp": 1.087598941197221
+      },
+      "random10": {
+        "errors_captured_pct": 10.017749556261094,
+        "oracle_top2_dmIoU_pp": 0.5912557975847887
+      },
+      "global_oracle": {
+        "oracle_top2_dmIoU_pp": 6.513134244230079,
+        "oracle_top3_dmIoU_pp": 9.354274743921021,
+        "oracle_top2_dOA_pp": 1.120896989294251,
+        "oracle_top3_dOA_pp": 1.2713813320939016
+      },
+      "regions": {
+        "n_regions": 5433,
+        "request_reduction_factor_all_regions": 82.89177250138046,
+        "candidate_pair_consistency": 0.6807201493945834,
+        "region_oracle_retains_share_of_point_oracle_gain": -0.2829820556381397
+      }
+    },
+    "ParisLille3D/PointNet2_MSG": {
+      "validation": {
+        "OA": 0.9863784391091934,
+        "mIoU": 0.8990396013795107,
+        "mAcc": 0.9418733090276413,
+        "macro_F1": 0.9442816444083714,
+        "top2_acc": 0.9982845868841677,
+        "top3_acc": 0.9995644806078975,
+        "n_points": 13838649
+      },
+      "heldout": {
+        "OA": 0.9828592942045689,
+        "mIoU": 0.7845227080874797,
+        "mAcc": 0.9157598810654748,
+        "macro_F1": 0.8640377679421697,
+        "top2_acc": 0.9955523786457632,
+        "top3_acc": 0.9984094770758315,
+        "n_points": 21222580
+      },
+      "topk": {
+        "top1_acc": 0.9863720801069527,
+        "top2_acc": 0.9982845868841677,
+        "top3_acc": 0.999564841914843
+      },
+      "conditional_on_error": {
+        "gt_rank2": 0.8741250954441334,
+        "gt_within_top2": 0.8741250954441334,
+        "gt_rank3": 0.0939435394926614,
+        "gt_within_top3": 0.9680686349367947,
+        "gt_outside_top3": 0.031931365063205264
+      },
+      "AUROC": {
+        "confidence": 0.9744262375098707,
+        "margin": 0.9745003507553262,
+        "entropy": 0.9743133501997566
+      },
+      "ECE": 0.005035669287030602,
+      "temperature": 1.10793640166155,
+      "margin10": {
+        "errors_captured_pct": 93.01508017307202,
+        "top2_recovery_among_selected_errors": 0.879003984745096,
+        "oracle_top2_dmIoU_pp": 6.521626889593035,
+        "oracle_top3_dmIoU_pp": 8.277192248806653,
+        "oracle_top2_dOA_pp": 1.1142272630803807
+      },
+      "random10": {
+        "errors_captured_pct": 9.939976245015695,
+        "oracle_top2_dmIoU_pp": 0.6005543021221804
+      },
+      "global_oracle": {
+        "oracle_top2_dmIoU_pp": 6.779461419661137,
+        "oracle_top3_dmIoU_pp": 8.606515105244739,
+        "oracle_top2_dOA_pp": 1.1912506777215004,
+        "oracle_top3_dOA_pp": 1.3192761807890308
+      },
+      "regions": {
+        "n_regions": 5354,
+        "request_reduction_factor_all_regions": 84.11486738886813,
+        "candidate_pair_consistency": 0.6656141542929848,
+        "region_oracle_retains_share_of_point_oracle_gain": -0.5124235183624988
+      }
+    },
+    "ParisLille3D/DGCNN": {
+      "validation": {
+        "OA": 0.9791285262022326,
+        "mIoU": 0.7914707372898807,
+        "mAcc": 0.8967863202110501,
+        "macro_F1": 0.873980488968264,
+        "top2_acc": 0.9951148410513194,
+        "top3_acc": 0.9984867019894789,
+        "n_points": 13838649
+      },
+      "heldout": {
+        "OA": 0.9803365095101538,
+        "mIoU": 0.7149821317886353,
+        "mAcc": 0.8807810520359259,
+        "macro_F1": 0.8153378250730676,
+        "top2_acc": 0.9937082107830434,
+        "top3_acc": 0.9972256436305105,
+        "n_points": 21222580
+      },
+      "topk": {
+        "top1_acc": 0.9791203606652643,
+        "top2_acc": 0.9951147687899303,
+        "top3_acc": 0.9984869187736461
+      },
+      "conditional_on_error": {
+        "gt_rank2": 0.7660289465851751,
+        "gt_within_top2": 0.7660289465851751,
+        "gt_rank3": 0.16150422570307255,
+        "gt_within_top3": 0.9275331722882476,
+        "gt_outside_top3": 0.07246682771175239
+      },
+      "AUROC": {
+        "confidence": 0.9745803166840027,
+        "margin": 0.9745547674981365,
+        "entropy": 0.9739319130409592
+      },
+      "ECE": 0.003219307401193249,
+      "temperature": 1.0286687188634918,
+      "margin10": {
+        "errors_captured_pct": 94.16015449253494,
+        "top2_recovery_among_selected_errors": 0.760916228057279,
+        "oracle_top2_dmIoU_pp": 13.133588511509108,
+        "oracle_top3_dmIoU_pp": 16.99778447064475,
+        "oracle_top2_dOA_pp": 1.4959841816928887
+      },
+      "random10": {
+        "errors_captured_pct": 10.016404449274258,
+        "oracle_top2_dmIoU_pp": 1.1281992043846056
+      },
+      "global_oracle": {
+        "oracle_top2_dmIoU_pp": 13.626895655772497,
+        "oracle_top3_dmIoU_pp": 17.588417441981008,
+        "oracle_top2_dOA_pp": 1.5994408124666015,
+        "oracle_top3_dOA_pp": 1.9366558108381837
+      },
+      "regions": {
+        "n_regions": 4213,
+        "request_reduction_factor_all_regions": 106.89556135770235,
+        "candidate_pair_consistency": 0.681277492444782,
+        "region_oracle_retains_share_of_point_oracle_gain": -0.05591924849757862
+      }
+    },
+    "ParisLille3D/KPConv": {
+      "validation": {
+        "OA": 0.9659739906691759,
+        "mIoU": 0.8229231181919251,
+        "mAcc": 0.9030921442462287,
+        "macro_F1": 0.8985844268114241,
+        "top2_acc": 0.9884734413019652,
+        "top3_acc": 0.997141411708614,
+        "n_points": 13838649
+      },
+      "heldout": {
+        "OA": 0.9580824291862724,
+        "mIoU": 0.7053892921588435,
+        "mAcc": 0.8709013944046864,
+        "macro_F1": 0.7930989728024451,
+        "top2_acc": 0.9823288214722244,
+        "top3_acc": 0.9955657134994897,
+        "n_points": 21222580
+      },
+      "topk": {
+        "top1_acc": 0.9659739184077868,
+        "top2_acc": 0.9884728632108525,
+        "top3_acc": 0.9971417730155595
+      },
+      "conditional_on_error": {
+        "gt_rank2": 0.6612264401380409,
+        "gt_within_top2": 0.6612264401380409,
+        "gt_rank3": 0.25477249800902574,
+        "gt_within_top3": 0.9159989381470667,
+        "gt_outside_top3": 0.08400106185293332
+      },
+      "AUROC": {
+        "confidence": 0.9601572132833106,
+        "margin": 0.9599661025401716,
+        "entropy": 0.9584017637479364
+      },
+      "ECE": 0.00923265403419906,
+      "temperature": 0.811640443148446,
+      "margin10": {
+        "errors_captured_pct": 86.06636580833555,
+        "top2_recovery_among_selected_errors": 0.6572415579929182,
+        "oracle_top2_dmIoU_pp": 8.557723978385622,
+        "oracle_top3_dmIoU_pp": 12.767564660232622,
+        "oracle_top2_dOA_pp": 1.924732681636765
+      },
+      "random10": {
+        "errors_captured_pct": 10.086328643482878,
+        "oracle_top2_dmIoU_pp": 0.9125119957548389
+      },
+      "global_oracle": {
+        "oracle_top2_dmIoU_pp": 9.37906386366828,
+        "oracle_top3_dmIoU_pp": 14.013240498346002,
+        "oracle_top2_dOA_pp": 2.249894480306569,
+        "oracle_top3_dOA_pp": 3.1167854607772716
+      },
+      "regions": {
+        "n_regions": 5651,
+        "request_reduction_factor_all_regions": 79.694036453725,
+        "candidate_pair_consistency": 0.6653587979154038,
+        "region_oracle_retains_share_of_point_oracle_gain": 0.7851171054488696
+      }
+    }
+  }
+}
