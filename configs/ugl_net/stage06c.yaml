@@ -1,0 +1,84 @@
+# Stage 06C — selective teacher complementarity and distillation feasibility (EXPLORATORY, post hoc).
+# Reuses the 497 real GPT-6.1 Terra responses collected in Stage 06. No API call, no training, no held-out data.
+# Written BEFORE any Stage 06C number was computed (2026-12-12). The historical Stage 06 decision (teacher rejected on
+# both datasets) is preserved and is not re-evaluated with these rules.
+stage: stage06c
+roles: [pilot_natural, pilot_label_balanced, prompt_development]   # analysed separately; natural = primary reference
+e2_decision_threshold: 0.5            # E2 SWITCH iff p > 0.5 (Stage 05 rule), conditional on the anchor
+strength_thresholds: [0.60, 0.70, 0.80, 0.90, 0.95]   # teacher_strength = max(s, 1-s) >= t (not a calibrated probability)
+high_strength_threshold: 0.80         # matched-subset split high / low teacher strength
+e2_margin_bands: [0.10, 0.20, 0.30]   # Hybrid-3: |p_E2 - 0.5| < band
+pair_min_support: 10                  # directed pair analysed only with >= 10 samples in the population
+pair_min_answered: 5
+bootstrap: {reps: 2000, seed: 20261212, unit: "spatial cell (scene, 5 m)"}
+cell_m: 5.0
+road_marking_class: Road_marking
+# Pair categories (exploratory; seed-mean counts on the assessment population = natural + balanced):
+pair_rules:
+  sparse_if_n_below: 10
+  geometry_insufficient_if_coverage_below: 0.30
+  promising_if: {min_B: 3, min_net: 2, max_C_over_B: 0.34}
+  harmful_if_net_below: 0
+  duplicate_if_agreement_with_E2_at_least: 0.85
+# Evidence-code restatement probes (code -> payload feature that it would merely restate)
+evidence_feature_map:
+  VERTICAL_STRUCTURE: [observed_geometry, k32, verticality]
+  PLANAR_SURFACE: [observed_geometry, k32, planarity]
+  ELONGATED_STRUCTURE: [observed_geometry, k32, linearity]
+  RELATIVE_HEIGHT: [observed_geometry, relative_height_m, above_local_min_k32]
+  LOCAL_DENSITY: [observed_geometry, voxels_in_2m_column]
+  NEIGHBOR_SUPPORT: [model_derived, neighbour_candidate_support, agree_top1_k16]
+  MODEL_CONFIDENCE: [model_derived, margin_top1_minus_top2]
+  INSUFFICIENT_GEOMETRY: [model_derived, normalised_entropy]
+restatement_auroc: 0.75               # |AUROC - 0.5| + 0.5 >= this -> code largely restates the input feature
+# Supervision-density simulation (measured with the real E2 sampler; hypothetical target sets)
+density: {cache_sizes: [250, 500, 1000, 1500, 3000], epochs_simulated: 1, steps_per_epoch: 500, batch_points: 65536,
+          seed: 42, training_epochs: 50}
+# Future budget scenarios (estimates only; nothing is spent in Stage 06C)
+budget:
+  remaining_safe_usd_reported: 3.8243
+  keep_reserve_usd: 1.00              # financial reserve kept untouched by any proposal
+  semantic_output_tokens_assumed: 450 # conservative for attribute responses (historical decision responses: ~95)
+  semantic_input_overhead_tokens: 350
+# Fresh pilot (PROPOSAL ONLY, prepared locally, nothing sent). Revised 2026-12-12 AFTER the first exploratory pass
+# showed that every historical anchor lies inside E2's own training pool (E2 evaluated in-sample): the primary
+# assessment population is now E2-out-of-sample (training voxels in the 10-15 % scene-wise margin-rank band, i.e. just
+# outside E2's 10 % training pool); the in-pool natural population is kept smaller, for cache-yield estimation only.
+fresh_pilot:
+  per_dataset: {prompt_development: 30, natural_in_pool: 90, near_pool_out_of_sample: 120}
+  near_pool_band: [0.10, 0.15]
+  seed: 20261213
+  exclude_historical_cells: true
+  # Proposed acceptance criteria for the FUTURE fresh pilot (never applied to the historical pilot). Evaluated per
+  # dataset on the near-pool out-of-sample population, seed-mean, E2 conditional decisions.
+  proposed_criteria:
+    valid_rate_min: 0.98
+    net_complementarity_min: 3          # B - C
+    complementary_B_min: 6
+    harmful_C_over_B_max: 0.50
+    hybrid0_gain_pp_min: 2.0            # Hybrid-0 minus E2 accuracy
+    hybrid0_ci_low_pp_min: -1.0         # cell-bootstrap 95 % lower bound
+    beat_matched_non_llm_control_by_min: 2   # net_vs_E2 above the probability-only override control (same count)
+    matched_answered_gap_pp_min: -2.0   # teacher minus E2 on answered anchors (complementary role: parity allowed)
+    complementary_yield_per_request_min: 0.05
+    min_directed_pairs_with_B: 3
+    max_pair_share_of_B: 0.50
+    pilot_cost_usd_max: 0.60
+# Pre-declared recommendation rule (applied to the NATURAL population, seed-mean, E2 conditional decisions):
+#  * STOP  if on BOTH datasets net complementarity (B - C) <= 0 AND Hybrid-0 accuracy <= E2 accuracy.
+#  * B+    if on at least one dataset B - C >= 3 AND Hybrid-0 accuracy >= E2 accuracy + 1.0 pp
+#          AND the in-sample bias check does not explain the E2 advantage (see below) — then a FRESH pilot is
+#          recommended, never direct generation.
+#  * C     only if evidence codes carry sample-specific signal: >= 2 codes predicting teacher correctness or
+#          complementary cases with |AUROC-0.5| >= 0.15 and >= 10 positive and 10 negative cases, and are not
+#          restatements (restatement probe below threshold).
+#  * ADDITIONAL_EVIDENCE_REQUIRED otherwise (mixed / inconclusive / dominated by measurement bias).
+#  * Original B is recommended only if teacher scores carry within-group information (|Spearman| >= 0.2 between
+#    within-(pair, target) deviation and E2 error, n >= 30) while complementarity is non-negative.
+recommendation_rule:
+  min_net_complementarity: 3
+  min_hybrid0_gain_pp: 1.0
+  evidence_min_abs_auc_delta: 0.15
+  evidence_min_cases: 10
+  score_min_abs_spearman: 0.20
+  score_min_n: 30

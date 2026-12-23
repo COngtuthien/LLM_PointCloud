@@ -1,0 +1,19 @@
+# Stage 07 Revised paid-execution record (written from the research owner's explicit instruction, 2026-12-13).
+# Complements teacher_authorization.yaml (owner risk acceptance for the shared Linux account unchanged).
+stage: stage07_revised
+authorized_by: "research owner / API account owner (project user)"
+date: "2026-12-13"
+basis: "MASTER EXECUTION PROMPT — STAGE 07 REVISED (LG-CPAR), section 0 (execution mandate)"
+authorizes:
+  - OpenAI gpt-6.1-terra requests for a GENERIC class-pair semantic Knowledge Bank (64 unordered pairs) and its review
+  - eighteen primary refinement-head training runs (E3_CPAR, E4_Rule, E4_LG_CPAR x 2 datasets x 3 seeds)
+  - detached GPU-server execution, validation evaluation and reporting
+max_additional_application_budget_usd: 2.00
+request_content: "class names, independently written generic class definitions, feature-group definitions, rating scale,
+  output schema; NO point-cloud samples, descriptors, labels, statistics, coordinates, predictions, or metadata"
+not_authorized: [per-voxel GPT labels, soft-target distillation, backbone / E1 / E2 retraining, Stage 08 held-out
+  evaluation, automatic reload, credit purchase, public push, redistribution of the Knowledge Bank or checkpoints]
+private_execution_context_confirmed: false   # unchanged: shared Linux account; owner risk acceptance applies
+provider_terms_note: "OpenAI Services Agreement (eff. 2026-01-01) s.3.3(e): no use of Output to develop AI models that
+  compete with OpenAI's products and services; s.4.1: customer owns Output. The trained model is a LiDAR semantic
+  segmentation refinement head (not a general-purpose language model). Read 2026-12-13; not legal advice."

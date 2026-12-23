@@ -1,0 +1,52 @@
+# Stage 05 — UGL-Net E1/E2 common protocol (frozen BEFORE the main runs; applied identically to E1 and E2).
+stage: stage05
+backbone:
+  name: PointNet2_MSG
+  frozen: true                     # requires_grad=False, eval mode, BN statistics frozen, dropout off
+  checkpoint: outputs/previous_work/{dataset}/PointNet2_MSG/checkpoints/best.pth   # seed-42 baselines, never modified
+  inference_protocol: multipass_r2 # frozen Stage 03 protocol (R=2 permutations x 4 disjoint 4,096-subsets per block)
+  feature: fp1 output (128-D, input of the segmentation head), mean over the direct R2 predictions of a voxel
+context:
+  neighbourhoods_k: [16, 32]       # split-restricted KNN over 0.06 m voxels
+  column_cells_m: [2.0, 5.0]
+  semantic_source: frozen structural predictions (no ground truth)
+model:
+  struct_dim: 128
+  context_dim: 64
+  context_hidden: 128
+  class_embedding_dim: 16
+  head_hidden: [256, 128]
+  dropout: 0.1
+  init_bias: -2.0                  # conservative: P(SWITCH)=0.12 at initialisation -> original prediction kept
+decision_threshold: 0.5            # SWITCH iff P(SWITCH) > 0.5 (fixed, not tuned)
+gate:
+  score: margin = p_top1 - p_top2 (frozen structural branch)
+  unit: scene-wise voxel budget, stable ascending margin, ties by voxel position
+  eval_budgets: [0.02, 0.05, 0.10]
+training:
+  seeds: [42, 123, 2027]
+  backbone_frozen: true
+  min_epochs: 50
+  initial_max_epochs: 100
+  absolute_max_epochs: 200
+  early_stopping: {enabled: true, monitor: val_miou, mode: max, patience: 20, min_delta: 0.001}
+  extension: {enabled: true, check_epoch: 100, recent_window: 10, minimum_recent_gain: 0.001}
+  optimizer: {name: AdamW, learning_rate: 0.001, weight_decay: 0.0001}
+  scheduler: {name: cosine, horizon_epochs: 200, min_lr: 1.0e-5, unit: epoch}   # lr(100) = 0.5 * base; no restart on extension
+  batch_size: 16                   # samples per optimizer step
+  points_per_sample: 4096          # -> 65,536 cached voxels per step
+  steps_per_epoch: 500
+  mixed_precision: bf16
+  gradient_clipping: 1.0
+  checkpoint_monitor: val_miou     # full-resolution validation mIoU of the primary setting
+  save_best: true
+  save_last: true
+  llm_enabled: false
+  loss: {name: masked_weighted_bce_top2, class_weights: train_inv_sqrt_freq}
+  data_device: auto                # cached tensors on GPU if enough free memory, else CPU
+llm_teacher: false
+knowledge_distillation: false
+# Smoke-test overrides (never used for main runs).
+smoke:
+  training: {steps_per_epoch: 5, min_epochs: 1, initial_max_epochs: 2, absolute_max_epochs: 3}
+  smoke_max_rows: 50000

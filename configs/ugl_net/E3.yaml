@@ -1,0 +1,25 @@
+# E3 — UGL-Net with offline GPT-teacher soft-target distillation (Stage 07).
+# Identical to E2 (architecture, parameter count, gate, threshold, training pool, sample stream, optimizer) except the
+# auxiliary soft-target loss on accepted teacher-cache hits. Frozen before any main run.
+experiment: E3
+structural_branch: true
+context_branch: true
+refinement_head: true
+selective_gate: true
+llm_teacher: true       # GPT is an offline teacher only; never part of the deployed graph
+knowledge_distillation: true
+backbone_frozen: true
+train_pool: 0.10         # same E2 training pool (scene-wise 10 % most uncertain labelled training voxels)
+primary_eval: 0.05       # same primary operating point: 5 % gate, threshold 0.50
+distillation:
+  enabled: true
+  target: teacher             # teacher: validated GPT switch_score | smooth: GT-conditioned (dataset, y, pair) mean score
+  weight: 0.30           # pre-declared; not tuned on validation
+  loss: bce_with_logits_soft_target_unweighted_mean_over_hits
+  attachment: existing E2 sample stream only (no extra teacher minibatches, no oversampling)
+matched_budget: {reference: E2, epochs: 50, optimizer_updates: 25000}
+training:
+  min_epochs: 50
+  initial_max_epochs: 50
+  absolute_max_epochs: 50
+  extension: {enabled: false}

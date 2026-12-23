@@ -1,0 +1,24 @@
+# Stage 07 Revised — E4_Rule: E2 + class-pair-aware feature-group modulation (prior bank: rule).
+# Identical to E3_CPAR / E4_Rule / E4_LG_CPAR in every respect except the CONTENT of the frozen prior buffer.
+# Training budget matched to historical E2 (all six historical E2 runs: 50 epochs = 25,000 updates; cosine horizon 200).
+experiment: E4_Rule
+structural_branch: true
+context_branch: true
+refinement_head: true
+selective_gate: true
+llm_teacher: false
+knowledge_distillation: false
+backbone_frozen: true
+train_pool: 0.10         # historical E2 scene-wise 10 % uncertainty gate over the full training split
+primary_eval: 0.05       # checkpoint selection: validation mIoU at the 5 % budget, threshold 0.5 (historical)
+training:
+  initial_max_epochs: 50
+  absolute_max_epochs: 50
+  extension: {enabled: false}
+cpar:
+  prior_bank: rule         # neutral (zeros) | rule (deterministic geometric) | llm (gpt-6.1-terra semantic prior)
+  prior_coef: 0.30       # predeclared architectural constant (identical for all variants, never tuned)
+  learned_coef: 0.35     # predeclared architectural constant (identical for all variants, never tuned)
+  modulator_hidden: 32
+  modulator_activation: silu
+  modulator_init_seed_offset: 7919   # modulator init: torch.Generator seeded with seed*1_000_003 + offset

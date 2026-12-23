@@ -1,0 +1,28 @@
+# Stage 07 Revised — generic semantic Knowledge Bank generation (no dataset-derived content in any request).
+# Pricing, ledger path and token-estimate constants are taken from teacher_openai.yaml (same ledger, same caps).
+provider: openai
+model: gpt-6.1-terra
+model_allowlist: [gpt-6.1-terra]
+model_verification: "developers.openai.com/api/docs/models/gpt-6.1-terra read 2026-12-13 (HTTP 200): only snapshot
+  gpt-6.1-terra; Responses + Batch supported; structured_outputs supported; reasoning.effort none|low|medium(default)|
+  high|xhigh|max; 128,000 max output tokens."
+endpoint: /v1/responses
+store: false
+mode: batch
+generation: {prompt_version: cpar_semantic_prior_v1, reasoning_effort: medium, max_output_tokens: 2500}
+review: {prompt_version: cpar_semantic_review_v1, reasoning_effort: medium, max_output_tokens: 2000}
+retry: {max_output_tokens: 4000}        # only for schema failures / incomplete outputs (one retry round)
+connectivity_test: {mode: standard, pairs: ["Toronto3D:Building__Fence"], also_review: true}
+# Frozen review / resolution procedure (fixed BEFORE any generation response is read):
+resolution:
+  deterministic_checks: [pair identity, all groups exactly once (schema-enforced), ratings integer 0-4,
+                         distinguishability enum, no unknown keys, response complete]
+  schema_failure: one retry request (retry max_output_tokens); still failing -> neutral fallback (UNRESOLVED)
+  review_verdict_consistent_or_minor: retain the generated ratings unchanged
+  review_verdict_major_contradiction: one bounded regeneration with the reviewer's generic issue list as feedback;
+    a regenerated entry that passes the deterministic checks replaces the original (no second review);
+    otherwise neutral fallback (UNRESOLVED)
+  review_missing_or_invalid: retain the generated ratings (review counted as unavailable)
+  fallback: neutral ratings (all 2 -> zero prior vector); counted in coverage statistics
+  incomplete_bank_threshold_fraction: 0.05   # > 5 % fallback pairs -> E4-LG reported with an incomplete Knowledge Bank
+batch: {completion_window: 24h, output_expires_after_s: 172800, poll_interval_s: 120, max_wait_s: 93600}

@@ -1,0 +1,62 @@
+# Stage 07 Revised — E4-Rule: deterministic rule-based class-pair prior (frozen BEFORE any GPT request).
+#
+# Written by the AI coding agent from conventional urban-object geometry assumptions (it is NOT an independently
+# human-authored expert table). It reads no GPT output, no Stage 06-06D teacher response, no validation/held-out
+# result and no measured class statistic. Property levels are coarse ordinal archetypes (0 = low ... 4 = high).
+#
+# Pair rating for a property-backed feature group g with property p:
+#     rating_g = 1 + min(|level_p(a) - level_p(b)|, 3)          -> 1 (archetypes equal) ... 4 (very different)
+# semantic_context: 3 if the two classes belong to different contextual zones, else 1.
+# candidate_support: constant 2 (no class-pair-specific assumption).
+# Exception (transparent, XYZ-only): pairs listed in xyz_indistinguishable_pairs differ mainly by a cue that XYZ does
+#     not observe (paint / reflectance); every group gets the neutral rating 2 (-> zero prior vector).
+# The ratings are then mapped to prior vectors with the SAME transform as the GPT bank (prior_bank.ratings_to_prior).
+version: rule_prior_v1
+group_property:
+  linearity: elongation
+  planarity: planarity
+  scattering: irregularity
+  orientation: verticality
+  local_extent: cross_section_thickness
+  density: sensor_proximity
+  local_vertical_offset: vertical_extent
+  column_height: height_above_ground
+  semantic_context: ZONE
+  candidate_support: CONSTANT_2
+properties:
+  elongation: "thin, line-like structure (wires, poles)"
+  planarity: "locally flat surface (ground, facades, car bodies)"
+  irregularity: "irregular, volumetric scatter (foliage, people)"
+  verticality: "vertical surfaces / vertical principal axis"
+  cross_section_thickness: "local thickness of the structure across its thinnest direction"
+  sensor_proximity: "typical closeness to a street-level mobile scanner (drives point spacing)"
+  vertical_extent: "local vertical span of the object around a point"
+  height_above_ground: "typical elevation of the object's points above the local ground"
+classes:
+  Toronto3D:
+    Road:         {elongation: 0, planarity: 4, irregularity: 0, verticality: 0, cross_section_thickness: 0, sensor_proximity: 4, vertical_extent: 0, height_above_ground: 0, zone: ground}
+    Road_marking: {elongation: 0, planarity: 4, irregularity: 0, verticality: 0, cross_section_thickness: 0, sensor_proximity: 4, vertical_extent: 0, height_above_ground: 0, zone: ground}
+    Natural:      {elongation: 1, planarity: 0, irregularity: 4, verticality: 2, cross_section_thickness: 4, sensor_proximity: 2, vertical_extent: 3, height_above_ground: 3, zone: vegetation}
+    Building:     {elongation: 0, planarity: 4, irregularity: 1, verticality: 4, cross_section_thickness: 1, sensor_proximity: 2, vertical_extent: 4, height_above_ground: 4, zone: facade}
+    Utility_line: {elongation: 4, planarity: 0, irregularity: 1, verticality: 0, cross_section_thickness: 0, sensor_proximity: 0, vertical_extent: 0, height_above_ground: 4, zone: overhead}
+    Pole:         {elongation: 3, planarity: 1, irregularity: 1, verticality: 4, cross_section_thickness: 2, sensor_proximity: 2, vertical_extent: 4, height_above_ground: 3, zone: street_furniture}
+    Car:          {elongation: 0, planarity: 2, irregularity: 2, verticality: 2, cross_section_thickness: 2, sensor_proximity: 3, vertical_extent: 2, height_above_ground: 1, zone: vehicle}
+    Fence:        {elongation: 1, planarity: 3, irregularity: 2, verticality: 4, cross_section_thickness: 1, sensor_proximity: 3, vertical_extent: 2, height_above_ground: 1, zone: street_furniture}
+  ParisLille3D:
+    Ground:       {elongation: 0, planarity: 4, irregularity: 0, verticality: 0, cross_section_thickness: 0, sensor_proximity: 4, vertical_extent: 0, height_above_ground: 0, zone: ground}
+    Building:     {elongation: 0, planarity: 4, irregularity: 1, verticality: 4, cross_section_thickness: 1, sensor_proximity: 2, vertical_extent: 4, height_above_ground: 4, zone: facade}
+    Pole:         {elongation: 3, planarity: 1, irregularity: 1, verticality: 4, cross_section_thickness: 2, sensor_proximity: 2, vertical_extent: 4, height_above_ground: 3, zone: street_furniture}
+    Bollard:      {elongation: 2, planarity: 1, irregularity: 2, verticality: 4, cross_section_thickness: 2, sensor_proximity: 3, vertical_extent: 1, height_above_ground: 1, zone: street_furniture}
+    Trash_can:    {elongation: 0, planarity: 2, irregularity: 2, verticality: 3, cross_section_thickness: 3, sensor_proximity: 3, vertical_extent: 1, height_above_ground: 1, zone: street_furniture}
+    Barrier:      {elongation: 1, planarity: 3, irregularity: 2, verticality: 4, cross_section_thickness: 1, sensor_proximity: 3, vertical_extent: 2, height_above_ground: 1, zone: street_furniture}
+    Pedestrian:   {elongation: 1, planarity: 1, irregularity: 3, verticality: 4, cross_section_thickness: 3, sensor_proximity: 3, vertical_extent: 2, height_above_ground: 2, zone: person}
+    Car:          {elongation: 0, planarity: 2, irregularity: 2, verticality: 2, cross_section_thickness: 2, sensor_proximity: 3, vertical_extent: 2, height_above_ground: 1, zone: vehicle}
+    Natural:      {elongation: 1, planarity: 0, irregularity: 4, verticality: 2, cross_section_thickness: 4, sensor_proximity: 2, vertical_extent: 3, height_above_ground: 3, zone: vegetation}
+xyz_indistinguishable_pairs:
+  Toronto3D: [[Road, Road_marking]]
+  ParisLille3D: []
+limitations:
+  - archetypes are coarse typical properties, not measured distributions; real objects vary (e.g. hedges vs trees)
+  - the property -> feature-group mapping is one simple convention among several plausible ones
+  - local descriptors see only a small neighbourhood, so whole-object properties are only partly observable
+  - written by an AI coding agent from general geometric knowledge; not reviewed by an independent human expert

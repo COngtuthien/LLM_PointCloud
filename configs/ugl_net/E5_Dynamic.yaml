@@ -1,0 +1,22 @@
+# Stage 07B — E5_Dynamic: E2 + sample-adaptive (dynamic) class-pair-aware feature-group modulation (prior bank: neutral).
+# Identical to E5_Dynamic / E6_Dynamic_Rule / E6_Dynamic_LG in every respect except the CONTENT of the frozen prior
+# buffer. Adaptive training = the historical E2 protocol of common.yaml (min 50, max 100, extension to 200 at epoch 100,
+# patience 20, min_delta 0.001, cosine horizon 200, no restart); no training override here.
+experiment: E5_Dynamic
+structural_branch: true
+context_branch: true
+refinement_head: true
+selective_gate: true
+llm_teacher: false
+knowledge_distillation: false
+backbone_frozen: true
+train_pool: 0.10         # historical E2 scene-wise 10 % uncertainty gate over the full training split
+primary_eval: 0.05       # checkpoint selection: validation mIoU at the 5 % budget, threshold 0.5 (historical)
+dynamic:
+  prior_bank: neutral         # neutral (zeros) | rule (deterministic geometric) | llm (frozen Stage 07 Revised GPT prior)
+  prior_coef: 0.30       # predeclared architectural constant (identical for all variants, never tuned)
+  learned_coef: 0.35     # predeclared architectural constant (identical for all variants, never tuned)
+  encoder_hidden: [64, 32]
+  encoder_activation: silu
+  gate_init: 0.5         # gate_head weight 0, bias logit(0.5) = 0 -> every gate = 0.5 at initialisation
+  init_seed_offset: 104729   # modulator init: torch.Generator seeded with seed*1_000_003 + offset

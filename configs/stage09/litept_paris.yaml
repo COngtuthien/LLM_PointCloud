@@ -1,0 +1,49 @@
+# Stage 09 official run: LitePT-S (litept_approx) on ParisLille3D, seed 42. Inherits configs/default.yaml (shared protocol,
+# see ptv3_paris.yaml). Model-specific values follow the official LitePT outdoor recipe
+# (configs/nuscenes/semseg-litept-small-v1m1.py) adapted as documented in results/stage09/IMPLEMENTATION_REPORT.md.
+# Frozen before the first official training step.
+run_name: litept_paris_seed42
+experiment: litept_approx
+implementation_class: "official architecture adapted to the project (LitePT-S standalone model; FlashAttention replaced by PyTorch SDPA, pure-PyTorch PointROPE)"
+dataset: ParisLille3D
+model: LitePT
+seed: 42
+model_cfg:
+  kind: sparse
+  patch: {M: 32768, N: 32768}     # identical input protocol to ptv3_approx
+  batch_size: 4
+  eval_batch_size: 4
+  accum_steps: 1
+  steps_per_epoch: 500
+  num_workers: 6
+  amp: fp16
+  optimizer: {name: adamw, lr: 0.002, weight_decay: 0.005, block_keyword: block, block_lr_scale: 0.1}
+  scheduler: {name: onecycle_epoch, t_max: 100, pct_start: 0.04, div_factor: 10.0, final_div_factor: 100.0}
+  pipeline: {grid_size: 0.05}
+  checkpoint: {periodic_every_epochs: 50}
+  arch:
+    backbone_out_channels: 72
+    in_channels: 3
+    order: [z, z-trans, hilbert, hilbert-trans]
+    stride: [2, 2, 2, 2]
+    enc_depths: [2, 2, 2, 6, 2]
+    enc_channels: [36, 72, 144, 252, 504]
+    enc_num_head: [2, 4, 8, 14, 28]
+    enc_patch_size: [1024, 1024, 1024, 1024, 1024]
+    enc_conv: [true, true, true, false, false]
+    enc_attn: [false, false, false, true, true]
+    enc_rope_freq: [100.0, 100.0, 100.0, 100.0, 100.0]
+    dec_depths: [0, 0, 0, 0]
+    dec_channels: [72, 72, 144, 252]
+    dec_num_head: [4, 4, 8, 14]
+    dec_patch_size: [1024, 1024, 1024, 1024]
+    dec_conv: [false, false, false, false]
+    dec_attn: [false, false, false, false]
+    dec_rope_freq: [100.0, 100.0, 100.0, 100.0]
+    mlp_ratio: 4
+    qkv_bias: true
+    attn_drop: 0.0
+    proj_drop: 0.0
+    drop_path: 0.3
+    pre_norm: true
+    shuffle_orders: true

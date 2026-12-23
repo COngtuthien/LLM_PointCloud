@@ -111,3 +111,17 @@ id_ed25519
 /results/figures/D5_errors_uncertainty_failure_ParisLille3D.*
 /results/figures/G1_spatial_error_clusters_ParisLille3D.*
 /results/inference_refinement/figures/RF5_maps_ParisLille3D.*
+
+# ---- Research branch (Stages 05-11): files kept local only; see docs/PUBLICATION_NOTES_STAGE11.md ------------------
+/notebooks/archive/
+/docs/LG_CPAR_draft.pdf
+/docs/PointCloud_Paper_Results.docx
+/docs/PointCloud_Methodology_Reference.html
+/docs/Pics/
+/results/ugl_net_stage05/figures/UF10_qualitative_*
+/configs/ugl_net/teacher_authorization.yaml
+/results/ugl_net_stage06/AUTHORIZATION_STATUS.md
+/scripts/sync_*.py
+/scripts/push_*.sh
+/results/report_archive/
+/results/PointCloud_Complete_Research_Report.html

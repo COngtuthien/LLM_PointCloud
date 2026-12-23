@@ -1,0 +1,15 @@
+# Stage 06D paid-execution record (written from the research owner's explicit Stage 06D instruction, 2026-12-13).
+# Complements configs/ugl_net/teacher_authorization.yaml (owner risk acceptance and dataset assessments unchanged).
+stage: stage06d
+authorized_by: "research owner / API account owner (project user)"
+date: "2026-12-13"
+basis: "STAGE 06D — FINAL SPATIALLY DISJOINT TEACHER PILOT, section 0 (execution mandate)"
+authorizes:
+  - two new E2 refinement-head training runs (E2-CrossFit seed42, Toronto3D and ParisLille3D)
+  - one spatially disjoint refinement-head pilot
+  - OpenAI gpt-6.1-terra requests (same frozen prompt, schema, payload allowlist; store=false; Batch API)
+  - detached GPU-server execution
+max_additional_application_budget_usd: 0.60
+not_authorized: [automatic reload, credit purchase, teacher-cache generation, E3 training, Stage 08, Stage 06E, push]
+private_execution_context_confirmed: false   # unchanged: shared Linux account; owner risk acceptance applies
+copyright_holder_approval: false             # owner's decision is not copyright-holder approval

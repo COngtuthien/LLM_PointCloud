@@ -1,0 +1,11 @@
+# E1 — Structural + Context Refinement (refinement applied to every eligible point).
+experiment: E1
+structural_branch: true
+context_branch: true
+refinement_head: true
+selective_gate: false
+llm_teacher: false
+knowledge_distillation: false
+backbone_frozen: true
+train_pool: all          # every labelled training voxel
+primary_eval: all        # checkpoint selection on refinement of all validation voxels

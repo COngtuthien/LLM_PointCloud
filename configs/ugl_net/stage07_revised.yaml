@@ -1,0 +1,26 @@
+# Stage 07 Revised — LG-CPAR (Language-Guided Class-Pair-Aware Refinement). Frozen before any main training run.
+stage: stage07_revised
+experiments: [E3_CPAR, E4_Rule, E4_LG_CPAR]
+datasets: [Toronto3D, ParisLille3D]
+seeds: [42, 123, 2027]
+# operational order (matched triplets); fixed before training, never changed from observed performance
+run_order: per dataset (Toronto3D, ParisLille3D) -> per seed (42, 123, 2027) -> E3_CPAR, E4_Rule, E4_LG_CPAR
+budget:
+  entry_prefix: s07r_
+  stage_cap_usd: 2.00             # owner authorisation: additional application-side spend for Stage 07 Revised
+  sub_budgets_usd: {connectivity: 0.10, generation: 0.70, review: 0.70, retry_and_reserve: 0.50}
+evaluation:
+  primary: {budget: 0.05, threshold: 0.5}
+  secondary_operating_points_source: results/ugl_net_stage05b/SELECTED_E2_PROTOCOL.json   # Toronto 2 %/0.30, Paris 2 %/0.75
+  validation_only: true
+  heldout: never
+comparison:
+  tie_tolerance_pp: 0.05          # |delta mIoU| <= 0.05 pp counts as a tie (Stage 05B convention)
+  meaningful_gain_pp: 0.10        # practical threshold, not a significance test
+  oa_tolerance_pp: 0.10           # "acceptable OA": mean OA not below E2 mean OA by more than this
+  min_seed_wins: 2                # of 3 paired seeds
+  block_bootstrap: {block_m: 20.0, reps: 1000, seed: 20261213}
+interventions:
+  shuffle_seed: 20261213          # fixed permutation of unordered pairs for the shuffled-prior sensitivity test
+  banks: [llm, neutral, rule, shuffled_llm]
+efficiency: {warmup_iters: 3, timed_iters: 10}

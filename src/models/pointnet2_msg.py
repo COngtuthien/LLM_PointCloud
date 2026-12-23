@@ -134,7 +134,10 @@ class PointNet2MSG(nn.Module):
         self.head = nn.Sequential(nn.Conv1d(128, 128, 1), nn.BatchNorm1d(128), nn.ReLU(inplace=True),
                                   nn.Dropout(dropout), nn.Conv1d(128, num_classes, 1))
 
-    def forward(self, batch):
+    def forward(self, batch, return_features: bool = False):
+        """Returns logits (B, N, C). With return_features=True returns (logits, point_features) where
+        point_features (B, N, 128) is the fp1 output fed to the segmentation head (Stage 05 structural
+        branch). The default path is unchanged, so existing checkpoints and evaluations are unaffected."""
         xyz = batch["xyz"]
         l0_points = xyz  # XYZ-only input features
         l1_xyz, l1 = self.sa1(xyz, l0_points)
@@ -145,4 +148,7 @@ class PointNet2MSG(nn.Module):
         l2 = self.fp3(l2_xyz, l3_xyz, l2, l3)
         l1 = self.fp2(l1_xyz, l2_xyz, l1, l2)
         l0 = self.fp1(xyz, l1_xyz, None, l1)
-        return self.head(l0.transpose(1, 2)).transpose(1, 2)  # B,N,C
+        logits = self.head(l0.transpose(1, 2)).transpose(1, 2)  # B,N,C
+        if return_features:
+            return logits, l0  # l0: B,N,128 point-wise structural features
+        return logits

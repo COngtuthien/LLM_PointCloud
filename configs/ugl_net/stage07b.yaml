@@ -1,0 +1,37 @@
+# Stage 07B — Dynamic LG-CPAR (sample-adaptive class-pair-aware refinement). Frozen before any main training run.
+stage: stage07b
+experiments: [E5_Dynamic, E6_Dynamic_Rule, E6_Dynamic_LG]
+datasets: [Toronto3D, ParisLille3D]
+seeds: [42, 123, 2027]
+run_order: per dataset (Toronto3D, ParisLille3D) -> per seed (42, 123, 2027) -> E5_Dynamic, E6_Dynamic_Rule, E6_Dynamic_LG
+api: {authorised_usd: 0.0, openai_calls: forbidden, key_access: forbidden}
+knowledge_banks: reuse the frozen Stage 07 Revised banks (outputs/ugl_net/cpar_knowledge/manifests/FROZEN_BANKS.json)
+milestone_checkpoints: [50, 100]   # best_upto_eNNN.pth (best within epochs 1..NNN) and epochNNN.pth (last at NNN)
+evaluation:
+  primary: {budget: 0.05, threshold: 0.5}
+  secondary_operating_points_source: results/ugl_net_stage05b/SELECTED_E2_PROTOCOL.json   # Toronto 2 %/0.30, Paris 2 %/0.75
+  table_A_checkpoint: best_upto_e050.pth   # primary matched 50-epoch comparison
+  table_B_checkpoint: best.pth             # best across the complete adaptive run
+  validation_only: true
+  heldout: never
+comparison:
+  tie_tolerance_pp: 0.05
+  block_bootstrap: {block_m: 20.0, reps: 1000, seed: 20261213}
+decision:                          # practical screening thresholds (frozen before main training; not significance tests)
+  meaningful_gain_vs_E2_pp: 0.50
+  max_oa_drop_vs_E2_pp: 0.20
+  min_positive_seeds: 2            # of 3 paired seeds (improvement must not depend on one seed)
+  max_class_iou_drop_vs_E2_pp: 1.00   # no class mean IoU below E2 by more than this ("unacceptable per-class degradation")
+  lg_min_advantage_pp: 0.10        # E6-Dynamic-LG minus each Dynamic control
+  lg_min_positive_seeds: 2
+  lg_max_net_points_loss: 2000     # LG net corrected raw points may not fall below the worse Dynamic control by more
+interventions:
+  shuffle_seed: 20261213
+  banks: [llm, neutral, rule, shuffled_llm, llm_magnitude_matched_to_rule]
+  gate_constants: [0.5, 1.0]       # 0.5 = initialisation value; 1.0 = training-independent full strength
+dynamic_analysis:
+  population: primary-gate selected validation voxels (5 %), the only voxels whose label can change
+  min_pair_voxels: 200
+  max_voxels_per_pair: 20000
+  seed: 20261213
+efficiency: {warmup_iters: 3, timed_iters: 10}

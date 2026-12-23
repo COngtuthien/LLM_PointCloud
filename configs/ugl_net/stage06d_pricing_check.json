@@ -1,0 +1,8 @@
+{"checked": "2026-12-13", "source": "https://developers.openai.com/api/docs/pricing.md (HTTP 200)",
+ "model": "gpt-6.1-terra",
+ "standard_short_context_usd_per_1M": {"input": 1.00, "cached_input": 0.05, "output": 5.00},
+ "batch_short_context_usd_per_1M": {"input": 0.50, "cached_input": 0.025, "output": 2.50},
+ "long_context_threshold_input_tokens": 272000, "long_context_multipliers": {"input": 2.0, "output": 1.5},
+ "matches_frozen_config_pricing": true, "config_pricing_version": "openai-docs-pricing-2026-12-12",
+ "reasoning_tokens": "page does not state it; the ledger counts usage.output_tokens, which includes reasoning tokens in the Responses API usage object",
+ "account_usage": "provider-side account usage/billing is not readable with a project API key; the application ledger is the spend record"}

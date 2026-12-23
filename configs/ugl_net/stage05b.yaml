@@ -1,0 +1,52 @@
+# Stage 05B — post-training calibration, error diagnostics and LLM-teacher readiness.
+# Everything in this file was fixed on 2026-12-12 BEFORE any threshold-dependent result was computed.
+# No model is trained, fine-tuned or modified; held-out scenes are never read; no LLM is called.
+stage: stage05b
+inputs:
+  experiments: [E1, E2]
+  datasets: [Toronto3D, ParisLille3D]
+  seeds: [42, 123, 2027]
+  checkpoint: best.pth            # Stage 05 best checkpoints (read-only)
+  score_precision: bf16 autocast  # identical to Stage 05 inference (predict_switch_prob)
+decision:
+  # The SWITCH score is sigmoid(head logit). Trained with class-weighted BCE, it is a DECISION SCORE, not a
+  # calibrated probability.
+  rule: ">="                      # switch iff score >= threshold (Stage 05 used "> 0.5"; ties are counted and reported)
+  thresholds: [0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 0.99]
+  keep_all_reference: true        # E0: never change the original prediction
+  budgets_E2: [0.02, 0.05, 0.10]  # Stage 05 scene-wise margin gate (ranked over the COMPLETE scene of the split)
+  budgets_E1: [all, 0.02, 0.05, 0.10]
+partition:
+  # Validation voxels of every scene are split into equal-count stripes perpendicular to the principal horizontal
+  # axis (PCA of the validation voxel xy, eigenvector sign fixed so that its largest |component| is positive).
+  method: equal_count_stripes_principal_axis
+  stripes_per_scene: 6
+  assignment: "even stripe index -> calibration, odd -> assessment"
+  buffer_half_width_m: 1.0        # voxels within 1 m of an internal stripe boundary belong to neither subset
+  random_seed: null               # fully deterministic, no randomness
+selection:
+  candidates: E2                  # (budget, threshold) of the E2 checkpoints; one common setting for all 3 seeds
+  data: calibration               # calibration subset only; E0 computed on the same subset
+  primary: "mean mIoU > E0 mIoU and mean OA >= E0 OA; maximise mean mIoU"
+  tie_tolerance_pp: 0.05          # configurations within 0.05 pp mIoU of the best feasible one are tied
+  tie_break: [higher_mean_OA, lower_mean_corrupted_points, smaller_budget, higher_threshold]
+  secondary: "mean dmIoU > 0, mean dOA >= -0.10 pp, mean HCR <= 0.8 x HCR of the original E2 (5 %, 0.5) on calibration"
+  secondary_max_OA_drop_pp: 0.10
+  secondary_hcr_ratio_max: 0.80
+  otherwise: retain the original E2 protocol (budget 5 %, threshold 0.5)
+diagnostics:
+  min_pair_raw_points: 2000       # directed candidate pairs below this (inside the 5 % selection) are flagged low-count
+  auroc_domains: [all, 0.02, 0.05, 0.10]
+  shift_subsample: 1000000        # voxels per split for KS / Wasserstein / context-feature summaries
+  shift_seed: 20261212
+teacher:
+  source_split: train             # training split ONLY
+  candidate_pool_budget: 0.10     # scene-wise 10 % lowest-margin training voxels (= the E2 training pool)
+  tile_m: 20.0                    # spatial role tiles (xy)
+  tile_edge_exclusion_m: 1.0      # anchors must lie >= 1 m from their tile edge
+  role_fractions: {prompt_development: 0.10, pilot_assessment: 0.20, teacher_generation: 0.70}
+  role_seed: 20261213
+  cluster_cell_m: 5.0             # at most one anchor per (scene, 5 m cell, directed candidate pair) cluster
+  pilot_per_dataset: {prompt_development: 30, pilot_natural: 170, pilot_label_balanced: 50}
+  sample_seed: 20261214
+  future_teacher: {model: "Gemini 3.5 Flash-Lite (availability and terms to be verified)", max_budget_usd: 5}

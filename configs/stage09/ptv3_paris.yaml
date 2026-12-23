@@ -1,0 +1,44 @@
+# Stage 09 official run: PTv3 (ptv3_approx) on ParisLille3D, seed 42. Inherits configs/default.yaml (shared protocol:
+# epochs 50-100 (+ validation-only extension to 200), early stopping patience 20 / min_delta 0.001 on val mIoU,
+# augmentation, class-weighted CE with ignore 255, grad-clip 100, heartbeat). Model-specific values follow the
+# official Pointcept outdoor recipe (configs/nuscenes/semseg-pt-v3m1-0-base.py) adapted as documented in
+# results/stage09/IMPLEMENTATION_REPORT.md. Frozen before the first official training step.
+run_name: ptv3_paris_seed42
+experiment: ptv3_approx
+implementation_class: "official architecture adapted to the project (Pointcept PT-v3m1, outdoor base configuration; FlashAttention replaced by PyTorch SDPA)"
+dataset: ParisLille3D
+model: PTv3
+seed: 42
+model_cfg:
+  kind: sparse
+  patch: {M: 32768, N: 32768}     # KNN patch of 32,768 points of the 0.06 m cloud, all fed to the model (preflight: 4 x 65,536 OOM on 24 GB)
+  batch_size: 4                   # ~131k voxels/step = official per-GPU load (nuScenes: 3 scans x ~30-40k voxels)
+  eval_batch_size: 4
+  accum_steps: 1
+  steps_per_epoch: 500
+  num_workers: 6
+  amp: fp16                       # fp16 autocast + GradScaler (official Pointcept AMP; spconv runs fp16 under autocast)
+  optimizer: {name: adamw, lr: 0.002, weight_decay: 0.005, block_keyword: block, block_lr_scale: 0.1}
+  scheduler: {name: onecycle_epoch, t_max: 100, pct_start: 0.04, div_factor: 10.0, final_div_factor: 100.0}
+  pipeline: {grid_size: 0.05}     # official outdoor GridSample size; one point per voxel, predictions copied to all points
+  checkpoint: {periodic_every_epochs: 50}
+  arch:
+    backbone_out_channels: 64
+    in_channels: 3                # XYZ relative to the patch centre (project protocol; no intensity / RGB)
+    order: [z, z-trans, hilbert, hilbert-trans]
+    stride: [2, 2, 2, 2]
+    enc_depths: [2, 2, 2, 6, 2]
+    enc_channels: [32, 64, 128, 256, 512]
+    enc_num_head: [2, 4, 8, 16, 32]
+    enc_patch_size: [1024, 1024, 1024, 1024, 1024]
+    dec_depths: [2, 2, 2, 2]
+    dec_channels: [64, 64, 128, 256]
+    dec_num_head: [4, 4, 8, 16]
+    dec_patch_size: [1024, 1024, 1024, 1024]
+    mlp_ratio: 4
+    qkv_bias: true
+    attn_drop: 0.0
+    proj_drop: 0.0
+    drop_path: 0.3
+    pre_norm: true
+    shuffle_orders: true

@@ -1,0 +1,16 @@
+# Stage 06D — E2-CrossFit: E2 architecture/loss/optimizer, trained WITHOUT pilot-tile and buffer voxels.
+# Matched to historical E2 seed42 (50 epochs = 25,000 updates; cosine horizon 200 kept), no extension.
+experiment: E2_CrossFit
+structural_branch: true
+context_branch: true
+refinement_head: true
+selective_gate: true
+llm_teacher: false
+knowledge_distillation: false
+backbone_frozen: true
+train_pool: 0.10         # original scene-wise 10 % gate over the FULL training split, then pilot + buffer removed
+primary_eval: 0.05
+training:
+  initial_max_epochs: 50
+  absolute_max_epochs: 50
+  extension: {enabled: false}
