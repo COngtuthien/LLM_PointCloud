@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{P08\_road\_marking}
+\label{tab:P08_road_marking}
+\begin{tabular}{llllllllllll}
+\toprule
+role & subset & n & abstention\_rate & teacher\_acc\_answered & E2\_acc\_on\_answered & E2\_acc\_all & historical\_teacher\_acc & hybrid0\_acc & B & C & net \\
+\midrule
+pilot\_label\_balanced & Road\_marking pairs & 1 & 1.000 & -- & -- & 0.667 & 1.000 & 0.667 & 0.000 & 0.000 & 0.000 \\
+pilot\_label\_balanced & excluding Road\_marking pairs & 49 & 0.449 & 0.815 & 0.975 & 0.946 & 0.694 & 0.857 & 0.667 & 5.000 & -4.333 \\
+pilot\_label\_balanced & all pairs & 50 & 0.460 & 0.815 & 0.975 & 0.940 & 0.700 & 0.853 & 0.667 & 5.000 & -4.333 \\
+pilot\_natural & Road\_marking pairs & 10 & 0.900 & 0.000 & 1.000 & 0.633 & 0.600 & 0.533 & 0.000 & 1.000 & -1.000 \\
+pilot\_natural & excluding Road\_marking pairs & 160 & 0.519 & 0.727 & 0.835 & 0.750 & 0.556 & 0.698 & 1.333 & 9.667 & -8.333 \\
+pilot\_natural & all pairs & 170 & 0.541 & 0.718 & 0.838 & 0.743 & 0.559 & 0.688 & 1.333 & 10.667 & -9.333 \\
+prompt\_development & Road\_marking pairs & 2 & 1.000 & -- & -- & 0.667 & 1.000 & 0.667 & 0.000 & 0.000 & 0.000 \\
+prompt\_development & excluding Road\_marking pairs & 28 & 0.393 & 0.588 & 0.784 & 0.798 & 0.500 & 0.679 & 0.333 & 3.667 & -3.333 \\
+prompt\_development & all pairs & 30 & 0.433 & 0.588 & 0.784 & 0.789 & 0.533 & 0.678 & 0.333 & 3.667 & -3.333 \\
+\bottomrule
+\end{tabular}
+\end{table}

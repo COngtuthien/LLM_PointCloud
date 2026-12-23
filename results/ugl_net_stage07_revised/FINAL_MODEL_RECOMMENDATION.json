@@ -1,0 +1,17 @@
+{
+  "outcome": "E",
+  "outcome_label": "no meaningful improvement",
+  "selected_method": "E2",
+  "stage08_readiness": "NOT_RECOMMENDED_WITHOUT_FURTHER_EVIDENCE",
+  "acceptable_improvement": {
+    "E3_CPAR": false,
+    "E4_Rule": false,
+    "E4_LG_CPAR": false
+  },
+  "dataset_averaged_mean_mIoU": {
+    "E3_CPAR": 0.8459531722136292,
+    "E4_Rule": 0.8458328559206596,
+    "E4_LG_CPAR": 0.8462327575049765
+  },
+  "lg_available": true
+}

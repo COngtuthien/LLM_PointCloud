@@ -1,0 +1,99 @@
+{
+  "created": "2026-12-13T11:06:51+07:00",
+  "stage": "stage07b",
+  "final_status": "STAGE07B_COMPLETED_NO_IMPROVEMENT",
+  "outcome": "D",
+  "outcome_label": "no meaningful improvement",
+  "selected_method": "E2",
+  "decision_status": "STAGE07B_COMPLETED_NO_IMPROVEMENT",
+  "LG_strong": false,
+  "final_evaluation_readiness": "NOT_RECOMMENDED_WITHOUT_FURTHER_EVIDENCE",
+  "protocol_sha256": "a29a6ec8f347b38299ca4e96b103c8353161b2c041c62d792d54b4c81e9d8f65",
+  "completed_runs": 18,
+  "api_spend_usd": 0.0,
+  "heldout_evaluated": false,
+  "integrity": {
+    "historical_checkpoints_unchanged": true,
+    "historical_files_unchanged": true,
+    "knowledge_banks_unchanged": true,
+    "api_ledger_unchanged": true,
+    "changed": [],
+    "new_checkpoints_match_registry": true,
+    "final_status": "STAGE07B_COMPLETED_NO_IMPROVEMENT"
+  },
+  "figures": [
+    "F01_dynamic_architecture",
+    "F02_training_curves",
+    "F03_multiseed_tableA",
+    "F04_tableA_vs_tableB",
+    "F05_comparisons_forest",
+    "F06_per_class_delta_iou",
+    "F07_net_corrected_points",
+    "F08_gate_distribution",
+    "F09_within_vs_between_pair",
+    "F10_learned_vs_prior_magnitude",
+    "F11_gate_relationships",
+    "F12_prior_interventions",
+    "F13_efficiency"
+  ],
+  "tableA_mean_mIoU": {
+    "Toronto3D": {
+      "E2": 0.7788125590866594,
+      "E3_CPAR": 0.7785172003496993,
+      "E4_Rule": 0.7784607467669273,
+      "E4_LG_CPAR": 0.7787780372564072,
+      "E5_Dynamic": 0.7784550444220842,
+      "E6_Dynamic_Rule": 0.7790562847036258,
+      "E6_Dynamic_LG": 0.7785253122956254
+    },
+    "ParisLille3D": {
+      "E2": 0.9128717949222133,
+      "E3_CPAR": 0.9133891440775591,
+      "E4_Rule": 0.913204965074392,
+      "E4_LG_CPAR": 0.9136874777535459,
+      "E5_Dynamic": 0.9127637013517594,
+      "E6_Dynamic_Rule": 0.9129513889768458,
+      "E6_Dynamic_LG": 0.9129572018634793
+    }
+  },
+  "tableA_mean_OA": {
+    "Toronto3D": {
+      "E2": 0.9331072309693345,
+      "E3_CPAR": 0.9323887037452803,
+      "E4_Rule": 0.9315427430882623,
+      "E4_LG_CPAR": 0.9325925637909273,
+      "E5_Dynamic": 0.9322879443707911,
+      "E6_Dynamic_Rule": 0.9340991881971891,
+      "E6_Dynamic_LG": 0.9325578624295886
+    },
+    "ParisLille3D": {
+      "E2": 0.9886377155265181,
+      "E3_CPAR": 0.9887494557211957,
+      "E4_Rule": 0.9886159166741396,
+      "E4_LG_CPAR": 0.9886174341633107,
+      "E5_Dynamic": 0.9885749926407797,
+      "E6_Dynamic_Rule": 0.9886392571028187,
+      "E6_Dynamic_LG": 0.9886158684998803
+    }
+  },
+  "tableB_mean_mIoU": {
+    "Toronto3D": {
+      "E2": 0.7788125590866594,
+      "E3_CPAR": 0.7785172003496993,
+      "E4_Rule": 0.7784607467669273,
+      "E4_LG_CPAR": 0.7787780372564072,
+      "E5_Dynamic": 0.7784550444220842,
+      "E6_Dynamic_Rule": 0.7790562847036258,
+      "E6_Dynamic_LG": 0.7785253122956254
+    },
+    "ParisLille3D": {
+      "E2": 0.9128717949222133,
+      "E3_CPAR": 0.9133891440775591,
+      "E4_Rule": 0.913204965074392,
+      "E4_LG_CPAR": 0.9136874777535459,
+      "E5_Dynamic": 0.9127637013517594,
+      "E6_Dynamic_Rule": 0.9129513889768458,
+      "E6_Dynamic_LG": 0.9129572018634793
+    }
+  }
+}

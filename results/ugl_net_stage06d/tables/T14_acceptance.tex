@@ -1,0 +1,37 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Pre-declared acceptance criteria (per dataset)}
+\label{tab:T14_acceptance}
+\begin{tabular}{lllll}
+\toprule
+dataset & criterion & value & threshold & result \\
+\midrule
+Toronto-3D & C01\_valid\_rate & 1.0000 & >= 0.98 & PASS \\
+Toronto-3D & C02\_B & 3 & >= 6 & FAIL \\
+Toronto-3D & C03\_B\_minus\_C & 1 & >= 3 & FAIL \\
+Toronto-3D & C04\_C\_over\_B & 0.6667 & <= 0.5 & FAIL \\
+Toronto-3D & C05\_hybrid\_gain\_pp & 0.8333 & >= 2.0 & FAIL \\
+Toronto-3D & C06\_ci\_low\_pp & -1.9419 & >= -1.0 & FAIL \\
+Toronto-3D & C07\_net\_vs\_control & 0 & >= 2 & FAIL \\
+Toronto-3D & C08\_matched\_answered\_gap\_pp & 1.8868 & >= -2.0 & PASS \\
+Toronto-3D & C09\_B\_per\_request & 0.0250 & >= 0.05 & FAIL \\
+Toronto-3D & C10\_B\_pairs & 3 & >= 3 & PASS \\
+Toronto-3D & C11\_comparator\_quality & True & frozen sanity checks pass & PASS \\
+Toronto-3D & C12\_stage\_cost & 0.1951 & <= 0.6 & PASS \\
+Toronto-3D & VERDICT &  &  & FAIL \\
+Paris-Lille-3D & C01\_valid\_rate & 1.0000 & >= 0.98 & PASS \\
+Paris-Lille-3D & C02\_B & 2 & >= 6 & FAIL \\
+Paris-Lille-3D & C03\_B\_minus\_C & 0 & >= 3 & FAIL \\
+Paris-Lille-3D & C04\_C\_over\_B & 1.0000 & <= 0.5 & FAIL \\
+Paris-Lille-3D & C05\_hybrid\_gain\_pp & 0.0000 & >= 2.0 & FAIL \\
+Paris-Lille-3D & C06\_ci\_low\_pp & -3.1250 & >= -1.0 & FAIL \\
+Paris-Lille-3D & C07\_net\_vs\_control & 0 & >= 2 & FAIL \\
+Paris-Lille-3D & C08\_matched\_answered\_gap\_pp & 0.0000 & >= -2.0 & PASS \\
+Paris-Lille-3D & C09\_B\_per\_request & 0.0167 & >= 0.05 & FAIL \\
+Paris-Lille-3D & C10\_B\_pairs & 2 & >= 3 & FAIL \\
+Paris-Lille-3D & C11\_comparator\_quality & True & frozen sanity checks pass & PASS \\
+Paris-Lille-3D & C12\_stage\_cost & 0.1951 & <= 0.6 & PASS \\
+Paris-Lille-3D & VERDICT &  &  & FAIL \\
+\bottomrule
+\end{tabular}
+\end{table}

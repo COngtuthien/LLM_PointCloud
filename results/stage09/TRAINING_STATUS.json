@@ -1,0 +1,98 @@
+{
+  "stage": "stage09",
+  "scope": "TRAINING ONLY (development train/validation); no held-out evaluation",
+  "updated": "2026-12-13T20:23:49+07:00",
+  "controller_pid": 3644131,
+  "tmux_session": "<TMUX_SESSION>",
+  "completed_runs": 0,
+  "failed_runs": 0,
+  "total_runs": 4,
+  "final_status": null,
+  "current_run": "ptv3_toronto",
+  "runs": [
+    {
+      "id": "01",
+      "run_name": "ptv3_toronto_seed42",
+      "experiment": "ptv3_approx",
+      "model": "PTv3",
+      "dataset": "Toronto3D",
+      "seed": 42,
+      "status": "RUNNING",
+      "started": "2026-12-13T20:18:46+07:00",
+      "finished": null,
+      "crash_retries": 0,
+      "oom_reductions": 0,
+      "overrides": [],
+      "exit_codes": [
+        null
+      ]
+    },
+    {
+      "id": "02",
+      "run_name": "ptv3_paris_seed42",
+      "experiment": "ptv3_approx",
+      "model": "PTv3",
+      "dataset": "ParisLille3D",
+      "seed": 42,
+      "status": "PENDING",
+      "started": null,
+      "finished": null,
+      "crash_retries": 0,
+      "oom_reductions": 0,
+      "overrides": [],
+      "exit_codes": []
+    },
+    {
+      "id": "03",
+      "run_name": "litept_toronto_seed42",
+      "experiment": "litept_approx",
+      "model": "LitePT",
+      "dataset": "Toronto3D",
+      "seed": 42,
+      "status": "PENDING",
+      "started": null,
+      "finished": null,
+      "crash_retries": 0,
+      "oom_reductions": 0,
+      "overrides": [],
+      "exit_codes": []
+    },
+    {
+      "id": "04",
+      "run_name": "litept_paris_seed42",
+      "experiment": "litept_approx",
+      "model": "LitePT",
+      "dataset": "ParisLille3D",
+      "seed": 42,
+      "status": "PENDING",
+      "started": null,
+      "finished": null,
+      "crash_retries": 0,
+      "oom_reductions": 0,
+      "overrides": [],
+      "exit_codes": []
+    }
+  ],
+  "current_run_status": {
+    "status": "RUNNING",
+    "phase": "train",
+    "epoch": 2,
+    "max_epochs": 100,
+    "step": 100,
+    "steps": 500,
+    "running_train_loss": 0.6425805093348026,
+    "latest_train_loss": 0.5304149839878082,
+    "latest_val_mIoU": 0.6564737568815757,
+    "latest_val_OA": 0.9161858493107922,
+    "best_val_mIoU": 0.6564737568815757,
+    "best_epoch": 2,
+    "heartbeat": "2026-12-13T20:23:44+07:00",
+    "lr": 0.0011,
+    "peak_gpu_mem_gb": 8.82036736
+  },
+  "gpu": {
+    "used_mib": 9910.0,
+    "total_mib": 24576.0,
+    "util": 80.0
+  }
+}

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{P11d\_evidence\_within\_class}
+\label{tab:P11d_evidence_within_class}
+\begin{tabular}{lllllll}
+\toprule
+dataset & ground\_truth & n & distinct\_code\_sets & normalised\_entropy & most\_common\_set & most\_common\_share \\
+\midrule
+ParisLille3D & Barrier & 21 & 17 & 0.905 & CONFLICTING\_EVIDENCE + PLANAR\_SURFACE + RELATIVE\_HEIGHT & 0.143 \\
+ParisLille3D & Building & 64 & 35 & 0.800 & NEIGHBOR\_SUPPORT + PLANAR\_SURFACE + RELATIVE\_HEIGHT & 0.094 \\
+ParisLille3D & Car & 23 & 16 & 0.839 & LOCAL\_GEOMETRY + MODEL\_CONFIDENCE + NEIGHBOR\_SUPPORT + RELATIVE\_HEIGHT & 0.174 \\
+ParisLille3D & Ground & 72 & 20 & 0.581 & NEIGHBOR\_SUPPORT + PLANAR\_SURFACE + RELATIVE\_HEIGHT & 0.292 \\
+ParisLille3D & Natural & 38 & 20 & 0.727 & LOCAL\_GEOMETRY + MODEL\_CONFIDENCE + NEIGHBOR\_SUPPORT + RELATIVE\_HEIGHT & 0.211 \\
+ParisLille3D & Pole & 17 & 15 & 0.932 & ELONGATED\_STRUCTURE + NEIGHBOR\_SUPPORT + VERTICAL\_STRUCTURE & 0.176 \\
+Toronto3D & Building & 86 & 45 & 0.796 & NEIGHBOR\_SUPPORT + RELATIVE\_HEIGHT + VERTICAL\_STRUCTURE & 0.140 \\
+Toronto3D & Car & 13 & 9 & 0.818 & LOCAL\_GEOMETRY + NEIGHBOR\_SUPPORT + RELATIVE\_HEIGHT & 0.231 \\
+Toronto3D & Natural & 60 & 32 & 0.753 & LOCAL\_GEOMETRY + NEIGHBOR\_SUPPORT + RELATIVE\_HEIGHT & 0.183 \\
+Toronto3D & Pole & 14 & 11 & 0.873 & ELONGATED\_STRUCTURE + NEIGHBOR\_SUPPORT + VERTICAL\_STRUCTURE & 0.214 \\
+Toronto3D & Road & 63 & 23 & 0.652 & NEIGHBOR\_SUPPORT + PLANAR\_SURFACE + RELATIVE\_HEIGHT & 0.175 \\
+Toronto3D & Utility\_line & 10 & 9 & 0.940 & ELONGATED\_STRUCTURE + LOCAL\_DENSITY + NEIGHBOR\_SUPPORT + RELATIVE\_HEIGHT & 0.200 \\
+\bottomrule
+\end{tabular}
+\end{table}

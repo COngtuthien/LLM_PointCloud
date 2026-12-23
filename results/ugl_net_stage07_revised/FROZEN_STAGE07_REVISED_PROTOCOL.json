@@ -1,0 +1,1260 @@
+{
+  "stage": "stage07_revised",
+  "method": "LG-CPAR",
+  "frozen_at": "2026-12-13T07:05:36+07:00",
+  "frozen_before": "the first main (non-smoke) training run; no main outcome existed",
+  "experiments": [
+    "E3_CPAR",
+    "E4_Rule",
+    "E4_LG_CPAR"
+  ],
+  "lg_status": "AVAILABLE",
+  "configs": {
+    "common": {
+      "stage": "stage05",
+      "backbone": {
+        "name": "PointNet2_MSG",
+        "frozen": true,
+        "checkpoint": "outputs/previous_work/{dataset}/PointNet2_MSG/checkpoints/best.pth",
+        "inference_protocol": "multipass_r2",
+        "feature": "fp1 output (128-D, input of the segmentation head), mean over the direct R2 predictions of a voxel"
+      },
+      "context": {
+        "neighbourhoods_k": [
+          16,
+          32
+        ],
+        "column_cells_m": [
+          2.0,
+          5.0
+        ],
+        "semantic_source": "frozen structural predictions (no ground truth)"
+      },
+      "model": {
+        "struct_dim": 128,
+        "context_dim": 64,
+        "context_hidden": 128,
+        "class_embedding_dim": 16,
+        "head_hidden": [
+          256,
+          128
+        ],
+        "dropout": 0.1,
+        "init_bias": -2.0
+      },
+      "decision_threshold": 0.5,
+      "gate": {
+        "score": "margin = p_top1 - p_top2 (frozen structural branch)",
+        "unit": "scene-wise voxel budget, stable ascending margin, ties by voxel position",
+        "eval_budgets": [
+          0.02,
+          0.05,
+          0.1
+        ]
+      },
+      "training": {
+        "seeds": [
+          42,
+          123,
+          2027
+        ],
+        "backbone_frozen": true,
+        "min_epochs": 50,
+        "initial_max_epochs": 100,
+        "absolute_max_epochs": 200,
+        "early_stopping": {
+          "enabled": true,
+          "monitor": "val_miou",
+          "mode": "max",
+          "patience": 20,
+          "min_delta": 0.001
+        },
+        "extension": {
+          "enabled": true,
+          "check_epoch": 100,
+          "recent_window": 10,
+          "minimum_recent_gain": 0.001
+        },
+        "optimizer": {
+          "name": "AdamW",
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001
+        },
+        "scheduler": {
+          "name": "cosine",
+          "horizon_epochs": 200,
+          "min_lr": 1e-05,
+          "unit": "epoch"
+        },
+        "batch_size": 16,
+        "points_per_sample": 4096,
+        "steps_per_epoch": 500,
+        "mixed_precision": "bf16",
+        "gradient_clipping": 1.0,
+        "checkpoint_monitor": "val_miou",
+        "save_best": true,
+        "save_last": true,
+        "llm_enabled": false,
+        "loss": {
+          "name": "masked_weighted_bce_top2",
+          "class_weights": "train_inv_sqrt_freq"
+        },
+        "data_device": "auto"
+      },
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "smoke": {
+        "training": {
+          "steps_per_epoch": 5,
+          "min_epochs": 1,
+          "initial_max_epochs": 2,
+          "absolute_max_epochs": 3
+        },
+        "smoke_max_rows": 50000
+      }
+    },
+    "E2": {
+      "experiment": "E2",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05
+    },
+    "E3_CPAR": {
+      "experiment": "E3_CPAR",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05,
+      "training": {
+        "initial_max_epochs": 50,
+        "absolute_max_epochs": 50,
+        "extension": {
+          "enabled": false
+        }
+      },
+      "cpar": {
+        "prior_bank": "neutral",
+        "prior_coef": 0.3,
+        "learned_coef": 0.35,
+        "modulator_hidden": 32,
+        "modulator_activation": "silu",
+        "modulator_init_seed_offset": 7919
+      }
+    },
+    "E4_Rule": {
+      "experiment": "E4_Rule",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05,
+      "training": {
+        "initial_max_epochs": 50,
+        "absolute_max_epochs": 50,
+        "extension": {
+          "enabled": false
+        }
+      },
+      "cpar": {
+        "prior_bank": "rule",
+        "prior_coef": 0.3,
+        "learned_coef": 0.35,
+        "modulator_hidden": 32,
+        "modulator_activation": "silu",
+        "modulator_init_seed_offset": 7919
+      }
+    },
+    "E4_LG_CPAR": {
+      "experiment": "E4_LG_CPAR",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05,
+      "training": {
+        "initial_max_epochs": 50,
+        "absolute_max_epochs": 50,
+        "extension": {
+          "enabled": false
+        }
+      },
+      "cpar": {
+        "prior_bank": "llm",
+        "prior_coef": 0.3,
+        "learned_coef": 0.35,
+        "modulator_hidden": 32,
+        "modulator_activation": "silu",
+        "modulator_init_seed_offset": 7919
+      }
+    },
+    "stage07_revised": {
+      "stage": "stage07_revised",
+      "experiments": [
+        "E3_CPAR",
+        "E4_Rule",
+        "E4_LG_CPAR"
+      ],
+      "datasets": [
+        "Toronto3D",
+        "ParisLille3D"
+      ],
+      "seeds": [
+        42,
+        123,
+        2027
+      ],
+      "run_order": "per dataset (Toronto3D, ParisLille3D) -> per seed (42, 123, 2027) -> E3_CPAR, E4_Rule, E4_LG_CPAR",
+      "budget": {
+        "entry_prefix": "s07r_",
+        "stage_cap_usd": 2.0,
+        "sub_budgets_usd": {
+          "connectivity": 0.1,
+          "generation": 0.7,
+          "review": 0.7,
+          "retry_and_reserve": 0.5
+        }
+      },
+      "evaluation": {
+        "primary": {
+          "budget": 0.05,
+          "threshold": 0.5
+        },
+        "secondary_operating_points_source": "results/ugl_net_stage05b/SELECTED_E2_PROTOCOL.json",
+        "validation_only": true,
+        "heldout": "never"
+      },
+      "comparison": {
+        "tie_tolerance_pp": 0.05,
+        "meaningful_gain_pp": 0.1,
+        "oa_tolerance_pp": 0.1,
+        "min_seed_wins": 2,
+        "block_bootstrap": {
+          "block_m": 20.0,
+          "reps": 1000,
+          "seed": 20261213
+        }
+      },
+      "interventions": {
+        "shuffle_seed": 20261213,
+        "banks": [
+          "llm",
+          "neutral",
+          "rule",
+          "shuffled_llm"
+        ]
+      },
+      "efficiency": {
+        "warmup_iters": 3,
+        "timed_iters": 10
+      }
+    },
+    "semantic_knowledge_openai": {
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "model_allowlist": [
+        "gpt-6.1-terra"
+      ],
+      "model_verification": "developers.openai.com/api/docs/models/gpt-6.1-terra read 2026-12-13 (HTTP 200): only snapshot gpt-6.1-terra; Responses + Batch supported; structured_outputs supported; reasoning.effort none|low|medium(default)| high|xhigh|max; 128,000 max output tokens.",
+      "endpoint": "/v1/responses",
+      "store": false,
+      "mode": "batch",
+      "generation": {
+        "prompt_version": "cpar_semantic_prior_v1",
+        "reasoning_effort": "medium",
+        "max_output_tokens": 2500
+      },
+      "review": {
+        "prompt_version": "cpar_semantic_review_v1",
+        "reasoning_effort": "medium",
+        "max_output_tokens": 2000
+      },
+      "retry": {
+        "max_output_tokens": 4000
+      },
+      "connectivity_test": {
+        "mode": "standard",
+        "pairs": [
+          "Toronto3D:Building__Fence"
+        ],
+        "also_review": true
+      },
+      "resolution": {
+        "deterministic_checks": [
+          "pair identity",
+          "all groups exactly once (schema-enforced)",
+          "ratings integer 0-4",
+          "distinguishability enum",
+          "no unknown keys",
+          "response complete"
+        ],
+        "schema_failure": "one retry request (retry max_output_tokens); still failing -> neutral fallback (UNRESOLVED)",
+        "review_verdict_consistent_or_minor": "retain the generated ratings unchanged",
+        "review_verdict_major_contradiction": "one bounded regeneration with the reviewer's generic issue list as feedback; a regenerated entry that passes the deterministic checks replaces the original (no second review); otherwise neutral fallback (UNRESOLVED)",
+        "review_missing_or_invalid": "retain the generated ratings (review counted as unavailable)",
+        "fallback": "neutral ratings (all 2 -> zero prior vector); counted in coverage statistics",
+        "incomplete_bank_threshold_fraction": 0.05
+      },
+      "batch": {
+        "completion_window": "24h",
+        "output_expires_after_s": 172800,
+        "poll_interval_s": 120,
+        "max_wait_s": 93600
+      }
+    },
+    "rule_prior": {
+      "version": "rule_prior_v1",
+      "group_property": {
+        "linearity": "elongation",
+        "planarity": "planarity",
+        "scattering": "irregularity",
+        "orientation": "verticality",
+        "local_extent": "cross_section_thickness",
+        "density": "sensor_proximity",
+        "local_vertical_offset": "vertical_extent",
+        "column_height": "height_above_ground",
+        "semantic_context": "ZONE",
+        "candidate_support": "CONSTANT_2"
+      },
+      "properties": {
+        "elongation": "thin, line-like structure (wires, poles)",
+        "planarity": "locally flat surface (ground, facades, car bodies)",
+        "irregularity": "irregular, volumetric scatter (foliage, people)",
+        "verticality": "vertical surfaces / vertical principal axis",
+        "cross_section_thickness": "local thickness of the structure across its thinnest direction",
+        "sensor_proximity": "typical closeness to a street-level mobile scanner (drives point spacing)",
+        "vertical_extent": "local vertical span of the object around a point",
+        "height_above_ground": "typical elevation of the object's points above the local ground"
+      },
+      "classes": {
+        "Toronto3D": {
+          "Road": {
+            "elongation": 0,
+            "planarity": 4,
+            "irregularity": 0,
+            "verticality": 0,
+            "cross_section_thickness": 0,
+            "sensor_proximity": 4,
+            "vertical_extent": 0,
+            "height_above_ground": 0,
+            "zone": "ground"
+          },
+          "Road_marking": {
+            "elongation": 0,
+            "planarity": 4,
+            "irregularity": 0,
+            "verticality": 0,
+            "cross_section_thickness": 0,
+            "sensor_proximity": 4,
+            "vertical_extent": 0,
+            "height_above_ground": 0,
+            "zone": "ground"
+          },
+          "Natural": {
+            "elongation": 1,
+            "planarity": 0,
+            "irregularity": 4,
+            "verticality": 2,
+            "cross_section_thickness": 4,
+            "sensor_proximity": 2,
+            "vertical_extent": 3,
+            "height_above_ground": 3,
+            "zone": "vegetation"
+          },
+          "Building": {
+            "elongation": 0,
+            "planarity": 4,
+            "irregularity": 1,
+            "verticality": 4,
+            "cross_section_thickness": 1,
+            "sensor_proximity": 2,
+            "vertical_extent": 4,
+            "height_above_ground": 4,
+            "zone": "facade"
+          },
+          "Utility_line": {
+            "elongation": 4,
+            "planarity": 0,
+            "irregularity": 1,
+            "verticality": 0,
+            "cross_section_thickness": 0,
+            "sensor_proximity": 0,
+            "vertical_extent": 0,
+            "height_above_ground": 4,
+            "zone": "overhead"
+          },
+          "Pole": {
+            "elongation": 3,
+            "planarity": 1,
+            "irregularity": 1,
+            "verticality": 4,
+            "cross_section_thickness": 2,
+            "sensor_proximity": 2,
+            "vertical_extent": 4,
+            "height_above_ground": 3,
+            "zone": "street_furniture"
+          },
+          "Car": {
+            "elongation": 0,
+            "planarity": 2,
+            "irregularity": 2,
+            "verticality": 2,
+            "cross_section_thickness": 2,
+            "sensor_proximity": 3,
+            "vertical_extent": 2,
+            "height_above_ground": 1,
+            "zone": "vehicle"
+          },
+          "Fence": {
+            "elongation": 1,
+            "planarity": 3,
+            "irregularity": 2,
+            "verticality": 4,
+            "cross_section_thickness": 1,
+            "sensor_proximity": 3,
+            "vertical_extent": 2,
+            "height_above_ground": 1,
+            "zone": "street_furniture"
+          }
+        },
+        "ParisLille3D": {
+          "Ground": {
+            "elongation": 0,
+            "planarity": 4,
+            "irregularity": 0,
+            "verticality": 0,
+            "cross_section_thickness": 0,
+            "sensor_proximity": 4,
+            "vertical_extent": 0,
+            "height_above_ground": 0,
+            "zone": "ground"
+          },
+          "Building": {
+            "elongation": 0,
+            "planarity": 4,
+            "irregularity": 1,
+            "verticality": 4,
+            "cross_section_thickness": 1,
+            "sensor_proximity": 2,
+            "vertical_extent": 4,
+            "height_above_ground": 4,
+            "zone": "facade"
+          },
+          "Pole": {
+            "elongation": 3,
+            "planarity": 1,
+            "irregularity": 1,
+            "verticality": 4,
+            "cross_section_thickness": 2,
+            "sensor_proximity": 2,
+            "vertical_extent": 4,
+            "height_above_ground": 3,
+            "zone": "street_furniture"
+          },
+          "Bollard": {
+            "elongation": 2,
+            "planarity": 1,
+            "irregularity": 2,
+            "verticality": 4,
+            "cross_section_thickness": 2,
+            "sensor_proximity": 3,
+            "vertical_extent": 1,
+            "height_above_ground": 1,
+            "zone": "street_furniture"
+          },
+          "Trash_can": {
+            "elongation": 0,
+            "planarity": 2,
+            "irregularity": 2,
+            "verticality": 3,
+            "cross_section_thickness": 3,
+            "sensor_proximity": 3,
+            "vertical_extent": 1,
+            "height_above_ground": 1,
+            "zone": "street_furniture"
+          },
+          "Barrier": {
+            "elongation": 1,
+            "planarity": 3,
+            "irregularity": 2,
+            "verticality": 4,
+            "cross_section_thickness": 1,
+            "sensor_proximity": 3,
+            "vertical_extent": 2,
+            "height_above_ground": 1,
+            "zone": "street_furniture"
+          },
+          "Pedestrian": {
+            "elongation": 1,
+            "planarity": 1,
+            "irregularity": 3,
+            "verticality": 4,
+            "cross_section_thickness": 3,
+            "sensor_proximity": 3,
+            "vertical_extent": 2,
+            "height_above_ground": 2,
+            "zone": "person"
+          },
+          "Car": {
+            "elongation": 0,
+            "planarity": 2,
+            "irregularity": 2,
+            "verticality": 2,
+            "cross_section_thickness": 2,
+            "sensor_proximity": 3,
+            "vertical_extent": 2,
+            "height_above_ground": 1,
+            "zone": "vehicle"
+          },
+          "Natural": {
+            "elongation": 1,
+            "planarity": 0,
+            "irregularity": 4,
+            "verticality": 2,
+            "cross_section_thickness": 4,
+            "sensor_proximity": 2,
+            "vertical_extent": 3,
+            "height_above_ground": 3,
+            "zone": "vegetation"
+          }
+        }
+      },
+      "xyz_indistinguishable_pairs": {
+        "Toronto3D": [
+          [
+            "Road",
+            "Road_marking"
+          ]
+        ],
+        "ParisLille3D": []
+      },
+      "limitations": [
+        "archetypes are coarse typical properties, not measured distributions; real objects vary (e.g. hedges vs trees)",
+        "the property -> feature-group mapping is one simple convention among several plausible ones",
+        "local descriptors see only a small neighbourhood, so whole-object properties are only partly observable",
+        "written by an AI coding agent from general geometric knowledge; not reviewed by an independent human expert"
+      ]
+    }
+  },
+  "config_sha256": {
+    "common": "d6ec2a6d237aeafac8771e3b25b46dd8e0994909ee5318388da3aca59f9868f0",
+    "E2": "99f5232c874669681ef3e3f380aef1477983e0aee5c39589a8ab12e3964ae818",
+    "E3_CPAR": "95dd3341945bbe3e13044367502e84b27f7aa8c53ec04e4d0e408a8d7066e92f",
+    "E4_Rule": "a0e68c9181d4e72fcf2c12a861aeaee35173c36ad409a061f43d02f4a8f1652c",
+    "E4_LG_CPAR": "7298d5b812ede21c48081e9842bac25f414f1835d378c1aefcee36f2a4527ba5",
+    "stage07_revised": "0f0f8d459910962625664057008011130c9024e77fda5bf191492fc0b5dfd984",
+    "semantic_knowledge_openai": "a232adebb3a9831691376b20a20576d2bb7e460def1f93f503216aa4d80f9772",
+    "rule_prior": "f5a69ecd674d84f6e918a0f0e7829012ad8c9fb68d863146fc4e90ad4a4c9396"
+  },
+  "pregeneration_record": {
+    "stage": "stage07_revised",
+    "frozen_before": "any Stage 07 Revised API request",
+    "time": "2026-12-13T06:51:10+07:00",
+    "sha256": {
+      "feature_groups_Toronto3D": "66f1d7cbdb5c6f27c1e97bd7878537a8e651e1bf0b40c9607a80183d4666b0b8",
+      "feature_groups_ParisLille3D": "3ecc068f8f186c7e3505ed15d48cddbf7823f8a384e81921b8f2ca5acc8c3d46",
+      "neutral_bank_Toronto3D": "705fa448b63dd9a60974b64d1d3b7ba6a336cee70891dc2c08203ba73d65555d",
+      "neutral_bank_ParisLille3D": "b252348c2b437ee9aeca3695310c97cffce7caf225420ed9f0a83d0af6b45cbb",
+      "rule_bank_Toronto3D": "a2b116b829c71d1aef1ff5a8514987221f1a7d17ea518341fcfce1f42ef781ea",
+      "rule_bank_ParisLille3D": "6f59e17a2ed0628a0a09524ee688a3378fa34df5c0558d1f2ea2abf0a7b8547a",
+      "rule_prior_yaml": "f5a69ecd674d84f6e918a0f0e7829012ad8c9fb68d863146fc4e90ad4a4c9396",
+      "semantic_config": "a232adebb3a9831691376b20a20576d2bb7e460def1f93f503216aa4d80f9772",
+      "semantic_prompts_py": "c5b63b71db5a566fec818e3fcfa16af5110f856083e5f718cdcbad1ae612236e",
+      "semantic_schema_py": "299f2ead4a783ad1245a56469552d3ea024ffac5378fa74e4b11f5b3adee6c90",
+      "semantic_generation_py": "03afa19a7166c6001d868b8c483a9b972562fb38f4e739895e61814261239e6c",
+      "prior_bank_py": "e9e57026b67e7abd9939a989dab10e6d7313029590275083908345f5e2cc9b7e",
+      "rule_bank_py": "51530debe0218f5ca1dc99203e3a7432997d27574a82916bee515e9c4282eef6"
+    },
+    "bank_content_sha256": {
+      "neutral_Toronto3D": "ebb181ff3e88e5d6159004071815acb5463ba1013d217900a16977204a798d0c",
+      "neutral_ParisLille3D": "14af8c037ef912c4c4da84ff4500afa2091c5b9f22021a85a054e6055421f146",
+      "rule_Toronto3D": "e00024f627cb16832137a14d7a6ee203d82b4a885aea30de52daca240030b21a",
+      "rule_ParisLille3D": "9c05c51dcb71b3f9c0bf1a5eeab2f4ef4f1b36184b713f4725eac1315eff5b79"
+    },
+    "git_commit": "b2db547de4ebc6fe41863a73ee5f2ca31d15e616"
+  },
+  "frozen_banks": {
+    "time": "2026-12-13T07:03:17+07:00",
+    "frozen_before": "any E4-LG-CPAR training and any Stage 07 Revised main training",
+    "bank_file_sha256": {
+      "neutral|Toronto3D": "705fa448b63dd9a60974b64d1d3b7ba6a336cee70891dc2c08203ba73d65555d",
+      "neutral|ParisLille3D": "b252348c2b437ee9aeca3695310c97cffce7caf225420ed9f0a83d0af6b45cbb",
+      "rule|Toronto3D": "a2b116b829c71d1aef1ff5a8514987221f1a7d17ea518341fcfce1f42ef781ea",
+      "rule|ParisLille3D": "6f59e17a2ed0628a0a09524ee688a3378fa34df5c0558d1f2ea2abf0a7b8547a",
+      "llm|Toronto3D": "b5967f7702c9159302a7aa099bf7107a1005c2009c2fb018c63cfa7c72266c32",
+      "llm|ParisLille3D": "9ded6ba7c39717b773e2690ab859fb483152491cb9f7209b901e70b772755019"
+    },
+    "bank_content_sha256": {
+      "neutral|Toronto3D": "ebb181ff3e88e5d6159004071815acb5463ba1013d217900a16977204a798d0c",
+      "neutral|ParisLille3D": "14af8c037ef912c4c4da84ff4500afa2091c5b9f22021a85a054e6055421f146",
+      "rule|Toronto3D": "e00024f627cb16832137a14d7a6ee203d82b4a885aea30de52daca240030b21a",
+      "rule|ParisLille3D": "9c05c51dcb71b3f9c0bf1a5eeab2f4ef4f1b36184b713f4725eac1315eff5b79",
+      "llm|Toronto3D": "d9fceb060fc871569615d1d580a865d8cd85e0bcd3bd4715a7a24f4ad10c7dfc",
+      "llm|ParisLille3D": "ad68625f5b972eeb813c02b676c9d676edccaa8cf3e8a24cd4140a9920c84223"
+    },
+    "pregeneration_record_sha256": "c180d8adb6daf9c39e6f769e5900dbb62020ac70876a229566f85c8b6ff954ea",
+    "git_commit": "a649ed6847bf31c8499aab79d9c962b12d4185ae"
+  },
+  "knowledge_bank_status": {
+    "generation": {
+      "requests": 64,
+      "status_counts": {
+        "VALID": 64
+      }
+    },
+    "time": "2026-12-13T07:03:17+07:00",
+    "retry": {
+      "requests": 0,
+      "valid": 0
+    },
+    "review": {
+      "requests": 64,
+      "valid": 64,
+      "verdicts": {
+        "CONSISTENT": 60,
+        "MINOR_ISSUES": 3,
+        "MAJOR_CONTRADICTION": 1
+      }
+    },
+    "regeneration": {
+      "requests": 1,
+      "valid": 1
+    },
+    "resolution": {
+      "Toronto3D": {
+        "pairs": 28,
+        "fallback": 0,
+        "fallback_fraction": 0.0,
+        "incomplete_bank": false,
+        "sources": {
+          "generation": 27,
+          "retry": 0,
+          "regenerated_after_review": 1,
+          "neutral_fallback": 0
+        },
+        "verdicts": {
+          "CONSISTENT": 26,
+          "MINOR_ISSUES": 1,
+          "MAJOR_CONTRADICTION": 1,
+          "REVIEW_UNAVAILABLE": 0
+        }
+      },
+      "ParisLille3D": {
+        "pairs": 36,
+        "fallback": 0,
+        "fallback_fraction": 0.0,
+        "incomplete_bank": false,
+        "sources": {
+          "generation": 36,
+          "retry": 0,
+          "regenerated_after_review": 0,
+          "neutral_fallback": 0
+        },
+        "verdicts": {
+          "CONSISTENT": 34,
+          "MINOR_ISSUES": 2,
+          "MAJOR_CONTRADICTION": 0,
+          "REVIEW_UNAVAILABLE": 0
+        }
+      },
+      "total": {
+        "pairs": 64,
+        "fallback": 0,
+        "fallback_fraction": 0.0,
+        "incomplete_bank": false
+      }
+    },
+    "qc_flags": {
+      "strong_modality_mentions": 1,
+      "dataset_specific_wording": 1
+    }
+  },
+  "architecture_verification": {
+    "checks": {
+      "Toronto3D/E3_CPAR/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E3_CPAR: prior buffer finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E3_CPAR: prior not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D: neutral bank is zero": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E3_CPAR/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/seed42: identity E3(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "Toronto3D/E3_CPAR/seed42: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule: prior buffer finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule: prior not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule/seed42: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR: prior buffer finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR: prior not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR/seed42: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/seed42: identical modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E3_CPAR": "55f90a02f0736da5f2270428d8d4366e02b0d695f73febcfccda7ff736148a0f",
+          "E4_Rule": "55f90a02f0736da5f2270428d8d4366e02b0d695f73febcfccda7ff736148a0f",
+          "E4_LG_CPAR": "55f90a02f0736da5f2270428d8d4366e02b0d695f73febcfccda7ff736148a0f"
+        }
+      },
+      "Toronto3D/E3_CPAR/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E3_CPAR/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/seed123: identity E3(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "Toronto3D/E3_CPAR/seed123: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule/seed123: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR/seed123: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/seed123: identical modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E3_CPAR": "a90800101e30f3ebc5a30f5686064871ae752c2ace34a384394daa14a50b4dbc",
+          "E4_Rule": "a90800101e30f3ebc5a30f5686064871ae752c2ace34a384394daa14a50b4dbc",
+          "E4_LG_CPAR": "a90800101e30f3ebc5a30f5686064871ae752c2ace34a384394daa14a50b4dbc"
+        }
+      },
+      "Toronto3D/E3_CPAR/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E3_CPAR/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/seed2027: identity E3(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "Toronto3D/E3_CPAR/seed2027: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_Rule/seed2027: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E4_LG_CPAR/seed2027: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/seed2027: identical modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E3_CPAR": "3b2377b8d2c45af3b385de3239d313257f129ad6b3591f2b7dfdf616c5596baa",
+          "E4_Rule": "3b2377b8d2c45af3b385de3239d313257f129ad6b3591f2b7dfdf616c5596baa",
+          "E4_LG_CPAR": "3b2377b8d2c45af3b385de3239d313257f129ad6b3591f2b7dfdf616c5596baa"
+        }
+      },
+      "ParisLille3D/E3_CPAR/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E3_CPAR: prior buffer finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E3_CPAR: prior not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D: neutral bank is zero": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E3_CPAR/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/seed42: identity E3(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "ParisLille3D/E3_CPAR/seed42: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule: prior buffer finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule: prior not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule/seed42: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR: prior buffer finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR: prior not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR/seed42: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/seed42: identical modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E3_CPAR": "55f90a02f0736da5f2270428d8d4366e02b0d695f73febcfccda7ff736148a0f",
+          "E4_Rule": "55f90a02f0736da5f2270428d8d4366e02b0d695f73febcfccda7ff736148a0f",
+          "E4_LG_CPAR": "55f90a02f0736da5f2270428d8d4366e02b0d695f73febcfccda7ff736148a0f"
+        }
+      },
+      "ParisLille3D/E3_CPAR/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E3_CPAR/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/seed123: identity E3(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "ParisLille3D/E3_CPAR/seed123: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule/seed123: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR/seed123: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/seed123: identical modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E3_CPAR": "a90800101e30f3ebc5a30f5686064871ae752c2ace34a384394daa14a50b4dbc",
+          "E4_Rule": "a90800101e30f3ebc5a30f5686064871ae752c2ace34a384394daa14a50b4dbc",
+          "E4_LG_CPAR": "a90800101e30f3ebc5a30f5686064871ae752c2ace34a384394daa14a50b4dbc"
+        }
+      },
+      "ParisLille3D/E3_CPAR/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E3_CPAR/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/seed2027: identity E3(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "ParisLille3D/E3_CPAR/seed2027: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_Rule/seed2027: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E4_LG_CPAR/seed2027: gradient reaches modulator": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/seed2027: identical modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E3_CPAR": "3b2377b8d2c45af3b385de3239d313257f129ad6b3591f2b7dfdf616c5596baa",
+          "E4_Rule": "3b2377b8d2c45af3b385de3239d313257f129ad6b3591f2b7dfdf616c5596baa",
+          "E4_LG_CPAR": "3b2377b8d2c45af3b385de3239d313257f129ad6b3591f2b7dfdf616c5596baa"
+        }
+      },
+      "Toronto3D: equal trainable parameter count across variants and seeds": {
+        "ok": true,
+        "detail": [
+          110251
+        ]
+      },
+      "ParisLille3D: equal trainable parameter count across variants and seeds": {
+        "ok": true,
+        "detail": [
+          110539
+        ]
+      }
+    },
+    "failed": [],
+    "identity_tolerance": 1e-06,
+    "variants": [
+      "E3_CPAR",
+      "E4_Rule",
+      "E4_LG_CPAR"
+    ],
+    "modulator_init_Toronto3D_seed42": "55f90a02f0736da5f2270428d8d4366e02b0d695f73febcfccda7ff736148a0f",
+    "e2_initial_trainable_sha256_Toronto3D_seed42": "1d19c207f5b153aa4117e1056f5ab7e13383d55b0afca0ccd7328799e55067d7",
+    "modulator_init_Toronto3D_seed123": "a90800101e30f3ebc5a30f5686064871ae752c2ace34a384394daa14a50b4dbc",
+    "e2_initial_trainable_sha256_Toronto3D_seed123": "1a82a0590c2a906c3fd655024aeb98accba0b90e58bb505def1acd4f9fddc2a0",
+    "modulator_init_Toronto3D_seed2027": "3b2377b8d2c45af3b385de3239d313257f129ad6b3591f2b7dfdf616c5596baa",
+    "e2_initial_trainable_sha256_Toronto3D_seed2027": "90e5bd922aed5a667ccb983bf1007b3140f8b78b04800b05e26d2fd1cd8206de",
+    "e2_trainable_parameters_Toronto3D": 108865,
+    "modulator_init_ParisLille3D_seed42": "55f90a02f0736da5f2270428d8d4366e02b0d695f73febcfccda7ff736148a0f",
+    "e2_initial_trainable_sha256_ParisLille3D_seed42": "6c6625381c0bc4c0fd957333be5c40d2cabe75437e380c0a29ab19c5b9864db1",
+    "modulator_init_ParisLille3D_seed123": "a90800101e30f3ebc5a30f5686064871ae752c2ace34a384394daa14a50b4dbc",
+    "e2_initial_trainable_sha256_ParisLille3D_seed123": "a8d069809a7f4a104bec5e2c351dabad4fb3ba6f34e0fca9f906952a8345f175",
+    "modulator_init_ParisLille3D_seed2027": "3b2377b8d2c45af3b385de3239d313257f129ad6b3591f2b7dfdf616c5596baa",
+    "e2_initial_trainable_sha256_ParisLille3D_seed2027": "e3db7cf8ed945422736ba2ff3bce767877223aa970321c58bbc8782937bf128f",
+    "e2_trainable_parameters_ParisLille3D": 109153,
+    "trainable_parameters": {
+      "Toronto3D": 110251,
+      "ParisLille3D": 110539
+    },
+    "e2_trainable_parameters": {
+      "Toronto3D": 108865,
+      "ParisLille3D": 109153
+    },
+    "overhead": {
+      "Toronto3D": 1386,
+      "ParisLille3D": 1386
+    },
+    "n_checked": 18,
+    "identity_max_abs_diff": 0.0,
+    "passed": true
+  },
+  "cpar_code_hash": "88b491c132b193f1",
+  "code_sha256": {
+    "src/ugl_net/cpar/feature_groups.py": "7e442190b5a5b507107935cf6437b692234ef090be8d81c72f965a204542d129",
+    "src/ugl_net/cpar/prior_bank.py": "e9e57026b67e7abd9939a989dab10e6d7313029590275083908345f5e2cc9b7e",
+    "src/ugl_net/cpar/rule_bank.py": "51530debe0218f5ca1dc99203e3a7432997d27574a82916bee515e9c4282eef6",
+    "src/ugl_net/cpar/modulation.py": "1362f7539b25a31f39fe7fb7843df6c3159f083f41fd94571b734ea1b3d2e4ad",
+    "src/ugl_net/cpar/model.py": "3c4fabf558cdb55645f8473b3bf2f28d00c7ae3bf6207dcbe3e0a98d7e440fad",
+    "src/ugl_net/cpar/trainer.py": "90a637ac1077bb22ddc93c041d7f377278adaa58a44548336614bc4c5d1377f6",
+    "src/ugl_net/cpar/analysis.py": "704cde05b9c85aa37e9b3ff789347727f38f1ca8621d19d7c5b6b214ac1312b8",
+    "src/ugl_net/cpar/decision.py": "578a9fafb89ce053ae868b153f25686940d9ca52b8cc7699dba727478602e7bb",
+    "src/ugl_net/cpar/semantic_prompts.py": "c5b63b71db5a566fec818e3fcfa16af5110f856083e5f718cdcbad1ae612236e",
+    "src/ugl_net/cpar/semantic_schema.py": "299f2ead4a783ad1245a56469552d3ea024ffac5378fa74e4b11f5b3adee6c90",
+    "src/ugl_net/cpar/semantic_generation.py": "03afa19a7166c6001d868b8c483a9b972562fb38f4e739895e61814261239e6c",
+    "src/ugl_net/trainer.py": "4d2eeca606df6a95e1c5a9fb0a0c967ef681bdd415824438391b79dee75c616a",
+    "src/ugl_net/losses.py": "2fbb0f0aa89aafdcec5aadb2503c6c8642e58e2407f13deb193629f395ce2559",
+    "src/ugl_net/dataset.py": "3a56eb5f20f344c0721d2c3eaa74dd4f4ff3c946fb593cdd959345f83f421418",
+    "src/ugl_net/evaluation.py": "af9732e61100660c11a35e7aec25eefc3cb2e7ea37458029c8d9814472e5719b",
+    "src/models/ugl_net.py": "06c81b1503e4388d6ed2c1a9370fb9c80eb87a8d532f1910e0cc46d8f9fd8adf",
+    "src/ugl_net/stage07_revised.py": "f66b276ba560ddf97e07881072274e34ba883527c23529cab0039932104e2a05"
+  },
+  "seeds": [
+    42,
+    123,
+    2027
+  ],
+  "datasets": [
+    "Toronto3D",
+    "ParisLille3D"
+  ],
+  "run_order": [
+    [
+      "E3_CPAR",
+      "Toronto3D",
+      42
+    ],
+    [
+      "E4_Rule",
+      "Toronto3D",
+      42
+    ],
+    [
+      "E4_LG_CPAR",
+      "Toronto3D",
+      42
+    ],
+    [
+      "E3_CPAR",
+      "Toronto3D",
+      123
+    ],
+    [
+      "E4_Rule",
+      "Toronto3D",
+      123
+    ],
+    [
+      "E4_LG_CPAR",
+      "Toronto3D",
+      123
+    ],
+    [
+      "E3_CPAR",
+      "Toronto3D",
+      2027
+    ],
+    [
+      "E4_Rule",
+      "Toronto3D",
+      2027
+    ],
+    [
+      "E4_LG_CPAR",
+      "Toronto3D",
+      2027
+    ],
+    [
+      "E3_CPAR",
+      "ParisLille3D",
+      42
+    ],
+    [
+      "E4_Rule",
+      "ParisLille3D",
+      42
+    ],
+    [
+      "E4_LG_CPAR",
+      "ParisLille3D",
+      42
+    ],
+    [
+      "E3_CPAR",
+      "ParisLille3D",
+      123
+    ],
+    [
+      "E4_Rule",
+      "ParisLille3D",
+      123
+    ],
+    [
+      "E4_LG_CPAR",
+      "ParisLille3D",
+      123
+    ],
+    [
+      "E3_CPAR",
+      "ParisLille3D",
+      2027
+    ],
+    [
+      "E4_Rule",
+      "ParisLille3D",
+      2027
+    ],
+    [
+      "E4_LG_CPAR",
+      "ParisLille3D",
+      2027
+    ]
+  ],
+  "primary_metric": "full-resolution validation mIoU (raw-point weighted), gate 5 %, threshold 0.5",
+  "checkpoint_selection": "best validation mIoU at the primary setting (historical E2 rule)",
+  "secondary_operating_points": "Stage 05B calibrated points, identical for every method",
+  "statistics": {
+    "tie_tolerance_pp": 0.05,
+    "meaningful_gain_pp": 0.1,
+    "oa_tolerance_pp": 0.1,
+    "min_seed_wins": 2,
+    "block_bootstrap": {
+      "block_m": 20.0,
+      "reps": 1000,
+      "seed": 20261213
+    }
+  },
+  "comparisons": {
+    "A": "E3_CPAR - E2",
+    "B": "E4_Rule - E3_CPAR",
+    "C": "E4_LG_CPAR - E3_CPAR",
+    "D": "E4_LG_CPAR - E4_Rule"
+  },
+  "decision_rules": {
+    "units": "percentage points of full-resolution validation mIoU / OA; seed-paired differences (same seed)",
+    "tie": "|delta| <= tie_tolerance_pp (0.05) counts as a tie",
+    "win": "delta > tie_tolerance_pp",
+    "acceptable_improvement(variant)": "mean dmIoU vs E2 >= meaningful_gain_pp (0.10) on at least one dataset AND on no dataset mean dmIoU < -0.10 pp or mean OA < E2 mean OA - oa_tolerance_pp (0.10)",
+    "LG_strong(dataset)": "mean(LG - E3) >= 0.10 and mean(LG - Rule) >= 0.10, LG wins >= 2/3 seeds in both comparisons, and mean OA(LG) >= mean OA(E2) - 0.10",
+    "order": [
+      "E: no variant has an acceptable improvement",
+      "A: LG_strong on both datasets",
+      "B: LG_strong on exactly one dataset",
+      "D: on both datasets mean(E3) >= max(mean Rule, mean LG) - 0.10 (learned modulation sufficient)",
+      "C: otherwise (the rule prior performs similarly to or better than the GPT prior)"
+    ],
+    "selection": {
+      "A": "E4_LG_CPAR",
+      "B": "highest dataset-averaged mean mIoU among variants with an acceptable improvement (ties <= 0.05 pp -> simpler: E3 < Rule < LG)",
+      "C": "E4_Rule if mean(Rule - E3) >= 0.10 on both datasets else E3_CPAR",
+      "D": "E3_CPAR",
+      "E": "E2"
+    },
+    "stage08_readiness": "selected != E2 and mean dmIoU vs E2 >= 0.10 on BOTH datasets with acceptable OA; otherwise not recommended without further evidence (decision for the research owner)"
+  },
+  "budget": {
+    "entry_prefix": "s07r_",
+    "stage_cap_usd": 2.0,
+    "sub_budgets_usd": {
+      "connectivity": 0.1,
+      "generation": 0.7,
+      "review": 0.7,
+      "retry_and_reserve": 0.5
+    }
+  },
+  "heldout": "never evaluated in Stage 07 Revised"
+}

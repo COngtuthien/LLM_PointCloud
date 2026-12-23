@@ -1,0 +1,5 @@
+scenario,requests,usd,eligible_targets,note,eligible_targets_policyA,eligible_targets_policyB,usd_per_request
+historical (actual),499,0.47570599999999996,,Stage 06 preflight + prompt development + pilot,,,
+S1 fresh complementary pilot (2 datasets),480,0.45844194050343245,,assessment only; no training targets,,,
+S2 = S1 + B+ generation with the usable budget (Batch),2782,2.8243,,usable = remaining 3.82 - reserve 1.00 USD; yields from the natural pilot,1299.4752377597745,16.51169425854174,
+"S3 semantic pilot + C generation (Batch, conservative)",1236,2.8243,,"assumes 450 output tokens, +350 input tokens per request",577.3369496301514,,0.0019138764302059498

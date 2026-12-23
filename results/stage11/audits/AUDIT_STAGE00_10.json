@@ -1,0 +1,1048 @@
+{
+  "created": "2026-12-18T00:23:07+07:00",
+  "local_git": {
+    "head_commit": "6cba8440d24c49c2468c648979c59d23931189a4",
+    "branch": "research/ugl-net-stage05",
+    "recent_commits": [
+      "6cba844 Stage 09: PTv3 and LitePT-S baselines (training only), preflight and detached controller",
+      "2beb1aa Stage 08: final held-out results, recovery record and offline interactive research report",
+      "694e78d Stage 08: held-out evaluation pipeline; frozen protocol (sha256 ce83d468) before the first new held-out metric",
+      "e7b75ec Stage 07B: final results \u00e2\u20ac\u201d outcome D, no meaningful improvement (E2 kept), USD 0.00",
+      "360197c Stage 07B: report layout fixes (F01 schematic, footnote margins, local figure saving, n-seed offsets)",
+      "c118cac Stage 07B: Dynamic LG-CPAR implementation; frozen protocol (sha256 a29a6ec8) before the first main run",
+      "b93168f Stage 07 Revised: post-hoc adaptive-extension check (amendment, supplementary)",
+      "e50c8bb Stage 07 Revised: final results \u00e2\u20ac\u201d outcome E, no meaningful improvement (E2 kept)",
+      "4560a80 Stage 07 Revised: frozen main protocol (sha256 9deaa738) before the first main training run",
+      "2848fe6 Stage 07 Revised: LG-CPAR implementation; rule/neutral banks frozen before any API request",
+      "ca26103 Stage 06D: final pilot results \u00e2\u20ac\u201d teacher direction rejected (outcome C)",
+      "318d6e0 Stage 06D: frozen spatially disjoint pilot protocol and implementation"
+    ],
+    "status_short": [
+      "M THIRD_PARTY_NOTICES.md",
+      " M docs/RESEARCH_LOG.md",
+      " M scripts/generate_complete_research_html.py",
+      " M scripts/report_assets/report.css",
+      "?? docs/LG_CPAR_draft.pdf",
+      "?? docs/Pics/",
+      "?? docs/PointCloud_Methodology_Reference.html",
+      "?? docs/PointCloud_Paper_Results.docx",
+      "?? licenses/LICENSE-LitePT-MIT.txt",
+      "?? licenses/LICENSE-Pointcept-MIT.txt",
+      "?? notebooks/03_UGLNet_Training.ipynb",
+      "?? notebooks/04_UGLNet_Results.ipynb",
+      "?? notebooks/05_Final_Evaluation.ipynb",
+      "?? notebooks/06_Stage10_Modern_Baselines.ipynb",
+      "?? notebooks/archive/",
+      "?? results/PointCloud_Complete_Research_Report.html",
+      "?? results/report_archive/",
+      "?? results/stage08/CACHE_REPORT.json",
+      "?? results/stage08/COMPLETE_RESEARCH_REPORT_DATA.json",
+      "?? results/stage09/TRAINING_STATUS.json",
+      "?? results/stage10/",
+      "?? results/ugl_net_stage05/",
+      "?? results/ugl_net_stage05b/",
+      "?? results/ugl_net_stage06/",
+      "?? results/ugl_net_stage06c/",
+      "?? results/ugl_net_stage07/",
+      "?? scripts/push_stage11.sh",
+      "?? scripts/report_stage10.py",
+      "?? scripts/run_stage10.sh",
+      "?? scripts/run_stage11.sh",
+      "?? scripts/status_stage10.sh",
+      "?? scripts/status_stage11.sh",
+      "?? src/stage10/",
+      "?? src/stage11/",
+      "?? tests/stage11/"
+    ],
+    "note": "local Windows repository (the server copy is not a git repository); Stage 11 code is uncommitted at launch",
+    "recorded": "2026-12-18T00:21:26+07:00"
+  },
+  "remote_is_git_repo": false,
+  "historical_code_sha256": "3a9a18f94ed06969c5d4e4e92eee0424c1bed3a8b9b427e044d8312f08c1edff",
+  "historical_code_files": {
+    "src/training/trainer.py": "6178285da3cd49201a6ae0b28982b69a49a28b2c248a08dda46aacc1089e70b7",
+    "src/training/train.py": "668e286afd675a844285196f7a4bf601256519fee9e621c318fd4ddd70076692",
+    "src/datasets/patch_dataset.py": "3749643152107b3733a149b9fd6fb99a3d1dc9e3ccd9906001abf0e5a0e74695",
+    "src/datasets/preprocess.py": "6b4ebc37867f589d319b24c8e01c7cfb139db9063defec23424cee8f5aab6204",
+    "src/datasets/dataset_info.py": "44c60488a36cbeb335fc6e068eae3b929b271e023ba012356789dedc713a4345",
+    "src/models/__init__.py": "74ec15bd583c1901a1f191cd5c0924f0311e26d7f64965095fc767b37e5276ae",
+    "src/models/pointnet2_msg.py": "6110ca6c6ef14f1ec2ce0d2894d7e9ccfb6bc2488d1278a39e992cf58a7c9fed",
+    "src/models/dgcnn.py": "3d86752005e9cfd1566b1564cd772d1f0d53e926c30abd349e4e3f02899dcbb4",
+    "src/models/randlanet.py": "ff93233ce95b308c675ef02665d05dc0dc09921ba2fc892b83b336acdb37f96f",
+    "src/models/kpconv.py": "63d2f3b47a06dffbb661f0e2a4371e0fdf0163feeb2e6f2a3db2b4d4b394e06e",
+    "src/stage09/experiment.py": "e4a4bd4e26fc4b2ee76b86f003c9d44f4ae907f0c9d8e8dc02bbef0e1f35d1d3",
+    "src/stage09/train.py": "330c0c1e0e924bb63684768ed766377117430b8b9680bd9a7d0c3d822a53d3ba",
+    "src/stage09/data.py": "ae4fcd86ac981fee0a6faf16f1e34c7d93df5bafba2c066b98c91bc1bbf99d50",
+    "src/stage09/models/__init__.py": "2ac2ddd0f1bf0b56269a2f011a42649de0c0ea271059d28b9abfcdafb6e26f05",
+    "src/stage09/models/ptv3.py": "611ecb58e122877e7127d358650c606b10cf1eefadabd9b6c85e821fc33d4686",
+    "src/stage09/models/litept.py": "b3785cb58056b9f4d95d4cc0b4b47bb74aad2c2ffb1920e421531fa42b244df7",
+    "src/ugl_net/trainer.py": "4d2eeca606df6a95e1c5a9fb0a0c967ef681bdd415824438391b79dee75c616a",
+    "src/ugl_net/dataset.py": "3a56eb5f20f344c0721d2c3eaa74dd4f4ff3c946fb593cdd959345f83f421418",
+    "src/ugl_net/feature_cache.py": "011f6aa5d46221c2f6aec22c8f9c9dcaaf18f03e4d0bb56a4405f685111c2e7e",
+    "src/ugl_net/context_features.py": "7a9ae4fe414d2e1b87a1eafabb8e320ef6adc8b1bb931d033b7db3a09af1a341",
+    "src/ugl_net/cpar/model.py": "3c4fabf558cdb55645f8473b3bf2f28d00c7ae3bf6207dcbe3e0a98d7e440fad",
+    "src/ugl_net/cpar/modulation.py": "1362f7539b25a31f39fe7fb7843df6c3159f083f41fd94571b734ea1b3d2e4ad",
+    "src/ugl_net/cpar/trainer.py": "90a637ac1077bb22ddc93c041d7f377278adaa58a44548336614bc4c5d1377f6",
+    "src/ugl_net/cpar/prior_bank.py": "e9e57026b67e7abd9939a989dab10e6d7313029590275083908345f5e2cc9b7e",
+    "src/ugl_net/cpar/feature_groups.py": "7e442190b5a5b507107935cf6437b692234ef090be8d81c72f965a204542d129",
+    "src/models/ugl_net.py": "06c81b1503e4388d6ed2c1a9370fb9c80eb87a8d532f1910e0cc46d8f9fd8adf",
+    "src/ugl_net/refinement_head.py": "be14215b6258c8f409d9890bf94699319f9410ec08c817e4143b8e1a643223cb",
+    "src/ugl_net/context_branch.py": "fd909aae12b52c013382f2a5d12f14573a487a943aa276b10efc053701ef9c97",
+    "src/ugl_net/losses.py": "2fbb0f0aa89aafdcec5aadb2503c6c8642e58e2407f13deb193629f395ce2559",
+    "src/ugl_net/uncertainty_gate.py": "a88af33c6477a32b87f020b12b0b7d9cd1169e06ebfbfd9f91957bab0a4d81b1",
+    "src/ugl_net/evaluation.py": "af9732e61100660c11a35e7aec25eefc3cb2e7ea37458029c8d9814472e5719b",
+    "src/inference/multipass.py": "f7cb00aa0491f37762eb21a0939f71528003e2d0f661561049ca68f6394c00c3",
+    "src/stage08/metrics.py": "50f539b4e6a20500e2d9978e188498f3c0b7e9d6086f1c81a641577b72ae8061",
+    "src/stage08/evaluate.py": "a32a5967ff5c9417a566b3d0d78d9218a0877d002c99e0d519c779f269850cb8",
+    "src/analysis/common.py": "6a51bf94851041e10bfabdfbd5962bc4bb9c247090e7e85891c03b51e5e3e2c6"
+  },
+  "stage11_frozen_code_sha256": "90f429ad72a4caf83332ffeef4540b6eef4f82e119689f24334bbd94f90049e7",
+  "stage11_frozen_code_files": {
+    "src/stage11/common.py": "2b6d9c21068a34316d40c3c3077333406f66f4b21cd755b5d488abd25810604e",
+    "src/stage11/backbones.py": "6af5810ad2cdd38a5db721778d7e116e3377a154022675a235ddbd286ddad23b",
+    "src/stage11/context.py": "070f61e77733fe1aec5a296dbe2436d29a9454a86b5e0bd81afe2964985e5b49",
+    "src/stage11/caches.py": "63b273ae41aa307e6305ca189aa062338892319653cb337f093d9bd83a2a4af4",
+    "src/stage11/refiner.py": "a521a82365b13a83ab467033b45e51b391b61190cc3e57be59b64859b21a1543",
+    "src/stage11/head_train.py": "2e09689a10c190fd9823965a1948caed3c04e834524cf2a597c0329fbd032d47",
+    "src/stage11/evaluate.py": "b7ff157699741df883140fd1769cb5683f7314bf41a70823d8851b654c4ba7ee",
+    "src/stage11/corruption.py": "747916d480f877e7925c66a925fbc47e632a5052d15067ce07e745345f4cb674",
+    "src/stage11/pipeline.py": "87b5b2acc331ff0f5bac0321067dd1b6e27c65c1261d1a7cd8b7a5cfaecfa8d4",
+    "src/stage11/robustness.py": "b08211a17134afa58ef2e3a0e4c05e2aea810d896f8010ee432e2a9ca009ea0b",
+    "src/stage11/latency.py": "09407d4fff8b140e70d0dffa257d20aee9f7a4787df11640ba8c7ac6816d9a21",
+    "src/stage11/jobs.py": "81f69393737909784f44a697cdd4edc0be31b0d4686788e6fa93013517d932df",
+    "src/stage11/controller.py": "694e7d6691b79231b0549149828ee0a0c6dc2ead9cc2ce5588cd5dfaec5e53ad"
+  },
+  "baseline_checkpoints_seed42": {
+    "PointNet2_MSG|Toronto3D|42": {
+      "path": "outputs/previous_work/Toronto3D/PointNet2_MSG/checkpoints/best.pth",
+      "sha256": "03fe65f0d60e821d0e2abc24ae7fc9481b09ea54f2136942ea1ca00f9ac4412e",
+      "status": "COMPLETED",
+      "config_sha256": "80dd63f51b438d39c7b8d5f67e47324579a2d9dea1c0165af90be7d2c55d4121"
+    },
+    "PointNet2_MSG|ParisLille3D|42": {
+      "path": "outputs/previous_work/ParisLille3D/PointNet2_MSG/checkpoints/best.pth",
+      "sha256": "5b64cd8b15ee114054533cabdab8cbd7c6115a56f7422377ed9aa114fda1f7d9",
+      "status": "COMPLETED",
+      "config_sha256": "3d030adda138e0c61ceb0c3582015aea9c14782fd39f7027c8af3628e5bb9d80"
+    },
+    "DGCNN|Toronto3D|42": {
+      "path": "outputs/previous_work/Toronto3D/DGCNN/checkpoints/best.pth",
+      "sha256": "9fc77c82692117ce7eef20fcede55fc1279ed61f4bcfc082d10f182047198f4b",
+      "status": "COMPLETED",
+      "config_sha256": "75ecf109ab69e8c1b56a60ece0ccf814e425244f34dd0390139803e7e720846e"
+    },
+    "DGCNN|ParisLille3D|42": {
+      "path": "outputs/previous_work/ParisLille3D/DGCNN/checkpoints/best.pth",
+      "sha256": "5e302bac772aa057eed6c3704f060cbec67f00bf0b99ca5d5b77ed56a55727f6",
+      "status": "COMPLETED",
+      "config_sha256": "9302767c284a57a1cab630428fc8a2f1bc43d5da8c4a62c3addf8ef8b299f3a4"
+    },
+    "RandLANet|Toronto3D|42": {
+      "path": "outputs/previous_work/Toronto3D/RandLANet/checkpoints/best.pth",
+      "sha256": "c14d83132365b5e9239f1ea77c7a611b435b2218b50061227dd119823a2740af",
+      "status": "COMPLETED",
+      "config_sha256": "02ebbd1ef0e8c09ad7342f48d8c05496cee24e3c0c22edd978baef308cf32201"
+    },
+    "RandLANet|ParisLille3D|42": {
+      "path": "outputs/previous_work/ParisLille3D/RandLANet/checkpoints/best.pth",
+      "sha256": "96a563055bb0c379652db37de91685519027d9baaaba726b86fbe5bd7551f817",
+      "status": "COMPLETED",
+      "config_sha256": "1f437044cd14f7246676d3d6f48a4330655464d3d3ac7c6a2e6e0fc036f6deb8"
+    },
+    "KPConv|Toronto3D|42": {
+      "path": "outputs/previous_work/Toronto3D/KPConv/checkpoints/best.pth",
+      "sha256": "945f8db7d7b46cea879045da5e9327b8e1f41f4932f202bc880874d4fcf7eb1d",
+      "status": "COMPLETED",
+      "config_sha256": "8ec2eb765f2393e2c08cd70c6b43a44b83cc5f581d1cce327b1dee41adb3c2c0"
+    },
+    "KPConv|ParisLille3D|42": {
+      "path": "outputs/previous_work/ParisLille3D/KPConv/checkpoints/best.pth",
+      "sha256": "72d997d29b4104d528b9dded2afde352d8695a4d9198aff786bdf688fb4a7183",
+      "status": "COMPLETED",
+      "config_sha256": "d4cc3d0effaaab677c7b8569502045a825cddab6c9b95536f678437a81c2b789"
+    },
+    "PTv3|Toronto3D|42": {
+      "path": "outputs/stage09/ptv3_toronto_seed42/checkpoints/best.pth",
+      "sha256": "81345de3e09933ea1165dc14685b28f024fdece0e93573d4510f56511377548f",
+      "status": "COMPLETED",
+      "config_sha256": "2d47e8bc1d235580d677919554162bcbd320656cf6631c0f9763331d02be79b6"
+    },
+    "PTv3|ParisLille3D|42": {
+      "path": "outputs/stage09/ptv3_paris_seed42/checkpoints/best.pth",
+      "sha256": "0c32beb3fca9c8b235f1ca01fd2ea07afa36acc2ee83c7bb57a4fc0e53ac0636",
+      "status": "COMPLETED",
+      "config_sha256": "48c0b287182db5d812c45580a72398fec0bc1bdfe838d183b39976e6c72913f7"
+    },
+    "LitePT|Toronto3D|42": {
+      "path": "outputs/stage09/litept_toronto_seed42/checkpoints/best.pth",
+      "sha256": "ee7115315194fb4ffa8719275cf21afc6e830ede44979cb90429ba717e63da52",
+      "status": "COMPLETED",
+      "config_sha256": "e7f6cfeff1e129039b3cbac459177e433ca59dd3ecd281a91785a77fc97eb83d"
+    },
+    "LitePT|ParisLille3D|42": {
+      "path": "outputs/stage09/litept_paris_seed42/checkpoints/best.pth",
+      "sha256": "b3ba74aaebce3fd4a60565cfbc41fbcf5f3f5039edbd11bc38e93168518f4706",
+      "status": "COMPLETED",
+      "config_sha256": "75ed86095a4927d0f53a0ce54a2302af648713240f9d61f5f3b38ee6a2d288b9"
+    }
+  },
+  "refinement_heads": {
+    "E1|Toronto3D|42": {
+      "path": "outputs/ugl_net/E1/Toronto3D/seed42/checkpoints/best.pth",
+      "sha256": "71e37315351e59082ec95959fd29d3eb1cca48df614f74cd5cc592d1687ce36c",
+      "status": "COMPLETED",
+      "config_hash": "1e0f1955206bda9c"
+    },
+    "E1|Toronto3D|123": {
+      "path": "outputs/ugl_net/E1/Toronto3D/seed123/checkpoints/best.pth",
+      "sha256": "f7160eefb8895caa30ebe777a2a3439fea9a42e5fdadde2d5769914060b0f985",
+      "status": "COMPLETED",
+      "config_hash": "dcb484e376556145"
+    },
+    "E1|Toronto3D|2027": {
+      "path": "outputs/ugl_net/E1/Toronto3D/seed2027/checkpoints/best.pth",
+      "sha256": "6add770194c70ffdc4f5fbf13d69f06c3a578ca89dbac14453a4d372bed3a716",
+      "status": "COMPLETED",
+      "config_hash": "b07c291154b2b662"
+    },
+    "E1|ParisLille3D|42": {
+      "path": "outputs/ugl_net/E1/ParisLille3D/seed42/checkpoints/best.pth",
+      "sha256": "77375730bff5a616b25610370661609288a21d888302f75e9b8bc518d5f876d6",
+      "status": "COMPLETED",
+      "config_hash": "d3f727235edb6d64"
+    },
+    "E1|ParisLille3D|123": {
+      "path": "outputs/ugl_net/E1/ParisLille3D/seed123/checkpoints/best.pth",
+      "sha256": "42094da6e49a8fc52223f1092cffaab32b3bc02914286aec4e824b133c059230",
+      "status": "COMPLETED",
+      "config_hash": "c5b0815dac8be529"
+    },
+    "E1|ParisLille3D|2027": {
+      "path": "outputs/ugl_net/E1/ParisLille3D/seed2027/checkpoints/best.pth",
+      "sha256": "8d1cfc7f6ce3cc06c237b83812614fc6df510f543641a6ead6c8f726cfa4d824",
+      "status": "COMPLETED",
+      "config_hash": "726834be60db7742"
+    },
+    "E2|Toronto3D|42": {
+      "path": "outputs/ugl_net/E2/Toronto3D/seed42/checkpoints/best.pth",
+      "sha256": "093a3177227b7a8d22a0e7ac3795d82c8b9ccd4d53f3269a2411244e30bd107a",
+      "status": "COMPLETED",
+      "config_hash": "00d5bcdca6fb5262"
+    },
+    "E2|Toronto3D|123": {
+      "path": "outputs/ugl_net/E2/Toronto3D/seed123/checkpoints/best.pth",
+      "sha256": "ac6a8fbbfa44fed32767adb290a8e8f0ac08b29fbe825f78c644a50a12572960",
+      "status": "COMPLETED",
+      "config_hash": "8614c0564823f433"
+    },
+    "E2|Toronto3D|2027": {
+      "path": "outputs/ugl_net/E2/Toronto3D/seed2027/checkpoints/best.pth",
+      "sha256": "741962a4ae319540dd9b1ce09602e4b29d688b01a98412c61f8e2cc17132eca8",
+      "status": "COMPLETED",
+      "config_hash": "32323e9d19de6b9f"
+    },
+    "E2|ParisLille3D|42": {
+      "path": "outputs/ugl_net/E2/ParisLille3D/seed42/checkpoints/best.pth",
+      "sha256": "09cb1f60aba15dd25868f747f2fada8f2190e140d38637777b947a4896d432c2",
+      "status": "COMPLETED",
+      "config_hash": "0cc2efaa7df83722"
+    },
+    "E2|ParisLille3D|123": {
+      "path": "outputs/ugl_net/E2/ParisLille3D/seed123/checkpoints/best.pth",
+      "sha256": "6e29f1af01e45dd709d77a51938606b1793a60eab7cde5480d3ab0055418eaad",
+      "status": "COMPLETED",
+      "config_hash": "df5aa8fb65d8258c"
+    },
+    "E2|ParisLille3D|2027": {
+      "path": "outputs/ugl_net/E2/ParisLille3D/seed2027/checkpoints/best.pth",
+      "sha256": "ca87e9e183015d47dda47134ed3bc143708df5083a9315ea3fa1401b1ebb3d36",
+      "status": "COMPLETED",
+      "config_hash": "f62fb797a2cde32e"
+    },
+    "E3_CPAR|Toronto3D|42": {
+      "path": "outputs/ugl_net/E3_CPAR/Toronto3D/seed42/checkpoints/best.pth",
+      "sha256": "4e8b5083d452b1ccb961939750c696f0692cb85748f8881a62b1c89e7ac0285d",
+      "status": "COMPLETED",
+      "config_hash": "45366924587c64b3"
+    },
+    "E3_CPAR|Toronto3D|123": {
+      "path": "outputs/ugl_net/E3_CPAR/Toronto3D/seed123/checkpoints/best.pth",
+      "sha256": "87292851723961c356182e2331299a42919caac721e8cf059b96d546275ea6f3",
+      "status": "COMPLETED",
+      "config_hash": "e7eeedce4cd86a1f"
+    },
+    "E3_CPAR|Toronto3D|2027": {
+      "path": "outputs/ugl_net/E3_CPAR/Toronto3D/seed2027/checkpoints/best.pth",
+      "sha256": "e7e10d82faf1c260502dfdad4ec411308cfa945d7991564ad97b68efa6177639",
+      "status": "COMPLETED",
+      "config_hash": "37ad30f0eadf6454"
+    },
+    "E3_CPAR|ParisLille3D|42": {
+      "path": "outputs/ugl_net/E3_CPAR/ParisLille3D/seed42/checkpoints/best.pth",
+      "sha256": "4f7ae45714b9e42cdbd62e7f439eff7dbc19fe98283c65d92890220628517e3a",
+      "status": "COMPLETED",
+      "config_hash": "77f294a164f25071"
+    },
+    "E3_CPAR|ParisLille3D|123": {
+      "path": "outputs/ugl_net/E3_CPAR/ParisLille3D/seed123/checkpoints/best.pth",
+      "sha256": "2dea9b8d3932b72c9e9c6993dde7de3af2f021aac6a9d2e54508048629468aa1",
+      "status": "COMPLETED",
+      "config_hash": "968652d4c49c2d8a"
+    },
+    "E3_CPAR|ParisLille3D|2027": {
+      "path": "outputs/ugl_net/E3_CPAR/ParisLille3D/seed2027/checkpoints/best.pth",
+      "sha256": "127f6fe3d1f59b7d60e63a792925d619acc6a04bff240e72f6740feb218b36e7",
+      "status": "COMPLETED",
+      "config_hash": "e2c951c2914d6c09"
+    },
+    "E4_Rule|Toronto3D|42": {
+      "path": "outputs/ugl_net/E4_Rule/Toronto3D/seed42/checkpoints/best.pth",
+      "sha256": "4066a2bf993870e31b1f033894333a64a34f439a40007fed8f42025bb86d8266",
+      "status": "COMPLETED",
+      "config_hash": "55b22a48cea85ea7"
+    },
+    "E4_Rule|Toronto3D|123": {
+      "path": "outputs/ugl_net/E4_Rule/Toronto3D/seed123/checkpoints/best.pth",
+      "sha256": "ff4b917b9da968e4411974ea6dc4057dac309803fbff144a994ae952173df5fc",
+      "status": "COMPLETED",
+      "config_hash": "6bee304a8fe7e3c1"
+    },
+    "E4_Rule|Toronto3D|2027": {
+      "path": "outputs/ugl_net/E4_Rule/Toronto3D/seed2027/checkpoints/best.pth",
+      "sha256": "8d93efd938f65a25419e9894d1f5f48b1533ac8f67e5e850e07f5cd820e198c5",
+      "status": "COMPLETED",
+      "config_hash": "64e58d19f3d74824"
+    },
+    "E4_Rule|ParisLille3D|42": {
+      "path": "outputs/ugl_net/E4_Rule/ParisLille3D/seed42/checkpoints/best.pth",
+      "sha256": "d8e109a7d876fc93fbf0f64a000a63be6c4241dc2d7f756a3e8cabbb7b36ed5f",
+      "status": "COMPLETED",
+      "config_hash": "28aa26bbf31af8c8"
+    },
+    "E4_Rule|ParisLille3D|123": {
+      "path": "outputs/ugl_net/E4_Rule/ParisLille3D/seed123/checkpoints/best.pth",
+      "sha256": "911ec6a3edb500788b339c24e03a052f6c18e7c7c192a1a886e29a7db43cbe61",
+      "status": "COMPLETED",
+      "config_hash": "eddd3bc71be6a682"
+    },
+    "E4_Rule|ParisLille3D|2027": {
+      "path": "outputs/ugl_net/E4_Rule/ParisLille3D/seed2027/checkpoints/best.pth",
+      "sha256": "3be0024e07cfa8abcfcbb8923d0ba5ec7013999c7d319eeeb11f3826a52ef710",
+      "status": "COMPLETED",
+      "config_hash": "db6103bfa5dc5bfd"
+    },
+    "E4_LG_CPAR|Toronto3D|42": {
+      "path": "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed42/checkpoints/best.pth",
+      "sha256": "c73fd540578bbf76beb941ecbf89b3c989f40388ee091a42310e4357d128fd5c",
+      "status": "COMPLETED",
+      "config_hash": "b4245b3cb41a68a2"
+    },
+    "E4_LG_CPAR|Toronto3D|123": {
+      "path": "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed123/checkpoints/best.pth",
+      "sha256": "4b1c8d04e0f733c12dc403c122617fb6122226401a8f3eb06fbe2892bb44ce99",
+      "status": "COMPLETED",
+      "config_hash": "8ef5f23ba797d08a"
+    },
+    "E4_LG_CPAR|Toronto3D|2027": {
+      "path": "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed2027/checkpoints/best.pth",
+      "sha256": "a9d142a88a99c1078db8af160e9f38425b824beb4e3bf9be6bb5bd3e9dfedc1b",
+      "status": "COMPLETED",
+      "config_hash": "906e582ea901e6e6"
+    },
+    "E4_LG_CPAR|ParisLille3D|42": {
+      "path": "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed42/checkpoints/best.pth",
+      "sha256": "4b8845539a2030a5262f532f07912806e39f0b273f3b2a4b5c8f1f19d4b4576f",
+      "status": "COMPLETED",
+      "config_hash": "4f11b1b322018232"
+    },
+    "E4_LG_CPAR|ParisLille3D|123": {
+      "path": "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed123/checkpoints/best.pth",
+      "sha256": "847d922eb899017414a3221dab437f9a713171e9e0d77cfd2f13d0cdb78f103d",
+      "status": "COMPLETED",
+      "config_hash": "af1eb72a618fbf0b"
+    },
+    "E4_LG_CPAR|ParisLille3D|2027": {
+      "path": "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed2027/checkpoints/best.pth",
+      "sha256": "c1e56b26f83958a159d00cf862fc049b68e3278cc950e26b2464b8bb43386230",
+      "status": "COMPLETED",
+      "config_hash": "937c959a5dc89d92"
+    }
+  },
+  "dataset_split_sha256": {
+    "datasets/processed/ParisLille3D/Lille1_1/split.npy": "5d792c60e896c84f69434cdbfe6521a38b8e39dfb2cd8cd324a3aaa9d0fc338e",
+    "datasets/processed/ParisLille3D/Lille1_2/split.npy": "2a81ce92056f1152151210f92fd87e1c5213f9e0765259378969f509718c6d77",
+    "datasets/processed/ParisLille3D/Lille2/split.npy": "329ad58378bd2f668b67f1a400b29b671dd0be262b14adf0e9b9815fe9495e11",
+    "datasets/processed/ParisLille3D/Paris/split.npy": "6c3118d0ee03faff1ea7abfcee040adbcdbc1bcabdfcfdb95aff52ddc351a190",
+    "datasets/processed/ParisLille3D/ajaccio_2/split.npy": "e9257fa10b6f4819f20a124155d7fee6c794df3ed1970fc39f68a7ba14c4eb4f",
+    "datasets/processed/ParisLille3D/ajaccio_57/split.npy": "41b1ec35684e4f17038b0cc256deff59554b120ce82a405db241e57e3a4029ef",
+    "datasets/processed/ParisLille3D/dijon_9/split.npy": "bfa29cfe125f2137ff0d71ebc392e9a782e4a66972b6a42aaf018bc9a8f9b9fa",
+    "datasets/processed/Toronto3D/L001/split.npy": "3bf400a3d1ab388827064ea5be26ea74cdf9816aaac95b14c098c02f46a86642",
+    "datasets/processed/Toronto3D/L002/split.npy": "02a7b40c168de1438e0a402a7b6ffde08b637970e14c527a4c0b08ed98cd8050",
+    "datasets/processed/Toronto3D/L003/split.npy": "5761e1c71bb0de271d092a9c9501716e5ee93cc8d3118206516217da53b5283e",
+    "datasets/processed/Toronto3D/L004/split.npy": "d82693afe2812fdcfbe5a217f68de8eb2448939683b3fb6b84e0d92c0fbe0ebd"
+  },
+  "completed_experiment_dirs": [
+    "outputs/previous_work/ParisLille3D/DGCNN",
+    "outputs/previous_work/ParisLille3D/KPConv",
+    "outputs/previous_work/ParisLille3D/PointNet2_MSG",
+    "outputs/previous_work/ParisLille3D/RandLANet",
+    "outputs/previous_work/Toronto3D/DGCNN",
+    "outputs/previous_work/Toronto3D/KPConv",
+    "outputs/previous_work/Toronto3D/PointNet2_MSG",
+    "outputs/previous_work/Toronto3D/RandLANet",
+    "outputs/stage09/litept_paris_seed42",
+    "outputs/stage09/litept_toronto_seed42",
+    "outputs/stage09/ptv3_paris_seed42",
+    "outputs/stage09/ptv3_toronto_seed42",
+    "outputs/ugl_net/E1/ParisLille3D/seed123",
+    "outputs/ugl_net/E1/ParisLille3D/seed2027",
+    "outputs/ugl_net/E1/ParisLille3D/seed42",
+    "outputs/ugl_net/E1/Toronto3D/seed123",
+    "outputs/ugl_net/E1/Toronto3D/seed2027",
+    "outputs/ugl_net/E1/Toronto3D/seed42",
+    "outputs/ugl_net/E2/ParisLille3D/seed123",
+    "outputs/ugl_net/E2/ParisLille3D/seed2027",
+    "outputs/ugl_net/E2/ParisLille3D/seed42",
+    "outputs/ugl_net/E2/Toronto3D/seed123",
+    "outputs/ugl_net/E2/Toronto3D/seed2027",
+    "outputs/ugl_net/E2/Toronto3D/seed42",
+    "outputs/ugl_net/E2_CrossFit/ParisLille3D/seed42",
+    "outputs/ugl_net/E2_CrossFit/Toronto3D/seed42",
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed123",
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed2027",
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed42",
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed123",
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed2027",
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed42",
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed123",
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed2027",
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed42",
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed123",
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed2027",
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed42",
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed123",
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed2027",
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed42",
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed123",
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed2027",
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed42",
+    "outputs/ugl_net/E5_Dynamic/ParisLille3D/seed123",
+    "outputs/ugl_net/E5_Dynamic/ParisLille3D/seed2027",
+    "outputs/ugl_net/E5_Dynamic/ParisLille3D/seed42",
+    "outputs/ugl_net/E5_Dynamic/Toronto3D/seed123",
+    "outputs/ugl_net/E5_Dynamic/Toronto3D/seed2027",
+    "outputs/ugl_net/E5_Dynamic/Toronto3D/seed42",
+    "outputs/ugl_net/E6_Dynamic_LG/ParisLille3D/seed123",
+    "outputs/ugl_net/E6_Dynamic_LG/ParisLille3D/seed2027",
+    "outputs/ugl_net/E6_Dynamic_LG/ParisLille3D/seed42",
+    "outputs/ugl_net/E6_Dynamic_LG/Toronto3D/seed123",
+    "outputs/ugl_net/E6_Dynamic_LG/Toronto3D/seed2027",
+    "outputs/ugl_net/E6_Dynamic_LG/Toronto3D/seed42",
+    "outputs/ugl_net/E6_Dynamic_Rule/ParisLille3D/seed123",
+    "outputs/ugl_net/E6_Dynamic_Rule/ParisLille3D/seed2027",
+    "outputs/ugl_net/E6_Dynamic_Rule/ParisLille3D/seed42",
+    "outputs/ugl_net/E6_Dynamic_Rule/Toronto3D/seed123",
+    "outputs/ugl_net/E6_Dynamic_Rule/Toronto3D/seed2027",
+    "outputs/ugl_net/E6_Dynamic_Rule/Toronto3D/seed42"
+  ],
+  "historical_metrics": {
+    "baselines_seed42": {
+      "PointNet2_MSG|Toronto3D": {
+        "validation": {
+          "mIoU": 0.7621375184022978,
+          "OA": 0.9348167956261233,
+          "mAcc": 0.8311272413907721,
+          "macro_F1": 0.8201814825645839
+        },
+        "heldout": {
+          "mIoU": 0.6698317436454275,
+          "OA": 0.9400116225072135,
+          "mAcc": 0.7687802900200571,
+          "macro_F1": 0.7434239557011662
+        }
+      },
+      "PointNet2_MSG|ParisLille3D": {
+        "validation": {
+          "mIoU": 0.8990396013795107,
+          "OA": 0.9863784391091934,
+          "mAcc": 0.9418733090276413,
+          "macro_F1": 0.9442816444083714
+        },
+        "heldout": {
+          "mIoU": 0.7845227080874797,
+          "OA": 0.9828592942045689,
+          "mAcc": 0.9157598810654748,
+          "macro_F1": 0.8640377679421697
+        }
+      },
+      "DGCNN|Toronto3D": {
+        "validation": {
+          "mIoU": 0.7554198358089221,
+          "OA": 0.948257761712023,
+          "mAcc": 0.8141364430725675,
+          "macro_F1": 0.8079889294761535
+        },
+        "heldout": {
+          "mIoU": 0.6926018999682917,
+          "OA": 0.9464610727109578,
+          "mAcc": 0.7898819686403558,
+          "macro_F1": 0.7604505297059512
+        }
+      },
+      "DGCNN|ParisLille3D": {
+        "validation": {
+          "mIoU": 0.7914707372898807,
+          "OA": 0.9791285262022326,
+          "mAcc": 0.8967863202110501,
+          "macro_F1": 0.873980488968264
+        },
+        "heldout": {
+          "mIoU": 0.7149821317886353,
+          "OA": 0.9803365095101538,
+          "mAcc": 0.8807810520359259,
+          "macro_F1": 0.8153378250730676
+        }
+      },
+      "RandLANet|Toronto3D": {
+        "validation": {
+          "mIoU": 0.7500876774871925,
+          "OA": 0.9503340737684048,
+          "mAcc": 0.8058156094405408,
+          "macro_F1": 0.8011024590640045
+        },
+        "heldout": {
+          "mIoU": 0.6842697963835507,
+          "OA": 0.9510926538505362,
+          "mAcc": 0.7632255208636609,
+          "macro_F1": 0.74108836564548
+        }
+      },
+      "RandLANet|ParisLille3D": {
+        "validation": {
+          "mIoU": 0.8567164144319765,
+          "OA": 0.9855527082159538,
+          "mAcc": 0.9272595373228795,
+          "macro_F1": 0.918042435635346
+        },
+        "heldout": {
+          "mIoU": 0.7351115240070871,
+          "OA": 0.9803172847033679,
+          "mAcc": 0.8830942214647997,
+          "macro_F1": 0.825707226528174
+        }
+      },
+      "KPConv|Toronto3D": {
+        "validation": {
+          "mIoU": 0.7291857245852464,
+          "OA": 0.945270099927378,
+          "mAcc": 0.7823876677345707,
+          "macro_F1": 0.7896810140555641
+        },
+        "heldout": {
+          "mIoU": 0.6734774148495126,
+          "OA": 0.9461092335453113,
+          "mAcc": 0.740863024340771,
+          "macro_F1": 0.7429268113933751
+        }
+      },
+      "KPConv|ParisLille3D": {
+        "validation": {
+          "mIoU": 0.8229231181919251,
+          "OA": 0.9659739906691759,
+          "mAcc": 0.9030921442462287,
+          "macro_F1": 0.8985844268114241
+        },
+        "heldout": {
+          "mIoU": 0.7053892921588435,
+          "OA": 0.9580824291862724,
+          "mAcc": 0.8709013944046864,
+          "macro_F1": 0.7930989728024451
+        }
+      },
+      "PTv3|Toronto3D": {
+        "validation": {
+          "mIoU": 0.789204552924222,
+          "OA": 0.9341126506530336,
+          "mAcc": 0.8504302697228873,
+          "macro_F1": 0.8466110433214016
+        },
+        "heldout": {
+          "mIoU": 0.731711937894012,
+          "OA": 0.9392858165562255,
+          "mAcc": 0.8079234690993213,
+          "macro_F1": 0.8006050259616144
+        }
+      },
+      "PTv3|ParisLille3D": {
+        "validation": {
+          "mIoU": 0.9250877279193825,
+          "OA": 0.9903921979667235,
+          "mAcc": 0.968994758096566,
+          "macro_F1": 0.9598409408283077
+        },
+        "heldout": {
+          "mIoU": 0.8165872733922309,
+          "OA": 0.9862508234154377,
+          "mAcc": 0.9566599144040633,
+          "macro_F1": 0.8888981802555974
+        }
+      },
+      "LitePT|Toronto3D": {
+        "validation": {
+          "mIoU": 0.7985240999085065,
+          "OA": 0.927338610448789,
+          "mAcc": 0.8597459859650665,
+          "macro_F1": 0.8544930049932533
+        },
+        "heldout": {
+          "mIoU": 0.7231337793676138,
+          "OA": 0.9317994721010766,
+          "mAcc": 0.7991548066342953,
+          "macro_F1": 0.7901065806799632
+        }
+      },
+      "LitePT|ParisLille3D": {
+        "validation": {
+          "mIoU": 0.9340703939348555,
+          "OA": 0.9908425309435914,
+          "mAcc": 0.9646975566114077,
+          "macro_F1": 0.964953870684585
+        },
+        "heldout": {
+          "mIoU": 0.8649397477788123,
+          "OA": 0.9879145231164166,
+          "mAcc": 0.9459418049573434,
+          "macro_F1": 0.9220755193684267
+        }
+      }
+    },
+    "heads": {
+      "E1|Toronto3D|42": {
+        "val_primary": {
+          "mIoU": 0.7742597052012936,
+          "OA": 0.9123064824233424,
+          "mAcc": 0.8567096489114217,
+          "macro_F1": 0.8406034392633404
+        },
+        "best_epoch": 1,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "1e0f1955206bda9c"
+      },
+      "E1|Toronto3D|123": {
+        "val_primary": {
+          "mIoU": 0.7727509337367423,
+          "OA": 0.9030033401105511,
+          "mAcc": 0.8562335420484974,
+          "macro_F1": 0.839294170266502
+        },
+        "best_epoch": 14,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "dcb484e376556145"
+      },
+      "E1|Toronto3D|2027": {
+        "val_primary": {
+          "mIoU": 0.7714629846288685,
+          "OA": 0.898702210894806,
+          "mAcc": 0.8594107343777939,
+          "macro_F1": 0.838292717891161
+        },
+        "best_epoch": 4,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "b07c291154b2b662"
+      },
+      "E1|ParisLille3D|42": {
+        "val_primary": {
+          "mIoU": 0.913169464901449,
+          "OA": 0.9885950572198197,
+          "mAcc": 0.9351040031830326,
+          "macro_F1": 0.9526256854846673
+        },
+        "best_epoch": 42,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "d3f727235edb6d64"
+      },
+      "E1|ParisLille3D|123": {
+        "val_primary": {
+          "mIoU": 0.9135807481382547,
+          "OA": 0.9886282251974163,
+          "mAcc": 0.9364827768961143,
+          "macro_F1": 0.9528238454581961
+        },
+        "best_epoch": 27,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "c5b0815dac8be529"
+      },
+      "E1|ParisLille3D|2027": {
+        "val_primary": {
+          "mIoU": 0.9130150306844974,
+          "OA": 0.9884601452063709,
+          "mAcc": 0.935555021654441,
+          "macro_F1": 0.9524446312241783
+        },
+        "best_epoch": 6,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "726834be60db7742"
+      },
+      "E2|Toronto3D|42": {
+        "val_primary": {
+          "mIoU": 0.7784834041181893,
+          "OA": 0.9328332992591051,
+          "mAcc": 0.8434344617097227,
+          "macro_F1": 0.8385415299360199
+        },
+        "best_epoch": 23,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "00d5bcdca6fb5262"
+      },
+      "E2|Toronto3D|123": {
+        "val_primary": {
+          "mIoU": 0.7790139359816239,
+          "OA": 0.9326130501367778,
+          "mAcc": 0.8442834045831533,
+          "macro_F1": 0.8392596841747136
+        },
+        "best_epoch": 17,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "8614c0564823f433"
+      },
+      "E2|Toronto3D|2027": {
+        "val_primary": {
+          "mIoU": 0.7789403371601646,
+          "OA": 0.9338753435121206,
+          "mAcc": 0.8428989632571745,
+          "macro_F1": 0.8388106299465298
+        },
+        "best_epoch": 44,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "32323e9d19de6b9f"
+      },
+      "E2|ParisLille3D|42": {
+        "val_primary": {
+          "mIoU": 0.9115641851247402,
+          "OA": 0.9886150736246002,
+          "mAcc": 0.9336758846570952,
+          "macro_F1": 0.9516150471510308
+        },
+        "best_epoch": 22,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "0cc2efaa7df83722"
+      },
+      "E2|ParisLille3D|123": {
+        "val_primary": {
+          "mIoU": 0.9138992089068846,
+          "OA": 0.9886466518516367,
+          "mAcc": 0.9353495387963299,
+          "macro_F1": 0.9529337094610243
+        },
+        "best_epoch": 12,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "df5aa8fb65d8258c"
+      },
+      "E2|ParisLille3D|2027": {
+        "val_primary": {
+          "mIoU": 0.913151990735015,
+          "OA": 0.9886514211033173,
+          "mAcc": 0.933708788446596,
+          "macro_F1": 0.9525782360264056
+        },
+        "best_epoch": 27,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "f62fb797a2cde32e"
+      },
+      "E3_CPAR|Toronto3D|42": {
+        "val_primary": {
+          "mIoU": 0.7785919356937935,
+          "OA": 0.9338274305481519,
+          "mAcc": 0.8427019825250723,
+          "macro_F1": 0.8385286922247822
+        },
+        "best_epoch": 21,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "45366924587c64b3"
+      },
+      "E3_CPAR|Toronto3D|123": {
+        "val_primary": {
+          "mIoU": 0.7784623850636094,
+          "OA": 0.9301411425611361,
+          "mAcc": 0.8460031065888665,
+          "macro_F1": 0.839349701114025
+        },
+        "best_epoch": 5,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "e7eeedce4cd86a1f"
+      },
+      "E3_CPAR|Toronto3D|2027": {
+        "val_primary": {
+          "mIoU": 0.778497280291695,
+          "OA": 0.9331975381265529,
+          "mAcc": 0.8436575805937583,
+          "macro_F1": 0.8388527955265059
+        },
+        "best_epoch": 26,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "37ad30f0eadf6454"
+      },
+      "E3_CPAR|ParisLille3D|42": {
+        "val_primary": {
+          "mIoU": 0.9133847457594116,
+          "OA": 0.9888166829001878,
+          "mAcc": 0.9362467433965533,
+          "macro_F1": 0.9526586954949896
+        },
+        "best_epoch": 3,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "77f294a164f25071"
+      },
+      "E3_CPAR|ParisLille3D|123": {
+        "val_primary": {
+          "mIoU": 0.9131154149257582,
+          "OA": 0.9887430485446954,
+          "mAcc": 0.9346984797543745,
+          "macro_F1": 0.9525802001064982
+        },
+        "best_epoch": 12,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "968652d4c49c2d8a"
+      },
+      "E3_CPAR|ParisLille3D|2027": {
+        "val_primary": {
+          "mIoU": 0.9136672715475075,
+          "OA": 0.9886886357187035,
+          "mAcc": 0.9361340299374841,
+          "macro_F1": 0.9529459593081415
+        },
+        "best_epoch": 3,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "e2c951c2914d6c09"
+      },
+      "E4_Rule|Toronto3D|42": {
+        "val_primary": {
+          "mIoU": 0.7785520791048421,
+          "OA": 0.9304670008867661,
+          "mAcc": 0.8466524515330179,
+          "macro_F1": 0.8397156931731511
+        },
+        "best_epoch": 2,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "55b22a48cea85ea7"
+      },
+      "E4_Rule|Toronto3D|123": {
+        "val_primary": {
+          "mIoU": 0.7784730087462095,
+          "OA": 0.9306885042751659,
+          "mAcc": 0.8465236988516996,
+          "macro_F1": 0.8397624558500237
+        },
+        "best_epoch": 5,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "6bee304a8fe7e3c1"
+      },
+      "E4_Rule|Toronto3D|2027": {
+        "val_primary": {
+          "mIoU": 0.7783571524497306,
+          "OA": 0.9334727241028549,
+          "mAcc": 0.8425180710366845,
+          "macro_F1": 0.8381413111537555
+        },
+        "best_epoch": 27,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "64e58d19f3d74824"
+      },
+      "E4_Rule|ParisLille3D|42": {
+        "val_primary": {
+          "mIoU": 0.9132079154235713,
+          "OA": 0.9886958618576134,
+          "mAcc": 0.935472700886097,
+          "macro_F1": 0.9526135735785528
+        },
+        "best_epoch": 3,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "28aa26bbf31af8c8"
+      },
+      "E4_Rule|ParisLille3D|123": {
+        "val_primary": {
+          "mIoU": 0.9131829390646842,
+          "OA": 0.9885223622623855,
+          "mAcc": 0.9338863017636512,
+          "macro_F1": 0.9526611026471191
+        },
+        "best_epoch": 49,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "eddd3bc71be6a682"
+      },
+      "E4_Rule|ParisLille3D|2027": {
+        "val_primary": {
+          "mIoU": 0.9132240407349204,
+          "OA": 0.9886295259024201,
+          "mAcc": 0.9345201191727399,
+          "macro_F1": 0.9527662920669344
+        },
+        "best_epoch": 26,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "db6103bfa5dc5bfd"
+      },
+      "E4_LG_CPAR|Toronto3D|42": {
+        "val_primary": {
+          "mIoU": 0.7791108722849525,
+          "OA": 0.9332750517698322,
+          "mAcc": 0.8435019147732279,
+          "macro_F1": 0.8388477327427439
+        },
+        "best_epoch": 9,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "b4245b3cb41a68a2"
+      },
+      "E4_LG_CPAR|Toronto3D|123": {
+        "val_primary": {
+          "mIoU": 0.7788981628861074,
+          "OA": 0.9305415042914714,
+          "mAcc": 0.8465756536771536,
+          "macro_F1": 0.8398473791278747
+        },
+        "best_epoch": 5,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "8ef5f23ba797d08a"
+      },
+      "E4_LG_CPAR|Toronto3D|2027": {
+        "val_primary": {
+          "mIoU": 0.7783250765981615,
+          "OA": 0.9339611353114782,
+          "mAcc": 0.842262634351778,
+          "macro_F1": 0.8381391888576271
+        },
+        "best_epoch": 22,
+        "E0_val": 0.7665899486482488,
+        "config_hash": "906e582ea901e6e6"
+      },
+      "E4_LG_CPAR|ParisLille3D|42": {
+        "val_primary": {
+          "mIoU": 0.913030600298187,
+          "OA": 0.9885388378591002,
+          "mAcc": 0.9338751982317783,
+          "macro_F1": 0.9524320480474857
+        },
+        "best_epoch": 22,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "4f11b1b322018232"
+      },
+      "E4_LG_CPAR|ParisLille3D|123": {
+        "val_primary": {
+          "mIoU": 0.9127977473786112,
+          "OA": 0.9887434098516409,
+          "mAcc": 0.9328522598012565,
+          "macro_F1": 0.9523192164858831
+        },
+        "best_epoch": 45,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "af1eb72a618fbf0b"
+      },
+      "E4_LG_CPAR|ParisLille3D|2027": {
+        "val_primary": {
+          "mIoU": 0.9152340855838396,
+          "OA": 0.9885700547791912,
+          "mAcc": 0.9352907081143508,
+          "macro_F1": 0.9538725537427057
+        },
+        "best_epoch": 22,
+        "E0_val": 0.9053975020637854,
+        "config_hash": "937c959a5dc89d92"
+      }
+    }
+  },
+  "final_proposed_method": {
+    "name": "LG-CPAR (static, Stage 07 Revised E4_LG_CPAR)",
+    "config": "configs/ugl_net/E4_LG_CPAR.yaml",
+    "trainer": "src/ugl_net/cpar/trainer.py (CPARRun)",
+    "model": "src/ugl_net/cpar/model.py (CPARRefiner)",
+    "prior_bank": "outputs/ugl_net/cpar_knowledge/llm/<ds>_bank.json (frozen; content hash verified on load)",
+    "not_used": [
+      "E5_Dynamic / E6_Dynamic_* (Stage 07B dynamic CPAR)",
+      "Stage 06/06D LLM-teacher distillation (rejected)"
+    ],
+    "operating_point": "5 % gate, threshold 0.5 (Stage 08 OPS['P'])",
+    "canonical_found": {
+      "train_budget": 0.1,
+      "eval_budget": 0.05,
+      "learned_coef": 0.35,
+      "prior_coef": 0.3,
+      "threshold": 0.5,
+      "threshold_rule": ">",
+      "struct_dim": 128,
+      "epochs": 50
+    },
+    "canonical_discrepancies": {},
+    "matched_neutral_control": "E3_CPAR (neutral bank = zero prior), identical otherwise"
+  },
+  "environment": {
+    "python": "3.10.22",
+    "torch": "2.4.1+cu121",
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "numpy": "1.26.4",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "hostname": "nd-System-Product-Name",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "gpu_snapshot": {
+      "time": "2026-12-18T00:23:08+07:00",
+      "util_percent": 90.0,
+      "mem_used_mib": 834.0,
+      "mem_total_mib": 24576.0,
+      "temperature_c": 74.0,
+      "sm_clock_mhz": 1860.0,
+      "compute_apps": [
+        {
+          "pid": 2252846,
+          "used_mib": 788.0
+        }
+      ],
+      "foreign_compute_apps": 1,
+      "foreign_mem_mib": 788.0
+    },
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700F",
+    "ram_GB": 31.153377532958984,
+    "driver": "580.178.04"
+  },
+  "banks": {
+    "Toronto3D_bank.json|llm": "b5967f7702c9159302a7aa099bf7107a1005c2009c2fb018c63cfa7c72266c32",
+    "ParisLille3D_bank.json|llm": "9ded6ba7c39717b773e2690ab859fb483152491cb9f7209b901e70b772755019",
+    "Toronto3D_bank.json|rule": "a2b116b829c71d1aef1ff5a8514987221f1a7d17ea518341fcfce1f42ef781ea",
+    "ParisLille3D_bank.json|rule": "6f59e17a2ed0628a0a09524ee688a3378fa34df5c0558d1f2ea2abf0a7b8547a",
+    "Toronto3D_bank.json|neutral": "705fa448b63dd9a60974b64d1d3b7ba6a336cee70891dc2c08203ba73d65555d",
+    "ParisLille3D_bank.json|neutral": "b252348c2b437ee9aeca3695310c97cffce7caf225420ed9f0a83d0af6b45cbb"
+  },
+  "configs": {
+    "configs/default.yaml": "8ff343c752f027ae21625f13df39eda5509e0bb4240c3af7f8a3e3b7348f81c5",
+    "configs/inference/PointNet2_MSG_multipass.yaml": "4131cc3e7bb3d56960dd8916c5d57df996f519f480ab04cb6a23997cecb60b46",
+    "configs/models/DGCNN.yaml": "ff76892c70b3c3dc9a25e1c6de19605657106f3ea79bce4d4561e895ae25de13",
+    "configs/models/KPConv.yaml": "857671ccca18f20d7bfe4e98507dff7ac8e406f3d3172c28bc9add4e894bf22b",
+    "configs/models/PointNet2_MSG.yaml": "8a46a437eef8165dd4d51cd64f3f2119877b48bb263b1ad623a16b05b79283dd",
+    "configs/models/RandLANet.yaml": "ef2235b34dded08cb494dca0910210a4360e7fb87450c2c16bc4761e9a9a8d19",
+    "configs/stage09/litept_paris.yaml": "b0a0f446538adde6c9de2a64447fad04463c4d6d46b9c51468fc534748b1973f",
+    "configs/stage09/litept_toronto.yaml": "cd6ed9f6e5e21f44729a741a22b67513038fa62c5e0db418ad72a546bca1f859",
+    "configs/stage09/ptv3_paris.yaml": "e2aba85875b56ce5de8c7c2e3006950a603499c55f16d65faddef12bc3e5f011",
+    "configs/stage09/ptv3_toronto.yaml": "8ea8ffd5931a6fb324985076215632579e81d84d16fbc3e9031a1151521b2872",
+    "configs/ugl_net/E1.yaml": "996b8b513e3e10a035cf2abc8443b0168ccca001eb2ad64b37db0dc8fafff1a9",
+    "configs/ugl_net/E2.yaml": "99f5232c874669681ef3e3f380aef1477983e0aee5c39589a8ab12e3964ae818",
+    "configs/ugl_net/E2_CrossFit.yaml": "507b569b63f82d32a984aec349701b9aa1170e878c85f1463931b9de9420ca5e",
+    "configs/ugl_net/E2_Smooth.yaml": "2e0771e26147dd1cd021fde256a24c54f08a23e4b54ea666a1a34aa1f8018390",
+    "configs/ugl_net/E3.yaml": "5f9918f1799c9395231af54e890af87751b029341f1399692faa3968441d5d8d",
+    "configs/ugl_net/E3_CPAR.yaml": "95dd3341945bbe3e13044367502e84b27f7aa8c53ec04e4d0e408a8d7066e92f",
+    "configs/ugl_net/E4_LG_CPAR.yaml": "7298d5b812ede21c48081e9842bac25f414f1835d378c1aefcee36f2a4527ba5",
+    "configs/ugl_net/E4_Rule.yaml": "a0e68c9181d4e72fcf2c12a861aeaee35173c36ad409a061f43d02f4a8f1652c",
+    "configs/ugl_net/E5_Dynamic.yaml": "e9ce34dba40eb89d101eb3792f2ed57f4a4ead62ab3434548a817b17d35ed584",
+    "configs/ugl_net/E6_Dynamic_LG.yaml": "c03d994fdc5fbea294d1c58d4811cdba8ca307dccc1040c579c27283a97520e3",
+    "configs/ugl_net/E6_Dynamic_Rule.yaml": "316b1e8cf277eb59f64261634197d872ffe13d6ba6c4626fd73c49c01476cd75",
+    "configs/ugl_net/common.yaml": "d6ec2a6d237aeafac8771e3b25b46dd8e0994909ee5318388da3aca59f9868f0",
+    "configs/ugl_net/rule_prior.yaml": "f5a69ecd674d84f6e918a0f0e7829012ad8c9fb68d863146fc4e90ad4a4c9396",
+    "configs/ugl_net/semantic_knowledge_openai.yaml": "a232adebb3a9831691376b20a20576d2bb7e460def1f93f503216aa4d80f9772",
+    "configs/ugl_net/stage05b.yaml": "ee8cac9e4f6b5c66364b7f44b2d4b28dd5dc58e18cb873ebc52402b5a9da6311",
+    "configs/ugl_net/stage06c.yaml": "1cc7c6033bf03a8b3d40d65922dda1d786aabfd8e57bddd1d46a31649a5b8fbe",
+    "configs/ugl_net/stage06d.yaml": "9427a13ec3429af040e241d3bfc7d4f4167d3c8979a0c6cd65bd3b5b768fc058",
+    "configs/ugl_net/stage06d_authorization.yaml": "c8303bd92a10240538552c01ef120378be1ab38f8242b51793f7828a21fa864b",
+    "configs/ugl_net/stage07_revised.yaml": "0f0f8d459910962625664057008011130c9024e77fda5bf191492fc0b5dfd984",
+    "configs/ugl_net/stage07_revised_authorization.yaml": "7ef66fd4268b4774fc1f5790737a26bbfada551dd119b69e23537e16eca2927d",
+    "configs/ugl_net/stage07b.yaml": "fcec12738f13963e9a620daae5669ce0b46bb2df07e525bd86d4c5bb3311931b",
+    "configs/ugl_net/teacher_authorization.yaml": "e9806e8f7b235fdddb29c5d4e124b8011f26854fb1c81b35d8d5bfcbc2114ef8",
+    "configs/ugl_net/teacher_openai.yaml": "cc78c97b7bf0f80e134d386715a18d03c9050be0bc58180593a00c7d13c1996b"
+  }
+}

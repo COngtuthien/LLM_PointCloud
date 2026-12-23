@@ -1,0 +1,25 @@
+panel,category,series,y,err
+parameters,PointNet++ MSG,backbone,1882465,
+parameters,PointNet++ MSG,LG-CPAR head,110539.0,
+parameters,DGCNN,backbone,981760,
+parameters,DGCNN,LG-CPAR head,143435.0,
+parameters,RandLA-Net,backbone,4984073,
+parameters,RandLA-Net,LG-CPAR head,114763.0,
+parameters,KPConv,backbone,18341714,
+parameters,KPConv,LG-CPAR head,110539.0,
+parameters,PTv3,backbone,46154857,
+parameters,PTv3,LG-CPAR head,118859.0,
+parameters,LitePT,backbone,12700089,
+parameters,LitePT,LG-CPAR head,119883.0,
+training hours,PointNet++ MSG,Toronto-3D,1.24069,0.342291
+training hours,DGCNN,Toronto-3D,3.11082,0.45019
+training hours,RandLA-Net,Toronto-3D,2.96596,0.832409
+training hours,KPConv,Toronto-3D,2.74757,1.01132
+training hours,PTv3,Toronto-3D,6.60114,3.55742
+training hours,LitePT,Toronto-3D,4.15212,1.83648
+training hours,PointNet++ MSG,Paris-Lille-3D,1.87125,0.282668
+training hours,DGCNN,Paris-Lille-3D,3.71208,1.10009
+training hours,RandLA-Net,Paris-Lille-3D,4.79763,1.00041
+training hours,KPConv,Paris-Lille-3D,2.14832,0.952088
+training hours,PTv3,Paris-Lille-3D,4.89129,1.32703
+training hours,LitePT,Paris-Lille-3D,5.01738,5.08418

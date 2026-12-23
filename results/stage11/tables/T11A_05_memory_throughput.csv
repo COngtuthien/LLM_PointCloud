@@ -1,0 +1,77 @@
+part,dataset,method,size,throughput_points_per_s,peak_alloc_above_resident_MB,reserved_MB,peak_GB
+A head,Toronto3D,E1,1024,3.53982e+06,13.3286,1830,
+A head,Toronto3D,E1,4096,1.27527e+07,20.5547,1830,
+A head,Toronto3D,E1,16384,1.8543e+07,78.3438,1830,
+A head,Toronto3D,E1,65536,2.13303e+07,313.375,2158,
+A head,Toronto3D,E2,1024,3.53857e+06,5.1958,2158,
+A head,Toronto3D,E2,4096,1.28866e+07,20.5547,2158,
+A head,Toronto3D,E2,16384,1.87754e+07,78.3438,2158,
+A head,Toronto3D,E2,65536,2.20662e+07,313.375,2158,
+A head,Toronto3D,E3_CPAR,1024,2.30808e+06,5.25439,2158,
+A head,Toronto3D,E3_CPAR,4096,8.9218e+06,19.8203,2158,
+A head,Toronto3D,E3_CPAR,16384,1.67312e+07,79.2812,2158,
+A head,Toronto3D,E3_CPAR,65536,2.01008e+07,317.562,2158,
+A head,Toronto3D,LG_CPAR,1024,2.29484e+06,5.25439,2158,
+A head,Toronto3D,LG_CPAR,4096,8.98674e+06,19.8203,2158,
+A head,Toronto3D,LG_CPAR,16384,1.66493e+07,79.2812,2158,
+A head,Toronto3D,LG_CPAR,65536,2.00559e+07,317.562,2158,
+A head,ParisLille3D,E1,1024,3.50336e+06,5.21143,2580,
+A head,ParisLille3D,E1,4096,1.37193e+07,19.6172,2580,
+A head,ParisLille3D,E1,16384,1.87573e+07,78.4688,2580,
+A head,ParisLille3D,E1,65536,2.16172e+07,313.875,2644,
+A head,ParisLille3D,E2,1024,3.55013e+06,5.20361,2644,
+A head,ParisLille3D,E2,4096,1.3708e+07,19.6172,2644,
+A head,ParisLille3D,E2,16384,1.88085e+07,78.4688,2644,
+A head,ParisLille3D,E2,65536,2.20278e+07,313.875,2644,
+A head,ParisLille3D,E3_CPAR,1024,2.28029e+06,5.26221,2644,
+A head,ParisLille3D,E3_CPAR,4096,9.16212e+06,19.8516,2644,
+A head,ParisLille3D,E3_CPAR,16384,1.64836e+07,79.4062,2644,
+A head,ParisLille3D,E3_CPAR,65536,1.99718e+07,317.875,2644,
+A head,ParisLille3D,LG_CPAR,1024,2.26809e+06,5.26221,2644,
+A head,ParisLille3D,LG_CPAR,4096,8.65501e+06,19.8516,2644,
+A head,ParisLille3D,LG_CPAR,16384,1.62176e+07,79.4062,2644,
+A head,ParisLille3D,LG_CPAR,65536,1.9915e+07,317.875,2644,
+B fixed input,Toronto3D,E0,4096,3012.37,,,
+B fixed input,Toronto3D,E1,4096,1287.08,,,
+B fixed input,Toronto3D,E3_CPAR,4096,1366.02,,,
+B fixed input,Toronto3D,LG_CPAR,4096,1365.36,,,
+B fixed input,Toronto3D,E0,16384,11156.7,,,
+B fixed input,Toronto3D,E1,16384,4449.52,,,
+B fixed input,Toronto3D,E3_CPAR,16384,4722.03,,,
+B fixed input,Toronto3D,LG_CPAR,16384,4717.48,,,
+B fixed input,Toronto3D,E0,65536,38686.8,,,
+B fixed input,Toronto3D,E1,65536,15174,,,
+B fixed input,Toronto3D,E3_CPAR,65536,16039.8,,,
+B fixed input,Toronto3D,LG_CPAR,65536,16022,,,
+B fixed input,ParisLille3D,E0,4096,2659.19,,,
+B fixed input,ParisLille3D,E1,4096,1098.35,,,
+B fixed input,ParisLille3D,E3_CPAR,4096,1188.17,,,
+B fixed input,ParisLille3D,LG_CPAR,4096,1188.11,,,
+B fixed input,ParisLille3D,E0,16384,6343.72,,,
+B fixed input,ParisLille3D,E1,16384,2607,,,
+B fixed input,ParisLille3D,E3_CPAR,16384,2814.65,,,
+B fixed input,ParisLille3D,LG_CPAR,16384,2811.48,,,
+B fixed input,ParisLille3D,E0,65536,27020.9,,,
+B fixed input,ParisLille3D,E1,65536,10915.3,,,
+B fixed input,ParisLille3D,E3_CPAR,65536,11690.2,,,
+B fixed input,ParisLille3D,LG_CPAR,65536,11677.3,,,
+C full scene (warm),Toronto-3D,E1/all,10283800,158355,,,6.30014
+C full scene (warm),Toronto-3D,E0/all,10283800,391741,,,4.26788
+C full scene (warm),Toronto-3D,LG_CPAR/gated,10283800,350738,,,4.26788
+C full scene (warm),Toronto-3D,LG_CPAR/all,10283800,167145,,,4.26788
+C full scene (warm),Toronto-3D,E3_CPAR/all,10283800,167007,,,4.26788
+C full scene (warm),Paris-Lille-3D,E1/all,21402421,247271,,,6.82468
+C full scene (warm),Paris-Lille-3D,E0/all,21402421,622723,,,5.58014
+C full scene (warm),Paris-Lille-3D,LG_CPAR/gated,21402421,565391,,,5.58014
+C full scene (warm),Paris-Lille-3D,LG_CPAR/all,21402421,266336,,,5.58014
+C full scene (warm),Paris-Lille-3D,E3_CPAR/all,21402421,266216,,,5.58014
+C full scene (cold),Toronto-3D,E1/all,10283800,153616,,,6.29889
+C full scene (cold),Toronto-3D,E0/all,10283800,359436,,,4.26636
+C full scene (cold),Toronto-3D,LG_CPAR/gated,10283800,328456,,,4.26678
+C full scene (cold),Toronto-3D,LG_CPAR/all,10283800,162291,,,4.26678
+C full scene (cold),Toronto-3D,E3_CPAR/all,10283800,162125,,,4.26678
+C full scene (cold),Paris-Lille-3D,E1/all,21402421,240143,,,6.82343
+C full scene (cold),Paris-Lille-3D,E0/all,21402421,576322,,,5.57925
+C full scene (cold),Paris-Lille-3D,LG_CPAR/gated,21402421,529624,,,5.57967
+C full scene (cold),Paris-Lille-3D,LG_CPAR/all,21402421,259799,,,5.57967
+C full scene (cold),Paris-Lille-3D,E3_CPAR/all,21402421,258454,,,5.57967

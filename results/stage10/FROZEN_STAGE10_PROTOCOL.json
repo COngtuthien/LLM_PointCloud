@@ -1,0 +1,183 @@
+{
+  "frozen": "2026-12-14 09:06:47",
+  "stage": "stage10",
+  "note": "Frozen BEFORE the first held-out metric of any Stage 09 model. Canonical checkpoint = best.pth of each official run (max development-validation mIoU, selected during Stage 09 training without held-out data). Track B checkpoints are exploratory and can never replace the canonical result.",
+  "canonical_selection": {
+    "ptv3_toronto_seed42": {
+      "checkpoint": "outputs/stage09/ptv3_toronto_seed42/checkpoints/best.pth",
+      "sha256": "81345de3e09933ea1165dc14685b28f024fdece0e93573d4510f56511377548f",
+      "model_state_sha256": "01bb60ad8d1e1541e1ae0c3b9ec4106407e5a9cda8970c61a039cc69c914583c",
+      "epoch": 92,
+      "val_mIoU_subsampled_training": 0.776733880076552
+    },
+    "ptv3_paris_seed42": {
+      "checkpoint": "outputs/stage09/ptv3_paris_seed42/checkpoints/best.pth",
+      "sha256": "0c32beb3fca9c8b235f1ca01fd2ea07afa36acc2ee83c7bb57a4fc0e53ac0636",
+      "model_state_sha256": "9835367e32b9aeef0ff8d38f405a283c0490b4208283e46b7e5208040af27408",
+      "epoch": 85,
+      "val_mIoU_subsampled_training": 0.9177564420090953
+    },
+    "litept_toronto_seed42": {
+      "checkpoint": "outputs/stage09/litept_toronto_seed42/checkpoints/best.pth",
+      "sha256": "ee7115315194fb4ffa8719275cf21afc6e830ede44979cb90429ba717e63da52",
+      "model_state_sha256": "9a810f01667b3fddc165898fdaedb0459826f65198fd0ed560e948c82a7c0c33",
+      "epoch": 66,
+      "val_mIoU_subsampled_training": 0.789683322989023
+    },
+    "litept_paris_seed42": {
+      "checkpoint": "outputs/stage09/litept_paris_seed42/checkpoints/best.pth",
+      "sha256": "b3ba74aaebce3fd4a60565cfbc41fbcf5f3f5039edbd11bc38e93168518f4706",
+      "model_state_sha256": "742b166a5260baafff53bc94ee9fae670d18bbfbcdd9d8db599c441fbb0f569b",
+      "epoch": 82,
+      "val_mIoU_subsampled_training": 0.9241059158450268
+    }
+  },
+  "jobs": [
+    {
+      "job_id": "S10|ptv3_toronto_seed42|best",
+      "track": "A",
+      "checkpoint_path": "outputs/stage09/ptv3_toronto_seed42/checkpoints/best.pth",
+      "checkpoint_sha256": "81345de3e09933ea1165dc14685b28f024fdece0e93573d4510f56511377548f",
+      "model_state_sha256": "01bb60ad8d1e1541e1ae0c3b9ec4106407e5a9cda8970c61a039cc69c914583c",
+      "epoch": 92,
+      "aliases": "best.pth"
+    },
+    {
+      "job_id": "S10|ptv3_paris_seed42|best",
+      "track": "A",
+      "checkpoint_path": "outputs/stage09/ptv3_paris_seed42/checkpoints/best.pth",
+      "checkpoint_sha256": "0c32beb3fca9c8b235f1ca01fd2ea07afa36acc2ee83c7bb57a4fc0e53ac0636",
+      "model_state_sha256": "9835367e32b9aeef0ff8d38f405a283c0490b4208283e46b7e5208040af27408",
+      "epoch": 85,
+      "aliases": "best.pth"
+    },
+    {
+      "job_id": "S10|litept_toronto_seed42|best",
+      "track": "A",
+      "checkpoint_path": "outputs/stage09/litept_toronto_seed42/checkpoints/best.pth",
+      "checkpoint_sha256": "ee7115315194fb4ffa8719275cf21afc6e830ede44979cb90429ba717e63da52",
+      "model_state_sha256": "9a810f01667b3fddc165898fdaedb0459826f65198fd0ed560e948c82a7c0c33",
+      "epoch": 66,
+      "aliases": "best.pth"
+    },
+    {
+      "job_id": "S10|litept_paris_seed42|best",
+      "track": "A",
+      "checkpoint_path": "outputs/stage09/litept_paris_seed42/checkpoints/best.pth",
+      "checkpoint_sha256": "b3ba74aaebce3fd4a60565cfbc41fbcf5f3f5039edbd11bc38e93168518f4706",
+      "model_state_sha256": "742b166a5260baafff53bc94ee9fae670d18bbfbcdd9d8db599c441fbb0f569b",
+      "epoch": 82,
+      "aliases": "best.pth"
+    },
+    {
+      "job_id": "S10|ptv3_toronto_seed42|epoch_050",
+      "track": "B",
+      "checkpoint_path": "outputs/stage09/ptv3_toronto_seed42/checkpoints/epoch_050.pth",
+      "checkpoint_sha256": "2da02159b595a106f027b469047b91685f5ae37a04391a4c2834becb9f68b48d",
+      "model_state_sha256": "4eab849449d5f7fc881a26cf30e603c77dcf69309a172b5911cce50cfbee2a05",
+      "epoch": 50,
+      "aliases": "epoch_050.pth"
+    },
+    {
+      "job_id": "S10|ptv3_toronto_seed42|epoch_100",
+      "track": "B",
+      "checkpoint_path": "outputs/stage09/ptv3_toronto_seed42/checkpoints/epoch_100.pth",
+      "checkpoint_sha256": "23f5c0472d8ddd4f9b2bbef938cdafbce9cb8d65303a70106530c9645e1224a5",
+      "model_state_sha256": "2293a97a6f6233ddb62aaadcb27e9d695863745df14713703b65c04dd08678c7",
+      "epoch": 100,
+      "aliases": "epoch_100.pth;final.pth;last.pth"
+    },
+    {
+      "job_id": "S10|ptv3_paris_seed42|epoch_050",
+      "track": "B",
+      "checkpoint_path": "outputs/stage09/ptv3_paris_seed42/checkpoints/epoch_050.pth",
+      "checkpoint_sha256": "6bf90b13eb2063f27f53fad45dc42f8533ba7f1ce8ee5412cd9d7a5847806573",
+      "model_state_sha256": "53737cdde700a373808788347da7e768d43d9725ec12fe8e06b32cf6f48bb069",
+      "epoch": 50,
+      "aliases": "epoch_050.pth"
+    },
+    {
+      "job_id": "S10|ptv3_paris_seed42|epoch_100",
+      "track": "B",
+      "checkpoint_path": "outputs/stage09/ptv3_paris_seed42/checkpoints/epoch_100.pth",
+      "checkpoint_sha256": "9e0a1df1bb2bc42841860600d9fed94ca7a655806efb8c6b2b76abc467eaa513",
+      "model_state_sha256": "49646cfa48324fc21ec6d15db58c9604950ee8a043e5309e957a21bfa1f719d7",
+      "epoch": 100,
+      "aliases": "epoch_100.pth;final.pth;last.pth"
+    },
+    {
+      "job_id": "S10|litept_toronto_seed42|epoch_050",
+      "track": "B",
+      "checkpoint_path": "outputs/stage09/litept_toronto_seed42/checkpoints/epoch_050.pth",
+      "checkpoint_sha256": "eaca81bd966cf57aaa97b5ff57edd1e9a4f9cea9f59c330541531ec679b47c1b",
+      "model_state_sha256": "f4e7c1e8beda2fb665c07bd5edfc89e3be1b1b51061d810028fbc4e156631c10",
+      "epoch": 50,
+      "aliases": "epoch_050.pth"
+    },
+    {
+      "job_id": "S10|litept_toronto_seed42|final",
+      "track": "B",
+      "checkpoint_path": "outputs/stage09/litept_toronto_seed42/checkpoints/final.pth",
+      "checkpoint_sha256": "59a633f7a15601f3c0a4236f2d91a520f40a5c2b8b0b89d3feb424c5c4a2c9d8",
+      "model_state_sha256": "aa0808eeda7a90b3b3dcc21208cec7860098122bfe0f772cf328264f2b57c875",
+      "epoch": 86,
+      "aliases": "final.pth;last.pth"
+    },
+    {
+      "job_id": "S10|litept_paris_seed42|epoch_050",
+      "track": "B",
+      "checkpoint_path": "outputs/stage09/litept_paris_seed42/checkpoints/epoch_050.pth",
+      "checkpoint_sha256": "627b365de7f6a2e8972a19b7baa9ee5fb8bc1502f5057eb42c254530eb93e29c",
+      "model_state_sha256": "8c34d13831bd60adc813b8687205839c6e22e300fa4ba39e95544180ecdcd16d",
+      "epoch": 50,
+      "aliases": "epoch_050.pth"
+    },
+    {
+      "job_id": "S10|litept_paris_seed42|epoch_100",
+      "track": "B",
+      "checkpoint_path": "outputs/stage09/litept_paris_seed42/checkpoints/epoch_100.pth",
+      "checkpoint_sha256": "e5c5aaccab3d370b81bed7cb06c83f0e17c12143a551ca64be8dbc1dd97d52b8",
+      "model_state_sha256": "2b780c3b7c926c38080e61fe35374f348677d064af347f97bc0534fc7a3b7a69",
+      "epoch": 100,
+      "aliases": "epoch_100.pth;final.pth;last.pth"
+    }
+  ],
+  "evaluation": {
+    "procedure": "Stage 08 BASE (Experiment.infer coverage inference + raw-point metrics via raw_to_sub; cross-check with full_resolution_eval)",
+    "splits": [
+      "validation (development, reproduction gate)",
+      "heldout (Toronto-3D L002, Paris-Lille-3D Lille2)"
+    ],
+    "precision": "fp16 autocast (Stage 09 training precision)",
+    "tta": "none",
+    "torch_seed_before_each_split": 42,
+    "coverage_seed": 0,
+    "primary_metric": "raw-point mIoU (nanmean IoU, ignore 255)",
+    "reproduction_tolerance_abs_mIoU": 0.005,
+    "reproduction_hard_stop_abs_mIoU": 0.02
+  },
+  "stage09_protocol_freeze_sha256": "6da33cbb5daf5e24a44ed0d3446777dce4dc1dfc27072eb3fa9bbd8d0f620ed5",
+  "stage08_protocol_sha256": "ce83d46895ab0728028ed1440211a6542ac3a5126d6592a365e5c3dfdce61a4f",
+  "code_sha256": {
+    "src/stage10/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/stage10/common.py": "3ddbb422387668ce2168b9840a4184dab57a051de4b193a47ca9b7fc59451c68",
+    "src/stage10/inventory.py": "0c6039b27234853032adf03eff9a663c80d38b75864da09a849158c90102b551",
+    "src/stage10/evaluate.py": "eb5914a3f5661a69ad8ccac621c9c64e0d260049ad28f373d558ba3853b986dc",
+    "src/stage10/controller.py": "6e310f3ec7f3260043746e65009eb3878d4531b5864c41247c78d0996a367330",
+    "src/stage08/metrics.py": "50f539b4e6a20500e2d9978e188498f3c0b7e9d6086f1c81a641577b72ae8061",
+    "src/stage08/evaluate.py": "a32a5967ff5c9417a566b3d0d78d9218a0877d002c99e0d519c779f269850cb8",
+    "src/stage08/models.py": "ed00f245cf4365479c24fc792d57bc47763c5d6a448664938461c67e77f8bef6",
+    "src/stage08/common.py": "9badcec497c9dac677e506d5f55ffd97af7dd4bfd74753a4fadf83f378448225",
+    "src/analysis/common.py": "6a51bf94851041e10bfabdfbd5962bc4bb9c247090e7e85891c03b51e5e3e2c6",
+    "src/training/trainer.py": "6178285da3cd49201a6ae0b28982b69a49a28b2c248a08dda46aacc1089e70b7",
+    "src/stage09/experiment.py": "e4a4bd4e26fc4b2ee76b86f003c9d44f4ae907f0c9d8e8dc02bbef0e1f35d1d3",
+    "src/stage09/data.py": "ae4fcd86ac981fee0a6faf16f1e34c7d93df5bafba2c066b98c91bc1bbf99d50",
+    "src/stage09/models/__init__.py": "2ac2ddd0f1bf0b56269a2f011a42649de0c0ea271059d28b9abfcdafb6e26f05",
+    "src/stage09/models/ptv3.py": "611ecb58e122877e7127d358650c606b10cf1eefadabd9b6c85e821fc33d4686",
+    "src/stage09/models/litept.py": "b3785cb58056b9f4d95d4cc0b4b47bb74aad2c2ffb1920e421531fa42b244df7",
+    "src/stage09/models/structure.py": "9cfbe0c9f23ed8969e2dfa4fa3bfd01e6a0afc41faf13e0e9679227d9c2040f4",
+    "src/datasets/dataset_info.py": "44c60488a36cbeb335fc6e068eae3b929b271e023ba012356789dedc713a4345",
+    "src/datasets/patch_dataset.py": "3749643152107b3733a149b9fd6fb99a3d1dc9e3ccd9906001abf0e5a0e74695",
+    "configs/default.yaml": "8ff343c752f027ae21625f13df39eda5509e0bb4240c3af7f8a3e3b7348f81c5"
+  }
+}

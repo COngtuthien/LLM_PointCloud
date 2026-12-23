@@ -1,0 +1,2202 @@
+{
+  "created": "2026-12-18T00:24:19+07:00",
+  "n_files": 549,
+  "files": {
+    "outputs/previous_work/ParisLille3D/DGCNN/checkpoints/best.pth": {
+      "sha256": "5e302bac772aa057eed6c3704f060cbec67f00bf0b99ca5d5b77ed56a55727f6",
+      "bytes": 7925826
+    },
+    "outputs/previous_work/ParisLille3D/DGCNN/checkpoints/last.pth": {
+      "sha256": "0c0075e02887d09750ae80e8b37a40f10233f1647366d75f1359cb88bf85c4b2",
+      "bytes": 7925826
+    },
+    "outputs/previous_work/ParisLille3D/KPConv/checkpoints/best.pth": {
+      "sha256": "72d997d29b4104d528b9dded2afde352d8695a4d9198aff786bdf688fb4a7183",
+      "bytes": 147012164
+    },
+    "outputs/previous_work/ParisLille3D/KPConv/checkpoints/last.pth": {
+      "sha256": "9b2b4e6361c2f947b57150f8c337bd7e9242d7bca7b99c603a0e65c1fc296a7a",
+      "bytes": 147016068
+    },
+    "outputs/previous_work/ParisLille3D/PointNet2_MSG/checkpoints/best.pth": {
+      "sha256": "5b64cd8b15ee114054533cabdab8cbd7c6115a56f7422377ed9aa114fda1f7d9",
+      "bytes": 22832790
+    },
+    "outputs/previous_work/ParisLille3D/PointNet2_MSG/checkpoints/last.pth": {
+      "sha256": "668be69277700b74eed99b8a4163e901f383317d5dd078e6f6112a46fcaea7ca",
+      "bytes": 22836246
+    },
+    "outputs/previous_work/ParisLille3D/RandLANet/checkpoints/best.pth": {
+      "sha256": "96a563055bb0c379652db37de91685519027d9baaaba726b86fbe5bd7551f817",
+      "bytes": 60095540
+    },
+    "outputs/previous_work/ParisLille3D/RandLANet/checkpoints/last.pth": {
+      "sha256": "21ec7988492ac1d57ce9dd497cf57d788e370b071d8b45999a750ec4371fded5",
+      "bytes": 60099444
+    },
+    "outputs/previous_work/Toronto3D/DGCNN/checkpoints/best.pth": {
+      "sha256": "9fc77c82692117ce7eef20fcede55fc1279ed61f4bcfc082d10f182047198f4b",
+      "bytes": 7926594
+    },
+    "outputs/previous_work/Toronto3D/DGCNN/checkpoints/last.pth": {
+      "sha256": "f5733a5475fff7c44b60e074239a595eeb469201eb8284352783825e25d77692",
+      "bytes": 7927042
+    },
+    "outputs/previous_work/Toronto3D/KPConv/checkpoints/best.pth": {
+      "sha256": "945f8db7d7b46cea879045da5e9327b8e1f41f4932f202bc880874d4fcf7eb1d",
+      "bytes": 147011332
+    },
+    "outputs/previous_work/Toronto3D/KPConv/checkpoints/last.pth": {
+      "sha256": "9438cc6c7dee09822b622b1f2b08e745ec8740922f248cfff569d6235ac1ec88",
+      "bytes": 147015236
+    },
+    "outputs/previous_work/Toronto3D/PointNet2_MSG/checkpoints/best.pth": {
+      "sha256": "03fe65f0d60e821d0e2abc24ae7fc9481b09ea54f2136942ea1ca00f9ac4412e",
+      "bytes": 22827030
+    },
+    "outputs/previous_work/Toronto3D/PointNet2_MSG/checkpoints/last.pth": {
+      "sha256": "aa0548506ef981ec50a3e7123ec0e8f723c79770e5708cee7f4698acb2b401c8",
+      "bytes": 22830934
+    },
+    "outputs/previous_work/Toronto3D/RandLANet/checkpoints/best.pth": {
+      "sha256": "c14d83132365b5e9239f1ea77c7a611b435b2218b50061227dd119823a2740af",
+      "bytes": 60088884
+    },
+    "outputs/previous_work/Toronto3D/RandLANet/checkpoints/last.pth": {
+      "sha256": "24db7c94b59185b6a7c3618d21dcffd0bdd024ceffa8d3ee39828456941f7097",
+      "bytes": 60092724
+    },
+    "outputs/previous_work/ParisLille3D/DGCNN/status.json": {
+      "sha256": "8828887b0077f04d1a237b0c040f3dcd56fc3f6e62f52bd9565ff6d31e057dbb",
+      "bytes": 377
+    },
+    "outputs/previous_work/ParisLille3D/KPConv/status.json": {
+      "sha256": "780b4ef5299d7854260e14e7b38b4e17a5eb529f09de1ffe9e567b77376efd42",
+      "bytes": 373
+    },
+    "outputs/previous_work/ParisLille3D/PointNet2_MSG/status.json": {
+      "sha256": "e21bd4067d55d04f118b3608d482fb4348d0da75f9fae57c150ae7961355aa1e",
+      "bytes": 384
+    },
+    "outputs/previous_work/ParisLille3D/RandLANet/status.json": {
+      "sha256": "4130cd8f2eeb7afb66fbe9e588b9bb18e60bb77c0d3bfce7f87702545306006e",
+      "bytes": 378
+    },
+    "outputs/previous_work/Toronto3D/DGCNN/status.json": {
+      "sha256": "6157189373d5df81b54dde161a1675a8781c9795deb3b9341544aa2c80701928",
+      "bytes": 370
+    },
+    "outputs/previous_work/Toronto3D/KPConv/status.json": {
+      "sha256": "2bd6b89a8db17784763a473ccf138310c2d71b76ae8553bb2704c9c827faf0ce",
+      "bytes": 371
+    },
+    "outputs/previous_work/Toronto3D/PointNet2_MSG/status.json": {
+      "sha256": "348aaad5b64adb29460849b3b0f1a7765c288f5724498f0a51c7ce99fdfbdf1d",
+      "bytes": 378
+    },
+    "outputs/previous_work/Toronto3D/RandLANet/status.json": {
+      "sha256": "590f75343492d65967d1f40dcc2263fe56bb4f893247cacebf95796b209279e4",
+      "bytes": 374
+    },
+    "outputs/previous_work/ParisLille3D/DGCNN/config.yaml": {
+      "sha256": "9302767c284a57a1cab630428fc8a2f1bc43d5da8c4a62c3addf8ef8b299f3a4",
+      "bytes": 1398
+    },
+    "outputs/previous_work/ParisLille3D/KPConv/config.yaml": {
+      "sha256": "d4cc3d0effaaab677c7b8569502045a825cddab6c9b95536f678437a81c2b789",
+      "bytes": 1489
+    },
+    "outputs/previous_work/ParisLille3D/PointNet2_MSG/config.yaml": {
+      "sha256": "3d030adda138e0c61ceb0c3582015aea9c14782fd39f7027c8af3628e5bb9d80",
+      "bytes": 1453
+    },
+    "outputs/previous_work/ParisLille3D/RandLANet/config.yaml": {
+      "sha256": "1f437044cd14f7246676d3d6f48a4330655464d3d3ac7c6a2e6e0fc036f6deb8",
+      "bytes": 1482
+    },
+    "outputs/previous_work/Toronto3D/DGCNN/config.yaml": {
+      "sha256": "75ecf109ab69e8c1b56a60ece0ccf814e425244f34dd0390139803e7e720846e",
+      "bytes": 1395
+    },
+    "outputs/previous_work/Toronto3D/KPConv/config.yaml": {
+      "sha256": "8ec2eb765f2393e2c08cd70c6b43a44b83cc5f581d1cce327b1dee41adb3c2c0",
+      "bytes": 1486
+    },
+    "outputs/previous_work/Toronto3D/PointNet2_MSG/config.yaml": {
+      "sha256": "80dd63f51b438d39c7b8d5f67e47324579a2d9dea1c0165af90be7d2c55d4121",
+      "bytes": 1450
+    },
+    "outputs/previous_work/Toronto3D/RandLANet/config.yaml": {
+      "sha256": "02ebbd1ef0e8c09ad7342f48d8c05496cee24e3c0c22edd978baef308cf32201",
+      "bytes": 1479
+    },
+    "outputs/previous_work/ParisLille3D/DGCNN/metrics/heldout_metrics.json": {
+      "sha256": "63a67bde560148dfc5276062220d7647300620ca3d8a181a73da1a5124ecd152",
+      "bytes": 5018
+    },
+    "outputs/previous_work/ParisLille3D/DGCNN/metrics/train_metrics_subsampled.json": {
+      "sha256": "4d537c4d7ccf627b643a86eededa427ff7e1752132c26ddaab50e7f483743007",
+      "bytes": 2230
+    },
+    "outputs/previous_work/ParisLille3D/DGCNN/metrics/validation_metrics.json": {
+      "sha256": "ff074552eb9ccc4a7a1ff22d395b1f604f8fd97dd347a5804d91a666c20e396e",
+      "bytes": 5322
+    },
+    "outputs/previous_work/ParisLille3D/KPConv/metrics/heldout_metrics.json": {
+      "sha256": "c141e63fa0b01b6fabf851c28a226a920ef699ecff2c7a0b31283503600993c3",
+      "bytes": 5020
+    },
+    "outputs/previous_work/ParisLille3D/KPConv/metrics/train_metrics_subsampled.json": {
+      "sha256": "0f50256738784da8d33d80cb2578ca4a8ca353e442e685b1bd0ff5fe53c38186",
+      "bytes": 2228
+    },
+    "outputs/previous_work/ParisLille3D/KPConv/metrics/validation_metrics.json": {
+      "sha256": "3d07a3e0f23943333e8e782f7d3a219b4aac89afc3bb3f1d6ac47b719256ebca",
+      "bytes": 5321
+    },
+    "outputs/previous_work/ParisLille3D/PointNet2_MSG/metrics/heldout_metrics.json": {
+      "sha256": "9c8ee4bf44ac5b9568ed9ee7c991fdad44723eac0012161c7a3f2217bc7bfdef",
+      "bytes": 5016
+    },
+    "outputs/previous_work/ParisLille3D/PointNet2_MSG/metrics/train_metrics_subsampled.json": {
+      "sha256": "b9edc628d159dd5a8898020d8a26b9133c4a81aaaffc6d2574714e2324906717",
+      "bytes": 2235
+    },
+    "outputs/previous_work/ParisLille3D/PointNet2_MSG/metrics/validation_metrics.json": {
+      "sha256": "12fb29507d3e277eeda9fe81d4722730e9c0fd22468733887e40a73748c7a9a1",
+      "bytes": 5322
+    },
+    "outputs/previous_work/ParisLille3D/RandLANet/metrics/heldout_metrics.json": {
+      "sha256": "07a14ec2f2b50cb71525ff7f51bc6e7923bcc1a523aabf3af3d6d933c6d33cbb",
+      "bytes": 5015
+    },
+    "outputs/previous_work/ParisLille3D/RandLANet/metrics/train_metrics_subsampled.json": {
+      "sha256": "7eff40b20c95f21dfe9bbb595c0f83f879d6471efe34c2af580345a427e1fb09",
+      "bytes": 2234
+    },
+    "outputs/previous_work/ParisLille3D/RandLANet/metrics/validation_metrics.json": {
+      "sha256": "6893b0cd00c51379174cc89831a0a12a1c59d7be83782754c90f2444c92e0f4c",
+      "bytes": 5318
+    },
+    "outputs/previous_work/Toronto3D/DGCNN/metrics/heldout_metrics.json": {
+      "sha256": "bdd617f55deeb78e0d25c30a7a381b3e1cae13fa04fd0c49858b95c6085d57b1",
+      "bytes": 4570
+    },
+    "outputs/previous_work/Toronto3D/DGCNN/metrics/train_metrics_subsampled.json": {
+      "sha256": "55b78062af7670c2e56b7e65a07e2ecde6dae8f861ae58bffbcdc28c5f322e1c",
+      "bytes": 2019
+    },
+    "outputs/previous_work/Toronto3D/DGCNN/metrics/validation_metrics.json": {
+      "sha256": "83b6cc6b29b7ac4ad1a4cf14dc1ebcbe1012cd0cdd4c700f5d564647df963d51",
+      "bytes": 4876
+    },
+    "outputs/previous_work/Toronto3D/KPConv/metrics/heldout_metrics.json": {
+      "sha256": "62f6b30c0c1c4f37bc9a4109e497d460dcee6ead4a33974f2da15b1965be09f9",
+      "bytes": 4435
+    },
+    "outputs/previous_work/Toronto3D/KPConv/metrics/train_metrics_subsampled.json": {
+      "sha256": "3cfe32b38bbd0446ab176f20848295bff1b9657759ccb6f295ff31c671be44da",
+      "bytes": 1952
+    },
+    "outputs/previous_work/Toronto3D/KPConv/metrics/validation_metrics.json": {
+      "sha256": "5cf2afc4bea6aef5685d554001226803fc7b72d3e220b6a1722ac8623b4cb2c2",
+      "bytes": 4718
+    },
+    "outputs/previous_work/Toronto3D/PointNet2_MSG/metrics/heldout_metrics.json": {
+      "sha256": "4792c09f64576e5023d4a4cfc36f283f9488af35d152dd6107c09c8c810dda39",
+      "bytes": 4571
+    },
+    "outputs/previous_work/Toronto3D/PointNet2_MSG/metrics/train_metrics_subsampled.json": {
+      "sha256": "243866f57b381ee66636d7a577fabc46da8acfcdac3bef81b7c2cc64758456d4",
+      "bytes": 2023
+    },
+    "outputs/previous_work/Toronto3D/PointNet2_MSG/metrics/validation_metrics.json": {
+      "sha256": "c9d596393923e42878e376dfe892a4aa6f7067350755916aee2b68cc5bf8fa39",
+      "bytes": 4871
+    },
+    "outputs/previous_work/Toronto3D/RandLANet/metrics/heldout_metrics.json": {
+      "sha256": "198f6464b2f69caaf17ed28e2353350f9be8e129f67e7d7ea24f9fa86c9fe2a4",
+      "bytes": 4572
+    },
+    "outputs/previous_work/Toronto3D/RandLANet/metrics/train_metrics_subsampled.json": {
+      "sha256": "41fad74cc4984fdce50fe20dd02e6dcfe810a36d1ba104dec81eb903d886138a",
+      "bytes": 2026
+    },
+    "outputs/previous_work/Toronto3D/RandLANet/metrics/validation_metrics.json": {
+      "sha256": "9733ab8cd9ca2c5d957730767fae022c665c9f286ee09bd3a56d0569a174c1d2",
+      "bytes": 4729
+    },
+    "outputs/stage09/litept_paris_seed42/checkpoints/best.pth": {
+      "sha256": "b3ba74aaebce3fd4a60565cfbc41fbcf5f3f5039edbd11bc38e93168518f4706",
+      "bytes": 152679461
+    },
+    "outputs/stage09/litept_paris_seed42/checkpoints/epoch_050.pth": {
+      "sha256": "627b365de7f6a2e8972a19b7baa9ee5fb8bc1502f5057eb42c254530eb93e29c",
+      "bytes": 152673381
+    },
+    "outputs/stage09/litept_paris_seed42/checkpoints/epoch_100.pth": {
+      "sha256": "e5c5aaccab3d370b81bed7cb06c83f0e17c12143a551ca64be8dbc1dd97d52b8",
+      "bytes": 152682917
+    },
+    "outputs/stage09/litept_paris_seed42/checkpoints/final.pth": {
+      "sha256": "e5c5aaccab3d370b81bed7cb06c83f0e17c12143a551ca64be8dbc1dd97d52b8",
+      "bytes": 152682917
+    },
+    "outputs/stage09/litept_paris_seed42/checkpoints/last.pth": {
+      "sha256": "e5c5aaccab3d370b81bed7cb06c83f0e17c12143a551ca64be8dbc1dd97d52b8",
+      "bytes": 152682917
+    },
+    "outputs/stage09/litept_toronto_seed42/checkpoints/best.pth": {
+      "sha256": "ee7115315194fb4ffa8719275cf21afc6e830ede44979cb90429ba717e63da52",
+      "bytes": 152675429
+    },
+    "outputs/stage09/litept_toronto_seed42/checkpoints/epoch_050.pth": {
+      "sha256": "eaca81bd966cf57aaa97b5ff57edd1e9a4f9cea9f59c330541531ec679b47c1b",
+      "bytes": 152672421
+    },
+    "outputs/stage09/litept_toronto_seed42/checkpoints/final.pth": {
+      "sha256": "59a633f7a15601f3c0a4236f2d91a520f40a5c2b8b0b89d3feb424c5c4a2c9d8",
+      "bytes": 152679333
+    },
+    "outputs/stage09/litept_toronto_seed42/checkpoints/last.pth": {
+      "sha256": "59a633f7a15601f3c0a4236f2d91a520f40a5c2b8b0b89d3feb424c5c4a2c9d8",
+      "bytes": 152679333
+    },
+    "outputs/stage09/ptv3_paris_seed42/checkpoints/best.pth": {
+      "sha256": "0c32beb3fca9c8b235f1ca01fd2ea07afa36acc2ee83c7bb57a4fc0e53ac0636",
+      "bytes": 554382858
+    },
+    "outputs/stage09/ptv3_paris_seed42/checkpoints/epoch_050.pth": {
+      "sha256": "6bf90b13eb2063f27f53fad45dc42f8533ba7f1ce8ee5412cd9d7a5847806573",
+      "bytes": 554376138
+    },
+    "outputs/stage09/ptv3_paris_seed42/checkpoints/epoch_100.pth": {
+      "sha256": "9e0a1df1bb2bc42841860600d9fed94ca7a655806efb8c6b2b76abc467eaa513",
+      "bytes": 554385738
+    },
+    "outputs/stage09/ptv3_paris_seed42/checkpoints/final.pth": {
+      "sha256": "9e0a1df1bb2bc42841860600d9fed94ca7a655806efb8c6b2b76abc467eaa513",
+      "bytes": 554385738
+    },
+    "outputs/stage09/ptv3_paris_seed42/checkpoints/last.pth": {
+      "sha256": "9e0a1df1bb2bc42841860600d9fed94ca7a655806efb8c6b2b76abc467eaa513",
+      "bytes": 554385738
+    },
+    "outputs/stage09/ptv3_toronto_seed42/checkpoints/best.pth": {
+      "sha256": "81345de3e09933ea1165dc14685b28f024fdece0e93573d4510f56511377548f",
+      "bytes": 554383434
+    },
+    "outputs/stage09/ptv3_toronto_seed42/checkpoints/epoch_050.pth": {
+      "sha256": "2da02159b595a106f027b469047b91685f5ae37a04391a4c2834becb9f68b48d",
+      "bytes": 554375370
+    },
+    "outputs/stage09/ptv3_toronto_seed42/checkpoints/epoch_100.pth": {
+      "sha256": "23f5c0472d8ddd4f9b2bbef938cdafbce9cb8d65303a70106530c9645e1224a5",
+      "bytes": 554384970
+    },
+    "outputs/stage09/ptv3_toronto_seed42/checkpoints/final.pth": {
+      "sha256": "23f5c0472d8ddd4f9b2bbef938cdafbce9cb8d65303a70106530c9645e1224a5",
+      "bytes": 554384970
+    },
+    "outputs/stage09/ptv3_toronto_seed42/checkpoints/last.pth": {
+      "sha256": "23f5c0472d8ddd4f9b2bbef938cdafbce9cb8d65303a70106530c9645e1224a5",
+      "bytes": 554384970
+    },
+    "outputs/stage09/litept_paris_seed42/status.json": {
+      "sha256": "95e2409c196e63376b3181908eba5be8958dc2f2a7ace71c6f71ea556a59df2a",
+      "bytes": 652
+    },
+    "outputs/stage09/litept_toronto_seed42/status.json": {
+      "sha256": "f908c1fd9d2ff17c835af74a2634a14cdbd37933e6b88cc8b86887bb1a68ad2d",
+      "bytes": 650
+    },
+    "outputs/stage09/ptv3_paris_seed42/status.json": {
+      "sha256": "97816a99aba558f4ff06e1cb67a6b0b2c1b8619607b760925fb1e36afe69e55d",
+      "bytes": 648
+    },
+    "outputs/stage09/ptv3_toronto_seed42/status.json": {
+      "sha256": "96480a437680bfcaa91f64a6dcf8f04d23bbcce4d97a4b7f84f8826a8ef1b8a5",
+      "bytes": 646
+    },
+    "outputs/stage09/litept_paris_seed42/config.yaml": {
+      "sha256": "75ed86095a4927d0f53a0ce54a2302af648713240f9d61f5f3b38ee6a2d288b9",
+      "bytes": 2620
+    },
+    "outputs/stage09/litept_toronto_seed42/config.yaml": {
+      "sha256": "e7f6cfeff1e129039b3cbac459177e433ca59dd3ecd281a91785a77fc97eb83d",
+      "bytes": 2619
+    },
+    "outputs/stage09/ptv3_paris_seed42/config.yaml": {
+      "sha256": "48c0b287182db5d812c45580a72398fec0bc1bdfe838d183b39976e6c72913f7",
+      "bytes": 2197
+    },
+    "outputs/stage09/ptv3_toronto_seed42/config.yaml": {
+      "sha256": "2d47e8bc1d235580d677919554162bcbd320656cf6631c0f9763331d02be79b6",
+      "bytes": 2196
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed123/checkpoints/best.pth": {
+      "sha256": "42094da6e49a8fc52223f1092cffaab32b3bc02914286aec4e824b133c059230",
+      "bytes": 448314
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed123/checkpoints/initial.pth": {
+      "sha256": "57e2963c73c0334b2dc3ee7b42641970007cd78e58c80d2ca24a673876d69b1c",
+      "bytes": 449294
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed123/checkpoints/last.pth": {
+      "sha256": "510be4d35efb14ba74465dbc360d090fd3b87e12c4581938332e6c6bb3fa6947",
+      "bytes": 1380486
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed2027/checkpoints/best.pth": {
+      "sha256": "8d1cfc7f6ce3cc06c237b83812614fc6df510f543641a6ead6c8f726cfa4d824",
+      "bytes": 448314
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed2027/checkpoints/initial.pth": {
+      "sha256": "8cd8e5a8672b6705299486f1e08863b2da2145a2a50b49c315463522aa3274a2",
+      "bytes": 449294
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed2027/checkpoints/last.pth": {
+      "sha256": "f45472ba8c318ca62e4f44c7e292e8f7be9db63c15d77370999e566e78cefe34",
+      "bytes": 1380486
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed42/checkpoints/best.pth": {
+      "sha256": "77375730bff5a616b25610370661609288a21d888302f75e9b8bc518d5f876d6",
+      "bytes": 448314
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed42/checkpoints/initial.pth": {
+      "sha256": "9cd2773491c2bce71b150b3667f6c9d1e618ef254a2fce2b89a4ae8d41cb9718",
+      "bytes": 449294
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed42/checkpoints/last.pth": {
+      "sha256": "6e01ff71abee039332812288d0f01dcdc78bafd0c3b68cea070934bb51eb9942",
+      "bytes": 1381062
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed123/checkpoints/best.pth": {
+      "sha256": "f7160eefb8895caa30ebe777a2a3439fea9a42e5fdadde2d5769914060b0f985",
+      "bytes": 447162
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed123/checkpoints/initial.pth": {
+      "sha256": "341e2b4e2eefaa079d337c613cc700413e5ff4fd8c5b272b3044f0e1bcbb438f",
+      "bytes": 448142
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed123/checkpoints/last.pth": {
+      "sha256": "4a37d65a6f5f51f3658001b1fadd54cede13ba052d2a327f8f7d92f35951d263",
+      "bytes": 1377030
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed2027/checkpoints/best.pth": {
+      "sha256": "6add770194c70ffdc4f5fbf13d69f06c3a578ca89dbac14453a4d372bed3a716",
+      "bytes": 447162
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed2027/checkpoints/initial.pth": {
+      "sha256": "950e1de6deb80c52ce82e8ed1690ab056545805b934290c68aeb185d693c6231",
+      "bytes": 448142
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed2027/checkpoints/last.pth": {
+      "sha256": "8baf4b600881aa386ce6e292697287857daac3096910de6b8e5ea28b654b6250",
+      "bytes": 1377030
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed42/checkpoints/best.pth": {
+      "sha256": "71e37315351e59082ec95959fd29d3eb1cca48df614f74cd5cc592d1687ce36c",
+      "bytes": 447162
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed42/checkpoints/initial.pth": {
+      "sha256": "d277ade5ab687dfae326d6763514d686093cb924d43010dbd924e039bc885402",
+      "bytes": 448142
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed42/checkpoints/last.pth": {
+      "sha256": "e41d61d14136cc951f3c9631720cfdae1a4d6cb8b41c21a7c8d0eb4fecbc39d7",
+      "bytes": 1377030
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed123/checkpoints/best.pth": {
+      "sha256": "6e29f1af01e45dd709d77a51938606b1793a60eab7cde5480d3ab0055418eaad",
+      "bytes": 448314
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed123/checkpoints/initial.pth": {
+      "sha256": "7020415830ab0f87e85f0773a1e8896cba481371ca3e0625282a993132f3c956",
+      "bytes": 449294
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed123/checkpoints/last.pth": {
+      "sha256": "f91d306669c9a0dbe43a5c960e0b00ac68bcc7110b1864fbf6b6c7cff7967eb3",
+      "bytes": 1380486
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed2027/checkpoints/best.pth": {
+      "sha256": "ca87e9e183015d47dda47134ed3bc143708df5083a9315ea3fa1401b1ebb3d36",
+      "bytes": 448314
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed2027/checkpoints/initial.pth": {
+      "sha256": "7eeb3e1ed736e7e199c901f77a80b3b302c05f9e0733d5d3d1acc1d3d662a9a8",
+      "bytes": 449294
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed2027/checkpoints/last.pth": {
+      "sha256": "141ca3cb50fab3a0bb4538302cf5b0408e5ed9dd6cabbc8d43508ab21239feb5",
+      "bytes": 1380486
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed42/checkpoints/best.pth": {
+      "sha256": "09cb1f60aba15dd25868f747f2fada8f2190e140d38637777b947a4896d432c2",
+      "bytes": 448314
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed42/checkpoints/initial.pth": {
+      "sha256": "38fccb9ad9e7cb0356284bf3960c7a31dfecb01831de66ea3aab0a6104ef443f",
+      "bytes": 449294
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed42/checkpoints/last.pth": {
+      "sha256": "63363d0e553d37c6cd62f7e1a2ca68ba4295b62aceeb9c619706a4221fef8625",
+      "bytes": 1380486
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed123/checkpoints/best.pth": {
+      "sha256": "ac6a8fbbfa44fed32767adb290a8e8f0ac08b29fbe825f78c644a50a12572960",
+      "bytes": 447162
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed123/checkpoints/initial.pth": {
+      "sha256": "7ca179906a85477a160d7d3be41b80c16977a6697719010257ef354f3da81fad",
+      "bytes": 448142
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed123/checkpoints/last.pth": {
+      "sha256": "80eb8866f05507cb11a25d49783423e2828204a6cea6dfe98a564efb6571df8a",
+      "bytes": 1377030
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed2027/checkpoints/best.pth": {
+      "sha256": "741962a4ae319540dd9b1ce09602e4b29d688b01a98412c61f8e2cc17132eca8",
+      "bytes": 447162
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed2027/checkpoints/initial.pth": {
+      "sha256": "82f9292b8302b63b217233cf86c81437d13ad71c4161da71a595b695b12204a8",
+      "bytes": 448142
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed2027/checkpoints/last.pth": {
+      "sha256": "5bd9cd99bc6a6917f15606ac4ac6835fdce7b778719d137a341959f9bf4b36b1",
+      "bytes": 1376966
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed42/checkpoints/best.pth": {
+      "sha256": "093a3177227b7a8d22a0e7ac3795d82c8b9ccd4d53f3269a2411244e30bd107a",
+      "bytes": 447162
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed42/checkpoints/initial.pth": {
+      "sha256": "124ffcc7fcb5d9c5b3bb120e38f83728d179485b3f7d333adddf1d4ba393e072",
+      "bytes": 448142
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed42/checkpoints/last.pth": {
+      "sha256": "b4efaf9a3d6eb56394d742422da68d4340e7b87203b18827b5deee1dcd65ce33",
+      "bytes": 1377030
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed123/checkpoints/best.pth": {
+      "sha256": "2dea9b8d3932b72c9e9c6993dde7de3af2f021aac6a9d2e54508048629468aa1",
+      "bytes": 460118
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed123/checkpoints/initial.pth": {
+      "sha256": "3f4d218684b673985de71c088b850290c5022c4a8216f9c5bdfe42e5a0ab724e",
+      "bytes": 461436
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed123/checkpoints/last.pth": {
+      "sha256": "a63539d46be0b11951dedb1c70b94eb66714f4e42e3bc7872abec2435ec09dc3",
+      "bytes": 1406174
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed2027/checkpoints/best.pth": {
+      "sha256": "127f6fe3d1f59b7d60e63a792925d619acc6a04bff240e72f6740feb218b36e7",
+      "bytes": 460118
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed2027/checkpoints/initial.pth": {
+      "sha256": "a95c30a30faf22090057e26f15e2e92b8c97fc85db55d1cd1064b14f542afd2d",
+      "bytes": 461436
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed2027/checkpoints/last.pth": {
+      "sha256": "74ce18556b66bf9ecdcee1ecda459b5a59bdfa77358802e84f5205cadaea3918",
+      "bytes": 1406110
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed42/checkpoints/best.pth": {
+      "sha256": "4f7ae45714b9e42cdbd62e7f439eff7dbc19fe98283c65d92890220628517e3a",
+      "bytes": 460118
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed42/checkpoints/initial.pth": {
+      "sha256": "a732d20de4d23d8c67179949c95f4586c99f60ff3e1d21fb6e18bc3498ec53cb",
+      "bytes": 461436
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed42/checkpoints/last.pth": {
+      "sha256": "966e0840de9df3122e176b6075371099edba4d027554997d2200739e4e012e77",
+      "bytes": 1406174
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed123/checkpoints/best.pth": {
+      "sha256": "87292851723961c356182e2331299a42919caac721e8cf059b96d546275ea6f3",
+      "bytes": 458198
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed123/checkpoints/initial.pth": {
+      "sha256": "ca20885e9a3edfb3e6a89f712b8c98726506ef55f91444cdd4426523024a55e5",
+      "bytes": 459516
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed123/checkpoints/last.pth": {
+      "sha256": "da604f40433bf5ecb01eaa180629b642d75e8502c7763e8e4753f8dff15f23ed",
+      "bytes": 1402014
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed2027/checkpoints/best.pth": {
+      "sha256": "e7e10d82faf1c260502dfdad4ec411308cfa945d7991564ad97b68efa6177639",
+      "bytes": 458198
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed2027/checkpoints/initial.pth": {
+      "sha256": "28d2095ca8ff07d1a948c38180f4e4468bd0c669e21591e02556e381f03f421f",
+      "bytes": 459516
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed2027/checkpoints/last.pth": {
+      "sha256": "64b39ef78f9b7c8a3eb94eb331f6b32208b942ce0190d4b7fa94f9d2ff05dac2",
+      "bytes": 1401950
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed42/checkpoints/best.pth": {
+      "sha256": "4e8b5083d452b1ccb961939750c696f0692cb85748f8881a62b1c89e7ac0285d",
+      "bytes": 458198
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed42/checkpoints/initial.pth": {
+      "sha256": "65add6106859f693bdfff47dd7c1ef497f349968f3e779ad1022f197c6293b29",
+      "bytes": 459516
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed42/checkpoints/last.pth": {
+      "sha256": "f930120b12d275d5f986b5ee5d331e8a00d5e912f6f02d88e0f9a8c3ed9766e5",
+      "bytes": 1402014
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed123/checkpoints/best.pth": {
+      "sha256": "911ec6a3edb500788b339c24e03a052f6c18e7c7c192a1a886e29a7db43cbe61",
+      "bytes": 460054
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed123/checkpoints/initial.pth": {
+      "sha256": "3f388f5d5128f6c2345ea14a1ff6ce6be19c962715d9eb0e3085aaca1d29df7a",
+      "bytes": 461372
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed123/checkpoints/last.pth": {
+      "sha256": "a514aa2ee2644856cd0116d9d9dc2be4f0fcc4af218e2aba5dd2af717fca8890",
+      "bytes": 1406174
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed2027/checkpoints/best.pth": {
+      "sha256": "3be0024e07cfa8abcfcbb8923d0ba5ec7013999c7d319eeeb11f3826a52ef710",
+      "bytes": 460054
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed2027/checkpoints/initial.pth": {
+      "sha256": "ad6be779b40ab6f0249777db69e60468d71bf32fbb923330cd15e5a58ecc84f6",
+      "bytes": 461372
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed2027/checkpoints/last.pth": {
+      "sha256": "579c5bd1d32917abc442342882a7dada87994d6961ebc387c10664e90b4cce56",
+      "bytes": 1406110
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed42/checkpoints/best.pth": {
+      "sha256": "d8e109a7d876fc93fbf0f64a000a63be6c4241dc2d7f756a3e8cabbb7b36ed5f",
+      "bytes": 460054
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed42/checkpoints/initial.pth": {
+      "sha256": "395ba06618e69c4ccfaccbe0c28122e972dff551f605d603c50a5706c897bbc5",
+      "bytes": 461372
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed42/checkpoints/last.pth": {
+      "sha256": "61eb7b83d303cb7b450018662fefe15f7a307a8d61ca925fcba58bb4daaf583e",
+      "bytes": 1406174
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed123/checkpoints/best.pth": {
+      "sha256": "ff4b917b9da968e4411974ea6dc4057dac309803fbff144a994ae952173df5fc",
+      "bytes": 458198
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed123/checkpoints/initial.pth": {
+      "sha256": "6680310cb5114ec39336bd2bcda7f8aa340c20e0a96cede70ceac78e9bfaa538",
+      "bytes": 459516
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed123/checkpoints/last.pth": {
+      "sha256": "5a33777ad747ff4f4d3bd091124d50c53a4b181903987b53f4d87a9d9dd67942",
+      "bytes": 1402014
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed2027/checkpoints/best.pth": {
+      "sha256": "8d93efd938f65a25419e9894d1f5f48b1533ac8f67e5e850e07f5cd820e198c5",
+      "bytes": 458198
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed2027/checkpoints/initial.pth": {
+      "sha256": "ab5678dd1ffad7750f542e7c6f305048934ebd98bd14bc3aca5eb7e279c8ff4a",
+      "bytes": 459516
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed2027/checkpoints/last.pth": {
+      "sha256": "6b5170a443d6ded2825b6a89a85aea47e596ed7492c9ce95e539b30d9082a694",
+      "bytes": 1401950
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed42/checkpoints/best.pth": {
+      "sha256": "4066a2bf993870e31b1f033894333a64a34f439a40007fed8f42025bb86d8266",
+      "bytes": 458198
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed42/checkpoints/initial.pth": {
+      "sha256": "47d796484aee98157299ba8275667d2538fe30c3be3be503b83d18c3fb6b8ed7",
+      "bytes": 459516
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed42/checkpoints/last.pth": {
+      "sha256": "cda4803c64d8596ca87e7217fdf77b73fffe4856dc2d2a53215e7a641c5362cf",
+      "bytes": 1401950
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed123/checkpoints/best.pth": {
+      "sha256": "847d922eb899017414a3221dab437f9a713171e9e0d77cfd2f13d0cdb78f103d",
+      "bytes": 460054
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed123/checkpoints/initial.pth": {
+      "sha256": "26c9e94b5ea1e58dc68acb61c207b9cc032614c1fb641dd9988d32fbeec22c56",
+      "bytes": 461372
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed123/checkpoints/last.pth": {
+      "sha256": "ba4a0ffa7b734f3c6c862ca74f982fc4771ef69a7c3ff006540480d87882a810",
+      "bytes": 1406174
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed2027/checkpoints/best.pth": {
+      "sha256": "c1e56b26f83958a159d00cf862fc049b68e3278cc950e26b2464b8bb43386230",
+      "bytes": 460054
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed2027/checkpoints/initial.pth": {
+      "sha256": "44cb6a294f9bbc6e39a88b0066bed8e49b7125800fa9da7c3a8c98ccddef58fb",
+      "bytes": 461436
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed2027/checkpoints/last.pth": {
+      "sha256": "2f471bd66b46ff93c5badef56fa5e1bf4f65a9c7ba9457a27d563854ad182e3c",
+      "bytes": 1406110
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed42/checkpoints/best.pth": {
+      "sha256": "4b8845539a2030a5262f532f07912806e39f0b273f3b2a4b5c8f1f19d4b4576f",
+      "bytes": 460054
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed42/checkpoints/initial.pth": {
+      "sha256": "b2cea8681fb2750baea522183a62ccb3cb7e050a7c0b14c9e5122fd95e416063",
+      "bytes": 461372
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed42/checkpoints/last.pth": {
+      "sha256": "0ef55a307970ae8fab853ecdca93030a55420746a371ba907de739056784f17e",
+      "bytes": 1406174
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed123/checkpoints/best.pth": {
+      "sha256": "4b1c8d04e0f733c12dc403c122617fb6122226401a8f3eb06fbe2892bb44ce99",
+      "bytes": 458198
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed123/checkpoints/initial.pth": {
+      "sha256": "36a4c25c9de068b65cd97545bb1405316d5c73c83aed10d383a6ff32442eb107",
+      "bytes": 459516
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed123/checkpoints/last.pth": {
+      "sha256": "2d337cbe8a1e4e9d5fb16e7f3a0f05ece6b4f1e16972ae0eb96468ba850f1dc1",
+      "bytes": 1402014
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed2027/checkpoints/best.pth": {
+      "sha256": "a9d142a88a99c1078db8af160e9f38425b824beb4e3bf9be6bb5bd3e9dfedc1b",
+      "bytes": 458198
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed2027/checkpoints/initial.pth": {
+      "sha256": "68a7f27266275d4b46594cf2f2b39716813b38b722c80d826895e36fa4f7f90e",
+      "bytes": 459516
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed2027/checkpoints/last.pth": {
+      "sha256": "c82ad9cd59c0bbebc42d6b675e615fcabeca3fecc6e81867a4a6207a362d752e",
+      "bytes": 1401950
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed42/checkpoints/best.pth": {
+      "sha256": "c73fd540578bbf76beb941ecbf89b3c989f40388ee091a42310e4357d128fd5c",
+      "bytes": 458198
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed42/checkpoints/initial.pth": {
+      "sha256": "45e834937298fd498ba85cea5be3041ba0030359f639139916fad54962e8e83c",
+      "bytes": 459516
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed42/checkpoints/last.pth": {
+      "sha256": "691d0128524d4e654c20b1606c6883d6f78fc34795d326b02db39547b0560420",
+      "bytes": 1401950
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed123/metrics.json": {
+      "sha256": "8ee5bc42e046377a050263e44075827abc9f1c27c70e8ae7244076abccae6274",
+      "bytes": 6780
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed2027/metrics.json": {
+      "sha256": "e460b97380ce544b87b0314fccff39a3272260cd78662c368e6708cd65f9b20d",
+      "bytes": 6783
+    },
+    "outputs/ugl_net/E1/ParisLille3D/seed42/metrics.json": {
+      "sha256": "1c7199d0d7093d9158179f015727ee65670b9c97324ea49fa44f3363d1da0bde",
+      "bytes": 6773
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed123/metrics.json": {
+      "sha256": "12f4174bf06157128a46600f5eed7191fb8ba711597845623b9ae2e708f0fff3",
+      "bytes": 6397
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed2027/metrics.json": {
+      "sha256": "acaf527ec7bddc1dab285d56ba54c3e3b5a7da4170490fd005c3bf081fd0a102",
+      "bytes": 6398
+    },
+    "outputs/ugl_net/E1/Toronto3D/seed42/metrics.json": {
+      "sha256": "bf12e6a431210a7c50df228caa001bdd47dd677fb01487859160b8f57f52fcc6",
+      "bytes": 6396
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed123/metrics.json": {
+      "sha256": "730189d03299516ad8f155db7565b55866db61a929e024edd4784e906d8753f7",
+      "bytes": 6807
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed2027/metrics.json": {
+      "sha256": "b563aab8d7ebd0cc37ac245f3d4f248422d4e6ec24f5407a83d20536c521d0eb",
+      "bytes": 6804
+    },
+    "outputs/ugl_net/E2/ParisLille3D/seed42/metrics.json": {
+      "sha256": "e126f5457cfa62e08f73660c7c1728b0ab60ea5e7b080cdb6b8a00fdab2ee703",
+      "bytes": 6813
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed123/metrics.json": {
+      "sha256": "ca5fe4cc603075164b6190161d44f3d36b6fecc8c21fa991ea5483d8389739ae",
+      "bytes": 6431
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed2027/metrics.json": {
+      "sha256": "d6c2a61e42552c2deeb8641c59281486ce5a25100872556496b14b2a33f6ecad",
+      "bytes": 6439
+    },
+    "outputs/ugl_net/E2/Toronto3D/seed42/metrics.json": {
+      "sha256": "1552a43660f5e2169e24f01b2d69f8bd3b0f1c415d31c694d3327a1099cda2e2",
+      "bytes": 6434
+    },
+    "outputs/ugl_net/E2_CrossFit/ParisLille3D/seed42/metrics.json": {
+      "sha256": "4b4ea18dd870c6d7d00a5edb1af6182766eae18b5cc39fa22e00dc86a6fad80c",
+      "bytes": 6786
+    },
+    "outputs/ugl_net/E2_CrossFit/Toronto3D/seed42/metrics.json": {
+      "sha256": "a567bfe3c990d8d778e0093e6e50c0bdba5c739b2d615aaffd85d61e5ce98a7a",
+      "bytes": 6398
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed123/metrics.json": {
+      "sha256": "3736e0d598feff110fcf890aa6f7408e99c435608de5ad9e583602ace4563358",
+      "bytes": 6802
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed2027/metrics.json": {
+      "sha256": "6602e543928b1b2f566acddef4314e36959c52c062903e63c0561f40a667a998",
+      "bytes": 6800
+    },
+    "outputs/ugl_net/E3_CPAR/ParisLille3D/seed42/metrics.json": {
+      "sha256": "4bd4ba23577a169252f7b0ce08071cbba150fdf96fccf0730abcdad9cdac5173",
+      "bytes": 6796
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed123/metrics.json": {
+      "sha256": "bddea8d0a860dd40800c0dc0c41b2bcf1cf39ef5c32277039dadce0db2513040",
+      "bytes": 6414
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed2027/metrics.json": {
+      "sha256": "0cb1abb39c7131bd0edcdc36bb3fd06a15a3964ba9eb551ea0a5a483891cee44",
+      "bytes": 6428
+    },
+    "outputs/ugl_net/E3_CPAR/Toronto3D/seed42/metrics.json": {
+      "sha256": "12991cbc031acdc97d3862df468c4225ac121ee19453c329885a7e89539fc0d1",
+      "bytes": 6424
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed123/metrics.json": {
+      "sha256": "9eb4a31a1fb65c81e3c96e212fb6a14c4656453aa8d30606319b6381ead7df14",
+      "bytes": 6820
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed2027/metrics.json": {
+      "sha256": "400c5c9b93a60fa9cd98b02ed197ba1da932bf4319338e63248c7ec7f2bf2b53",
+      "bytes": 6829
+    },
+    "outputs/ugl_net/E4_LG_CPAR/ParisLille3D/seed42/metrics.json": {
+      "sha256": "53ecaaf040f3de74d5f708e1c5c5c8730bc57e11f5a638825cdd5395d9836ad8",
+      "bytes": 6815
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed123/metrics.json": {
+      "sha256": "a661d3475417b751bc1425193f9f38b807fcd753a517b1e55244a3a09def7b47",
+      "bytes": 6443
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed2027/metrics.json": {
+      "sha256": "8fd85795f60ac64ef104e877a7a4447fa725a1c7cf402687d816230834be7c4c",
+      "bytes": 6440
+    },
+    "outputs/ugl_net/E4_LG_CPAR/Toronto3D/seed42/metrics.json": {
+      "sha256": "3d7314919b363dc227db70ad4e4f2300a22c245071f9b17112e6b659e6b91c77",
+      "bytes": 6435
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed123/metrics.json": {
+      "sha256": "c749e1f7c3923123b3eb3c37ac882d8141aecfb2e3ecb690d4763aa8f27b8d91",
+      "bytes": 6806
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed2027/metrics.json": {
+      "sha256": "79010860aeeb7a219efef435dadc653010ada1f8d0cab57e277c933aa185a0e5",
+      "bytes": 6801
+    },
+    "outputs/ugl_net/E4_Rule/ParisLille3D/seed42/metrics.json": {
+      "sha256": "66a6a4b1d0168dfa3b4b8a65b1ff404eaf220e59f6886d96a5cbf62b8a00e9d4",
+      "bytes": 6792
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed123/metrics.json": {
+      "sha256": "fbfd5aa86627a3a7210c216affed1c1b6ecad5be34109b241c5a79ee888ae233",
+      "bytes": 6418
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed2027/metrics.json": {
+      "sha256": "b862f8d4377b57fda933a88d6e14ca9c73d65459bcce48ae685bb31d9763b572",
+      "bytes": 6427
+    },
+    "outputs/ugl_net/E4_Rule/Toronto3D/seed42/metrics.json": {
+      "sha256": "c9ea2c56f0f953fe68bf2bcb1ca273e10ad91c5f604564effbaa7f34b3e0219d",
+      "bytes": 6424
+    },
+    "outputs/ugl_net/E5_Dynamic/ParisLille3D/seed123/metrics.json": {
+      "sha256": "ae438abb4d0b4ae0f17fc4dba6c2ce5aa4d845cba16a37cbdedf8c9849e8c03f",
+      "bytes": 6816
+    },
+    "outputs/ugl_net/E5_Dynamic/ParisLille3D/seed2027/metrics.json": {
+      "sha256": "19abcd0060cde227fb609a6ea9f7060997ad83fc758f9cb1d95a75669e254f5e",
+      "bytes": 6816
+    },
+    "outputs/ugl_net/E5_Dynamic/ParisLille3D/seed42/metrics.json": {
+      "sha256": "9c03dd0bfc595a576b38b596dad90e8441d1df4b3b5d379341e6406548ba83f2",
+      "bytes": 6816
+    },
+    "outputs/ugl_net/E5_Dynamic/Toronto3D/seed123/metrics.json": {
+      "sha256": "190e5518e361f2c27302116d4eacf16b153bad2502c5d802db319e708d07b2e0",
+      "bytes": 6443
+    },
+    "outputs/ugl_net/E5_Dynamic/Toronto3D/seed2027/metrics.json": {
+      "sha256": "41d0ae01d69e13bd4875628175b297c2d5fe7b4b07bd634cf8348018d727b03f",
+      "bytes": 6454
+    },
+    "outputs/ugl_net/E5_Dynamic/Toronto3D/seed42/metrics.json": {
+      "sha256": "e866f7c7333816b01d3ad3d8c62cb557313e74518d30842eab2f03d9a9615c23",
+      "bytes": 6444
+    },
+    "outputs/ugl_net/E6_Dynamic_LG/ParisLille3D/seed123/metrics.json": {
+      "sha256": "0c1829733feb8efccb3296a871471c4a3a8e62ba70ad3208cb0b22c9f7857d93",
+      "bytes": 6845
+    },
+    "outputs/ugl_net/E6_Dynamic_LG/ParisLille3D/seed2027/metrics.json": {
+      "sha256": "f3fea0453181c527ff8447dbeb5c1aecb21a9e37afc16ed5994a8aae483f7b0f",
+      "bytes": 6842
+    },
+    "outputs/ugl_net/E6_Dynamic_LG/ParisLille3D/seed42/metrics.json": {
+      "sha256": "dea9129b790e457fd6035e2cde03226daa2169da223bed62acfcb9d00b7114c5",
+      "bytes": 6835
+    },
+    "outputs/ugl_net/E6_Dynamic_LG/Toronto3D/seed123/metrics.json": {
+      "sha256": "a71bda5f00018867dfcd38aac260c31cff6e27bb83580f47951354abbe21a8a9",
+      "bytes": 6463
+    },
+    "outputs/ugl_net/E6_Dynamic_LG/Toronto3D/seed2027/metrics.json": {
+      "sha256": "6c5268d1cff282c65b832f8c59a67862a715af477c64178646063588e110aadc",
+      "bytes": 6474
+    },
+    "outputs/ugl_net/E6_Dynamic_LG/Toronto3D/seed42/metrics.json": {
+      "sha256": "ab0f3ff6524e00b68a3d5644f5c56744396791a7632ec2f73be41bc2db898074",
+      "bytes": 6459
+    },
+    "outputs/ugl_net/E6_Dynamic_Rule/ParisLille3D/seed123/metrics.json": {
+      "sha256": "442e8fcd9424d9c22017cf29ba0c67363395f161b65bda47ef15d3ea9d307690",
+      "bytes": 6857
+    },
+    "outputs/ugl_net/E6_Dynamic_Rule/ParisLille3D/seed2027/metrics.json": {
+      "sha256": "b45e4ade44357425fce5a530ec686e540b9f1d435433ffdd47dfe34701fd1119",
+      "bytes": 6864
+    },
+    "outputs/ugl_net/E6_Dynamic_Rule/ParisLille3D/seed42/metrics.json": {
+      "sha256": "49bfb23db03bf416b9e74acb6116df256c564d8d4241508d3ed359522d09c425",
+      "bytes": 6861
+    },
+    "outputs/ugl_net/E6_Dynamic_Rule/Toronto3D/seed123/metrics.json": {
+      "sha256": "80c6fbb5d1c91ac9315c49f4bc15ef7d4f33987e28e4e4895ce945aef1a42464",
+      "bytes": 6469
+    },
+    "outputs/ugl_net/E6_Dynamic_Rule/Toronto3D/seed2027/metrics.json": {
+      "sha256": "d276ef8248ab14ab1a75a448ea82649d5ba69ffb758bea5d886ecd37a037415e",
+      "bytes": 6483
+    },
+    "outputs/ugl_net/E6_Dynamic_Rule/Toronto3D/seed42/metrics.json": {
+      "sha256": "c156dfd76d2d4916bea7b7fdef9407993a499abab09abb5abe8cc122d7f09a97",
+      "bytes": 6481
+    },
+    "outputs/ugl_net/cpar_knowledge/llm/ParisLille3D_bank.json": {
+      "sha256": "9ded6ba7c39717b773e2690ab859fb483152491cb9f7209b901e70b772755019",
+      "bytes": 13608
+    },
+    "outputs/ugl_net/cpar_knowledge/llm/Toronto3D_bank.json": {
+      "sha256": "b5967f7702c9159302a7aa099bf7107a1005c2009c2fb018c63cfa7c72266c32",
+      "bytes": 10863
+    },
+    "outputs/ugl_net/cpar_knowledge/neutral/ParisLille3D_bank.json": {
+      "sha256": "b252348c2b437ee9aeca3695310c97cffce7caf225420ed9f0a83d0af6b45cbb",
+      "bytes": 9671
+    },
+    "outputs/ugl_net/cpar_knowledge/neutral/Toronto3D_bank.json": {
+      "sha256": "705fa448b63dd9a60974b64d1d3b7ba6a336cee70891dc2c08203ba73d65555d",
+      "bytes": 7665
+    },
+    "outputs/ugl_net/cpar_knowledge/rule/ParisLille3D_bank.json": {
+      "sha256": "6f59e17a2ed0628a0a09524ee688a3378fa34df5c0558d1f2ea2abf0a7b8547a",
+      "bytes": 11940
+    },
+    "outputs/ugl_net/cpar_knowledge/rule/Toronto3D_bank.json": {
+      "sha256": "a2b116b829c71d1aef1ff5a8514987221f1a7d17ea518341fcfce1f42ef781ea",
+      "bytes": 9467
+    },
+    "outputs/ugl_net/cpar_knowledge/manifests/FROZEN_BANKS.json": {
+      "sha256": "e2d4761f9700afcdf4ab979f8c67e2f2586fdacfb8324961440d5ba33411173e",
+      "bytes": 1452
+    },
+    "outputs/ugl_net/cpar_knowledge/manifests/FROZEN_PREGENERATION.json": {
+      "sha256": "c180d8adb6daf9c39e6f769e5900dbb62020ac70876a229566f85c8b6ff954ea",
+      "bytes": 1848
+    },
+    "outputs/ugl_net/cpar_knowledge/manifests/feature_groups_ParisLille3D.json": {
+      "sha256": "3ecc068f8f186c7e3505ed15d48cddbf7823f8a384e81921b8f2ca5acc8c3d46",
+      "bytes": 12525
+    },
+    "outputs/ugl_net/cpar_knowledge/manifests/feature_groups_Toronto3D.json": {
+      "sha256": "66f1d7cbdb5c6f27c1e97bd7878537a8e651e1bf0b40c9607a80183d4666b0b8",
+      "bytes": 12368
+    },
+    "outputs/ugl_net/normalization/ParisLille3D.npz": {
+      "sha256": "74d8626de6340d02878589690b4655a7fb45e1231cd1ec88b50c08ae684ae92f",
+      "bytes": 2590
+    },
+    "outputs/ugl_net/normalization/Toronto3D.npz": {
+      "sha256": "e41e54c2cec171abc54e921ef12e6e7e809ae064d0de1bb47cb85bb426342402",
+      "bytes": 2574
+    },
+    "outputs/ugl_net/feature_cache/ParisLille3D/train/manifest.json": {
+      "sha256": "de871be13090ecebe3aab4c6e059c4bf47c61b00381e031584a61252fd9d650e",
+      "bytes": 4309
+    },
+    "outputs/ugl_net/feature_cache/ParisLille3D/validation/manifest.json": {
+      "sha256": "06478e992670cc864a19b46aa9f60e909501132828f980183304158eba58ad85",
+      "bytes": 4342
+    },
+    "outputs/ugl_net/feature_cache/Toronto3D/train/manifest.json": {
+      "sha256": "d52293ea7d009613a3d30861177b576e2e8ab650be43b950b123bcf9a1125e4b",
+      "bytes": 4285
+    },
+    "outputs/ugl_net/feature_cache/Toronto3D/validation/manifest.json": {
+      "sha256": "225fcbb4bbd852dff12eb6d8ce91bf6c3d00f9dc614c29c916ffc35ae9d7ecfc",
+      "bytes": 4291
+    },
+    "outputs/ugl_net/context_cache/ParisLille3D/train/manifest.json": {
+      "sha256": "760ee18c0c846e13aa17a8f52fe20441605d55318906b9e34aae7cf5d03d151b",
+      "bytes": 2751
+    },
+    "outputs/ugl_net/context_cache/ParisLille3D/validation/manifest.json": {
+      "sha256": "35f5b1bc728a1226fd9b382fd8b27acb27f79e398443c2423c050289b0b082f9",
+      "bytes": 2757
+    },
+    "outputs/ugl_net/context_cache/Toronto3D/train/manifest.json": {
+      "sha256": "ece01265e1de48f6f1e2de808be07ffc64ff9e74149e44a155626592eb78c7b0",
+      "bytes": 2668
+    },
+    "outputs/ugl_net/context_cache/Toronto3D/validation/manifest.json": {
+      "sha256": "b12402a149d2ed8944af937958b6724f3b57924ab8ab7c4f3777238eeda29af0",
+      "bytes": 2666
+    },
+    "outputs/stage08/feature_cache/ParisLille3D/heldout/manifest.json": {
+      "sha256": "1c990b3695b1b354c86155c36a314627bfae692127f31e77263535af798b79a2",
+      "bytes": 3006
+    },
+    "outputs/stage08/feature_cache/Toronto3D/heldout/manifest.json": {
+      "sha256": "9e4922e3b505de9d5d3c1a973c3cf9bd8c70b5936260c91a03e6afbd6a6d219a",
+      "bytes": 2983
+    },
+    "outputs/stage08/context_cache/ParisLille3D/heldout/manifest.json": {
+      "sha256": "9db82f471d25919458a144227a445b5604983f4d8976ad7de5c1a8706a6c5117",
+      "bytes": 2484
+    },
+    "outputs/stage08/context_cache/Toronto3D/heldout/manifest.json": {
+      "sha256": "dd5b6d7a69d66c42ede8a7d262bbe6aebc348b312ddd57c06e686e3a0efcf1f5",
+      "bytes": 2421
+    },
+    "outputs/stage08/ParisLille3D/metrics/BASE__ParisLille3D__DGCNN__best.json": {
+      "sha256": "9215d1def7f0dd76928d92429abe86fabcbe47cad6c0058836881921116f947c",
+      "bytes": 14024
+    },
+    "outputs/stage08/ParisLille3D/metrics/BASE__ParisLille3D__DGCNN__last.json": {
+      "sha256": "9ce5d949cd931dabe0e03f96eefa7f121a0bf10f911977da945a1dc7c2b25ec6",
+      "bytes": 14025
+    },
+    "outputs/stage08/ParisLille3D/metrics/BASE__ParisLille3D__KPConv__best.json": {
+      "sha256": "767b7717213519cdcfd1facaa8a1fc763ba769856a877e289565f0c117a4e514",
+      "bytes": 13975
+    },
+    "outputs/stage08/ParisLille3D/metrics/BASE__ParisLille3D__KPConv__last.json": {
+      "sha256": "995ba8deb21878ba98d8a1e5cf40fd7ca4162ec2107f6f75be63314bdb1fce35",
+      "bytes": 13936
+    },
+    "outputs/stage08/ParisLille3D/metrics/BASE__ParisLille3D__PointNet2_MSG__best.json": {
+      "sha256": "41f6fa0628362194c17c51dc85e819d057118b11a4957c063d34eb98f72b1f48",
+      "bytes": 13961
+    },
+    "outputs/stage08/ParisLille3D/metrics/BASE__ParisLille3D__PointNet2_MSG__last.json": {
+      "sha256": "4b1fa33af050f140f4b574f13a81e6546085b2e860a59bcc5a65e1f0269f0f3f",
+      "bytes": 13947
+    },
+    "outputs/stage08/ParisLille3D/metrics/BASE__ParisLille3D__RandLANet__best.json": {
+      "sha256": "dc81793aa6a513776f8b2e971d551b725ffd06e556aa5c1f8a648f6f77c8c8c8",
+      "bytes": 13987
+    },
+    "outputs/stage08/ParisLille3D/metrics/BASE__ParisLille3D__RandLANet__last.json": {
+      "sha256": "74acd9310ca95ed652ea8017aa9cdb736a5714d24eb4e4204e1f6e1a2f9a62bb",
+      "bytes": 13990
+    },
+    "outputs/stage08/ParisLille3D/metrics/R2__ParisLille3D__PointNet2_MSG__best.json": {
+      "sha256": "1797db1532246449d7280897ad31385eba81eb2f1011d5bed05fb6b1cbf08b1e",
+      "bytes": 13208
+    },
+    "outputs/stage08/ParisLille3D/metrics/R2__ParisLille3D__PointNet2_MSG__last.json": {
+      "sha256": "e8a21d15aa3f5323d068b6107469b2c7e8ae41869586e52c2471a5feba72f63c",
+      "bytes": 15096
+    },
+    "outputs/stage08/ParisLille3D/metrics/REFS__ParisLille3D.json": {
+      "sha256": "3cf694dfdb504cda59022f3dabe94847b3e0a31d7b1260755e02045a44ad7d3f",
+      "bytes": 79109
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__0376bab5d7a74bede84e.json": {
+      "sha256": "56d7ac60fc8ee925d418bf8b1fa6730a45811fa9a8d9991184fcac7eeae59f80",
+      "bytes": 251218
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__072a07c849015337debe.json": {
+      "sha256": "0621d2b2bb428ffab85e10f17ab7c778bcd435a46d941f8c0eb9e3d8e4c6724c",
+      "bytes": 251221
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__09b08ca3a19b295831c6.json": {
+      "sha256": "f6c2949d1a292560608b4d8f353b96cc3deb68a3f26d7bae5eee42b04565e0fd",
+      "bytes": 257910
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__132fb76ae5263fcc71c1.json": {
+      "sha256": "ba79d7f8373bbae6319b51bd7116fc49c2e98b852f778a06560905ed03381dae",
+      "bytes": 251227
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__24dfef849d69eaae3563.json": {
+      "sha256": "218ef1584145e00118218c98e29ddf9411d0302ba8ed331b391669279d87caa0",
+      "bytes": 257843
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__2f602cc7cfee6c8bb95e.json": {
+      "sha256": "6354361ce99671592f62396293945b13d315e1258b728cc700fbcc7820a61ed0",
+      "bytes": 257845
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__30b0256ae227d3991d4c.json": {
+      "sha256": "12833b0d59275c00afcc67e2cb4684b73cb15634f8387cd2623b6834082a5327",
+      "bytes": 258002
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__4c45aaf468ebb4b0165d.json": {
+      "sha256": "8e41b2925470c48391d4b680b9579d43ae7bf361e5e9009ab79db6456b62d12d",
+      "bytes": 251221
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__4d705dc245227a1cb5a2.json": {
+      "sha256": "4b3771b7d167d3978aa87c26fab29d9fa98d54b3da3f02bf955cac09c362744b",
+      "bytes": 251215
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__58a4ba68f58624193149.json": {
+      "sha256": "aa76ddc4ab939033036267d66002bddc80bfa89f7a525e56af8d4286f3ee5b8f",
+      "bytes": 251215
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__5c8acf302c45b0b78bda.json": {
+      "sha256": "8d4357cfac6d61f41b2d9f95e2cef1b76a616ddb7f54c3f81df085c66c0b2bdb",
+      "bytes": 257896
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__807e61cd376a7709a484.json": {
+      "sha256": "1e0315e556a878f9981df41dc1b65a48e5cc8c924aceb2597f2da4080ccf216e",
+      "bytes": 257811
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__86e9b3e9009f0d9fa29c.json": {
+      "sha256": "064fe5fe92ce481b76e03e09fe1fbd6e7fdf373e0407b6e8d11b552a09480d06",
+      "bytes": 258037
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__8cd59e28fefebb2ae5e8.json": {
+      "sha256": "614dbac26bda19dc2af5c2e44da899201f66110a02bc6d575c907596aea7cbb2",
+      "bytes": 258021
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__96e76688fd905bed484c.json": {
+      "sha256": "2ae8b1ec945b453cc1ebf5b7cb3cbec2d9b341caa0efd2bf1b3b59a1cb569d18",
+      "bytes": 258071
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__9905abfcd0911e4b5829.json": {
+      "sha256": "1651bac3782e5c99777d8be7f76b41358f84685b13b4dd4aa5e2f5090f2ebf35",
+      "bytes": 257854
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__9cd068ec019663c71783.json": {
+      "sha256": "d73204bc804c14ee97225350d9da0b98fbac6713229a6e0b117ac80cada97063",
+      "bytes": 257940
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__a17dfdfe56e4693c5e43.json": {
+      "sha256": "9a1f165c3d1c5c5f21e4ad4c2c649489c7c1e1330907f20ce146b08580c42899",
+      "bytes": 258036
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__a3c8e8f5afe73b5880fd.json": {
+      "sha256": "5d678c12383b8114a14dadf818fdac079cf8e13a3d1860200ce277c8cd4b59bf",
+      "bytes": 251228
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__b1be7efcdb154cae165c.json": {
+      "sha256": "2b9fdec9382d403b44ac2de3ce81f642b38bc4e75da4d7d24ffbcf05e83ea61e",
+      "bytes": 257833
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__b446be943bc243a1faa5.json": {
+      "sha256": "7ee3de2cc2375cbc047725860f4d5377fa531ef64f3024d3204c06dae8a9de80",
+      "bytes": 257928
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__c95607f9758f3f205c00.json": {
+      "sha256": "1f41041b53477b40e93d18b0141fa19a9f9f01a2a2d8f1de205c5a71b55c3284",
+      "bytes": 257888
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__db7cb9f77aca73379beb.json": {
+      "sha256": "84cc1cb3113b7493a50fe6456fa7d640d9e2c7abc09d3fdd4d577616875ce052",
+      "bytes": 258092
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__e3cc5b5f0b50d86fef8f.json": {
+      "sha256": "0c03d5d79c3c11ae3f53458e6f878830933cb602f1b560249657d1fa3b71265a",
+      "bytes": 251231
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__eac259bb8e42a651a933.json": {
+      "sha256": "6709e14377ac5015070983970fc41e5465d4602e630478ad8b2e9d07d16dc908",
+      "bytes": 257926
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__eb6515cfa0cc23c7ed4e.json": {
+      "sha256": "c49880bac8dbdaf65e9ccff5ae514ab732ccb2d28054e028965d730f86cdb4fd",
+      "bytes": 251213
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__CPARRefiner__fad80770d88363a6530b.json": {
+      "sha256": "38c93127945db217822cbeed3d80bb8a9e99fb6f7db42050896c4d86dbe1d729",
+      "bytes": 258032
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__3cf761d993abcd0c702e.json": {
+      "sha256": "428bfdbbf29edfbdf039008e52349e0f452cde046cedb9dbba009a528f777096",
+      "bytes": 257980
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__3d9c4eb32d63bbfb1606.json": {
+      "sha256": "11f887d102efa9c4ebddb759ab115e6275f2cf00e1ff1c8d25e3e703d398af44",
+      "bytes": 257981
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__425bd53f6255bdfc85b1.json": {
+      "sha256": "6894bd2f881b288608f36fdca1215b09506bb4ceaa2a81f3afab1e9da5f8ed50",
+      "bytes": 251248
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__4351f47f19ca2f0878f8.json": {
+      "sha256": "a9c1d7490151dd8eb3f15282b4f5a98a61e46eabd0f3fdd7b69bf337b3882e19",
+      "bytes": 257971
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__4a040030c9e1775d5ede.json": {
+      "sha256": "4cc63fe433c28053958a9f490e5b638adfd2ae7001dbebff6261c3875bf1affd",
+      "bytes": 258196
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__4b5f5d62ec6af3a41d80.json": {
+      "sha256": "a5e8ba32d59e396ad0736a9cff830861f40bb06af671758d5a342bca609664b2",
+      "bytes": 258286
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__605c8f1e649f44331fa8.json": {
+      "sha256": "d333fc9773613829df57d7bb95ed679694d1f69b04061e831b6bcacb694bb079",
+      "bytes": 257861
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__63fdf78b17c8c457b89a.json": {
+      "sha256": "2aa274ce903794da5bb818497b3e8244b41c6ec3d449e231ca0cabd51e290dc0",
+      "bytes": 258108
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__69b7b63fc0ab6664a5b5.json": {
+      "sha256": "d710109cbf828e1a32173d8c5010c6c6206a4be38f41ce0626133626643b8144",
+      "bytes": 257953
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__6f600206b7f9d819ba4d.json": {
+      "sha256": "e57666b095975a932c751c4ead37c0128fe00b96217d147c1ffa6c57b19de7c4",
+      "bytes": 251271
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__751f15d77b991cb68919.json": {
+      "sha256": "7272534f62b37376ab1459a61e7f5e41fd4e0fbcc53bfb26a16053f422778640",
+      "bytes": 251272
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__7eb84e98fad71db1933c.json": {
+      "sha256": "59b72936090de8ceadfa7e543b3fbf344b30e6d576aa99f3d906664bab46b332",
+      "bytes": 251253
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__8451a9ceb18de381deae.json": {
+      "sha256": "7caa1b9695af209fc07593a90bf448a41f1397c1543d345197ce859e96e246c3",
+      "bytes": 257946
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__907250719a8d64b83098.json": {
+      "sha256": "351eb3e4d3112752e56c167b094cacabd028e34c8e5e34206f318e361cef1675",
+      "bytes": 258155
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__980fe4a07be19a544dcd.json": {
+      "sha256": "9183795db91d364ccc38228234d6140492a4a4a2181adcc2c7c0957694c28369",
+      "bytes": 257913
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__981252410c4de329a62a.json": {
+      "sha256": "df0a433c9c1d13cf6c4d66804b665d4ce26ff81e4b462bec7caea3b2e5f56687",
+      "bytes": 258111
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__9b91297483b03434cab4.json": {
+      "sha256": "a9e5d3527cab60fa9f40202c37429d8c214cb28f0b9c04c0602745d645e68528",
+      "bytes": 251267
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__9d4ebed137dc3b3e5a37.json": {
+      "sha256": "efc7b6dc4e138913ad6634fe30c07aa952b35eb90d9d116e7d28c58bc9493d1d",
+      "bytes": 258035
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__a4368a7df618b7100647.json": {
+      "sha256": "005b407b4f7dbe4b0efb7c7ffd0173339ef4ed019895c6a62e4f0f60db4d8a69",
+      "bytes": 257890
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__a84da7653055fc3d281c.json": {
+      "sha256": "2e4be1c1c6161ccad85e428a870675e871bbcd80694e28d996fa3894bb8ef5ff",
+      "bytes": 251261
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__a90d114af5410f8baf1b.json": {
+      "sha256": "6f1268c67258d3e0eb11653ff6a81e2b97bfaa3e3c3efe8f96f9888f911530c2",
+      "bytes": 251258
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__a964ba44628ee4b5cd77.json": {
+      "sha256": "d2b4ef03e0b0faa0dff25f1f4004dcf90770780884eed493b8e9a5747cc05fd2",
+      "bytes": 251264
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__b0472e26eab9d592b723.json": {
+      "sha256": "0c2ef32d66f788c9f16e0f6ba8a3a52c6c8c566ba7648481f6622a5ebf9aed05",
+      "bytes": 251251
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__b3d1ed1cd3fd93bee223.json": {
+      "sha256": "c5ac394ccc1d00d1516b1c23839bffea01e4c610de1dc87506bb07aacd52c587",
+      "bytes": 258193
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__b54d3e88e94a2e913e9e.json": {
+      "sha256": "f2ad1934d45f0c3276017a5e2e9f784ff7e9728e671cfca47c9f909c6a590522",
+      "bytes": 258146
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__e0f21969a1c12a198187.json": {
+      "sha256": "0374eac0262250e5998b1ce43a0ef8843ef738e7c1c04ce11963615e3d9ddbe1",
+      "bytes": 258159
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__DynamicCPARRefiner__f7bbfa64dae6cc2db6de.json": {
+      "sha256": "3ce01e81f47f9315ceb95e5a99579934467819dbd503ce0b27c37b8f040d84e8",
+      "bytes": 257887
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__043b62a6f3fe556b8654.json": {
+      "sha256": "a81a87e096f8d38b375c5b66f19ae644573c02c2c5b29faa7e4a5566002f068f",
+      "bytes": 251238
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__285111de81d034d9d716.json": {
+      "sha256": "588096a99cc4b84916299746d6230eaa3aae9a2d5fbf443224522f94e9cc50da",
+      "bytes": 257904
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__325079e7942ae3e2643d.json": {
+      "sha256": "663bf99f1d0228b0149e951862b070f07f980fa01b89cc8962db50b99e014c74",
+      "bytes": 258079
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__3b9ffeb7f216cda0b66b.json": {
+      "sha256": "2f0c960cdf64ed5601ac0999c967834944f69e745e6f874cfcb0b9681079fee0",
+      "bytes": 257973
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__42578dc3c4e95f0d852b.json": {
+      "sha256": "a00dec09515c1525d69e5a36263c6591d07e4aabb36217becb4a562505ed2a5d",
+      "bytes": 251251
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__51bdec3d4aaf367e713a.json": {
+      "sha256": "b9c2d0765ad3b755322cf8a9e0dd64bd969f229e15af03e90751d7f9c1795537",
+      "bytes": 257896
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__556ac4c6d5f53933c20c.json": {
+      "sha256": "e27eb4fe44990c80a5e44462dc16e6347ddb8d98457b22eb3b637f34ccf5e865",
+      "bytes": 257863
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__57256dbd27cdf6f5fcc2.json": {
+      "sha256": "5fa01b2948bbb958ac930db14d9dcee44b14732c37fd8af2bca3c63f98206551",
+      "bytes": 257826
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__7e2f36263e82fd235626.json": {
+      "sha256": "2cf3ac669cb597d55124f1f67030e05415d89426f1524f7b767cd7f20f62a719",
+      "bytes": 257788
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__88a9f7691ded7d08dae1.json": {
+      "sha256": "ca0dccfdbb9d607de03d81e8d227301f382d0b92567395b342bf2bf07460564c",
+      "bytes": 251253
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__8af4750fcd3f2e7ce6aa.json": {
+      "sha256": "e7350734d21806b8c2e228f75078e15a95be2fe837da0a7de3de9376f68e336e",
+      "bytes": 257993
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__a18cfda32c418ed7326a.json": {
+      "sha256": "7ff678d587a3c0574d0b6eb2dd5a2d45e4035e3f09f4862b368103d58f2ecaad",
+      "bytes": 257781
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__a7a640d3a171c2e76533.json": {
+      "sha256": "3e2b2ee6ddbfdcacb7994b701089f65693b2ade1f30087588a249153a5d77463",
+      "bytes": 257853
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__b01f1b1289d77d36eed0.json": {
+      "sha256": "f3b976a73e3f8a0a8d946900fc28c561539ff693006a3e1bb68f7918cf804e1f",
+      "bytes": 257991
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__c27f4c6a77b09277828f.json": {
+      "sha256": "0cd0d9a1e23134c3f985fcd1909785650efc198a09fe5d72e691d5d1aeb46bcc",
+      "bytes": 257863
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__ce8d50cebf9825826ff4.json": {
+      "sha256": "9ec50dc9524830428686d70b315ce291a0457d20f2344ab53ef75ff292c53785",
+      "bytes": 257819
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__d21b24e2bd14013d02b5.json": {
+      "sha256": "5412267bf59359ff18a8a2aff3771da9af765dbbc8b78dea0ddd548eb1fdf615",
+      "bytes": 258054
+    },
+    "outputs/stage08/ParisLille3D/metrics/REF__ParisLille3D__UGLNetRefiner__f6e02aa93e8edbf978ae.json": {
+      "sha256": "f7512a133398e3d4422bd483516cb8287fe87d1497754c98f60760e1a3d1cc15",
+      "bytes": 251246
+    },
+    "outputs/stage08/Toronto3D/metrics/BASE__Toronto3D__DGCNN__best.json": {
+      "sha256": "8573b3a118fc0714febdc1da6dc23845c71efc95630005f8bcca9c60843bd424",
+      "bytes": 12507
+    },
+    "outputs/stage08/Toronto3D/metrics/BASE__Toronto3D__DGCNN__last.json": {
+      "sha256": "595a5a5723a96b283aed5f29e1b04ec11dcdac9b7ee4b84f805392f08cc85416",
+      "bytes": 12513
+    },
+    "outputs/stage08/Toronto3D/metrics/BASE__Toronto3D__KPConv__best.json": {
+      "sha256": "101a0b0c60fec14efeb8325c2bf0c371a755e941f7403a59ce5abaf96d80c36b",
+      "bytes": 12326
+    },
+    "outputs/stage08/Toronto3D/metrics/BASE__Toronto3D__KPConv__last.json": {
+      "sha256": "359d9eb19fd3db6f0df8f1711bf4bb630c7494956008305955dce54fb6c31400",
+      "bytes": 12402
+    },
+    "outputs/stage08/Toronto3D/metrics/BASE__Toronto3D__PointNet2_MSG__best.json": {
+      "sha256": "eaf3fa792d23f157f99154268bb89733e15cf1921a8a316fd5e197fcbe62f999",
+      "bytes": 12537
+    },
+    "outputs/stage08/Toronto3D/metrics/BASE__Toronto3D__PointNet2_MSG__last.json": {
+      "sha256": "4f58969d26bd688f2d8fc804af1ed6669ede5709207380d0dcbfb4225feccf13",
+      "bytes": 12546
+    },
+    "outputs/stage08/Toronto3D/metrics/BASE__Toronto3D__RandLANet__best.json": {
+      "sha256": "05b3c92bda938a4cadebcedadbf9697df253468dc13f84ab9ac2a2eb6fa5b685",
+      "bytes": 12426
+    },
+    "outputs/stage08/Toronto3D/metrics/BASE__Toronto3D__RandLANet__last.json": {
+      "sha256": "f3ad0503ffa7d68555dde2f54b98d6dd7f346107f57141c25494dfff54af8b43",
+      "bytes": 12432
+    },
+    "outputs/stage08/Toronto3D/metrics/R2__Toronto3D__PointNet2_MSG__best.json": {
+      "sha256": "00b14e1f5f9c1d23b1a0f7472bc0dd73b598fafd258e48b6e88297f89b965633",
+      "bytes": 11788
+    },
+    "outputs/stage08/Toronto3D/metrics/R2__Toronto3D__PointNet2_MSG__last.json": {
+      "sha256": "7caf32a8ab3dd9a7145a768b4a8f97196a507a608772270f948c8e8081e71958",
+      "bytes": 13688
+    },
+    "outputs/stage08/Toronto3D/metrics/REFS__Toronto3D.json": {
+      "sha256": "1d1a287d9733440f7b48ac50344027a5bfc811535ce4371becdd61887b0f813b",
+      "bytes": 56492
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__10f09b488b09dd81572e.json": {
+      "sha256": "c2b48d2dc03029272680ebdd6d9ece91e9037f9582659c92d4365ea6dbcef411",
+      "bytes": 179470
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__12c4ad6efe30e10f2e6d.json": {
+      "sha256": "0dd17f67c3c4ecf626ad00d65a0c1b42c76e15e01a6d8d9db069a707b8dec347",
+      "bytes": 174474
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__23f5602cc597f2416582.json": {
+      "sha256": "e5322f9ddfaccdc457bf774f89e8f807ac7b531b14940b607e49edd728f10dc5",
+      "bytes": 179442
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__30758e53cfe029eb8070.json": {
+      "sha256": "d86101621921b84e1cfd17e8ac91a41eca528ceadfe4f7a0e9464f7b720571f4",
+      "bytes": 174471
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__4d3fd68276618b0473f3.json": {
+      "sha256": "c2feb4d851b0d43d93f781c6a7319f6c6c6a910607280cc45970dbc8a4ef64ef",
+      "bytes": 179686
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__52f04d08d56071d2400c.json": {
+      "sha256": "d0cdb288a789a441ce7dbfd75324cfeff92f0e0f0c69274e84daf182f266acae",
+      "bytes": 179478
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__547ba3f54b582a964623.json": {
+      "sha256": "ab8609f666f8e380fdca86f114250a373d8a2266fc63117df572f043989e9301",
+      "bytes": 174458
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__57d22ab69cd3021bf5ca.json": {
+      "sha256": "9adbae1c44b5c09bd9c226d101b4289b31f61cb574934106395459e6993e8137",
+      "bytes": 179498
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__5a0179a772e5411001bd.json": {
+      "sha256": "dc3bb11636a5460af51a32f3c181ade1c418ed6cfb67a8a88e42b8013cae52f7",
+      "bytes": 179676
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__6ed0d273de69963f8604.json": {
+      "sha256": "59685932a24a51f99f1a764fb1e79bcadb7e4070d3fc134ab222f47c8f8a1bf2",
+      "bytes": 179643
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__8030551556b571e4893b.json": {
+      "sha256": "f0cc826c842c1e693ed41e7ab5b9aaa2574249730e4c1830e8a41080965fb625",
+      "bytes": 179442
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__8906fbb263510b52aed6.json": {
+      "sha256": "bae349392e9b12f05d1901984de242bd44ec64bbb990ca596034b337efcaefc0",
+      "bytes": 179506
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__8e0014d3308420a88588.json": {
+      "sha256": "16940fcdead9855e0773aca2bc4384bef42d6d9f4921180bac22bf5cf017d9ab",
+      "bytes": 179506
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__95acb44d6436c140d4d3.json": {
+      "sha256": "fe53791dc98f1a5adea648a29b570e7934933fd9fa8228f8a18e8e206a77dcb6",
+      "bytes": 179486
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__9b8ed4691139d9f954b0.json": {
+      "sha256": "336903c7a1470e244ebdc0723c9f9f18e2493bd5c4b00ae18316544e529a3a39",
+      "bytes": 179602
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__ae60a5f7a6fe3e5cfc44.json": {
+      "sha256": "9a9e067c9a8968da81d501ca1d05c0f223ea6a80bd5ac994e839f5480374fed0",
+      "bytes": 179616
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__b6abfe45c0dd96d6bec4.json": {
+      "sha256": "382c48935ec59fa93681380d691527cf1781dedd321f789fff6efc296f270456",
+      "bytes": 179460
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__c228799533694329729b.json": {
+      "sha256": "f59bca90e555e065ecb30fb2b86e607172d48b1f06e44052399381477d01d3aa",
+      "bytes": 174462
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__cbba682aebfbe41f25c6.json": {
+      "sha256": "5a96a674c2394a27402baab5d9182df1d79ed8c61ff74628ea8f11b15a1604e7",
+      "bytes": 174461
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__d02918c495ff32962401.json": {
+      "sha256": "f71da0d6f91fe1db0c0438d38b1713429de8ef5ea7e37cbe4727fc694a73f616",
+      "bytes": 179670
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__d0a4d2818be0d6f6e7b9.json": {
+      "sha256": "006b51f02835b11ec220c2f5fdb7b10fbd199285e1bda39c1273ad6168c4c763",
+      "bytes": 174454
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__d2011f3ff927f7ae21da.json": {
+      "sha256": "483bd3239aacfb01b0279c61592a24c2a26a7c9d218df3cb6f42d0ce9aa69aab",
+      "bytes": 174457
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__e3461e9135638bb3dd67.json": {
+      "sha256": "55dd462dc28956768230492e14c2073a344a32090d95a823a4fc05062c7ba77a",
+      "bytes": 174459
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__e4025cd51fae12db1d14.json": {
+      "sha256": "a0399465fb08426f4e13d987ba651b49e8e544addd97d13651d1cf4757c55dd0",
+      "bytes": 179656
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__e5ea81e62735db7228fd.json": {
+      "sha256": "e5d44f4690dde53839660529102c2249fe2e7df32e83922f20bb8adf735819d2",
+      "bytes": 179689
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__f0e8ca4fc9fade660814.json": {
+      "sha256": "93e2e800e2aa6099f128f6a6bdf7c787e57fcf967bd0a9ada176d7a5c7b4d4cf",
+      "bytes": 179670
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__CPARRefiner__f16f203dedd2641b0e70.json": {
+      "sha256": "9f6766736838558f4fd573b720c696b9eddc333eb960ba60f50969fdfdf19bc9",
+      "bytes": 174467
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__045056777241ea71cc5f.json": {
+      "sha256": "6394e5903293119fd9b895c23a0ea1192b7cf7b5524e02d0245ce963176c6586",
+      "bytes": 179631
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__167e8301bfa9a8371989.json": {
+      "sha256": "6701137d105c2d828e09320616fa27b395787f2c150cc3ee40abdf9258b98899",
+      "bytes": 179555
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__170c50e1fabc51d4de95.json": {
+      "sha256": "58d47bf7c1bc91a72dcfddc07b8ff7b515c31047eaed6c20005acd5bbd31c2bb",
+      "bytes": 179815
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__1b4aa3b4c522f6ba1703.json": {
+      "sha256": "65e056a8ebc2199aac6efc4e7b70cfaa11293da8adca345e43258fc21dec45e6",
+      "bytes": 179873
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__1b8d4ed6638c60f726ce.json": {
+      "sha256": "8eed8869bb1798e1e6bfcf6e919f4b0d3c4f8e3e5ff3198fafe866b37d0b4fef",
+      "bytes": 174515
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__1f08f6216194b1740413.json": {
+      "sha256": "eb10c2f3c322ef7cf56a9ec73cbc21cd7dab23b095c3f7e3c212f5093733bbcc",
+      "bytes": 179599
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__2d8821cefd5f64a980d6.json": {
+      "sha256": "1cf28ed1bdadc94143330c88c2e2572c5d6fa083cef4384d98098039b31f40bc",
+      "bytes": 179867
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__2dcadfae89b1c088ef39.json": {
+      "sha256": "fc27975efead5d2efd0a4795daacdee9ea4e70321bf9a51c18ce97226a2734f1",
+      "bytes": 179839
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__2e5a7f0c7b452ca091c3.json": {
+      "sha256": "20a538fad086a185e5ee0c9df38a4677cee972de10ca531aab8595e104826fe1",
+      "bytes": 179647
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__3625c6a229c1d52e6d82.json": {
+      "sha256": "d63571bcff9cc5381720ba9b8a102196a10702aa1267a34110f8155d05eb0f3a",
+      "bytes": 179863
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__3687e6a95de9ac7efd91.json": {
+      "sha256": "e4a66d720cdf3642d5921e05e04e24da64715648e4b20db06bb30e073bba7c4a",
+      "bytes": 174494
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__3902ef65d12dea784e96.json": {
+      "sha256": "ad4f9d059d61435edd1b1dd2244c070d8e7d422faaad35fb194e3d1f5eae0771",
+      "bytes": 174510
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__391528919d13a17f6389.json": {
+      "sha256": "005cb3c20b0b737a47fd09044c17f6d36cbf8a96b321d517e63a33aee688bf23",
+      "bytes": 179702
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__3ba83bee52fc43074833.json": {
+      "sha256": "a4325e37e0a1eccfe29c1a0af4735d75e755c6fa4a9ae5da2b2642e0d32317c5",
+      "bytes": 179662
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__3df0975fa4273a319030.json": {
+      "sha256": "ab2feab60aee26c76a1160b1636d988abf11fb895f275c25df20b597f29896ff",
+      "bytes": 174502
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__51359570fb5d66990cd9.json": {
+      "sha256": "88fca88974d1d29d1eaaee47c78c6fc80a664eaff97d0bd50c2bfc43a6b4096b",
+      "bytes": 174490
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__55672531e411d99b84af.json": {
+      "sha256": "49d7e1055386792389a6e7e41eedfe3bd0419806481d714e5587f6ee6a1176bc",
+      "bytes": 179842
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__5721b6d0a37c7ae1533c.json": {
+      "sha256": "c5e6db92edc0d9a951f832b4ef54fc7e8e5ad736bde29fe52ae70012742d641b",
+      "bytes": 174489
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__613202347648cf5b9ed2.json": {
+      "sha256": "2a024274718db0d9fce6df0f854a0ec784f4bd66e1848b79f2e76a2a8ff4f761",
+      "bytes": 179616
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__69e7c9efa0c01766c3ff.json": {
+      "sha256": "04a88e120fdeaac81fbb3418710dff27a19eaae6f04ba9f061b12e93707d7eb9",
+      "bytes": 174504
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__87e6dc0a9624877dfc64.json": {
+      "sha256": "91c42af378da59ccc90c3532122eeb4447f30e4688b1d0c40d059ad7c43b0d5d",
+      "bytes": 179563
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__8af8ec90a54c9f792d47.json": {
+      "sha256": "40c5ef04f2c1a17cbbc7375f77099eff75d6e871b33256b99da1148fe7cd276a",
+      "bytes": 174506
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__8bad22f3d80d05704a34.json": {
+      "sha256": "147758eb7006ac02d2d693ed903aeb0cf97954f313430799184113e6b1fde7f9",
+      "bytes": 179838
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__9969df8941cdb402b5c7.json": {
+      "sha256": "bdb9e88ecd709601dbb382cf6b99fcadae1e4c65177084e6dce3298691bf8a56",
+      "bytes": 179813
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__abab5715e2f00bab27e4.json": {
+      "sha256": "a3e682adadc40f5bc7cd247582145b428eb71d6af1e114437972e15bce2b4332",
+      "bytes": 179610
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__ba7e16a32048378f5419.json": {
+      "sha256": "0502748a5d001811091796bb6e4db52b249ce484cedb9436023abae7cee5c65a",
+      "bytes": 179542
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__DynamicCPARRefiner__c28da102b73bac75a314.json": {
+      "sha256": "158554fa158393c6d551e1ff4ca6fe83e321ae6ef0c726423f9bd83a75649b15",
+      "bytes": 174512
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__1cfee6b9eef7be980aa4.json": {
+      "sha256": "8c48205b89cfecdeb1a176b2bb71dc97d404db15246dbb34ab4f839e97d124ca",
+      "bytes": 179472
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__251bffb6dcdedccd9edc.json": {
+      "sha256": "b4007eeaf438ca521e99de67def8ea362c6a2a19ce7868c7983bd81248e177dc",
+      "bytes": 179400
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__37b4c8156a4decf76b93.json": {
+      "sha256": "28f782b833c882c735ae8022de3019906ce92d0f0ca39bd0f46963a64ac27546",
+      "bytes": 179568
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__3e3671022ecc755ab8f1.json": {
+      "sha256": "ae1a6e378b74c9d3e3f5a20672217da6fdeb3a189b4aaf9c55e09129465be023",
+      "bytes": 179437
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__44d25f691a24b7ba6602.json": {
+      "sha256": "5b7688e8afd92a40105967473ab0c5df5e392311bc85df4a6aa29d7afda9ec1c",
+      "bytes": 179664
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__54380ea4d8742f348a7f.json": {
+      "sha256": "0536085604e1c53bc92a209b8c44ea2ae7a512c11d07d481e4482422db41706c",
+      "bytes": 179407
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__587c4a34f13d81bfd372.json": {
+      "sha256": "8e01bf54517286ad712bac43b243eff7b3435cba58e13a172366a3be09eb0846",
+      "bytes": 174488
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__5a990f74bb2888aafb5a.json": {
+      "sha256": "718226844f77a0ce58147fe54b86b66d760ffcba144facb41ccd3fae2ab08e27",
+      "bytes": 179506
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__626c736366fb70be232a.json": {
+      "sha256": "2c2c58a6374f78a37e6e98b2f8b899763af6f1e020604fb8426d215360e10661",
+      "bytes": 179720
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__8e11b56fb9485378b2bb.json": {
+      "sha256": "91b6e14aa8b394b7f79ca61c822bc28e37ee3d449930c4fce5116e4d0b930214",
+      "bytes": 179614
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__9c62c3d3234a92ebb8a7.json": {
+      "sha256": "feb537630d9574cea77eb245c4f6b19c0a6e4999db60b9247691745f3c236fe1",
+      "bytes": 174485
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__b15fe8b81d8e0197017b.json": {
+      "sha256": "0625c20f1786881fa6d88b6b979ddab658c90e7766b371ce1aa83db4890df908",
+      "bytes": 179690
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__cd396e99eadf1259e061.json": {
+      "sha256": "af81a8d81754b3ffdd154e09e19c5347640b7f1c00c4b3da0fdfbe2a85f914d7",
+      "bytes": 174492
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__da7941b36d95646b4ad9.json": {
+      "sha256": "f5d07847a5dcc2d573b952a878888a996b644f92202d9d76fc1be75e67c02637",
+      "bytes": 179499
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__e6d47e0878abd91d6bff.json": {
+      "sha256": "b97a7de6b28f1d0b4ead70616b5c208192542cc2c163988a5e1b82367bcd3b8b",
+      "bytes": 179577
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__e7cc8ccc57c4a211740f.json": {
+      "sha256": "91c7ff6c98d482093ad1c1284634d136c7296e9beb99c1a3c2e4009a00ce1cc3",
+      "bytes": 179475
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__eec1894267733edf7862.json": {
+      "sha256": "80421fa70a9bc2924ea4f65e28b59c6d3f6e05f2dd54fed20701684c30bbadc8",
+      "bytes": 179582
+    },
+    "outputs/stage08/Toronto3D/metrics/REF__Toronto3D__UGLNetRefiner__f5cd6dba50de8f27fb78.json": {
+      "sha256": "ba2dc831a1755a8720b338a433c9807e0bcce63e642d1e486c3804f6f71eb3bf",
+      "bytes": 174478
+    },
+    "outputs/stage10/ParisLille3D/metrics/S10__litept_paris_seed42__best.json": {
+      "sha256": "ca7413a3094db419f4340bc78883dd99aa1ae1c12b7c90123ccb6ca7dc8b26f9",
+      "bytes": 16314
+    },
+    "outputs/stage10/ParisLille3D/metrics/S10__litept_paris_seed42__epoch_050.json": {
+      "sha256": "acc0c56813ad7bcab2fab9f9cd973de92ecaa06fa785e2ba7419914af5738dec",
+      "bytes": 15982
+    },
+    "outputs/stage10/ParisLille3D/metrics/S10__litept_paris_seed42__epoch_100.json": {
+      "sha256": "f95c9330ec404fe3a106a366999f918e44e9decfc8481a3f07b19400727a8913",
+      "bytes": 15984
+    },
+    "outputs/stage10/ParisLille3D/metrics/S10__ptv3_paris_seed42__best.json": {
+      "sha256": "3662161f9364f1e435c1e0a54db2dc81c43ccad60fe04f8ec0409f6dae42162f",
+      "bytes": 16326
+    },
+    "outputs/stage10/ParisLille3D/metrics/S10__ptv3_paris_seed42__epoch_050.json": {
+      "sha256": "38b0da83e0945179a67ba4adab3dbf1d802a5cca98dea8c1ee5d21a2649b8315",
+      "bytes": 15998
+    },
+    "outputs/stage10/ParisLille3D/metrics/S10__ptv3_paris_seed42__epoch_100.json": {
+      "sha256": "737229ab8aab9843487356373e585fb131f6e9274b841c525a2487de65197e77",
+      "bytes": 16002
+    },
+    "outputs/stage10/Toronto3D/metrics/S10__litept_toronto_seed42__best.json": {
+      "sha256": "350fcbb73d914e9d361b8e0e545b8d3d22c4b9e10b50834ceaf36db366664ab7",
+      "bytes": 15046
+    },
+    "outputs/stage10/Toronto3D/metrics/S10__litept_toronto_seed42__epoch_050.json": {
+      "sha256": "1a221e0f31c6e2be675ec3c19faafcef60ea68567d5d37a6c4f4f1944bd1d66d",
+      "bytes": 14690
+    },
+    "outputs/stage10/Toronto3D/metrics/S10__litept_toronto_seed42__final.json": {
+      "sha256": "b73d68861d30d5f51dc464d7530bef29fd195f75c19f586eb3c0ca4d011a59de",
+      "bytes": 14684
+    },
+    "outputs/stage10/Toronto3D/metrics/S10__ptv3_toronto_seed42__best.json": {
+      "sha256": "380dab72182a729e165d4e451134b2fde988a7fd4e10770247b9b1f2b4ad4bd0",
+      "bytes": 15036
+    },
+    "outputs/stage10/Toronto3D/metrics/S10__ptv3_toronto_seed42__epoch_050.json": {
+      "sha256": "b56e993c1ffd411cced504123dcac026be6cb508f5c9f4da7509b44167cdc7e5",
+      "bytes": 14692
+    },
+    "outputs/stage10/Toronto3D/metrics/S10__ptv3_toronto_seed42__epoch_100.json": {
+      "sha256": "4982ec0b11b684d61e4f29ccf56365c068b5b99e8c8fd3edfaa53f74ea0a6435",
+      "bytes": 14718
+    },
+    "results/stage08/CACHE_REPORT.json": {
+      "sha256": "bb2bb121ea62c495a5045b2bfbe26ffa17bc1c12940467789f1a35fa86860be0",
+      "bytes": 4867
+    },
+    "results/stage08/EFFICIENCY.json": {
+      "sha256": "3aa19256f9259ec70f830151f812ab648d02f068035aa9b60332eefa37874840",
+      "bytes": 20171
+    },
+    "results/stage08/EVALUATION_REGISTRY.json": {
+      "sha256": "9eacde9a521b7382307ce9cd8d50f18bb1258f077e8582b80d93989e4a489503",
+      "bytes": 41552
+    },
+    "results/stage08/FROZEN_STAGE08_PROTOCOL.json": {
+      "sha256": "ce83d46895ab0728028ed1440211a6542ac3a5126d6592a365e5c3dfdce61a4f",
+      "bytes": 48344
+    },
+    "results/stage08/FROZEN_STAGE08_PROTOCOL.sha256.json": {
+      "sha256": "d847291f897f6108c516611a40f79880f6d0485a5a62d23f2c82d4a4a8fd09de",
+      "bytes": 190
+    },
+    "results/stage08/HISTORICAL_EXPOSURE.json": {
+      "sha256": "0ed268e3797e20e955a7dae8fffba0ba1aec845892ce3fbb70c48cb5b32c7065",
+      "bytes": 943
+    },
+    "results/stage08/INTEGRITY_VERIFICATION.json": {
+      "sha256": "d6b37ba9915c569b712a1d2ed49bf5bf66ea11b261e28cbeea89eea3b9105bd1",
+      "bytes": 854
+    },
+    "results/stage08/ORACLE_RESULTS.json": {
+      "sha256": "873a82ee578da6fa082fa183470de6543959f4f7eda882f64550a600b618032f",
+      "bytes": 20216
+    },
+    "results/stage08/STAGE08_CHECKPOINT_INVENTORY.json": {
+      "sha256": "4fc397ab69d1fd85bb2f006b902ba6c4852a65367d7539ba66f2e1a8654c128c",
+      "bytes": 626923
+    },
+    "results/stage08/STAGE08_SUMMARY.json": {
+      "sha256": "57d252d968f50c884de975fa94cfcb657e9c83b33710513d4dbe7a62b6350bc5",
+      "bytes": 48375
+    },
+    "results/stage08/ALL_METHODS_COMPARISON.md": {
+      "sha256": "224d740bf6c344b10a2017f4a285ea1606a145e7b89e9d9afd85ceeb0a143213",
+      "bytes": 23848
+    },
+    "results/stage08/BEST_CHECKPOINT_REPORT.md": {
+      "sha256": "67f0479bec5afb742fc30e83fadf0ef92f4a47a2ce3d31bac085a86c3eee3b96",
+      "bytes": 30337
+    },
+    "results/stage08/BEST_SEED_REPORT.md": {
+      "sha256": "79135054e56759e217583a153464c5d05eb99f0b248ddca1579955455363408a",
+      "bytes": 6959
+    },
+    "results/stage08/CHECKPOINT_INVENTORY_REPORT.md": {
+      "sha256": "7570879a0e806e5ee454bed9f030f956482f9daab64443e59780b1e87dea80da",
+      "bytes": 2340
+    },
+    "results/stage08/COMPUTATIONAL_EFFICIENCY.md": {
+      "sha256": "34d0c29be8ea677f46217ffb07cfc915b19ab8f2610496d837d315563e8c3954",
+      "bytes": 10223
+    },
+    "results/stage08/ERROR_CORRECTION_REPORT.md": {
+      "sha256": "30a5a2f211c6c1cdf51c290f32b3681dcc0059d172c43a97588505ce81606564",
+      "bytes": 87738
+    },
+    "results/stage08/GENERALIZATION_REPORT.md": {
+      "sha256": "8e04575325b3ec5340751cfb597e4dce9043e0a131acd5292879a7db42eb0852",
+      "bytes": 4036
+    },
+    "results/stage08/MULTI_SEED_REPORT.md": {
+      "sha256": "20fc4cafa6a5aa4879bef8007e24b69fa0d8d823cef9521c29b55d2f42f02878",
+      "bytes": 25924
+    },
+    "results/stage08/ORACLE_ANALYSIS_REPORT.md": {
+      "sha256": "ceec730b400872bed9dbef2e6c11448659342a418113ee48ca1e13d7d39d6661",
+      "bytes": 3662
+    },
+    "results/stage08/PER_CLASS_REPORT.md": {
+      "sha256": "81bc70f52e67e100404a72e6495448bcfbfd16adc382a0b95830568f4c806467",
+      "bytes": 14605
+    },
+    "results/stage08/PREVIOUS_WORK_BENCHMARK.md": {
+      "sha256": "6d82d4b34623155be5427808d13e4759f51e3a2f3a00eb47c5e56cbdc821a927",
+      "bytes": 10109
+    },
+    "results/stage08/SEMANTIC_PRIOR_REPORT.md": {
+      "sha256": "5e2bf1af59316dd47be67867f3a054b1c45ff9934608b6e5e28c621e2543e038",
+      "bytes": 10179
+    },
+    "results/stage10/ENVIRONMENT_REPORT.md": {
+      "sha256": "7a40f1b45e4ae81a6fa2cd73cd12f23334ac43ab4e115ee6ad8cbbe08a7120f1",
+      "bytes": 1512
+    },
+    "results/stage10/EVALUATION_PROTOCOL_AUDIT.md": {
+      "sha256": "bdac45800657722a7209910fa02ae08862f9ec616990ce5b6626e502ca3dfee7",
+      "bytes": 4748
+    },
+    "results/stage10/STAGE09_TRAINING_AUDIT.md": {
+      "sha256": "32b941680d4da7f22db5327e9ef736dd91bf9f1bd552b8e70a77c3d4cb035c84",
+      "bytes": 3623
+    },
+    "results/stage10/STAGE10_AUDIT_REPORT.md": {
+      "sha256": "40033b54b59c453ac8898c0ecf613d10cf2959ba59c845a7131f82ae8458a0e5",
+      "bytes": 3411
+    },
+    "results/stage10/STAGE10_FINAL_REPORT.md": {
+      "sha256": "491d2a720f0419f251e6dc93d13292c0b4336441f1e06f7d27720d4ea31b7fae",
+      "bytes": 2522
+    },
+    "results/stage10/STAGE10_FINAL_REPORT_EN.md": {
+      "sha256": "33a91ce3f5596ec8b8552617ad57e07593f02332911fb6afa7f1bda848ee7b76",
+      "bytes": 17356
+    },
+    "results/stage10/report_data/COMPLETE_RESEARCH_REPORT_DATA_STAGE10.json": {
+      "sha256": "5b946cacca8b20835c67c484fc402d92d16507934ac155c71f410786f579a655",
+      "bytes": 5997203
+    },
+    "results/stage10/report_data/ENVIRONMENT.json": {
+      "sha256": "81d3c0d58586333b5ebbeb911f8f83adc861fc5bec2d3ab16e61eabb3de1c57a",
+      "bytes": 646
+    },
+    "results/stage10/report_data/REPORTING_RUN.json": {
+      "sha256": "4a9cc0c373147ab59d27631e2ff73f35602a919e4352e27fee5360fa68a7cfad",
+      "bytes": 2956
+    },
+    "results/stage10/report_data/STAGE10_EXTRACT.json": {
+      "sha256": "3f13d439dbe7c670e4b6f0ab07aef2d3b322eb8b7302e81c69524d309158f16d",
+      "bytes": 490643
+    },
+    "results/stage10/report_data/STAGE10_JOB_RESULTS_COMPACT.json": {
+      "sha256": "847702d48b713b0d9dc2bf76fee96f54f76af7d3d8576c35429393a1de0d1294",
+      "bytes": 22305
+    },
+    "results/stage10/report_data/STAGE10_SUMMARY.json": {
+      "sha256": "adf7b3dc3055e37e661e8efba406251163ad996e6fe8f1aee5440602a6208c83",
+      "bytes": 88494
+    },
+    "results/stage10/report_data/VERIFICATION.json": {
+      "sha256": "e284fd5f49e51c5cfb55897e24311a067a3231d585f3d48bf4604db0b1e01ecb",
+      "bytes": 2421
+    },
+    "results/PointCloud_Complete_Research_Report.html": {
+      "sha256": "2546763f58e9d8b6d15ea0bdb8751d150289f9c8c98eb99d81a84e6e486e3af9",
+      "bytes": 6698057
+    },
+    "results/stage10/PointCloud_Complete_Research_Report_Stage10.html": {
+      "sha256": "2546763f58e9d8b6d15ea0bdb8751d150289f9c8c98eb99d81a84e6e486e3af9",
+      "bytes": 6698057
+    },
+    "datasets/processed/ParisLille3D/Lille1_1/split.npy": {
+      "sha256": "5d792c60e896c84f69434cdbfe6521a38b8e39dfb2cd8cd324a3aaa9d0fc338e",
+      "bytes": 9533886
+    },
+    "datasets/processed/ParisLille3D/Lille1_2/split.npy": {
+      "sha256": "2a81ce92056f1152151210f92fd87e1c5213f9e0765259378969f509718c6d77",
+      "bytes": 8880295
+    },
+    "datasets/processed/ParisLille3D/Lille2/split.npy": {
+      "sha256": "329ad58378bd2f668b67f1a400b29b671dd0be262b14adf0e9b9815fe9495e11",
+      "bytes": 5558942
+    },
+    "datasets/processed/ParisLille3D/Paris/split.npy": {
+      "sha256": "6c3118d0ee03faff1ea7abfcee040adbcdbc1bcabdfcfdb95aff52ddc351a190",
+      "bytes": 12094825
+    },
+    "datasets/processed/ParisLille3D/ajaccio_2/split.npy": {
+      "sha256": "e9257fa10b6f4819f20a124155d7fee6c794df3ed1970fc39f68a7ba14c4eb4f",
+      "bytes": 2900906
+    },
+    "datasets/processed/ParisLille3D/ajaccio_57/split.npy": {
+      "sha256": "41b1ec35684e4f17038b0cc256deff59554b120ce82a405db241e57e3a4029ef",
+      "bytes": 2547130
+    },
+    "datasets/processed/ParisLille3D/dijon_9/split.npy": {
+      "sha256": "bfa29cfe125f2137ff0d71ebc392e9a782e4a66972b6a42aaf018bc9a8f9b9fa",
+      "bytes": 2407033
+    },
+    "datasets/processed/Toronto3D/L001/split.npy": {
+      "sha256": "3bf400a3d1ab388827064ea5be26ea74cdf9816aaac95b14c098c02f46a86642",
+      "bytes": 4010941
+    },
+    "datasets/processed/Toronto3D/L002/split.npy": {
+      "sha256": "02a7b40c168de1438e0a402a7b6ffde08b637970e14c527a4c0b08ed98cd8050",
+      "bytes": 4255182
+    },
+    "datasets/processed/Toronto3D/L003/split.npy": {
+      "sha256": "5761e1c71bb0de271d092a9c9501716e5ee93cc8d3118206516217da53b5283e",
+      "bytes": 4966958
+    },
+    "datasets/processed/Toronto3D/L004/split.npy": {
+      "sha256": "d82693afe2812fdcfbe5a217f68de8eb2448939683b3fb6b84e0d92c0fbe0ebd",
+      "bytes": 3539329
+    },
+    "datasets/processed/ParisLille3D/Lille1_1/sub_xyz.npy": {
+      "sha256": "3ea017e509e47bcabcd931dc12d5c2fa726f2d99f516920eedebabdb5861bfa3",
+      "bytes": 114405224
+    },
+    "datasets/processed/ParisLille3D/Lille1_2/sub_xyz.npy": {
+      "sha256": "cfaf800dbcb11916e70b25d515913f6fb53f652bc9c07fb908e3190f82d76903",
+      "bytes": 106562132
+    },
+    "datasets/processed/ParisLille3D/Lille2/sub_xyz.npy": {
+      "sha256": "2847860e396de642ff78f403214bbd0cf1945eec8f1e884c2efcca6926f48965",
+      "bytes": 66705896
+    },
+    "datasets/processed/ParisLille3D/Paris/sub_xyz.npy": {
+      "sha256": "5fbca2cc1b898dbbfc154ce1612c9135115346485511d089106430c79399962a",
+      "bytes": 145136492
+    },
+    "datasets/processed/ParisLille3D/ajaccio_2/sub_xyz.npy": {
+      "sha256": "d23d6e54a072bd3565db38735d012c9083f22839c3ae9e5a92adec918555e869",
+      "bytes": 34809464
+    },
+    "datasets/processed/ParisLille3D/ajaccio_57/sub_xyz.npy": {
+      "sha256": "4b8e64269189534f1b7f1aaa2f3ba873fd9ceba6b442fcacc1068b7271f42fb3",
+      "bytes": 30564152
+    },
+    "datasets/processed/ParisLille3D/dijon_9/sub_xyz.npy": {
+      "sha256": "0d82d9b9563ff04532d28c0ac771f75bcf53a1e6915dfa065abd346a41a24885",
+      "bytes": 28882988
+    },
+    "datasets/processed/Toronto3D/L001/sub_xyz.npy": {
+      "sha256": "6bc47df2f367c0a7167e1ae02358d8c847841b26daf226060f3b5f1a34c91ee4",
+      "bytes": 48129884
+    },
+    "datasets/processed/Toronto3D/L002/sub_xyz.npy": {
+      "sha256": "048f5c2cc5c51f89bfbb61752847916dad5b9272a49f7748846b49e2fb1a0c7c",
+      "bytes": 51060776
+    },
+    "datasets/processed/Toronto3D/L003/sub_xyz.npy": {
+      "sha256": "b13ceddcd4d7162517bc74173013fe5d466b5e6d2c0e2c38a4f59343c35cc101",
+      "bytes": 59602088
+    },
+    "datasets/processed/Toronto3D/L004/sub_xyz.npy": {
+      "sha256": "7a71a54c50a5aecf522338a4eb853d388f660efac435c8a97f37b5fdf7dda3ad",
+      "bytes": 42470540
+    },
+    "datasets/processed/ParisLille3D/Lille1_1/raw_to_sub.npy": {
+      "sha256": "070688ac57ffe4e66b081c89395830224f3d169414205fac5f8017e77b4a959e",
+      "bytes": 120133848
+    },
+    "datasets/processed/ParisLille3D/Lille1_2/raw_to_sub.npy": {
+      "sha256": "9a40f839d75aac1335a14d8926c67e751115f4acfa7aa0d436ad6725209ab5d3",
+      "bytes": 120060080
+    },
+    "datasets/processed/ParisLille3D/Lille2/raw_to_sub.npy": {
+      "sha256": "a8b4e700dd6c088e7a80161fd382618d0825ffb898f6e49d25f5c747394b75e8",
+      "bytes": 85609812
+    },
+    "datasets/processed/ParisLille3D/Paris/raw_to_sub.npy": {
+      "sha256": "d3a8dca98d4ed35c22d10cbe9eee057d60849639b7e76e9889a24667f958922d",
+      "bytes": 153330300
+    },
+    "datasets/processed/ParisLille3D/ajaccio_2/raw_to_sub.npy": {
+      "sha256": "3aa6a2b5a5286d8dc2fcfd117c3ee3e9f1f89ed3f739fd3e40764ba6f7d24301",
+      "bytes": 40000128
+    },
+    "datasets/processed/ParisLille3D/ajaccio_57/raw_to_sub.npy": {
+      "sha256": "29ec0aa9d6614f504c69082cfa8da984c9f6ad79aa1a96af7975aa625e0a15c8",
+      "bytes": 40000128
+    },
+    "datasets/processed/ParisLille3D/dijon_9/raw_to_sub.npy": {
+      "sha256": "fd329bc0a8c280336c0077aceb04a51bcabcd05cf2e080e14966085b693932ec",
+      "bytes": 40000128
+    },
+    "datasets/processed/Toronto3D/L001/raw_to_sub.npy": {
+      "sha256": "423642d8427a88c1392476edd812e45f4de16f0aa3400c3ee0808dfd21bd95ca",
+      "bytes": 86268816
+    },
+    "datasets/processed/Toronto3D/L002/raw_to_sub.npy": {
+      "sha256": "121b3b90f290d44562ac03ffbd4bcb09b93aa0a9fbdeffeaf98717f109b5e647",
+      "bytes": 41135328
+    },
+    "datasets/processed/Toronto3D/L003/raw_to_sub.npy": {
+      "sha256": "40f0d2331dcfbfe27aa438d7b1e1a0b2b753d6943020bb9535e34d54c3a9f486",
+      "bytes": 158886488
+    },
+    "datasets/processed/Toronto3D/L004/raw_to_sub.npy": {
+      "sha256": "045030614d8d7b5069b9de51a9c843255328f5e02d63352ae7c5e5f0a2d75f19",
+      "bytes": 26990720
+    },
+    "datasets/processed/ParisLille3D/Lille1_1/raw_labels.npy": {
+      "sha256": "bd14d537f0b4539823d45774c5aadf5651b2e0df44d11f176c108392879473aa",
+      "bytes": 30033558
+    },
+    "datasets/processed/ParisLille3D/Lille1_2/raw_labels.npy": {
+      "sha256": "dcdfc0def150d9bd48eb2a125038ba2159c4552f3a8b7e7d6a43602dc149620c",
+      "bytes": 30015116
+    },
+    "datasets/processed/ParisLille3D/Lille2/raw_labels.npy": {
+      "sha256": "3fc2aabc4407618ac3df0c5fbff237b6b4820f10e455e997011c4c67e77e5ed8",
+      "bytes": 21402549
+    },
+    "datasets/processed/ParisLille3D/Paris/raw_labels.npy": {
+      "sha256": "37953adadcf471ada45810ec3e4cb70a960aed101d4be616d420f3c11fab0b34",
+      "bytes": 38332671
+    },
+    "datasets/processed/ParisLille3D/ajaccio_2/raw_labels.npy": {
+      "sha256": "e0289578b0c0498e15951f02681def566a19938d87d91e481e9ba47fa9a1aafb",
+      "bytes": 10000128
+    },
+    "datasets/processed/ParisLille3D/ajaccio_57/raw_labels.npy": {
+      "sha256": "e0289578b0c0498e15951f02681def566a19938d87d91e481e9ba47fa9a1aafb",
+      "bytes": 10000128
+    },
+    "datasets/processed/ParisLille3D/dijon_9/raw_labels.npy": {
+      "sha256": "e0289578b0c0498e15951f02681def566a19938d87d91e481e9ba47fa9a1aafb",
+      "bytes": 10000128
+    },
+    "datasets/processed/Toronto3D/L001/raw_labels.npy": {
+      "sha256": "6d0e7329a28f7f4591d4d1cdfdba6de16ac44a1b5c301c243de7315c7542a3a3",
+      "bytes": 21567300
+    },
+    "datasets/processed/Toronto3D/L002/raw_labels.npy": {
+      "sha256": "bceb77cc4e0e6c25c095e60a44d57af6dc8334ad4a82d50d879ab1f0619c5413",
+      "bytes": 10283928
+    },
+    "datasets/processed/Toronto3D/L003/raw_labels.npy": {
+      "sha256": "f2f9c253b741571527a23a465c7ac803bd6c99e7b8eb203d1d67c137180f8e8f",
+      "bytes": 39721718
+    },
+    "datasets/processed/Toronto3D/L004/raw_labels.npy": {
+      "sha256": "d1877017a601547cdf3f948b683afb31bcdd574b2b17eb954dee51148f97076a",
+      "bytes": 6747776
+    },
+    "datasets/processed/ParisLille3D/Lille1_1/sub_labels.npy": {
+      "sha256": "596950b53f59daed10b4b4532899794e3d01debcb7ee7b65b51718096badda0f",
+      "bytes": 9533886
+    },
+    "datasets/processed/ParisLille3D/Lille1_2/sub_labels.npy": {
+      "sha256": "13e348d1022f0fdb5cfd8bc002e384a0ca0a4f4583d90bc5a4b1cc81b80e19ea",
+      "bytes": 8880295
+    },
+    "datasets/processed/ParisLille3D/Lille2/sub_labels.npy": {
+      "sha256": "4660d058565d2f428bf59b3356808134df24c9fa4761e515f1cf325fe9cc7e5a",
+      "bytes": 5558942
+    },
+    "datasets/processed/ParisLille3D/Paris/sub_labels.npy": {
+      "sha256": "931c8a2bd32e1c7a2781033362ab170522f4218cd876165e6c0fc944881957e8",
+      "bytes": 12094825
+    },
+    "datasets/processed/ParisLille3D/ajaccio_2/sub_labels.npy": {
+      "sha256": "02964eefea44645f60083041a37bcf6ed8dce837bca9851e053f195e7d336993",
+      "bytes": 2900906
+    },
+    "datasets/processed/ParisLille3D/ajaccio_57/sub_labels.npy": {
+      "sha256": "2a6021645c50fd645adacd51f965a489f8352b894d895fdbb1677b68fd33b99d",
+      "bytes": 2547130
+    },
+    "datasets/processed/ParisLille3D/dijon_9/sub_labels.npy": {
+      "sha256": "6573a60a09bcf95a1d05d2fca99d63dc4d81260b5f49b2e8c0aa4263fe35fa2d",
+      "bytes": 2407033
+    },
+    "datasets/processed/Toronto3D/L001/sub_labels.npy": {
+      "sha256": "8a724bdede190a9edaa7bb0a4f001e6350e77b13f89bef07097b6572dce8f385",
+      "bytes": 4010941
+    },
+    "datasets/processed/Toronto3D/L002/sub_labels.npy": {
+      "sha256": "c985d13803d634adeb0cabd25036f0338f7a2a9207cc02f8a5d9f677962b4d79",
+      "bytes": 4255182
+    },
+    "datasets/processed/Toronto3D/L003/sub_labels.npy": {
+      "sha256": "3a20503456ab2ed2160aae18362e7767e705a5e3e0bcc6eacf3deac466c98ccb",
+      "bytes": 4966958
+    },
+    "datasets/processed/Toronto3D/L004/sub_labels.npy": {
+      "sha256": "f7c935ab21c2356fed07456a4783d5c332e2d5133549d32a9a648e171492d9ca",
+      "bytes": 3539329
+    },
+    "configs/default.yaml": {
+      "sha256": "8ff343c752f027ae21625f13df39eda5509e0bb4240c3af7f8a3e3b7348f81c5",
+      "bytes": 1821
+    },
+    "configs/models/DGCNN.yaml": {
+      "sha256": "ff76892c70b3c3dc9a25e1c6de19605657106f3ea79bce4d4561e895ae25de13",
+      "bytes": 449
+    },
+    "configs/models/KPConv.yaml": {
+      "sha256": "857671ccca18f20d7bfe4e98507dff7ac8e406f3d3172c28bc9add4e894bf22b",
+      "bytes": 687
+    },
+    "configs/models/PointNet2_MSG.yaml": {
+      "sha256": "8a46a437eef8165dd4d51cd64f3f2119877b48bb263b1ad623a16b05b79283dd",
+      "bytes": 473
+    },
+    "configs/models/RandLANet.yaml": {
+      "sha256": "ef2235b34dded08cb494dca0910210a4360e7fb87450c2c16bc4761e9a9a8d19",
+      "bytes": 477
+    },
+    "configs/stage09/litept_paris.yaml": {
+      "sha256": "b0a0f446538adde6c9de2a64447fad04463c4d6d46b9c51468fc534748b1973f",
+      "bytes": 1986
+    },
+    "configs/stage09/litept_toronto.yaml": {
+      "sha256": "cd6ed9f6e5e21f44729a741a22b67513038fa62c5e0db418ad72a546bca1f859",
+      "bytes": 1984
+    },
+    "configs/stage09/ptv3_paris.yaml": {
+      "sha256": "e2aba85875b56ce5de8c7c2e3006950a603499c55f16d65faddef12bc3e5f011",
+      "bytes": 2309
+    },
+    "configs/stage09/ptv3_toronto.yaml": {
+      "sha256": "8ea8ffd5931a6fb324985076215632579e81d84d16fbc3e9031a1151521b2872",
+      "bytes": 2305
+    },
+    "configs/ugl_net/E1.yaml": {
+      "sha256": "996b8b513e3e10a035cf2abc8443b0168ccca001eb2ad64b37db0dc8fafff1a9",
+      "bytes": 406
+    },
+    "configs/ugl_net/E2.yaml": {
+      "sha256": "99f5232c874669681ef3e3f380aef1477983e0aee5c39589a8ab12e3964ae818",
+      "bytes": 431
+    },
+    "configs/ugl_net/E2_CrossFit.yaml": {
+      "sha256": "507b569b63f82d32a984aec349701b9aa1170e878c85f1463931b9de9420ca5e",
+      "bytes": 618
+    },
+    "configs/ugl_net/E2_Smooth.yaml": {
+      "sha256": "2e0771e26147dd1cd021fde256a24c54f08a23e4b54ea666a1a34aa1f8018390",
+      "bytes": 1269
+    },
+    "configs/ugl_net/E3.yaml": {
+      "sha256": "5f9918f1799c9395231af54e890af87751b029341f1399692faa3968441d5d8d",
+      "bytes": 1272
+    },
+    "configs/ugl_net/E3_CPAR.yaml": {
+      "sha256": "95dd3341945bbe3e13044367502e84b27f7aa8c53ec04e4d0e408a8d7066e92f",
+      "bytes": 1308
+    },
+    "configs/ugl_net/E4_LG_CPAR.yaml": {
+      "sha256": "7298d5b812ede21c48081e9842bac25f414f1835d378c1aefcee36f2a4527ba5",
+      "bytes": 1306
+    },
+    "configs/ugl_net/E4_Rule.yaml": {
+      "sha256": "a0e68c9181d4e72fcf2c12a861aeaee35173c36ad409a061f43d02f4a8f1652c",
+      "bytes": 1302
+    },
+    "configs/ugl_net/E5_Dynamic.yaml": {
+      "sha256": "e9ce34dba40eb89d101eb3792f2ed57f4a4ead62ab3434548a817b17d35ed584",
+      "bytes": 1447
+    },
+    "configs/ugl_net/E6_Dynamic_LG.yaml": {
+      "sha256": "c03d994fdc5fbea294d1c58d4811cdba8ca307dccc1040c579c27283a97520e3",
+      "bytes": 1445
+    },
+    "configs/ugl_net/E6_Dynamic_Rule.yaml": {
+      "sha256": "316b1e8cf277eb59f64261634197d872ffe13d6ba6c4626fd73c49c01476cd75",
+      "bytes": 1451
+    },
+    "configs/ugl_net/common.yaml": {
+      "sha256": "d6ec2a6d237aeafac8771e3b25b46dd8e0994909ee5318388da3aca59f9868f0",
+      "bytes": 2566
+    },
+    "configs/ugl_net/rule_prior.yaml": {
+      "sha256": "f5a69ecd674d84f6e918a0f0e7829012ad8c9fb68d863146fc4e90ad4a4c9396",
+      "bytes": 5910
+    },
+    "configs/ugl_net/semantic_knowledge_openai.yaml": {
+      "sha256": "a232adebb3a9831691376b20a20576d2bb7e460def1f93f503216aa4d80f9772",
+      "bytes": 2170
+    },
+    "configs/ugl_net/stage05b.yaml": {
+      "sha256": "ee8cac9e4f6b5c66364b7f44b2d4b28dd5dc58e18cb873ebc52402b5a9da6311",
+      "bytes": 3529
+    },
+    "configs/ugl_net/stage06c.yaml": {
+      "sha256": "1cc7c6033bf03a8b3d40d65922dda1d786aabfd8e57bddd1d46a31649a5b8fbe",
+      "bytes": 5603
+    },
+    "configs/ugl_net/stage06d.yaml": {
+      "sha256": "9427a13ec3429af040e241d3bfc7d4f4167d3c8979a0c6cd65bd3b5b768fc058",
+      "bytes": 3885
+    },
+    "configs/ugl_net/stage06d_authorization.yaml": {
+      "sha256": "c8303bd92a10240538552c01ef120378be1ab38f8242b51793f7828a21fa864b",
+      "bytes": 1089
+    },
+    "configs/ugl_net/stage07_revised.yaml": {
+      "sha256": "0f0f8d459910962625664057008011130c9024e77fda5bf191492fc0b5dfd984",
+      "bytes": 1540
+    },
+    "configs/ugl_net/stage07_revised_authorization.yaml": {
+      "sha256": "7ef66fd4268b4774fc1f5790737a26bbfada551dd119b69e23537e16eca2927d",
+      "bytes": 1684
+    },
+    "configs/ugl_net/stage07b.yaml": {
+      "sha256": "fcec12738f13963e9a620daae5669ce0b46bb2df07e525bd86d4c5bb3311931b",
+      "bytes": 2247
+    },
+    "configs/ugl_net/teacher_authorization.yaml": {
+      "sha256": "e9806e8f7b235fdddb29c5d4e124b8011f26854fb1c81b35d8d5bfcbc2114ef8",
+      "bytes": 5867
+    },
+    "configs/ugl_net/teacher_openai.yaml": {
+      "sha256": "cc78c97b7bf0f80e134d386715a18d03c9050be0bc58180593a00c7d13c1996b",
+      "bytes": 2582
+    }
+  }
+}

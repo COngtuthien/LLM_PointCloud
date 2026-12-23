@@ -1,0 +1,190 @@
+{
+  "stage": "stage10",
+  "started": "2026-12-14 09:06:00",
+  "final_status": "STAGE10_EVALUATION_COMPLETED",
+  "tmux": "<TMUX_SESSION>",
+  "scope": "EVALUATION ONLY (no training / fine-tuning / API)",
+  "updated": "2026-12-14 09:12:28",
+  "controller_pid": 3471115,
+  "steps": {
+    "S00": {
+      "status": "OK",
+      "detail": "environment recorded; integrity snapshot (before) already present",
+      "time": "2026-12-14 09:06:47"
+    },
+    "S01": {
+      "status": "OK",
+      "detail": "inventory reused (written by an earlier controller pass)",
+      "time": "2026-12-14 09:06:47"
+    },
+    "S02": {
+      "status": "OK",
+      "detail": "smoke test already passed",
+      "time": "2026-12-14 09:06:47"
+    },
+    "S03": {
+      "status": "OK",
+      "detail": "protocol frozen sha256 91596d3f before any held-out metric",
+      "time": "2026-12-14 09:06:47"
+    },
+    "S04": {
+      "status": "OK",
+      "detail": "12/12 jobs completed; failed: none",
+      "time": "2026-12-14 09:12:25"
+    },
+    "S05": {
+      "status": "OK",
+      "detail": "aggregation written: 12/12 jobs aggregated; 4 canonical",
+      "time": "2026-12-14 09:12:25"
+    },
+    "S06": {
+      "status": "OK",
+      "detail": "462 protected files; changed 0; missing 0",
+      "time": "2026-12-14 09:12:28"
+    }
+  },
+  "counts": {
+    "discovered": 31,
+    "official": 19,
+    "preflight_excluded": 12,
+    "eligible": 19,
+    "unique_inodes_official": 12,
+    "unique_model_states": 12,
+    "canonical_jobs": 4,
+    "exploratory_jobs": 8
+  },
+  "training_audit": {
+    "ptv3_toronto_seed42": "VALID_COMPLETED",
+    "ptv3_paris_seed42": "VALID_COMPLETED",
+    "litept_toronto_seed42": "VALID_COMPLETED",
+    "litept_paris_seed42": "VALID_COMPLETED"
+  },
+  "gpu_wait": null,
+  "jobs_total": 12,
+  "jobs": {
+    "S10|ptv3_toronto_seed42|best": {
+      "status": "COMPLETED",
+      "attempt": 2,
+      "started": "2026-12-14 09:07:42",
+      "time": "2026-12-14 09:08:03",
+      "seconds": 20.779293298721313,
+      "heldout_mIoU": 0.731711937894012,
+      "validation_mIoU": 0.789204552924222,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|ptv3_paris_seed42|best": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:08:03",
+      "time": "2026-12-14 09:08:33",
+      "seconds": 30.218156814575195,
+      "heldout_mIoU": 0.8165872733922309,
+      "validation_mIoU": 0.9250877279193825,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|litept_toronto_seed42|best": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:08:33",
+      "time": "2026-12-14 09:08:51",
+      "seconds": 17.368722438812256,
+      "heldout_mIoU": 0.7231337793676138,
+      "validation_mIoU": 0.7985240999085065,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|litept_paris_seed42|best": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:08:51",
+      "time": "2026-12-14 09:09:16",
+      "seconds": 25.149985790252686,
+      "heldout_mIoU": 0.8649397477788123,
+      "validation_mIoU": 0.9340703939348555,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|ptv3_toronto_seed42|epoch_050": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:09:16",
+      "time": "2026-12-14 09:09:37",
+      "seconds": 20.48460340499878,
+      "heldout_mIoU": 0.7185496776059721,
+      "validation_mIoU": 0.7691699559289369,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|ptv3_toronto_seed42|epoch_100": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:09:37",
+      "time": "2026-12-14 09:09:58",
+      "seconds": 21.019608736038208,
+      "heldout_mIoU": 0.7313119344980983,
+      "validation_mIoU": 0.7864927231623686,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|ptv3_paris_seed42|epoch_050": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:09:58",
+      "time": "2026-12-14 09:10:28",
+      "seconds": 30.070780515670776,
+      "heldout_mIoU": 0.7644439294849852,
+      "validation_mIoU": 0.8812019744768044,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|ptv3_paris_seed42|epoch_100": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:10:28",
+      "time": "2026-12-14 09:10:57",
+      "seconds": 29.453359127044678,
+      "heldout_mIoU": 0.822866387121026,
+      "validation_mIoU": 0.9207602694857268,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|litept_toronto_seed42|epoch_050": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:10:58",
+      "time": "2026-12-14 09:11:15",
+      "seconds": 17.589020490646362,
+      "heldout_mIoU": 0.7467036426925362,
+      "validation_mIoU": 0.7854050995357615,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|litept_toronto_seed42|final": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:11:15",
+      "time": "2026-12-14 09:11:33",
+      "seconds": 17.548136472702026,
+      "heldout_mIoU": 0.7364299889400001,
+      "validation_mIoU": 0.7895217999285177,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|litept_paris_seed42|epoch_050": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:11:33",
+      "time": "2026-12-14 09:11:59",
+      "seconds": 26.047523021697998,
+      "heldout_mIoU": 0.8100235121532878,
+      "validation_mIoU": 0.8992175926726476,
+      "reproduction": "REPRODUCED"
+    },
+    "S10|litept_paris_seed42|epoch_100": {
+      "status": "COMPLETED",
+      "attempt": 1,
+      "started": "2026-12-14 09:11:59",
+      "time": "2026-12-14 09:12:25",
+      "seconds": 25.36130404472351,
+      "heldout_mIoU": 0.875427063507439,
+      "validation_mIoU": 0.9233422339638498,
+      "reproduction": "REPRODUCED"
+    }
+  },
+  "heartbeat": "2026-12-14 09:11:48",
+  "jobs_completed": 12,
+  "jobs_failed": [],
+  "finished": "2026-12-14 09:12:28"
+}

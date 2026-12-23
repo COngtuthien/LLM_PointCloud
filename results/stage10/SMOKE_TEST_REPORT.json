@@ -1,0 +1,164 @@
+{
+  "created": "2026-12-14 09:06:16",
+  "split": "validation (development)",
+  "batches_per_model": 2,
+  "runs": {
+    "ptv3_toronto_seed42": {
+      "strict_load": true,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "saved_epoch": 92,
+      "best_epoch_at_save": 92,
+      "config_hash": "552440aad5c12fb6",
+      "n_parameters_total": 46154792,
+      "n_parameters_trainable_in_training": 46154792,
+      "batches": [
+        {
+          "points": 131072,
+          "voxels": 117675,
+          "logits_shape": [
+            131072,
+            8
+          ],
+          "finite": true,
+          "seeded_repeat_max_abs_diff": 0.0,
+          "acc_on_labelled_points": 0.9798911809921265
+        },
+        {
+          "points": 131072,
+          "voxels": 119996,
+          "logits_shape": [
+            131072,
+            8
+          ],
+          "finite": true,
+          "seeded_repeat_max_abs_diff": 0.0,
+          "acc_on_labelled_points": 0.9046630859375
+        }
+      ],
+      "shape_ok": true,
+      "finite_ok": true,
+      "weights_unchanged": true,
+      "parameters_counted": 46154792,
+      "ok": true
+    },
+    "ptv3_paris_seed42": {
+      "strict_load": true,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "saved_epoch": 85,
+      "best_epoch_at_save": 85,
+      "config_hash": "0e055f2d5fa551ba",
+      "n_parameters_total": 46154857,
+      "n_parameters_trainable_in_training": 46154857,
+      "batches": [
+        {
+          "points": 131072,
+          "voxels": 114412,
+          "logits_shape": [
+            131072,
+            9
+          ],
+          "finite": true,
+          "seeded_repeat_max_abs_diff": 0.0,
+          "acc_on_labelled_points": 0.992493212223053
+        },
+        {
+          "points": 131072,
+          "voxels": 113910,
+          "logits_shape": [
+            131072,
+            9
+          ],
+          "finite": true,
+          "seeded_repeat_max_abs_diff": 0.0,
+          "acc_on_labelled_points": 0.9941810965538025
+        }
+      ],
+      "shape_ok": true,
+      "finite_ok": true,
+      "weights_unchanged": true,
+      "parameters_counted": 46154857,
+      "ok": true
+    },
+    "litept_toronto_seed42": {
+      "strict_load": true,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "saved_epoch": 66,
+      "best_epoch_at_save": 66,
+      "config_hash": "6e92705cd8f8151b",
+      "n_parameters_total": 12700016,
+      "n_parameters_trainable_in_training": 12700016,
+      "batches": [
+        {
+          "points": 131072,
+          "voxels": 117675,
+          "logits_shape": [
+            131072,
+            8
+          ],
+          "finite": true,
+          "seeded_repeat_max_abs_diff": 0.0,
+          "acc_on_labelled_points": 0.973273515701294
+        },
+        {
+          "points": 131072,
+          "voxels": 119996,
+          "logits_shape": [
+            131072,
+            8
+          ],
+          "finite": true,
+          "seeded_repeat_max_abs_diff": 0.0,
+          "acc_on_labelled_points": 0.9550140500068665
+        }
+      ],
+      "shape_ok": true,
+      "finite_ok": true,
+      "weights_unchanged": true,
+      "parameters_counted": 12700016,
+      "ok": true
+    },
+    "litept_paris_seed42": {
+      "strict_load": true,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "saved_epoch": 82,
+      "best_epoch_at_save": 82,
+      "config_hash": "2e016d2a2f4ad7cc",
+      "n_parameters_total": 12700089,
+      "n_parameters_trainable_in_training": 12700089,
+      "batches": [
+        {
+          "points": 131072,
+          "voxels": 114412,
+          "logits_shape": [
+            131072,
+            9
+          ],
+          "finite": true,
+          "seeded_repeat_max_abs_diff": 0.0,
+          "acc_on_labelled_points": 0.991644561290741
+        },
+        {
+          "points": 131072,
+          "voxels": 113910,
+          "logits_shape": [
+            131072,
+            9
+          ],
+          "finite": true,
+          "seeded_repeat_max_abs_diff": 0.0,
+          "acc_on_labelled_points": 0.9944930076599121
+        }
+      ],
+      "shape_ok": true,
+      "finite_ok": true,
+      "weights_unchanged": true,
+      "parameters_counted": 12700089,
+      "ok": true
+    }
+  },
+  "all_ok": true
+}

@@ -1,0 +1,106 @@
+{
+  "created": "2026-12-18T00:22:35+07:00",
+  "groups": [
+    "taps"
+  ],
+  "passed": 24,
+  "failed": 0,
+  "results": {
+    "taps.PointNet2_MSG.logits_unchanged_by_hook": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.PointNet2_MSG.feature_shape": {
+      "pass": true,
+      "detail": "(8192, 128)"
+    },
+    "taps.PointNet2_MSG.classifier_reproduces_logits": {
+      "pass": true,
+      "detail": "max|d|=0.0692 (scale 10.75), argmax agreement 1.0000"
+    },
+    "taps.PointNet2_MSG.weights_unchanged": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.DGCNN.logits_unchanged_by_hook": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.DGCNN.feature_shape": {
+      "pass": true,
+      "detail": "(8192, 256)"
+    },
+    "taps.DGCNN.classifier_reproduces_logits": {
+      "pass": true,
+      "detail": "max|d|=0.0578 (scale 16.38), argmax agreement 1.0000"
+    },
+    "taps.DGCNN.weights_unchanged": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.RandLANet.logits_unchanged_by_hook": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.RandLANet.feature_shape": {
+      "pass": true,
+      "detail": "(131072, 32)"
+    },
+    "taps.RandLANet.classifier_reproduces_logits": {
+      "pass": true,
+      "detail": "max|d|=0.2824 (scale 58.50), argmax agreement 0.9999"
+    },
+    "taps.RandLANet.weights_unchanged": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.KPConv.logits_unchanged_by_hook": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.KPConv.feature_shape": {
+      "pass": true,
+      "detail": "(32768, 128)"
+    },
+    "taps.KPConv.classifier_reproduces_logits": {
+      "pass": true,
+      "detail": "max|d|=0.0328 (scale 11.81), argmax agreement 1.0000"
+    },
+    "taps.KPConv.weights_unchanged": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.PTv3.logits_unchanged_by_hook": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.PTv3.feature_shape": {
+      "pass": true,
+      "detail": "(65536, 64)"
+    },
+    "taps.PTv3.classifier_reproduces_logits": {
+      "pass": true,
+      "detail": "max|d|=0.0076 (scale 13.99), argmax agreement 1.0000"
+    },
+    "taps.PTv3.weights_unchanged": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.LitePT.logits_unchanged_by_hook": {
+      "pass": true,
+      "detail": ""
+    },
+    "taps.LitePT.feature_shape": {
+      "pass": true,
+      "detail": "(65536, 72)"
+    },
+    "taps.LitePT.classifier_reproduces_logits": {
+      "pass": true,
+      "detail": "max|d|=0.0174 (scale 54.72), argmax agreement 1.0000"
+    },
+    "taps.LitePT.weights_unchanged": {
+      "pass": true,
+      "detail": ""
+    }
+  }
+}

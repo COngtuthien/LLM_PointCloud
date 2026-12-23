@@ -1,0 +1,10 @@
+item,status,mode,requests,reserved_usd,actual_usd,input_tokens,output_tokens,reasoning_tokens
+s07r_conn_gen,RECONCILED,standard,1.0,0.017411,0.00425,1560.0,538.0,74.0
+s07r_conn_rev,RECONCILED,standard,1.0,0.015221,0.002588,1718.0,174.0,80.0
+s07r_gen,RECONCILED,batch,64.0,0.5585600000000001,0.151762,99889.0,40727.0,6483.0
+s07r_rev,RECONCILED,batch,64.0,0.49193600000000004,0.08759349999999999,109227.0,13192.0,6971.0
+s07r_regen,RECONCILED,batch,1.0,0.013243,0.0026075,2055.0,632.0,38.0
+Stage 07 Revised total,,,,,0.24880100000000002,,,
+historical (Stages 06-06D),,,,,0.670831,,,
+cumulative,,,,,0.919632,,,
+remaining safe application budget,,,,,3.380368,,,

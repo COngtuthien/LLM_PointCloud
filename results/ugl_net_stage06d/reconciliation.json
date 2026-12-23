@@ -1,0 +1,114 @@
+{
+  "per_dataset": {
+    "Toronto3D": {
+      "natural_pilot_n": 170,
+      "answered_n": 78,
+      "answered_gt_in_top2_n": 67,
+      "gpt_acc_answered_all": 0.717948717948718,
+      "gpt_acc_answered_gt_in_top2": 0.835820895522388,
+      "stage06_stored_candidate_accuracy": 0.835820895522388,
+      "stage06_reproduced": true,
+      "gt_outside_top2_among_answered": 11,
+      "E2_in_sample": 0.7431372549019608,
+      "E0_in_sample": 0.47058823529411764,
+      "E2_validation_matched": 0.5242808068947732,
+      "E0_validation_matched": 0.4372242263421468,
+      "raw_gap_pp": 21.88564480071876,
+      "inflation_did_pp": 18.549243905521678,
+      "stage06c_stored_raw_gap_pp": 21.88564480071876,
+      "stage06c_stored_inflation_pp": 18.549243905521678,
+      "raw_reproduced": true,
+      "inflation_reproduced": true
+    },
+    "ParisLille3D": {
+      "natural_pilot_n": 167,
+      "answered_n": 113,
+      "answered_gt_in_top2_n": 106,
+      "gpt_acc_answered_all": 0.8938053097345132,
+      "gpt_acc_answered_gt_in_top2": 0.9528301886792453,
+      "stage06_stored_candidate_accuracy": 0.9528301886792453,
+      "stage06_reproduced": true,
+      "gt_outside_top2_among_answered": 7,
+      "E2_in_sample": 0.878243512974052,
+      "E0_in_sample": 0.7365269461077845,
+      "E2_validation_matched": 0.7827553534024991,
+      "E0_validation_matched": 0.6968939172411548,
+      "raw_gap_pp": 9.548815957155288,
+      "inflation_did_pp": 5.58551307049232,
+      "stage06c_stored_raw_gap_pp": 9.548815957155288,
+      "stage06c_stored_inflation_pp": 5.58551307049232,
+      "raw_reproduced": true,
+      "inflation_reproduced": true
+    }
+  },
+  "rows": [
+    {
+      "dataset": "Toronto-3D",
+      "quantity": "GPT accuracy, Stage 06 'candidate accuracy'",
+      "definition": "answered (VALID, non-abstained) natural-pilot anchors whose GT is Top-1 or Top-2",
+      "n": 67,
+      "value_pct": 83.5820895522388,
+      "stored_pct": 83.5820895522388
+    },
+    {
+      "dataset": "Toronto-3D",
+      "quantity": "GPT accuracy, Stage 06C 'matched non-abstained'",
+      "definition": "all answered natural-pilot anchors; GT outside Top-2 counted wrong",
+      "n": 78,
+      "value_pct": 71.7948717948718,
+      "stored_pct": null
+    },
+    {
+      "dataset": "Toronto-3D",
+      "quantity": "E2 raw in-sample gap",
+      "definition": "E2 acc (pilot, in-sample, 3-seed mean) - E2 acc (validation voxels re-weighted to pilot mix)",
+      "n": 170,
+      "value_pct": 21.88564480071876,
+      "stored_pct": 21.88564480071876
+    },
+    {
+      "dataset": "Toronto-3D",
+      "quantity": "E2 in-sample inflation (difference-in-differences)",
+      "definition": "(E2 - E0) on pilot - (E2 - E0) on re-weighted validation; removes the population difficulty shift E0_pilot - E0_val",
+      "n": 170,
+      "value_pct": 18.549243905521678,
+      "stored_pct": 18.549243905521678
+    },
+    {
+      "dataset": "Paris-Lille-3D",
+      "quantity": "GPT accuracy, Stage 06 'candidate accuracy'",
+      "definition": "answered (VALID, non-abstained) natural-pilot anchors whose GT is Top-1 or Top-2",
+      "n": 106,
+      "value_pct": 95.28301886792453,
+      "stored_pct": 95.28301886792453
+    },
+    {
+      "dataset": "Paris-Lille-3D",
+      "quantity": "GPT accuracy, Stage 06C 'matched non-abstained'",
+      "definition": "all answered natural-pilot anchors; GT outside Top-2 counted wrong",
+      "n": 113,
+      "value_pct": 89.38053097345133,
+      "stored_pct": null
+    },
+    {
+      "dataset": "Paris-Lille-3D",
+      "quantity": "E2 raw in-sample gap",
+      "definition": "E2 acc (pilot, in-sample, 3-seed mean) - E2 acc (validation voxels re-weighted to pilot mix)",
+      "n": 167,
+      "value_pct": 9.548815957155288,
+      "stored_pct": 9.548815957155288
+    },
+    {
+      "dataset": "Paris-Lille-3D",
+      "quantity": "E2 in-sample inflation (difference-in-differences)",
+      "definition": "(E2 - E0) on pilot - (E2 - E0) on re-weighted validation; removes the population difficulty shift E0_pilot - E0_val",
+      "n": 167,
+      "value_pct": 5.58551307049232,
+      "stored_pct": 5.58551307049232
+    }
+  ],
+  "errata_required": false,
+  "datasets_not_reproduced": [],
+  "explanation_A": "Different denominators: Stage 06 'candidate disambiguation accuracy' excludes answered anchors whose ground truth lies outside the Top-2 (where any KEEP/SWITCH is wrong); Stage 06C counts them as wrong. Abstentions are excluded in both; sample role identical (natural pilot). No implementation error.",
+  "explanation_B": "Two different quantities: the raw gap compares E2 accuracy on the in-sample pilot with re-weighted validation voxels; the inflation estimate subtracts the population difficulty shift visible in E0 (E0_pilot - E0_val), i.e. a difference-in-differences. Both are computed correctly; the 06C reports should label which one is used. Neither is evidence that GPT outperforms E2 outside the refinement-head training population."
+}

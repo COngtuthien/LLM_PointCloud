@@ -1,0 +1,411 @@
+{
+  "stage": "stage06d",
+  "frozen_at": "2026-12-13T02:27:41+07:00",
+  "evaluation_type": "REFINEMENT-HEAD-OUT-OF-SAMPLE EVALUATION",
+  "limitation": "the frozen PointNet++ backbone was trained on the whole original training split, pilot tiles included; this is not a fully out-of-sample evaluation of the segmentation system",
+  "frozen_before_any_stage06d_teacher_response": true,
+  "partition": {
+    "block_m": 20.0,
+    "pilot_tile_blocks": 2,
+    "pilot_fraction_of_pool": 0.15,
+    "min_tile_pool_voxels": 200,
+    "buffer_m": 5.0,
+    "context_support_quantile": 0.999,
+    "exclude_tiles_with_historical_pilot": true,
+    "cell_m": 5.0,
+    "summary": {
+      "Toronto3D": {
+        "dataset": "Toronto3D",
+        "train_voxels": 10251576,
+        "labelled_train_voxels": 9740206,
+        "original_pool_voxels": 913244,
+        "tile_m": 40.0,
+        "block_m": 20.0,
+        "buffer_m": 5.0,
+        "context_support": {
+          "quantile": 0.999,
+          "k32_radius_m": 3.1366330800335107,
+          "k32_radius_max_sampled_m": 22.949484403799534,
+          "share_above_5m": 0.00029497880522658744
+        },
+        "column_cells_aligned_with_tiles": true,
+        "tiles_total": 127,
+        "tiles_eligible": 43,
+        "tiles_with_historical_pilot": 60,
+        "pilot_tiles": 34,
+        "pilot_blocks": 104,
+        "buffer_blocks_touched": 116,
+        "training_blocks": 292,
+        "pilot_voxels": 1552835,
+        "buffer_voxels": 319439,
+        "pilot_pool_voxels": 139065,
+        "buffer_pool_voxels": 39390,
+        "crossfit_pool_voxels": 734789,
+        "crossfit_pool_share_of_original": 0.8045922009890019,
+        "excluded_pool_voxels": 178455,
+        "permitted_labelled_voxels": 8093050,
+        "historical_anchors": 250,
+        "historical_anchors_in_pilot_or_buffer": 10,
+        "class_counts_permitted": [
+          3360801,
+          130774,
+          1407742,
+          2231711,
+          110280,
+          133250,
+          673470,
+          45022
+        ],
+        "class_weights_crossfit": [
+          0.6683568791862158,
+          3.3880998625580374,
+          1.0326842701332875,
+          0.8201826532211388,
+          3.689487391047129,
+          3.3564760078022022,
+          1.4930302517744483,
+          5.774028485013736
+        ],
+        "class_weights_full_recount_matches_historical": true,
+        "class_weight_max_abs_diff_vs_historical": 0.6349915259661323,
+        "partition_sha256": "5f6a8a99e544da051ed2f0c3b967f662b61cf4f9b7b379a4d9eecd2a09d95223",
+        "selection": "seeded (20261214) permutation of eligible 40 m tiles until >= 15% of the original pool"
+      },
+      "ParisLille3D": {
+        "dataset": "ParisLille3D",
+        "train_voxels": 25244246,
+        "labelled_train_voxels": 24915128,
+        "original_pool_voxels": 2286866,
+        "tile_m": 40.0,
+        "block_m": 20.0,
+        "buffer_m": 5.0,
+        "context_support": {
+          "quantile": 0.999,
+          "k32_radius_m": 1.1239911182522027,
+          "k32_radius_max_sampled_m": 8.724224514478967,
+          "share_above_5m": 3.327488968680842e-06
+        },
+        "column_cells_aligned_with_tiles": true,
+        "tiles_total": 85,
+        "tiles_eligible": 44,
+        "tiles_with_historical_pilot": 37,
+        "pilot_tiles": 13,
+        "pilot_blocks": 30,
+        "buffer_blocks_touched": 64,
+        "training_blocks": 197,
+        "pilot_voxels": 3366772,
+        "buffer_voxels": 2026831,
+        "pilot_pool_voxels": 343888,
+        "buffer_pool_voxels": 195334,
+        "crossfit_pool_voxels": 1747644,
+        "crossfit_pool_share_of_original": 0.7642091840973629,
+        "excluded_pool_voxels": 539222,
+        "permitted_labelled_voxels": 19596795,
+        "historical_anchors": 247,
+        "historical_anchors_in_pilot_or_buffer": 27,
+        "class_counts_permitted": [
+          7671348,
+          6998954,
+          104459,
+          9480,
+          37846,
+          729359,
+          34202,
+          562227,
+          3448920
+        ],
+        "class_weights_crossfit": [
+          0.7312266772431535,
+          0.7655459206677216,
+          6.2657744668430375,
+          20.779535635477657,
+          10.40796974669754,
+          2.371438775145881,
+          10.948088242063655,
+          2.701002626586048,
+          1.0905501203446233
+        ],
+        "class_weights_full_recount_matches_historical": true,
+        "class_weight_max_abs_diff_vs_historical": 1.130978455365291,
+        "partition_sha256": "e65fe37fa92a79e71e32ed39ff1f7c9b9f6ac7f8fbe9d29b417849d473d5ede5",
+        "selection": "seeded (20261214) permutation of eligible 40 m tiles until >= 15% of the original pool"
+      }
+    }
+  },
+  "pilot_inventory": {
+    "Toronto3D": {
+      "dataset": "Toronto3D",
+      "primary": 120,
+      "secondary": 90,
+      "primary_blocks": 48,
+      "primary_scenes": 3,
+      "primary_pairs": 18,
+      "pair_share_pool_vs_primary_top8": {
+        "Road->Road_marking": [
+          0.345,
+          0.208
+        ],
+        "Natural->Building": [
+          0.209,
+          0.292
+        ],
+        "Building->Natural": [
+          0.092,
+          0.125
+        ],
+        "Building->Fence": [
+          0.075,
+          0.092
+        ],
+        "Fence->Building": [
+          0.053,
+          0.067
+        ],
+        "Road_marking->Road": [
+          0.048,
+          0.033
+        ],
+        "Road->Natural": [
+          0.021,
+          0.033
+        ],
+        "Natural->Road": [
+          0.018,
+          0.017
+        ]
+      },
+      "margin_quartiles_pool": [
+        0.0846,
+        0.1692,
+        0.2556
+      ],
+      "margin_quartiles_primary": [
+        0.1073,
+        0.1756,
+        0.2679
+      ],
+      "payload_file_sha256": "52fbed4c564e6cfeea954685286a03a97df92af8582e140dfb74fc0ca758fc95",
+      "manifest_sha256": "afb5a030a3ee0fd5f87912a59822b1393f6ad3ba086be8c5c404b3572d37647a",
+      "ids_unique": true
+    },
+    "ParisLille3D": {
+      "dataset": "ParisLille3D",
+      "primary": 120,
+      "secondary": 90,
+      "primary_blocks": 24,
+      "primary_scenes": 3,
+      "primary_pairs": 22,
+      "pair_share_pool_vs_primary_top8": {
+        "Natural->Barrier": [
+          0.192,
+          0.083
+        ],
+        "Ground->Natural": [
+          0.093,
+          0.133
+        ],
+        "Barrier->Natural": [
+          0.089,
+          0.042
+        ],
+        "Building->Barrier": [
+          0.088,
+          0.108
+        ],
+        "Natural->Ground": [
+          0.077,
+          0.042
+        ],
+        "Ground->Barrier": [
+          0.058,
+          0.05
+        ],
+        "Ground->Building": [
+          0.046,
+          0.075
+        ],
+        "Barrier->Ground": [
+          0.045,
+          0.05
+        ]
+      },
+      "margin_quartiles_pool": [
+        0.8035,
+        0.9572,
+        0.9858
+      ],
+      "margin_quartiles_primary": [
+        0.8214,
+        0.9666,
+        0.9881
+      ],
+      "payload_file_sha256": "8d757914277f0bdaf0bd3b3545bf3e451cb4eadaf53bd77d129fa99d30d584a0",
+      "manifest_sha256": "60f20e01baa9e82bc5fd955e16d23b3b835c4e04baf69638323e1d309571d372",
+      "ids_unique": true
+    }
+  },
+  "training": {
+    "experiment": "E2_CrossFit",
+    "seed": 42,
+    "epochs": 50,
+    "expected_updates": 25000,
+    "expected_trainable_parameters": {
+      "Toronto3D": 108865,
+      "ParisLille3D": 109153
+    },
+    "quality_check": {
+      "max_miou_drop_vs_hist_e2_seed42_pp": 2.0,
+      "require_finite_losses": true,
+      "require_all_updates": true,
+      "require_param_count": true,
+      "require_zero_label_exposure": true,
+      "require_initial_state_equal_hist_e2_seed42": true
+    }
+  },
+  "crossfit_quality": {
+    "Toronto3D": {
+      "passed": true,
+      "checks": {
+        "all_updates": true,
+        "finite_losses": true,
+        "param_count": true,
+        "backbone_frozen": true,
+        "zero_label_exposure": true,
+        "class_weights_crossfit": true,
+        "initial_state_equal_hist_e2_seed42": true,
+        "miou_drop_within_2pp": true,
+        "no_collapse": true
+      },
+      "val_mIoU": 0.775939589166925
+    },
+    "ParisLille3D": {
+      "passed": true,
+      "checks": {
+        "all_updates": true,
+        "finite_losses": true,
+        "param_count": true,
+        "backbone_frozen": true,
+        "zero_label_exposure": true,
+        "class_weights_crossfit": true,
+        "initial_state_equal_hist_e2_seed42": true,
+        "miou_drop_within_2pp": true,
+        "no_collapse": true
+      },
+      "val_mIoU": 0.9123064092381481
+    }
+  },
+  "leakage_audit_passed": true,
+  "teacher": {
+    "model": "gpt-6.1-terra",
+    "prompt_version": "teacher_prompt_v1",
+    "prompt_sha256": {
+      "Toronto-3D": "677cb42b164894717b236f33908cfcd74426e875f95e26df9e18ffcb93fa3593",
+      "Paris-Lille-3D": "654ed8c8e7ed1a27713f06049992f77107102e3b01f62e9fe3a9256886f76148"
+    },
+    "schema_version": "teacher_output_v1",
+    "schema_sha256": "2713de522b719459e2fcf1b020c11ea32f1966a8874394b1d1d0e5c322156105",
+    "payload_version": "teacher_payload_v1",
+    "reasoning_effort": "low",
+    "max_output_tokens": 600,
+    "store": false,
+    "sha256": "e40ee667cf7bebc06895d139f43c68cf684fd172f5ad00b6984eb1097d2ae74e"
+  },
+  "teacher_mode": "batch",
+  "policies": {
+    "correct": "predicted class == voxel ground truth (GT outside Top-2 -> every method wrong); denominators = all primary anchors",
+    "e2_threshold": 0.5,
+    "primary_comparison": "conditional",
+    "hybrid0": "GPT decision if VALID and not abstained, else E2-CrossFit",
+    "gpt_direct": "GPT decision if VALID and not abstained, else Top-1",
+    "non_llm_control": {
+      "rule": "flip the E2-CrossFit decision on the k anchors with the smallest |p_E2CF - 0.5| (ties: smaller backbone margin, then sample_id); k = number of GPT overrides of E2-CrossFit",
+      "random_diagnostic": {
+        "draws": 1000,
+        "seed": 20261214
+      }
+    },
+    "bootstrap": {
+      "unit": "20 m block",
+      "reps": 2000,
+      "seed": 20261214,
+      "level": 0.95,
+      "method": "percentile",
+      "min_blocks": 20
+    }
+  },
+  "non_llm_control": {
+    "rule": "flip the E2-CrossFit decision on the k anchors with the smallest |p_E2CF - 0.5| (ties: smaller backbone margin, then sample_id); k = number of GPT overrides of E2-CrossFit",
+    "random_diagnostic": {
+      "draws": 1000,
+      "seed": 20261214
+    }
+  },
+  "statistics": {
+    "unit": "20 m block",
+    "reps": 2000,
+    "seed": 20261214,
+    "level": 0.95,
+    "method": "percentile",
+    "min_blocks": 20
+  },
+  "acceptance": {
+    "min_valid_rate": 0.98,
+    "min_B": 6,
+    "min_net_B_minus_C": 3,
+    "max_C_over_B": 0.5,
+    "min_hybrid0_gain_pp": 2.0,
+    "min_ci_low_pp": -1.0,
+    "min_net_advantage_over_control": 2,
+    "min_matched_answered_gap_pp": -2.0,
+    "min_B_per_request": 0.05,
+    "min_B_pairs": 3,
+    "comparator_quality_required": true,
+    "max_stage_cost_usd": 0.6
+  },
+  "budget": {
+    "stage_cap_usd": 0.6,
+    "entry_prefix": "s06d_",
+    "order": [
+      "primary_Toronto3D",
+      "primary_ParisLille3D",
+      "secondary_Toronto3D",
+      "secondary_ParisLille3D"
+    ],
+    "secondary_only_if_primary_pass": true
+  },
+  "components": {
+    "config_sha256": "9427a13ec3429af040e241d3bfc7d4f4167d3c8979a0c6cd65bd3b5b768fc058",
+    "code_sha256": {
+      "src/ugl_net/spatial_pilot_partition.py": "8044711fef98b27e4efccdd4e993bdbaf0c3aa91c713456d8935db3f3f187178",
+      "src/ugl_net/crossfit_trainer.py": "51888c87d861462fd6b6a432c7341818acb79bed3d25eb1a00c81f60ef4a3ab5",
+      "src/ugl_net/crossfit_pilot_evaluation.py": "03482cb4082fb69945254015aa11f0ca4294e754130aa703fbbc565e506d3d56",
+      "src/ugl_net/stage06d_analysis.py": "16c0a0d5cc88de92e5cfed1e485220fb8b49db921c34df3c7b63aa98e0337301",
+      "src/ugl_net/stage06d.py": "b75d591a99d6464bafd0676855fbe39414e684daea75e5e70969081455cc22bc",
+      "configs/ugl_net/E2_CrossFit.yaml": "507b569b63f82d32a984aec349701b9aa1170e878c85f1463931b9de9420ca5e",
+      "configs/ugl_net/stage06d.yaml": "9427a13ec3429af040e241d3bfc7d4f4167d3c8979a0c6cd65bd3b5b768fc058"
+    },
+    "frozen_teacher_config_sha256": "4170d2bf4aaef11490812cb7978dd0a534ff5839df2dbd3c4a8b93bcfd6f4be2",
+    "Toronto3D": {
+      "partition_sha256": "5f6a8a99e544da051ed2f0c3b967f662b61cf4f9b7b379a4d9eecd2a09d95223",
+      "manifest_sha256": "afb5a030a3ee0fd5f87912a59822b1393f6ad3ba086be8c5c404b3572d37647a",
+      "payloads_sha256": "52fbed4c564e6cfeea954685286a03a97df92af8582e140dfb74fc0ca758fc95",
+      "primary_ids_sha256": "c3cbe75d7a6145f2ea9a02d263668556f2c0a5999b7548a1f04838b8dd95078b",
+      "secondary_ids_sha256": "c8509136581004273de665d082c0f051332b02824bda67aef9871a9aadb24fa1",
+      "crossfit_best_sha256": "262be422c7acb4f6495fbd91f1865f332bff4fbe244dd0543ac14db8c31aecec",
+      "crossfit_final_budget_sha256": "229e873f36d72b961709e022c99d83f3ecf1399ddd887896c2d897aafe0404af",
+      "crossfit_normalization_sha256": "36b52f966aeb26f1528d459182582ef65fdfa714949c71d3f70960f359fbd9f3",
+      "historical_e2_seed42_best_sha256": "093a3177227b7a8d22a0e7ac3795d82c8b9ccd4d53f3269a2411244e30bd107a"
+    },
+    "ParisLille3D": {
+      "partition_sha256": "e65fe37fa92a79e71e32ed39ff1f7c9b9f6ac7f8fbe9d29b417849d473d5ede5",
+      "manifest_sha256": "60f20e01baa9e82bc5fd955e16d23b3b835c4e04baf69638323e1d309571d372",
+      "payloads_sha256": "8d757914277f0bdaf0bd3b3545bf3e451cb4eadaf53bd77d129fa99d30d584a0",
+      "primary_ids_sha256": "a313482a2a8995fe9ccbda7e731419de57a566a8cf9cdc8a6cccb840840515c7",
+      "secondary_ids_sha256": "5d6ee2b48560b0954b49c7cb4ee1f49e64e8c9b674b96063c9a2e2a86d89f0e4",
+      "crossfit_best_sha256": "2a9dbcb8cb1245c7a911acf4ac528870092632d358e0da7828670eaaa38c54a6",
+      "crossfit_final_budget_sha256": "b3b767ea4927bfd4bba00aed64c05420cff4295c901ce9f2c63a4fbc3a807db4",
+      "crossfit_normalization_sha256": "5d4b4c0e26984478ac7d7f246818b5f08f320e1be88b9992fe75dcf2ebfd8ee4",
+      "historical_e2_seed42_best_sha256": "09cb1f60aba15dd25868f747f2fada8f2190e140d38637777b947a4896d432c2"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "run": "litept_paris",
+  "scope": "PREFLIGHT PROFILE (timing only, not a result)",
+  "started": "2026-12-13T20:12:54+07:00",
+  "trainable_parameters": 12700089,
+  "batch_size": 4,
+  "accum_steps": 1,
+  "points_per_sample": 32768,
+  "load_seconds": 3.58988881111145,
+  "train_seconds_per_step_median": 0.10926508903503418,
+  "train_seconds_per_step_mean": 0.11403235793113708,
+  "voxels_per_batch_mean": 112284.25,
+  "train_peak_mem_gb": 6.033970688,
+  "train_peak_reserved_gb": 10.28653056,
+  "coverage_build_seconds": 1.5496325492858887,
+  "validation_patches": 366,
+  "validation_infer_seconds": 4.90858268737793,
+  "val_peak_mem_gb": 1.490270208,
+  "estimated_epoch_seconds": 61.92476165294647,
+  "estimated_hours_100_epochs": 1.720132268137402,
+  "passed": true,
+  "finished": "2026-12-13T20:13:11+07:00"
+}

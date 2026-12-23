@@ -1,0 +1,41 @@
+{
+  "created": "2026-12-13",
+  "task": "Stage 08 recovery after the Windows restart (read-only investigation + state recovery)",
+  "windows_restart_classification": "WINDOWS_RESTART_CAUSE_CONFIRMED",
+  "windows_restart_details": "results/stage08/recovery/WINDOWS_RESTART_SUMMARY.json",
+  "stage08_state_at_recovery": {
+    "observed": "2026-12-13 12:35 (local)",
+    "controller": "running on the server inside tmux session <TMUX_SESSION> (stage S12); unaffected by the Windows restart because it ran server-side",
+    "decision_case": "A (controller still running) -> waited without intervention -> B (completed)",
+    "controller_exit": "2026-12-13 12:41:16",
+    "final_status": "STAGE08_COMPLETED_ALL_EVALUATIONS",
+    "stages": "S00-S20 all OK",
+    "jobs": {"total": 166, "completed": 166, "pending": 0, "failed": 0, "baseline": 16, "r2": 4, "refinement_state": 144, "reference": 2},
+    "inventory": {"discovered_files": 364, "eligible_files": 222, "excluded_files": 142, "unique_states": 159, "diagnostic_only_states": 44, "deduplicated_aliases": 63, "trained_runs": 58},
+    "evaluation_restarted_or_duplicated": false,
+    "training_runs_started": 0,
+    "api_calls": 0,
+    "api_spend_usd": 0.0
+  },
+  "integrity": {
+    "files_checked": 987,
+    "files_changed": 0,
+    "ledger_sha256": "7c1362eef6e42e1ac1907161e2365656610c759cb868a2341d40431318aceb81",
+    "ledger_unchanged": true,
+    "protocol_sha256": "ce83d46895ab0728028ed1440211a6542ac3a5126d6592a365e5c3dfdce61a4f",
+    "stage08_tests": "25 passed, 1 skipped",
+    "historical_tests_subset": "23 passed"
+  },
+  "obsolete_processes_stopped": [
+    {"what": "tail -F on research_logs/stage08/MASTER_EXECUTION.log (+ grep, parent bash exited by itself)", "why": "log monitor of the Claude session that died with the Windows restart; own project, verified by command line and cwd", "signal": "SIGTERM"},
+    {"what": "orphaned 'sshd: <own user>@notty' with no child process", "why": "left behind by the interrupted Windows ssh session; not the current connection", "signal": "SIGTERM"},
+    {"what": "2-day-old bash until-loop (+ its sleep child) waiting for datasets/archives/.chunks_Benchmark.zip", "why": "obsolete chunk-transfer waiter: the chunk directory no longer exists and Benchmark.zip was assembled on 2026-12-11", "signal": "SIGTERM"}
+  ],
+  "kept_unchanged": [
+    "Stage 08 controller (until it exited by itself)",
+    "idle project tmux sessions: <OWNER_DIR>_<PROJECT_DIR>, _Stage05, _Stage05B, _Stage06C, _Stage06_07, _Stage07B, _Stage08",
+    "all processes and tmux sessions of other users and other projects"
+  ],
+  "gpu_after_completion": "0 % utilisation, 106 MiB used",
+  "notes": "No shutdown/reboot/sleep command was executed or scheduled; no Windows setting, update policy, registry key or power plan was changed."
+}

@@ -1,0 +1,23 @@
+{
+  "run": "ptv3_toronto",
+  "scope": "PREFLIGHT PROFILE (timing only, not a result)",
+  "started": "2026-12-13T20:11:46+07:00",
+  "trainable_parameters": 46154792,
+  "batch_size": 4,
+  "accum_steps": 1,
+  "points_per_sample": 32768,
+  "load_seconds": 1.6193516254425049,
+  "train_seconds_per_step_median": 0.2129509449005127,
+  "train_seconds_per_step_mean": 0.21893975883722305,
+  "voxels_per_batch_mean": 115844.8,
+  "train_peak_mem_gb": 6.240379904,
+  "train_peak_reserved_gb": 6.981419008,
+  "coverage_build_seconds": 0.6396870613098145,
+  "validation_patches": 154,
+  "validation_infer_seconds": 3.438305139541626,
+  "val_peak_mem_gb": 1.10761216,
+  "estimated_epoch_seconds": 112.90818455815315,
+  "estimated_hours_100_epochs": 3.1363384599486985,
+  "passed": true,
+  "finished": "2026-12-13T20:12:03+07:00"
+}

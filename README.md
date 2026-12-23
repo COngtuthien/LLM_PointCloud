@@ -2,6 +2,65 @@
 
 **Urban LiDAR Point Cloud Semantic Segmentation: Baseline Reimplementation and Uncertainty Analysis**
 
+> **Research branch `research/stage11-results` — current status: `STAGE11_PARTIAL_COMPLETE` (2026-12-23).**
+> This branch adds the research implementation and results of Stages 05–11 on top of the published baselines (`main`, tag `v0.1.0-baselines`). It is not merged into `main`.
+
+## 0. Current research status (Stage 11)
+
+Stage 11 is an extended evaluation of LG-CPAR, a post-hoc refinement head for frozen backbones. It covers:
+
+- **11A:** standardized latency;
+- **11B:** three-seed training of six backbones;
+- **11C:** LG-CPAR and the Neutral-Prior control on every backbone;
+- **11D:** synthetic corruption robustness.
+
+**Status: `STAGE11_PARTIAL_COMPLETE`. Not all verification checks passed.**
+
+- All 264 jobs reached a valid terminal state (248 completed, 16 reused valid existing results, 0 failed).
+- Independent verification: **764 PASS / 16 FAIL**. All 16 FAILs are in one check, "top-1 of cached logits == stored BASE prediction":
+  - 8 × PointNet++ seeds 123/2027, an intended protocol difference: the matched reference is multipass_r2, while BASE is single-pass (agreement 0.977–0.989).
+  - 8 × KPConv / RandLA-Net, non-deterministic numerical differences (agreement ≥ 0.99994).
+- The recorded status has not been overridden. See [`VERIFICATION_FAIL_ANALYSIS.md`](results/stage11/audits/VERIFICATION_FAIL_ANALYSIS.md).
+
+**Main findings.** These are descriptive: 3 seeds per cell, and one held-out scene per dataset. That scene has been used for reporting since Stage 08, so it is not an untouched test set.
+
+- **LG-CPAR vs the matched baseline (held-out raw-point mIoU).** LG-CPAR improves all 12 backbone × dataset cells in all 3 seeds.
+  - Toronto-3D: +0.27 to +1.53 pp.
+  - Paris-Lille-3D: +0.94 to +3.59 pp.
+  - Overall accuracy (OA) decreases in some cells.
+- **Independent contribution of the LLM-generated prior: not demonstrated.** Compared with the Neutral Prior, the gain is:
+  - held-out: +0.019 pp, 95 % CI [−0.085, +0.123];
+  - validation: +0.004 pp, CI [−0.038, +0.047].
+- **Robustness is not improved.**
+  - The gain is partly retained under dropout, density change and occlusion.
+  - It is negative under strong Gaussian noise on Paris-Lille-3D.
+  - Robustness was measured on the PointNet++ seed-42 family only.
+- **Runtime, warm full held-out scene, exclusive GPU.**
+  - E0: 26.3 s (Toronto-3D) / 34.4 s (Paris-Lille-3D).
+  - LG-CPAR Full Context: 61.5 s / 80.4 s.
+  - LG-CPAR Selective Context: 29.3 s / 37.9 s.
+  - **The accuracy and output equivalence of Selective Context were not measured (UNVERIFIED).**
+- No state-of-the-art claim is made: PTv3 and LitePT alone are stronger than PointNet++ + LG-CPAR.
+
+**Latest reports.**
+
+| Report | Link |
+|---|---|
+| Complete Stage 00–11 HTML research report (download and open locally) | [`results/stage11/PointCloud_Complete_Research_Report_Stage00_11.html`](results/stage11/PointCloud_Complete_Research_Report_Stage00_11.html) |
+| Stage 11 HTML report | [`results/stage11/STAGE11_COMPLETE_REPORT.html`](results/stage11/STAGE11_COMPLETE_REPORT.html) |
+| Stage 11 report, English | [`results/stage11/STAGE11_COMPLETE_REPORT_EN.md`](results/stage11/STAGE11_COMPLETE_REPORT_EN.md) |
+| Stage 11 report, Vietnamese | [`results/stage11/STAGE11_COMPLETE_REPORT.md`](results/stage11/STAGE11_COMPLETE_REPORT.md) |
+| Executive summary (Vietnamese) | [`results/stage11/STAGE11_EXECUTIVE_SUMMARY.md`](results/stage11/STAGE11_EXECUTIVE_SUMMARY.md) |
+| Paper recommendations | [`results/stage11/STAGE11_PAPER_RECOMMENDATIONS.md`](results/stage11/STAGE11_PAPER_RECOMMENDATIONS.md) |
+| Excel workbook (42 sheets) | [`results/stage11/Stage11_Complete_Evaluation.xlsx`](results/stage11/Stage11_Complete_Evaluation.xlsx) |
+| Result tables (CSV / Markdown / LaTeX) | [`results/stage11/tables/`](results/stage11/tables/) |
+| Figures (PNG / PDF / SVG, with plotted data) | [`results/stage11/figures/`](results/stage11/figures/) |
+| Audits: verification, GPU-scheduling amendment, code changes after freeze | [`results/stage11/audits/`](results/stage11/audits/) |
+| Research log, Stages 00–11 | [`docs/RESEARCH_LOG.md`](docs/RESEARCH_LOG.md) |
+| What this public branch omits and why | [`docs/PUBLICATION_NOTES_STAGE11.md`](docs/PUBLICATION_NOTES_STAGE11.md) |
+
+Earlier stages: `results/ugl_net_stage05*`, `results/ugl_net_stage06*`, `results/ugl_net_stage07*`, `results/stage08` (held-out evaluation), `results/stage09` and `results/stage10` (PTv3 / LitePT baselines). Notebooks `03`–`06` read these artifacts.
+
 ## 1. Project overview
 
 This repository is the experimental foundation for research on uncertainty-aware semantic reasoning for urban LiDAR point clouds. It contains:
@@ -12,7 +71,9 @@ This repository is the experimental foundation for research on uncertainty-aware
 - an analysis of prediction ambiguity, uncertainty, calibration and *theoretical* selective-correction upper bounds;
 - an investigation of deterministic multi-pass coverage inference for PointNet++ MSG.
 
-The proposed method (working name *UGL-Net*) is **under development and not part of this repository**. No result here is a result of the proposed method. No large-language-model calls are made anywhere in this code.
+On `main`, the proposed method is not included and no large-language-model call is made. On this research branch, the UGL-Net / LG-CPAR implementation of Stages 05–11 is included (`src/ugl_net`, `src/stage08`–`src/stage11`).
+
+Paid LLM requests were made only in Stages 06–07, offline. Their cost is documented in each stage's `API_COST_REPORT.md`. The code refuses paid requests unless they are explicitly authorised. LG-CPAR uses a frozen, pre-generated prior bank, so inference makes no LLM call. The Stage 00–04 statements below describe the baseline release.
 
 ## 2. Implemented baseline models
 
@@ -296,6 +357,8 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/02_Previous_Work_R
 | Baseline evaluation and verification | Completed |
 | Uncertainty and ambiguity analysis | Completed |
 | Multi-pass inference investigation | Completed with limitations |
-| Proposed method | Under development (not included) |
+| Proposed method (UGL-Net E1/E2, LG-CPAR), Stages 05–08 | Completed on this branch; LLM-teacher direction rejected (Stage 06D) |
+| Modern baselines PTv3 / LitePT, Stages 09–10 | Completed |
+| Extended evaluation, Stage 11 | `STAGE11_PARTIAL_COMPLETE`: 264/264 jobs; 16 documented verification discrepancies |
 
 The tagged version `v0.1.0-baselines` freezes this state. No licence has yet been chosen for the project's own code; see `THIRD_PARTY_NOTICES.md`.

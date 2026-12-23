@@ -1,0 +1,26 @@
+{
+  "Toronto3D": {
+    "fresh_prompt_development": 30,
+    "fresh_natural_in_pool": 90,
+    "fresh_near_pool_out_of_sample": 120,
+    "overlap_with_historical_ids": 0,
+    "overlap_with_historical_cells": 0,
+    "duplicate_cells_within_inventory": 0,
+    "near_pool_band_voxels_available": 476538,
+    "distinct_pairs": 38,
+    "scenes": 3
+  },
+  "ParisLille3D": {
+    "fresh_prompt_development": 30,
+    "fresh_natural_in_pool": 90,
+    "fresh_near_pool_out_of_sample": 120,
+    "overlap_with_historical_ids": 0,
+    "overlap_with_historical_cells": 0,
+    "duplicate_cells_within_inventory": 0,
+    "near_pool_band_voxels_available": 1242378,
+    "distinct_pairs": 45,
+    "scenes": 3
+  },
+  "inventory_sha256": "4d08e4c50c9c584f33fe139d126df763a241ca08f617ca0a15b6715d07939809",
+  "status": "PREPARED LOCALLY FOR REFERENCE \u2014 NOT AUTHORISED, NOT SENT, NO PAYLOADS BUILT"
+}

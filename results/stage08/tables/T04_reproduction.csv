@@ -1,0 +1,79 @@
+dataset,model,what,historical,stage08,abs_diff
+Toronto3D,PointNet2_MSG,held-out mIoU (best.pth),0.6698317436454275,0.6698317436454275,0.0
+Toronto3D,PointNet2_MSG,held-out OA (best.pth),0.9400116225072135,0.9400116225072135,0.0
+Toronto3D,PointNet2_MSG,validation mIoU (best.pth),0.7621375184022978,0.7621375184022978,0.0
+Toronto3D,DGCNN,held-out mIoU (best.pth),0.6926018999682917,0.6926018999682917,0.0
+Toronto3D,DGCNN,held-out OA (best.pth),0.9464610727109578,0.9464610727109578,0.0
+Toronto3D,DGCNN,validation mIoU (best.pth),0.7554198358089221,0.7554198358089221,0.0
+Toronto3D,RandLANet,held-out mIoU (best.pth),0.6842697963835507,0.6842697963835507,0.0
+Toronto3D,RandLANet,held-out OA (best.pth),0.9510926538505362,0.9510926538505362,0.0
+Toronto3D,RandLANet,validation mIoU (best.pth),0.7500876774871925,0.7500876774871925,0.0
+Toronto3D,KPConv,held-out mIoU (best.pth),0.6734774148495126,0.6734774148495126,0.0
+Toronto3D,KPConv,held-out OA (best.pth),0.9461092335453113,0.9461092335453113,0.0
+Toronto3D,KPConv,validation mIoU (best.pth),0.7291857245852464,0.7291857245852464,0.0
+Toronto3D,E0 (R2),held-out mIoU (Stage 03),0.680477254819613,0.680477254819613,0.0
+Toronto3D,E0 (R2),held-out OA (Stage 03),0.9429824306699622,0.9429824306699622,0.0
+Toronto3D,E1 s123,"validation mIoU (canonical op, best.pth)",0.7727509337367423,0.7727509337367423,0.0
+Toronto3D,E1 s2027,"validation mIoU (canonical op, best.pth)",0.7714629846288685,0.7714629846288685,0.0
+Toronto3D,E1 s42,"validation mIoU (canonical op, best.pth)",0.7742597052012936,0.7742597052012936,0.0
+Toronto3D,E2 s123,"validation mIoU (canonical op, best.pth)",0.7790139359816239,0.7790139359816239,0.0
+Toronto3D,E2 s2027,"validation mIoU (canonical op, best.pth)",0.7789403371601646,0.7789403371601646,0.0
+Toronto3D,E2 s42,"validation mIoU (canonical op, best.pth)",0.7784834041181893,0.7784834041181893,0.0
+Toronto3D,E2_CrossFit s42,"validation mIoU (canonical op, best.pth)",0.775939589166925,0.775939589166925,0.0
+Toronto3D,E3_CPAR s123,"validation mIoU (canonical op, best.pth)",0.7784623850636094,0.7784623850636094,0.0
+Toronto3D,E3_CPAR s2027,"validation mIoU (canonical op, best.pth)",0.778497280291695,0.778497280291695,0.0
+Toronto3D,E3_CPAR s42,"validation mIoU (canonical op, best.pth)",0.7785919356937935,0.7785919356937935,0.0
+Toronto3D,E4_LG_CPAR s123,"validation mIoU (canonical op, best.pth)",0.7788981628861074,0.7788981628861074,0.0
+Toronto3D,E4_LG_CPAR s2027,"validation mIoU (canonical op, best.pth)",0.7783250765981615,0.7783250765981615,0.0
+Toronto3D,E4_LG_CPAR s42,"validation mIoU (canonical op, best.pth)",0.7791108722849525,0.7791108722849525,0.0
+Toronto3D,E4_Rule s123,"validation mIoU (canonical op, best.pth)",0.7784730087462095,0.7784730087462095,0.0
+Toronto3D,E4_Rule s2027,"validation mIoU (canonical op, best.pth)",0.7783571524497306,0.7783571524497306,0.0
+Toronto3D,E4_Rule s42,"validation mIoU (canonical op, best.pth)",0.7785520791048421,0.7785520791048421,0.0
+Toronto3D,E5_Dynamic s123,"validation mIoU (canonical op, best.pth)",0.7784538615539112,0.7784538615539112,0.0
+Toronto3D,E5_Dynamic s2027,"validation mIoU (canonical op, best.pth)",0.7786163064920566,0.7786163064920566,0.0
+Toronto3D,E5_Dynamic s42,"validation mIoU (canonical op, best.pth)",0.7782949652202851,0.7782949652202851,0.0
+Toronto3D,E6_Dynamic_LG s123,"validation mIoU (canonical op, best.pth)",0.7784954596416471,0.7784954596416471,0.0
+Toronto3D,E6_Dynamic_LG s2027,"validation mIoU (canonical op, best.pth)",0.7782963980176152,0.7782963980176152,0.0
+Toronto3D,E6_Dynamic_LG s42,"validation mIoU (canonical op, best.pth)",0.778784079227614,0.778784079227614,0.0
+Toronto3D,E6_Dynamic_Rule s123,"validation mIoU (canonical op, best.pth)",0.778880669998236,0.778880669998236,0.0
+Toronto3D,E6_Dynamic_Rule s2027,"validation mIoU (canonical op, best.pth)",0.7787914785954002,0.7787914785954002,0.0
+Toronto3D,E6_Dynamic_Rule s42,"validation mIoU (canonical op, best.pth)",0.7794967055172413,0.7794967055172413,0.0
+ParisLille3D,PointNet2_MSG,held-out mIoU (best.pth),0.7845227080874797,0.7845227080874797,0.0
+ParisLille3D,PointNet2_MSG,held-out OA (best.pth),0.9828592942045689,0.9828592942045689,0.0
+ParisLille3D,PointNet2_MSG,validation mIoU (best.pth),0.8990396013795107,0.8990396013795107,0.0
+ParisLille3D,DGCNN,held-out mIoU (best.pth),0.7149821317886353,0.7149821317886353,0.0
+ParisLille3D,DGCNN,held-out OA (best.pth),0.9803365095101538,0.9803365095101538,0.0
+ParisLille3D,DGCNN,validation mIoU (best.pth),0.7914707372898807,0.7914707372898807,0.0
+ParisLille3D,RandLANet,held-out mIoU (best.pth),0.7351115240070871,0.7351115240070871,0.0
+ParisLille3D,RandLANet,held-out OA (best.pth),0.9803172847033679,0.9803172847033679,0.0
+ParisLille3D,RandLANet,validation mIoU (best.pth),0.8567164144319765,0.8567164144319765,0.0
+ParisLille3D,KPConv,held-out mIoU (best.pth),0.7053892921588435,0.7053892921588435,0.0
+ParisLille3D,KPConv,held-out OA (best.pth),0.9580824291862724,0.9580824291862724,0.0
+ParisLille3D,KPConv,validation mIoU (best.pth),0.8229231181919251,0.8229231181919251,0.0
+ParisLille3D,E0 (R2),held-out mIoU (Stage 03),0.8003785526625876,0.8003785526625876,0.0
+ParisLille3D,E0 (R2),held-out OA (Stage 03),0.9835437538696992,0.9835437538696992,0.0
+ParisLille3D,E1 s123,"validation mIoU (canonical op, best.pth)",0.9135807481382547,0.9135807481382547,0.0
+ParisLille3D,E1 s2027,"validation mIoU (canonical op, best.pth)",0.9130150306844974,0.9130150306844974,0.0
+ParisLille3D,E1 s42,"validation mIoU (canonical op, best.pth)",0.913169464901449,0.913169464901449,0.0
+ParisLille3D,E2 s123,"validation mIoU (canonical op, best.pth)",0.9138992089068848,0.9138992089068846,2.220446049250313e-16
+ParisLille3D,E2 s2027,"validation mIoU (canonical op, best.pth)",0.9131519907350147,0.913151990735015,2.220446049250313e-16
+ParisLille3D,E2 s42,"validation mIoU (canonical op, best.pth)",0.9115641851247402,0.9115641851247402,0.0
+ParisLille3D,E2_CrossFit s42,"validation mIoU (canonical op, best.pth)",0.9123064092381481,0.9123064092381481,0.0
+ParisLille3D,E3_CPAR s123,"validation mIoU (canonical op, best.pth)",0.9131154149257582,0.9131154149257582,0.0
+ParisLille3D,E3_CPAR s2027,"validation mIoU (canonical op, best.pth)",0.9136672715475075,0.9136672715475075,0.0
+ParisLille3D,E3_CPAR s42,"validation mIoU (canonical op, best.pth)",0.9133847457594116,0.9133847457594116,0.0
+ParisLille3D,E4_LG_CPAR s123,"validation mIoU (canonical op, best.pth)",0.9127977473786112,0.9127977473786112,0.0
+ParisLille3D,E4_LG_CPAR s2027,"validation mIoU (canonical op, best.pth)",0.9152340855838398,0.9152340855838396,2.220446049250313e-16
+ParisLille3D,E4_LG_CPAR s42,"validation mIoU (canonical op, best.pth)",0.913030600298187,0.913030600298187,0.0
+ParisLille3D,E4_Rule s123,"validation mIoU (canonical op, best.pth)",0.9131829390646841,0.9131829390646842,1.1102230246251565e-16
+ParisLille3D,E4_Rule s2027,"validation mIoU (canonical op, best.pth)",0.9132240407349204,0.9132240407349204,0.0
+ParisLille3D,E4_Rule s42,"validation mIoU (canonical op, best.pth)",0.9132079154235713,0.9132079154235713,0.0
+ParisLille3D,E5_Dynamic s123,"validation mIoU (canonical op, best.pth)",0.9123224284650081,0.9123224284650081,0.0
+ParisLille3D,E5_Dynamic s2027,"validation mIoU (canonical op, best.pth)",0.9134887060660213,0.9134887060660213,0.0
+ParisLille3D,E5_Dynamic s42,"validation mIoU (canonical op, best.pth)",0.9124799695242493,0.9124799695242493,0.0
+ParisLille3D,E6_Dynamic_LG s123,"validation mIoU (canonical op, best.pth)",0.9131557498217704,0.9131557498217704,0.0
+ParisLille3D,E6_Dynamic_LG s2027,"validation mIoU (canonical op, best.pth)",0.9125047845087164,0.9125047845087164,0.0
+ParisLille3D,E6_Dynamic_LG s42,"validation mIoU (canonical op, best.pth)",0.913211071259951,0.913211071259951,0.0
+ParisLille3D,E6_Dynamic_Rule s123,"validation mIoU (canonical op, best.pth)",0.9128179065873625,0.9128179065873625,0.0
+ParisLille3D,E6_Dynamic_Rule s2027,"validation mIoU (canonical op, best.pth)",0.9136195903242089,0.9136195903242089,0.0
+ParisLille3D,E6_Dynamic_Rule s42,"validation mIoU (canonical op, best.pth)",0.9124166700189661,0.9124166700189661,0.0

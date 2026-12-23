@@ -1,0 +1,35 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Sampler-level leakage audit (0 = no violation)}
+\label{tab:T03_label_isolation_audit}
+\begin{tabular}{lll}
+\toprule
+dataset & check & violations \\
+\midrule
+Toronto-3D & train\_supervised ∩ pilot = ∅ & 0.0000 \\
+Toronto-3D & train\_supervised ∩ buffer = ∅ & 0.0000 \\
+Toronto-3D & primary\_pilot\_in\_pilot\_tiles & 0.0000 \\
+Toronto-3D & historical\_pilot ∩ new\_pilot = ∅ (voxels) & 0.0000 \\
+Toronto-3D & historical\_pilot ∩ new\_pilot = ∅ (sample ids) & 0.0000 \\
+Toronto-3D & historical\_cells ∩ new\_pilot\_cells = ∅ & 0.0000 \\
+Toronto-3D & new\_pilot ∩ validation = ∅ & 0.0000 \\
+Toronto-3D & new\_pilot ∩ held\_out = ∅ & 0.0000 \\
+Toronto-3D & secondary ∩ primary = ∅ & 0.0000 \\
+Toronto-3D & sampler\_max\_index\_within\_pool & 0.0000 \\
+Toronto-3D & sampler draws replayed (50 epochs) & 1638400000.0000 \\
+Toronto-3D & min L-inf distance primary anchor -> supervised voxel (m) & 5.6540 \\
+Paris-Lille-3D & train\_supervised ∩ pilot = ∅ & 0.0000 \\
+Paris-Lille-3D & train\_supervised ∩ buffer = ∅ & 0.0000 \\
+Paris-Lille-3D & primary\_pilot\_in\_pilot\_tiles & 0.0000 \\
+Paris-Lille-3D & historical\_pilot ∩ new\_pilot = ∅ (voxels) & 0.0000 \\
+Paris-Lille-3D & historical\_pilot ∩ new\_pilot = ∅ (sample ids) & 0.0000 \\
+Paris-Lille-3D & historical\_cells ∩ new\_pilot\_cells = ∅ & 0.0000 \\
+Paris-Lille-3D & new\_pilot ∩ validation = ∅ & 0.0000 \\
+Paris-Lille-3D & new\_pilot ∩ held\_out = ∅ & 0.0000 \\
+Paris-Lille-3D & secondary ∩ primary = ∅ & 0.0000 \\
+Paris-Lille-3D & sampler\_max\_index\_within\_pool & 0.0000 \\
+Paris-Lille-3D & sampler draws replayed (50 epochs) & 1638400000.0000 \\
+Paris-Lille-3D & min L-inf distance primary anchor -> supervised voxel (m) & 5.0450 \\
+\bottomrule
+\end{tabular}
+\end{table}

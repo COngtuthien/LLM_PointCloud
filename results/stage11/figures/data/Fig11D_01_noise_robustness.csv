@@ -1,0 +1,41 @@
+panel,series,x,y,err,xlabel,ylabel,logx,logy
+Toronto-3D,E0 (backbone),0.0,68.0477254819613,0.0,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.01,68.88314325584254,0.19127729820841247,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.03,54.560301042678574,0.27779977119289156,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.05,35.417125300536725,0.7352978439693794,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E1,0.0,69.07717428844228,0.0,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E1,0.01,69.85926453312207,0.4010510496410468,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E1,0.03,55.70020385003724,0.46723531871974433,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E1,0.05,36.5962441640377,0.5499352771145167,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E2,0.0,69.16421437500728,0.0,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E2,0.01,69.46740068447959,0.2256743870024194,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E2,0.03,55.30979562842481,0.2632775473140687,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E2,0.05,35.94779097034091,0.867009754592013,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.0,69.24373495681748,0.0,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.01,69.31055190240271,0.27076905030675935,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.03,54.89395931960428,0.2651999515142213,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.05,35.79170608092371,0.8629535996763518,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.0,69.26704073319792,0.0,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.01,69.5420833611942,0.21129628408720993,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.03,54.88476516189983,0.2539673581487873,Gaussian noise σ (m),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.05,35.94603566548004,0.829349207903098,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.0,80.03785526625876,0.0,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.01,80.05316908038105,0.5891415647214885,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.03,67.29186187462726,0.30288609288882223,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.05,40.00391943489858,0.23227903484763932,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E1,0.0,81.17618551913526,0.0,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E1,0.01,79.88111099722576,1.2419678971522787,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E1,0.03,65.90847801265669,0.16606348784116975,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E1,0.05,38.616522001062954,0.40175848528901753,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E2,0.0,81.22205647369776,0.0,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E2,0.01,80.29516904704434,0.9411016813685237,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E2,0.03,65.61772402265518,0.06927174695073253,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E2,0.05,39.10892069067571,0.31425966991794785,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.0,81.28008696015905,0.0,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.01,80.46577258035978,1.0489324832008458,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.03,65.79016996820984,0.18308790259435154,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.05,39.453426042226724,0.23731837942815615,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.0,81.51192444084762,0.0,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.01,80.6948858468327,1.0385227553577523,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.03,65.82152957961723,0.10889409334825197,Gaussian noise σ (m),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.05,39.16286476836006,0.2821824663228245,Gaussian noise σ (m),mIoU (%),0,0

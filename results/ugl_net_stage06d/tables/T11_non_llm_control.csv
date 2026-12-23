@@ -1,0 +1,3 @@
+dataset,k_overrides,net_Hybrid0,net_control,advantage,control_accuracy,random_mean_net,random_share_ge_hybrid
+Toronto-3D,5,1,1,0,0.7583333333333333,-2.645,0.075
+Paris-Lille-3D,4,0,0,0,0.9416666666666667,-3.596,0.003

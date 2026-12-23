@@ -1,0 +1,1361 @@
+{
+  "updated": "2026-12-13 12:41:16",
+  "jobs": {
+    "BASE|Toronto3D|PointNet2_MSG|best": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 11:57:20",
+      "aliases": null
+    },
+    "BASE|Toronto3D|PointNet2_MSG|last": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 11:57:31",
+      "aliases": null
+    },
+    "BASE|Toronto3D|DGCNN|best": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 11:57:45",
+      "aliases": null
+    },
+    "BASE|Toronto3D|DGCNN|last": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 11:57:56",
+      "aliases": null
+    },
+    "BASE|Toronto3D|RandLANet|best": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 11:58:19",
+      "aliases": null
+    },
+    "BASE|Toronto3D|RandLANet|last": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 11:58:37",
+      "aliases": null
+    },
+    "BASE|Toronto3D|KPConv|best": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 11:59:11",
+      "aliases": null
+    },
+    "BASE|Toronto3D|KPConv|last": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 11:59:40",
+      "aliases": null
+    },
+    "R2|Toronto3D|PointNet2_MSG|best": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:03:47",
+      "aliases": null
+    },
+    "R2|Toronto3D|PointNet2_MSG|last": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:04:29",
+      "aliases": null
+    },
+    "REFS|Toronto3D": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 11:54:02",
+      "aliases": null
+    },
+    "BASE|ParisLille3D|PointNet2_MSG|best": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:00:15",
+      "aliases": null
+    },
+    "BASE|ParisLille3D|PointNet2_MSG|last": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:00:41",
+      "aliases": null
+    },
+    "BASE|ParisLille3D|DGCNN|best": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:01:05",
+      "aliases": null
+    },
+    "BASE|ParisLille3D|DGCNN|last": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:01:22",
+      "aliases": null
+    },
+    "BASE|ParisLille3D|RandLANet|best": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:01:54",
+      "aliases": null
+    },
+    "BASE|ParisLille3D|RandLANet|last": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:02:21",
+      "aliases": null
+    },
+    "BASE|ParisLille3D|KPConv|best": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:03:03",
+      "aliases": null
+    },
+    "BASE|ParisLille3D|KPConv|last": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:03:39",
+      "aliases": null
+    },
+    "R2|ParisLille3D|PointNet2_MSG|best": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:04:35",
+      "aliases": null
+    },
+    "R2|ParisLille3D|PointNet2_MSG|last": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:05:45",
+      "aliases": null
+    },
+    "REFS|ParisLille3D": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 11:56:32",
+      "aliases": null
+    },
+    "REF|ParisLille3D|UGLNetRefiner|8af4750fcd3f2e7ce6aa": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:10:05",
+      "aliases": [
+        "E1|ParisLille3D|s123|best"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|42578dc3c4e95f0d852b": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:09:24",
+      "aliases": [
+        "E1|ParisLille3D|s123|initial",
+        "E2|ParisLille3D|s123|initial"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|a18cfda32c418ed7326a": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:10:13",
+      "aliases": [
+        "E1|ParisLille3D|s123|last"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|ce8d50cebf9825826ff4": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:10:39",
+      "aliases": [
+        "E1|ParisLille3D|s2027|best"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|88a9f7691ded7d08dae1": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:09:57",
+      "aliases": [
+        "E1|ParisLille3D|s2027|initial",
+        "E2|ParisLille3D|s2027|initial"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|556ac4c6d5f53933c20c": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:09:32",
+      "aliases": [
+        "E1|ParisLille3D|s2027|last"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|285111de81d034d9d716": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:08:58",
+      "aliases": [
+        "E1|ParisLille3D|s42|best"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|f6e02aa93e8edbf978ae": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:10:56",
+      "aliases": [
+        "E1|ParisLille3D|s42|initial",
+        "E2|ParisLille3D|s42|initial"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|57256dbd27cdf6f5fcc2": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:09:40",
+      "aliases": [
+        "E1|ParisLille3D|s42|last"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|eec1894267733edf7862": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:07:37",
+      "aliases": [
+        "E1|Toronto3D|s123|best"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|587c4a34f13d81bfd372": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:06:54",
+      "aliases": [
+        "E1|Toronto3D|s123|initial",
+        "E2|Toronto3D|s123|initial"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|3e3671022ecc755ab8f1": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:06:44",
+      "aliases": [
+        "E1|Toronto3D|s123|last"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|8e11b56fb9485378b2bb": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:07:03",
+      "aliases": [
+        "E1|Toronto3D|s2027|best"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|cd396e99eadf1259e061": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:07:18",
+      "aliases": [
+        "E1|Toronto3D|s2027|initial",
+        "E2|Toronto3D|s2027|initial"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|1cfee6b9eef7be980aa4": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:06:30",
+      "aliases": [
+        "E1|Toronto3D|s2027|last"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|37b4c8156a4decf76b93": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:06:39",
+      "aliases": [
+        "E1|Toronto3D|s42|best"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|9c62c3d3234a92ebb8a7": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:07:08",
+      "aliases": [
+        "E1|Toronto3D|s42|initial",
+        "E2|Toronto3D|s42|initial"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|54380ea4d8742f348a7f": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:06:49",
+      "aliases": [
+        "E1|Toronto3D|s42|last"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|3b9ffeb7f216cda0b66b": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:09:16",
+      "aliases": [
+        "E2|ParisLille3D|s123|best"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|7e2f36263e82fd235626": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:09:48",
+      "aliases": [
+        "E2|ParisLille3D|s123|last"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|325079e7942ae3e2643d": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:09:06",
+      "aliases": [
+        "E2|ParisLille3D|s2027|best"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|a7a640d3a171c2e76533": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:10:22",
+      "aliases": [
+        "E2|ParisLille3D|s2027|last"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|d21b24e2bd14013d02b5": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:10:48",
+      "aliases": [
+        "E2|ParisLille3D|s42|best"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|c27f4c6a77b09277828f": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:10:30",
+      "aliases": [
+        "E2|ParisLille3D|s42|last"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|e6d47e0878abd91d6bff": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:07:27",
+      "aliases": [
+        "E2|Toronto3D|s123|best"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|251bffb6dcdedccd9edc": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:06:35",
+      "aliases": [
+        "E2|Toronto3D|s123|last"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|626c736366fb70be232a": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:06:58",
+      "aliases": [
+        "E2|Toronto3D|s2027|best"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|da7941b36d95646b4ad9": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:07:23",
+      "aliases": [
+        "E2|Toronto3D|s2027|last"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|b15fe8b81d8e0197017b": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:07:13",
+      "aliases": [
+        "E2|Toronto3D|s42|best"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|e7cc8ccc57c4a211740f": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:07:32",
+      "aliases": [
+        "E2|Toronto3D|s42|last"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|b01f1b1289d77d36eed0": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:37:42",
+      "aliases": [
+        "E2_CrossFit|ParisLille3D|s42|best"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|51bdec3d4aaf367e713a": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:36:46",
+      "aliases": [
+        "E2_CrossFit|ParisLille3D|s42|last",
+        "E2_CrossFit|ParisLille3D|s42|final_budget"
+      ]
+    },
+    "REF|ParisLille3D|UGLNetRefiner|043b62a6f3fe556b8654": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:36:06",
+      "aliases": [
+        "E2_CrossFit|ParisLille3D|s42|initial"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|44d25f691a24b7ba6602": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:34:54",
+      "aliases": [
+        "E2_CrossFit|Toronto3D|s42|best"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|5a990f74bb2888aafb5a": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:34:59",
+      "aliases": [
+        "E2_CrossFit|Toronto3D|s42|last",
+        "E2_CrossFit|Toronto3D|s42|final_budget"
+      ]
+    },
+    "REF|Toronto3D|UGLNetRefiner|f5cd6dba50de8f27fb78": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:35:03",
+      "aliases": [
+        "E2_CrossFit|Toronto3D|s42|initial"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|30b0256ae227d3991d4c": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:15:00",
+      "aliases": [
+        "E3_CPAR|ParisLille3D|s123|best"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|4d705dc245227a1cb5a2": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:15:16",
+      "aliases": [
+        "E3_CPAR|ParisLille3D|s123|initial"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|24dfef849d69eaae3563": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:14:43",
+      "aliases": [
+        "E3_CPAR|ParisLille3D|s123|last"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|09b08ca3a19b295831c6": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:14:26",
+      "aliases": [
+        "E3_CPAR|ParisLille3D|s2027|best"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|072a07c849015337debe": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:14:17",
+      "aliases": [
+        "E3_CPAR|ParisLille3D|s2027|initial"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|c95607f9758f3f205c00": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:17:08",
+      "aliases": [
+        "E3_CPAR|ParisLille3D|s2027|last"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|b446be943bc243a1faa5": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:16:59",
+      "aliases": [
+        "E3_CPAR|ParisLille3D|s42|best"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|58a4ba68f58624193149": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:15:24",
+      "aliases": [
+        "E3_CPAR|ParisLille3D|s42|initial"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|5c8acf302c45b0b78bda": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:15:33",
+      "aliases": [
+        "E3_CPAR|ParisLille3D|s42|last"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|ae60a5f7a6fe3e5cfc44": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:31",
+      "aliases": [
+        "E3_CPAR|Toronto3D|s123|best"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|547ba3f54b582a964623": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:11:48",
+      "aliases": [
+        "E3_CPAR|Toronto3D|s123|initial"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|23f5602cc597f2416582": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:11:29",
+      "aliases": [
+        "E3_CPAR|Toronto3D|s123|last"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|e5ea81e62735db7228fd": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:13:14",
+      "aliases": [
+        "E3_CPAR|Toronto3D|s2027|best"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|c228799533694329729b": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:41",
+      "aliases": [
+        "E3_CPAR|Toronto3D|s2027|initial"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|b6abfe45c0dd96d6bec4": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:36",
+      "aliases": [
+        "E3_CPAR|Toronto3D|s2027|last"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|d02918c495ff32962401": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:50",
+      "aliases": [
+        "E3_CPAR|Toronto3D|s42|best"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|d0a4d2818be0d6f6e7b9": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:54",
+      "aliases": [
+        "E3_CPAR|Toronto3D|s42|initial"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|10f09b488b09dd81572e": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:11:20",
+      "aliases": [
+        "E3_CPAR|Toronto3D|s42|last"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|86e9b3e9009f0d9fa29c": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:15:50",
+      "aliases": [
+        "E4_LG_CPAR|ParisLille3D|s123|best"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|a3c8e8f5afe73b5880fd": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:16:42",
+      "aliases": [
+        "E4_LG_CPAR|ParisLille3D|s123|initial"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|b1be7efcdb154cae165c": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:16:50",
+      "aliases": [
+        "E4_LG_CPAR|ParisLille3D|s123|last"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|db7cb9f77aca73379beb": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:17:17",
+      "aliases": [
+        "E4_LG_CPAR|ParisLille3D|s2027|best"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|e3cc5b5f0b50d86fef8f": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:17:24",
+      "aliases": [
+        "E4_LG_CPAR|ParisLille3D|s2027|initial"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|eac259bb8e42a651a933": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:17:33",
+      "aliases": [
+        "E4_LG_CPAR|ParisLille3D|s2027|last"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|8cd59e28fefebb2ae5e8": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:15:59",
+      "aliases": [
+        "E4_LG_CPAR|ParisLille3D|s42|best"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|132fb76ae5263fcc71c1": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:14:34",
+      "aliases": [
+        "E4_LG_CPAR|ParisLille3D|s42|initial"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|9905abfcd0911e4b5829": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:16:16",
+      "aliases": [
+        "E4_LG_CPAR|ParisLille3D|s42|last"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|e4025cd51fae12db1d14": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:13:08",
+      "aliases": [
+        "E4_LG_CPAR|Toronto3D|s123|best"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|30758e53cfe029eb8070": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:11:33",
+      "aliases": [
+        "E4_LG_CPAR|Toronto3D|s123|initial"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|52f04d08d56071d2400c": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:11:44",
+      "aliases": [
+        "E4_LG_CPAR|Toronto3D|s123|last"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|4d3fd68276618b0473f3": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:11:38",
+      "aliases": [
+        "E4_LG_CPAR|Toronto3D|s2027|best"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|12c4ad6efe30e10f2e6d": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:11:24",
+      "aliases": [
+        "E4_LG_CPAR|Toronto3D|s2027|initial"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|8906fbb263510b52aed6": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:12",
+      "aliases": [
+        "E4_LG_CPAR|Toronto3D|s2027|last"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|f0e8ca4fc9fade660814": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:13:18",
+      "aliases": [
+        "E4_LG_CPAR|Toronto3D|s42|best"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|f16f203dedd2641b0e70": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:13:23",
+      "aliases": [
+        "E4_LG_CPAR|Toronto3D|s42|initial"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|57d22ab69cd3021bf5ca": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:11:53",
+      "aliases": [
+        "E4_LG_CPAR|Toronto3D|s42|last"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|fad80770d88363a6530b": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:17:49",
+      "aliases": [
+        "E4_Rule|ParisLille3D|s123|best"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|0376bab5d7a74bede84e": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:14:05",
+      "aliases": [
+        "E4_Rule|ParisLille3D|s123|initial"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|807e61cd376a7709a484": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:15:41",
+      "aliases": [
+        "E4_Rule|ParisLille3D|s123|last"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|96e76688fd905bed484c": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:16:08",
+      "aliases": [
+        "E4_Rule|ParisLille3D|s2027|best"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|4c45aaf468ebb4b0165d": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:15:08",
+      "aliases": [
+        "E4_Rule|ParisLille3D|s2027|initial"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|2f602cc7cfee6c8bb95e": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:14:51",
+      "aliases": [
+        "E4_Rule|ParisLille3D|s2027|last"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|a17dfdfe56e4693c5e43": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:16:34",
+      "aliases": [
+        "E4_Rule|ParisLille3D|s42|best"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|eb6515cfa0cc23c7ed4e": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:17:41",
+      "aliases": [
+        "E4_Rule|ParisLille3D|s42|initial"
+      ]
+    },
+    "REF|ParisLille3D|CPARRefiner|9cd068ec019663c71783": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:16:25",
+      "aliases": [
+        "E4_Rule|ParisLille3D|s42|last"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|5a0179a772e5411001bd": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:11:58",
+      "aliases": [
+        "E4_Rule|Toronto3D|s123|best"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|e3461e9135638bb3dd67": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:13:03",
+      "aliases": [
+        "E4_Rule|Toronto3D|s123|initial"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|95acb44d6436c140d4d3": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:22",
+      "aliases": [
+        "E4_Rule|Toronto3D|s123|last"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|6ed0d273de69963f8604": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:02",
+      "aliases": [
+        "E4_Rule|Toronto3D|s2027|best"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|cbba682aebfbe41f25c6": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:45",
+      "aliases": [
+        "E4_Rule|Toronto3D|s2027|initial"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|8030551556b571e4893b": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:07",
+      "aliases": [
+        "E4_Rule|Toronto3D|s2027|last"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|9b8ed4691139d9f954b0": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:27",
+      "aliases": [
+        "E4_Rule|Toronto3D|s42|best"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|d2011f3ff927f7ae21da": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:59",
+      "aliases": [
+        "E4_Rule|Toronto3D|s42|initial"
+      ]
+    },
+    "REF|Toronto3D|CPARRefiner|8e0014d3308420a88588": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:12:17",
+      "aliases": [
+        "E4_Rule|Toronto3D|s42|last"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|9d4ebed137dc3b3e5a37": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:29:51",
+      "aliases": [
+        "E5_Dynamic|ParisLille3D|s123|best",
+        "E5_Dynamic|ParisLille3D|s123|best_upto_e050",
+        "E5_Dynamic|ParisLille3D|s123|best_upto_e100"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|a4368a7df618b7100647": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:30:17",
+      "aliases": [
+        "E5_Dynamic|ParisLille3D|s123|last",
+        "E5_Dynamic|ParisLille3D|s123|epoch050"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|b0472e26eab9d592b723": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:32:15",
+      "aliases": [
+        "E5_Dynamic|ParisLille3D|s123|initial"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|e0f21969a1c12a198187": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:33:56",
+      "aliases": [
+        "E5_Dynamic|ParisLille3D|s2027|best",
+        "E5_Dynamic|ParisLille3D|s2027|best_upto_e050",
+        "E5_Dynamic|ParisLille3D|s2027|best_upto_e100"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|980fe4a07be19a544dcd": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:28:05",
+      "aliases": [
+        "E5_Dynamic|ParisLille3D|s2027|last",
+        "E5_Dynamic|ParisLille3D|s2027|epoch050"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|7eb84e98fad71db1933c": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:26:29",
+      "aliases": [
+        "E5_Dynamic|ParisLille3D|s2027|initial"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|b3d1ed1cd3fd93bee223": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:32:46",
+      "aliases": [
+        "E5_Dynamic|ParisLille3D|s42|best",
+        "E5_Dynamic|ParisLille3D|s42|best_upto_e050",
+        "E5_Dynamic|ParisLille3D|s42|best_upto_e100"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|3cf761d993abcd0c702e": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:21:40",
+      "aliases": [
+        "E5_Dynamic|ParisLille3D|s42|last",
+        "E5_Dynamic|ParisLille3D|s42|epoch050"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|425bd53f6255bdfc85b1": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:22:39",
+      "aliases": [
+        "E5_Dynamic|ParisLille3D|s42|initial"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|391528919d13a17f6389": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:12",
+      "aliases": [
+        "E5_Dynamic|Toronto3D|s123|best",
+        "E5_Dynamic|Toronto3D|s123|best_upto_e050",
+        "E5_Dynamic|Toronto3D|s123|best_upto_e100"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|2e5a7f0c7b452ca091c3": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:18:54",
+      "aliases": [
+        "E5_Dynamic|Toronto3D|s123|last",
+        "E5_Dynamic|Toronto3D|s123|epoch050"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|51359570fb5d66990cd9": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:26",
+      "aliases": [
+        "E5_Dynamic|Toronto3D|s123|initial"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|3625c6a229c1d52e6d82": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:18:58",
+      "aliases": [
+        "E5_Dynamic|Toronto3D|s2027|best",
+        "E5_Dynamic|Toronto3D|s2027|best_upto_e050",
+        "E5_Dynamic|Toronto3D|s2027|best_upto_e100"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|045056777241ea71cc5f": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:18:16",
+      "aliases": [
+        "E5_Dynamic|Toronto3D|s2027|last",
+        "E5_Dynamic|Toronto3D|s2027|epoch050"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|3687e6a95de9ac7efd91": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:03",
+      "aliases": [
+        "E5_Dynamic|Toronto3D|s2027|initial"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|8bad22f3d80d05704a34": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:59",
+      "aliases": [
+        "E5_Dynamic|Toronto3D|s42|best",
+        "E5_Dynamic|Toronto3D|s42|best_upto_e050",
+        "E5_Dynamic|Toronto3D|s42|best_upto_e100"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|abab5715e2f00bab27e4": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:20:09",
+      "aliases": [
+        "E5_Dynamic|Toronto3D|s42|last",
+        "E5_Dynamic|Toronto3D|s42|epoch050"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|5721b6d0a37c7ae1533c": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:35",
+      "aliases": [
+        "E5_Dynamic|Toronto3D|s42|initial"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|4a040030c9e1775d5ede": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:23:29",
+      "aliases": [
+        "E6_Dynamic_LG|ParisLille3D|s123|best",
+        "E6_Dynamic_LG|ParisLille3D|s123|best_upto_e050",
+        "E6_Dynamic_LG|ParisLille3D|s123|best_upto_e100"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|69b7b63fc0ab6664a5b5": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:25:13",
+      "aliases": [
+        "E6_Dynamic_LG|ParisLille3D|s123|last",
+        "E6_Dynamic_LG|ParisLille3D|s123|epoch050"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|a84da7653055fc3d281c": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:30:54",
+      "aliases": [
+        "E6_Dynamic_LG|ParisLille3D|s123|initial"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|981252410c4de329a62a": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:28:35",
+      "aliases": [
+        "E6_Dynamic_LG|ParisLille3D|s2027|best",
+        "E6_Dynamic_LG|ParisLille3D|s2027|best_upto_e050",
+        "E6_Dynamic_LG|ParisLille3D|s2027|best_upto_e100"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|8451a9ceb18de381deae": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:26:50",
+      "aliases": [
+        "E6_Dynamic_LG|ParisLille3D|s2027|last",
+        "E6_Dynamic_LG|ParisLille3D|s2027|epoch050"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|a964ba44628ee4b5cd77": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:31:53",
+      "aliases": [
+        "E6_Dynamic_LG|ParisLille3D|s2027|initial"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|63fdf78b17c8c457b89a": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:24:44",
+      "aliases": [
+        "E6_Dynamic_LG|ParisLille3D|s42|best",
+        "E6_Dynamic_LG|ParisLille3D|s42|best_upto_e050",
+        "E6_Dynamic_LG|ParisLille3D|s42|best_upto_e100"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|3d9c4eb32d63bbfb1606": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:22:02",
+      "aliases": [
+        "E6_Dynamic_LG|ParisLille3D|s42|last",
+        "E6_Dynamic_LG|ParisLille3D|s42|epoch050"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|a90d114af5410f8baf1b": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:31:24",
+      "aliases": [
+        "E6_Dynamic_LG|ParisLille3D|s42|initial"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|170c50e1fabc51d4de95": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:18:26",
+      "aliases": [
+        "E6_Dynamic_LG|Toronto3D|s123|best",
+        "E6_Dynamic_LG|Toronto3D|s123|best_upto_e050",
+        "E6_Dynamic_LG|Toronto3D|s123|best_upto_e100"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|ba7e16a32048378f5419": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:20:14",
+      "aliases": [
+        "E6_Dynamic_LG|Toronto3D|s123|last",
+        "E6_Dynamic_LG|Toronto3D|s123|epoch050"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|69e7c9efa0c01766c3ff": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:45",
+      "aliases": [
+        "E6_Dynamic_LG|Toronto3D|s123|initial"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|9969df8941cdb402b5c7": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:20:04",
+      "aliases": [
+        "E6_Dynamic_LG|Toronto3D|s2027|best",
+        "E6_Dynamic_LG|Toronto3D|s2027|best_upto_e050",
+        "E6_Dynamic_LG|Toronto3D|s2027|best_upto_e100"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|87e6dc0a9624877dfc64": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:50",
+      "aliases": [
+        "E6_Dynamic_LG|Toronto3D|s2027|last",
+        "E6_Dynamic_LG|Toronto3D|s2027|epoch050"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|8af8ec90a54c9f792d47": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:55",
+      "aliases": [
+        "E6_Dynamic_LG|Toronto3D|s2027|initial"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|2d8821cefd5f64a980d6": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:18:44",
+      "aliases": [
+        "E6_Dynamic_LG|Toronto3D|s42|best",
+        "E6_Dynamic_LG|Toronto3D|s42|best_upto_e050",
+        "E6_Dynamic_LG|Toronto3D|s42|best_upto_e100"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|3ba83bee52fc43074833": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:17",
+      "aliases": [
+        "E6_Dynamic_LG|Toronto3D|s42|last",
+        "E6_Dynamic_LG|Toronto3D|s42|epoch050"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|3df0975fa4273a319030": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:22",
+      "aliases": [
+        "E6_Dynamic_LG|Toronto3D|s42|initial"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|907250719a8d64b83098": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:27:27",
+      "aliases": [
+        "E6_Dynamic_Rule|ParisLille3D|s123|best",
+        "E6_Dynamic_Rule|ParisLille3D|s123|best_upto_e050",
+        "E6_Dynamic_Rule|ParisLille3D|s123|best_upto_e100"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|605c8f1e649f44331fa8": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:24:15",
+      "aliases": [
+        "E6_Dynamic_Rule|ParisLille3D|s123|last",
+        "E6_Dynamic_Rule|ParisLille3D|s123|epoch050"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|6f600206b7f9d819ba4d": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:25:36",
+      "aliases": [
+        "E6_Dynamic_Rule|ParisLille3D|s123|initial"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|4b5f5d62ec6af3a41d80": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:23:46",
+      "aliases": [
+        "E6_Dynamic_Rule|ParisLille3D|s2027|best",
+        "E6_Dynamic_Rule|ParisLille3D|s2027|epoch050",
+        "E6_Dynamic_Rule|ParisLille3D|s2027|best_upto_e050",
+        "E6_Dynamic_Rule|ParisLille3D|s2027|best_upto_e100"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|751f15d77b991cb68919": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:26:10",
+      "aliases": [
+        "E6_Dynamic_Rule|ParisLille3D|s2027|initial"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|f7bbfa64dae6cc2db6de": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:34:42",
+      "aliases": [
+        "E6_Dynamic_Rule|ParisLille3D|s2027|last"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|b54d3e88e94a2e913e9e": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:33:27",
+      "aliases": [
+        "E6_Dynamic_Rule|ParisLille3D|s42|best",
+        "E6_Dynamic_Rule|ParisLille3D|s42|best_upto_e050",
+        "E6_Dynamic_Rule|ParisLille3D|s42|best_upto_e100"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|4351f47f19ca2f0878f8": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:23:02",
+      "aliases": [
+        "E6_Dynamic_Rule|ParisLille3D|s42|last",
+        "E6_Dynamic_Rule|ParisLille3D|s42|epoch050"
+      ]
+    },
+    "REF|ParisLille3D|DynamicCPARRefiner|9b91297483b03434cab4": {
+      "dataset": "ParisLille3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:29:11",
+      "aliases": [
+        "E6_Dynamic_Rule|ParisLille3D|s42|initial"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|1b4aa3b4c522f6ba1703": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:18:30",
+      "aliases": [
+        "E6_Dynamic_Rule|Toronto3D|s123|best",
+        "E6_Dynamic_Rule|Toronto3D|s123|best_upto_e050",
+        "E6_Dynamic_Rule|Toronto3D|s123|best_upto_e100"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|613202347648cf5b9ed2": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:40",
+      "aliases": [
+        "E6_Dynamic_Rule|Toronto3D|s123|last",
+        "E6_Dynamic_Rule|Toronto3D|s123|epoch050"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|c28da102b73bac75a314": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:20:18",
+      "aliases": [
+        "E6_Dynamic_Rule|Toronto3D|s123|initial"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|2dcadfae89b1c088ef39": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:18:49",
+      "aliases": [
+        "E6_Dynamic_Rule|Toronto3D|s2027|best",
+        "E6_Dynamic_Rule|Toronto3D|s2027|best_upto_e050",
+        "E6_Dynamic_Rule|Toronto3D|s2027|best_upto_e100"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|1f08f6216194b1740413": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:18:40",
+      "aliases": [
+        "E6_Dynamic_Rule|Toronto3D|s2027|last",
+        "E6_Dynamic_Rule|Toronto3D|s2027|epoch050"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|1b8d4ed6638c60f726ce": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:18:35",
+      "aliases": [
+        "E6_Dynamic_Rule|Toronto3D|s2027|initial"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|55672531e411d99b84af": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:31",
+      "aliases": [
+        "E6_Dynamic_Rule|Toronto3D|s42|best",
+        "E6_Dynamic_Rule|Toronto3D|s42|best_upto_e050",
+        "E6_Dynamic_Rule|Toronto3D|s42|best_upto_e100"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|167e8301bfa9a8371989": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:18:21",
+      "aliases": [
+        "E6_Dynamic_Rule|Toronto3D|s42|last",
+        "E6_Dynamic_Rule|Toronto3D|s42|epoch050"
+      ]
+    },
+    "REF|Toronto3D|DynamicCPARRefiner|3902ef65d12dea784e96": {
+      "dataset": "Toronto3D",
+      "status": "COMPLETED",
+      "finished": "2026-12-13 12:19:08",
+      "aliases": [
+        "E6_Dynamic_Rule|Toronto3D|s42|initial"
+      ]
+    }
+  },
+  "summary": {
+    "total_jobs": 166,
+    "completed": 166,
+    "pending": 0,
+    "failed_job_groups_recorded": 0,
+    "baseline_jobs": 16,
+    "r2_jobs": 4,
+    "refinement_state_jobs": 144,
+    "reference_jobs": 2
+  }
+}

@@ -1,0 +1,42 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Highest held-out macro F1 (EXPLORATORY)}
+\label{tab:T10c_best_macroF1_checkpoint}
+\begin{tabular}{llllllllll}
+\toprule
+dataset & method & checkpoint\_id & seed & epoch & category & heldout\_macro\_F1 & heldout\_mIoU & heldout\_OA & label \\
+\midrule
+Toronto3D & PointNet2\_MSG & PointNet2\_MSG|Toronto3D|s42|last & 42 & 80 & final & 0.7502 & 0.6725 & 0.9367 & EXPLORATORY \\
+Toronto3D & DGCNN & DGCNN|Toronto3D|s42|last & 42 & 117 & final & 0.7612 & 0.6940 & 0.9485 & EXPLORATORY \\
+Toronto3D & RandLANet & RandLANet|Toronto3D|s42|last & 42 & 60 & final & 0.7462 & 0.6880 & 0.9520 & EXPLORATORY \\
+Toronto3D & KPConv & KPConv|Toronto3D|s42|best & 42 & 46 & validation\_best & 0.7429 & 0.6735 & 0.9461 & EXPLORATORY \\
+Toronto3D & E0 & E0|Toronto3D|s42|best.pth(R2) & 42 & 60 & validation\_best & 0.7525 & 0.6805 & 0.9430 & EXPLORATORY \\
+Toronto3D & E1 & E1|Toronto3D|s2027|best & 2027 & 4 & validation\_best & 0.7759 & 0.6943 & 0.9108 & EXPLORATORY \\
+Toronto3D & E2 & E2|Toronto3D|s123|best & 123 & 17 & validation\_best & 0.7680 & 0.6925 & 0.9360 & EXPLORATORY \\
+Toronto3D & E3\_CPAR & E3\_CPAR|Toronto3D|s123|best & 123 & 5 & validation\_best & 0.7694 & 0.6928 & 0.9350 & EXPLORATORY \\
+Toronto3D & E4\_Rule & E4\_Rule|Toronto3D|s123|best & 123 & 5 & validation\_best & 0.7699 & 0.6932 & 0.9341 & EXPLORATORY \\
+Toronto3D & E4\_LG\_CPAR & E4\_LG\_CPAR|Toronto3D|s123|best & 123 & 5 & validation\_best & 0.7698 & 0.6933 & 0.9348 & EXPLORATORY \\
+Toronto3D & E5\_Dynamic & E5\_Dynamic|Toronto3D|s2027|best & 2027 & 33 & validation\_best & 0.7689 & 0.6932 & 0.9387 & EXPLORATORY \\
+Toronto3D & E6\_Dynamic\_Rule & E6\_Dynamic\_Rule|Toronto3D|s42|best & 42 & 15 & validation\_best & 0.7684 & 0.6928 & 0.9364 & EXPLORATORY \\
+Toronto3D & E6\_Dynamic\_LG & E6\_Dynamic\_LG|Toronto3D|s2027|best & 2027 & 3 & validation\_best & 0.7697 & 0.6930 & 0.9363 & EXPLORATORY \\
+Toronto3D & E1\_gated & E1|Toronto3D|s2027|best & 2027 & 4 & validation\_best & 0.7703 & 0.6932 & 0.9354 & EXPLORATORY \\
+Toronto3D & E2\_CrossFit & E2\_CrossFit|Toronto3D|s42|best & 42 & 1 & validation\_best & 0.7705 & 0.6934 & 0.9334 & EXPLORATORY \\
+ParisLille3D & PointNet2\_MSG & PointNet2\_MSG|ParisLille3D|s42|best & 42 & 82 & validation\_best & 0.8640 & 0.7845 & 0.9829 & EXPLORATORY \\
+ParisLille3D & DGCNN & DGCNN|ParisLille3D|s42|best & 42 & 100 & validation\_best & 0.8153 & 0.7150 & 0.9803 & EXPLORATORY \\
+ParisLille3D & RandLANet & RandLANet|ParisLille3D|s42|last & 42 & 93 & final & 0.8280 & 0.7381 & 0.9807 & EXPLORATORY \\
+ParisLille3D & KPConv & KPConv|ParisLille3D|s42|best & 42 & 45 & validation\_best & 0.7931 & 0.7054 & 0.9581 & EXPLORATORY \\
+ParisLille3D & E0 & E0|ParisLille3D|s42|best.pth(R2) & 42 & 82 & validation\_best & 0.8732 & 0.8004 & 0.9835 & EXPLORATORY \\
+ParisLille3D & E1 & E1|ParisLille3D|s2027|best & 2027 & 6 & validation\_best & 0.8814 & 0.8146 & 0.9845 & EXPLORATORY \\
+ParisLille3D & E2 & E2|ParisLille3D|s2027|last & 2027 & 50 & final & 0.8858 & 0.8198 & 0.9846 & EXPLORATORY \\
+ParisLille3D & E3\_CPAR & E3\_CPAR|ParisLille3D|s123|last & 123 & 50 & final & 0.8856 & 0.8199 & 0.9847 & EXPLORATORY \\
+ParisLille3D & E4\_Rule & E4\_Rule|ParisLille3D|s2027|last & 2027 & 50 & final & 0.8852 & 0.8191 & 0.9846 & EXPLORATORY \\
+ParisLille3D & E4\_LG\_CPAR & E4\_LG\_CPAR|ParisLille3D|s2027|best & 2027 & 22 & validation\_best & 0.8834 & 0.8178 & 0.9844 & EXPLORATORY \\
+ParisLille3D & E5\_Dynamic & E5\_Dynamic|ParisLille3D|s42|best & 42 & 22 & validation\_best & 0.8814 & 0.8154 & 0.9841 & EXPLORATORY \\
+ParisLille3D & E6\_Dynamic\_Rule & E6\_Dynamic\_Rule|ParisLille3D|s123|epoch050 & 123 & 50 & epoch\_050 & 0.8837 & 0.8175 & 0.9844 & EXPLORATORY \\
+ParisLille3D & E6\_Dynamic\_LG & E6\_Dynamic\_LG|ParisLille3D|s123|epoch050 & 123 & 50 & epoch\_050 & 0.8837 & 0.8178 & 0.9845 & EXPLORATORY \\
+ParisLille3D & E1\_gated & E1|ParisLille3D|s2027|best & 2027 & 6 & validation\_best & 0.8831 & 0.8171 & 0.9846 & EXPLORATORY \\
+ParisLille3D & E2\_CrossFit & E2\_CrossFit|ParisLille3D|s42|best & 42 & 21 & validation\_best & 0.8860 & 0.8202 & 0.9847 & EXPLORATORY \\
+\bottomrule
+\end{tabular}
+\end{table}

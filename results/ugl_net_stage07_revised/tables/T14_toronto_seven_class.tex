@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Toronto-3D diagnostics: 7-class mean excluding Road\_marking (\%)}
+\label{tab:T14_toronto_seven_class}
+\begin{tabular}{llllllll}
+\toprule
+method & mIoU\_8 & mIoU\_7\_excl\_Road\_marking & Road\_IoU & Road\_marking\_IoU & OA & net\_points\_Road<->Road\_marking & net\_points\_all\_pairs \\
+\midrule
+E0 & 76.6590 & 86.9710 & 92.9733 & 4.4752 & 93.7703 & -- & -- \\
+E2 & 77.88 ± 0.03 & 87.39 ± 0.03 & 92.06 ± 0.10 & 11.33 ± 0.20 & 93.31 ± 0.07 & -22479.0000 & -18320.0000 \\
+E3-CPAR & 77.85 ± 0.01 & 87.33 ± 0.05 & 91.96 ± 0.29 & 11.48 ± 0.33 & 93.24 ± 0.20 & -24897.0000 & -21184.0000 \\
+E4-Rule & 77.85 ± 0.01 & 87.29 ± 0.08 & 91.83 ± 0.25 & 11.73 ± 0.66 & 93.15 ± 0.17 & -27994.0000 & -24556.0000 \\
+E4-LG-CPAR & 77.88 ± 0.04 & 87.37 ± 0.07 & 91.98 ± 0.28 & 11.40 ± 0.55 & 93.26 ± 0.18 & -24554.0000 & -20371.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

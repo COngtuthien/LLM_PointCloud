@@ -1,0 +1,473 @@
+{
+  "schema_version": "cpar_feature_groups_v1",
+  "dataset": "Toronto3D",
+  "context_schema": "ugl_context_cache_v1",
+  "n_columns": 66,
+  "n_groups": 10,
+  "group_ids": [
+    "linearity",
+    "planarity",
+    "scattering",
+    "orientation",
+    "local_extent",
+    "density",
+    "local_vertical_offset",
+    "column_height",
+    "semantic_context",
+    "candidate_support"
+  ],
+  "groups": [
+    {
+      "id": "linearity",
+      "source": "geometry",
+      "math": "(l1 - l2) / l1 of the covariance eigenvalues of the k nearest voxels",
+      "physical": "how line-like / elongated the local structure is (wires, thin poles)",
+      "units": "dimensionless [0,1]",
+      "columns": [
+        0,
+        16
+      ],
+      "column_names": [
+        "g16_linearity",
+        "g32_linearity"
+      ],
+      "neighbourhood_scales": [
+        "k=16",
+        "k=32"
+      ],
+      "normalisation": "training-split z-score (outputs/ugl_net/normalization/<ds>.npz), clip +-8",
+      "missing_values": "non-finite descriptors were replaced by 0 when the cache was built (counted in the cache manifest); no other missing values"
+    },
+    {
+      "id": "planarity",
+      "source": "geometry",
+      "math": "(l2 - l3) / l1",
+      "physical": "how flat / surface-like the local structure is (ground, facades, car bodies)",
+      "units": "dimensionless [0,1]",
+      "columns": [
+        1,
+        17
+      ],
+      "column_names": [
+        "g16_planarity",
+        "g32_planarity"
+      ],
+      "neighbourhood_scales": [
+        "k=16",
+        "k=32"
+      ],
+      "normalisation": "training-split z-score (outputs/ugl_net/normalization/<ds>.npz), clip +-8",
+      "missing_values": "non-finite descriptors were replaced by 0 when the cache was built (counted in the cache manifest); no other missing values"
+    },
+    {
+      "id": "scattering",
+      "source": "geometry",
+      "math": "scattering l3/l1, omnivariance (e1 e2 e3)^(1/3), eigenentropy -sum e ln e, change of curvature e3",
+      "physical": "volumetric, irregular spread of points (foliage, people, clutter)",
+      "units": "dimensionless",
+      "columns": [
+        2,
+        3,
+        4,
+        5,
+        18,
+        19,
+        20,
+        21
+      ],
+      "column_names": [
+        "g16_scattering",
+        "g16_omnivariance",
+        "g16_eigenentropy",
+        "g16_curvature_change",
+        "g32_scattering",
+        "g32_omnivariance",
+        "g32_eigenentropy",
+        "g32_curvature_change"
+      ],
+      "neighbourhood_scales": [
+        "k=16",
+        "k=32"
+      ],
+      "normalisation": "training-split z-score (outputs/ugl_net/normalization/<ds>.npz), clip +-8",
+      "missing_values": "non-finite descriptors were replaced by 0 when the cache was built (counted in the cache manifest); no other missing values"
+    },
+    {
+      "id": "orientation",
+      "source": "geometry",
+      "math": "verticality 1 - |n_z| (normal = eigenvector of l3) and |v1_z| (principal axis)",
+      "physical": "whether local surfaces are vertical/horizontal and whether the dominant direction is vertical",
+      "units": "dimensionless [0,1]",
+      "columns": [
+        6,
+        7,
+        22,
+        23
+      ],
+      "column_names": [
+        "g16_verticality",
+        "g16_principal_vertical",
+        "g32_verticality",
+        "g32_principal_vertical"
+      ],
+      "neighbourhood_scales": [
+        "k=16",
+        "k=32"
+      ],
+      "normalisation": "training-split z-score (outputs/ugl_net/normalization/<ds>.npz), clip +-8",
+      "missing_values": "non-finite descriptors were replaced by 0 when the cache was built (counted in the cache manifest); no other missing values"
+    },
+    {
+      "id": "local_extent",
+      "source": "geometry",
+      "math": "log sqrt(l1), log sqrt(l2), log sqrt(l3)",
+      "physical": "size of the local neighbourhood along its three principal directions (thickness across the thinnest direction)",
+      "units": "log metres",
+      "columns": [
+        8,
+        9,
+        10,
+        24,
+        25,
+        26
+      ],
+      "column_names": [
+        "g16_log_ext1",
+        "g16_log_ext2",
+        "g16_log_ext3",
+        "g32_log_ext1",
+        "g32_log_ext2",
+        "g32_log_ext3"
+      ],
+      "neighbourhood_scales": [
+        "k=16",
+        "k=32"
+      ],
+      "normalisation": "training-split z-score (outputs/ugl_net/normalization/<ds>.npz), clip +-8",
+      "missing_values": "non-finite descriptors were replaced by 0 when the cache was built (counted in the cache manifest); no other missing values"
+    },
+    {
+      "id": "density",
+      "source": "geometry",
+      "math": "log distance to the k-th neighbour, log mean neighbour distance, log voxel count in the 2 m xy column",
+      "physical": "local sampling density / point spacing (depends on range to the scanner and on surface orientation)",
+      "units": "log metres, log count",
+      "columns": [
+        11,
+        12,
+        27,
+        28,
+        35
+      ],
+      "column_names": [
+        "g16_log_radius",
+        "g16_log_mean_dist",
+        "g32_log_radius",
+        "g32_log_mean_dist",
+        "col2_log_count"
+      ],
+      "neighbourhood_scales": [
+        "k=16",
+        "k=32",
+        "2 m column"
+      ],
+      "normalisation": "training-split z-score (outputs/ugl_net/normalization/<ds>.npz), clip +-8",
+      "missing_values": "non-finite descriptors were replaced by 0 when the cache was built (counted in the cache manifest); no other missing values"
+    },
+    {
+      "id": "local_vertical_offset",
+      "source": "geometry",
+      "math": "z - min z, max z - z, z - mean z within the k nearest voxels",
+      "physical": "vertical position of a point inside its small neighbourhood (top / bottom / middle of a local structure)",
+      "units": "metres",
+      "columns": [
+        13,
+        14,
+        15,
+        29,
+        30,
+        31
+      ],
+      "column_names": [
+        "g16_z_above_min",
+        "g16_z_below_max",
+        "g16_z_minus_mean",
+        "g32_z_above_min",
+        "g32_z_below_max",
+        "g32_z_minus_mean"
+      ],
+      "neighbourhood_scales": [
+        "k=16",
+        "k=32"
+      ],
+      "normalisation": "training-split z-score (outputs/ugl_net/normalization/<ds>.npz), clip +-8",
+      "missing_values": "non-finite descriptors were replaced by 0 when the cache was built (counted in the cache manifest); no other missing values"
+    },
+    {
+      "id": "column_height",
+      "source": "geometry",
+      "math": "z - min z and max z - z in the 2 m xy column, z - min z in the 5 m xy column",
+      "physical": "elevation above the lowest point of the surrounding vertical column (approx. height above ground) and distance below the highest point",
+      "units": "metres",
+      "columns": [
+        32,
+        33,
+        34
+      ],
+      "column_names": [
+        "col2_z_above_min",
+        "col2_z_below_max",
+        "col5_z_above_min"
+      ],
+      "neighbourhood_scales": [
+        "2 m column",
+        "5 m column"
+      ],
+      "normalisation": "training-split z-score (outputs/ugl_net/normalization/<ds>.npz), clip +-8",
+      "missing_values": "non-finite descriptors were replaced by 0 when the cache was built (counted in the cache manifest); no other missing values"
+    },
+    {
+      "id": "semantic_context",
+      "source": "prediction",
+      "math": "mean predicted class-probability vector of the 16 / 32 nearest other voxels (frozen backbone)",
+      "physical": "which classes the frozen model predicts in the surrounding neighbourhood",
+      "units": "probabilities",
+      "columns": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "column_names": [
+        "s16_meanprob_Road",
+        "s16_meanprob_Road_marking",
+        "s16_meanprob_Natural",
+        "s16_meanprob_Building",
+        "s16_meanprob_Utility_line",
+        "s16_meanprob_Pole",
+        "s16_meanprob_Car",
+        "s16_meanprob_Fence",
+        "s32_meanprob_Road",
+        "s32_meanprob_Road_marking",
+        "s32_meanprob_Natural",
+        "s32_meanprob_Building",
+        "s32_meanprob_Utility_line",
+        "s32_meanprob_Pole",
+        "s32_meanprob_Car",
+        "s32_meanprob_Fence"
+      ],
+      "neighbourhood_scales": [
+        "k=16",
+        "k=32"
+      ],
+      "normalisation": "training-split z-score (outputs/ugl_net/normalization/<ds>.npz), clip +-8",
+      "missing_values": "non-finite descriptors were replaced by 0 when the cache was built (counted in the cache manifest); no other missing values"
+    },
+    {
+      "id": "candidate_support",
+      "source": "prediction",
+      "math": "fraction of the 16 / 32 neighbours predicted as the centre's top-1 / top-2 class and their mean probability of top-1 / top-2",
+      "physical": "how strongly the neighbourhood supports each of the two candidate classes",
+      "units": "fractions / probabilities",
+      "columns": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "column_names": [
+        "s16_agree_top1",
+        "s16_agree_top2",
+        "s16_support_top1",
+        "s16_support_top2",
+        "s32_agree_top1",
+        "s32_agree_top2",
+        "s32_support_top1",
+        "s32_support_top2"
+      ],
+      "neighbourhood_scales": [
+        "k=16",
+        "k=32"
+      ],
+      "normalisation": "training-split z-score (outputs/ugl_net/normalization/<ds>.npz), clip +-8",
+      "missing_values": "non-finite descriptors were replaced by 0 when the cache was built (counted in the cache manifest); no other missing values"
+    }
+  ],
+  "unmodulated": {
+    "id": "unmodulated_control",
+    "columns": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "column_names": [
+      "s32_mean_entropy_norm",
+      "s16_mean_margin",
+      "c_p_top1",
+      "c_p_top2",
+      "c_margin",
+      "c_entropy_norm"
+    ],
+    "reason": "prediction confidence / uncertainty controls keep their E2 role (weight 1)"
+  },
+  "column_group": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    6,
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    5,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "column_names": [
+    "g16_linearity",
+    "g16_planarity",
+    "g16_scattering",
+    "g16_omnivariance",
+    "g16_eigenentropy",
+    "g16_curvature_change",
+    "g16_verticality",
+    "g16_principal_vertical",
+    "g16_log_ext1",
+    "g16_log_ext2",
+    "g16_log_ext3",
+    "g16_log_radius",
+    "g16_log_mean_dist",
+    "g16_z_above_min",
+    "g16_z_below_max",
+    "g16_z_minus_mean",
+    "g32_linearity",
+    "g32_planarity",
+    "g32_scattering",
+    "g32_omnivariance",
+    "g32_eigenentropy",
+    "g32_curvature_change",
+    "g32_verticality",
+    "g32_principal_vertical",
+    "g32_log_ext1",
+    "g32_log_ext2",
+    "g32_log_ext3",
+    "g32_log_radius",
+    "g32_log_mean_dist",
+    "g32_z_above_min",
+    "g32_z_below_max",
+    "g32_z_minus_mean",
+    "col2_z_above_min",
+    "col2_z_below_max",
+    "col5_z_above_min",
+    "col2_log_count",
+    "s16_meanprob_Road",
+    "s16_meanprob_Road_marking",
+    "s16_meanprob_Natural",
+    "s16_meanprob_Building",
+    "s16_meanprob_Utility_line",
+    "s16_meanprob_Pole",
+    "s16_meanprob_Car",
+    "s16_meanprob_Fence",
+    "s32_meanprob_Road",
+    "s32_meanprob_Road_marking",
+    "s32_meanprob_Natural",
+    "s32_meanprob_Building",
+    "s32_meanprob_Utility_line",
+    "s32_meanprob_Pole",
+    "s32_meanprob_Car",
+    "s32_meanprob_Fence",
+    "s16_agree_top1",
+    "s16_agree_top2",
+    "s16_support_top1",
+    "s16_support_top2",
+    "s32_agree_top1",
+    "s32_agree_top2",
+    "s32_support_top1",
+    "s32_support_top2",
+    "s32_mean_entropy_norm",
+    "s16_mean_margin",
+    "c_p_top1",
+    "c_p_top2",
+    "c_margin",
+    "c_entropy_norm"
+  ],
+  "neighbourhoods_k": [
+    16,
+    32
+  ],
+  "schema_sha256": "ac840b0cc0b4b1774c5df4417223325b3b4627733aabb480b4a4efcad1bbba66"
+}

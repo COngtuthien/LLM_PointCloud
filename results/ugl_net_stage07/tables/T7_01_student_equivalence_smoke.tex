@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{E3 / E2-Smooth student equivalence and GPU smoke tests (SYNTHETIC teacher cache)}
+\label{tab:T7_01_student_equivalence_smoke}
+\begin{tabular}{llllllll}
+\toprule
+dataset & experiment & trainable\_parameters & E2\_trainable\_parameters & identical\_initial\_state\_to\_E2 & interrupt\_resume & loss\_finite & kd\_weighted\_loss\_share\_ep1 (synthetic cache) \\
+\midrule
+Toronto-3D & E3 & 108865 & 108865 & True & INTERRUPTED\_RESUMABLE -> COMPLETED & True & 0.3016 \\
+Toronto-3D & E2\_Smooth & 108865 & 108865 & True & INTERRUPTED\_RESUMABLE -> COMPLETED & True & 0.3014 \\
+Toronto-3D & E3 (KD weight 0) vs E2 & 108865 & 108865 & True & max |loss diff| 0.0, max |weight diff| 0.0, identical weights True & True & 0.0000 \\
+Paris-Lille-3D & E3 & 109153 & 109153 & True & INTERRUPTED\_RESUMABLE -> COMPLETED & True & 0.6100 \\
+Paris-Lille-3D & E2\_Smooth & 109153 & 109153 & True & INTERRUPTED\_RESUMABLE -> COMPLETED & True & 0.6083 \\
+Paris-Lille-3D & E3 (KD weight 0) vs E2 & 109153 & 109153 & True & max |loss diff| 0.0, max |weight diff| 0.0, identical weights True & True & 0.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

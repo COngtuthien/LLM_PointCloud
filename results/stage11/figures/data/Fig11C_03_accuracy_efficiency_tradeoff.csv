@@ -1,0 +1,13 @@
+panel,series,x,y,err,xlabel,ylabel,logx,logy
+Toronto-3D,PointNet++ MSG,110.251,1.0002700542926697,0.21302018978965523,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Toronto-3D,DGCNN,143.147,1.1066405593924282,0.29379863293946645,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Toronto-3D,RandLA-Net,114.475,0.2853566143691884,0.3495871810174136,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Toronto-3D,KPConv,110.251,1.5259453007224124,0.3859098420802978,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Toronto-3D,PTv3,118.571,0.6541204836982284,0.35762412310672864,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Toronto-3D,LitePT,119.595,0.2664006493248346,0.07402869472558489,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Paris-Lille-3D,PointNet++ MSG,110.539,2.246750454440024,0.8477392755252527,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Paris-Lille-3D,DGCNN,143.435,3.527899492824904,0.7640386067421429,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Paris-Lille-3D,RandLA-Net,114.763,0.9430099091353469,0.37483338791796234,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Paris-Lille-3D,KPConv,110.539,3.5934369338814887,0.9933823741751325,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Paris-Lille-3D,PTv3,118.859,2.3522759329642615,0.5143197150139212,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0
+Paris-Lille-3D,LitePT,119.883,1.511128244436751,0.8160540121052247,"Refinement-head parameters (thousands, incl. adapter)",Held-out delta mIoU (pp),0,0

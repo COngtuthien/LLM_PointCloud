@@ -1,0 +1,146 @@
+{
+  "amendment": "STAGE07_REVISED_ADAPTIVE_EXTENSION",
+  "recorded": "2026-12-13T08:56:15+07:00",
+  "timing": "requested and recorded AFTER Stage 07 Revised main training had completed (controller finished 2026-12-13T08:41:29+07:00); a protocol amendment made after training had started",
+  "status": "SUPPLEMENTARY \u2014 does not replace the frozen primary 50-epoch comparison",
+  "frozen_protocol_sha256": {
+    "sha256": "9deaa738be8bbdf8e35d7f01552ae2cadf5786babe985525e0d46516149873fa",
+    "remote_private_git_commit": "93a9517e78b64df8308577f7d8a5a861c6c180c2",
+    "time": "2026-12-13T07:05:37+07:00"
+  },
+  "frozen_files_modified": false,
+  "criteria": {
+    "min_epochs": 50,
+    "initial_max_epochs": 100,
+    "absolute_max_epochs": 200,
+    "early_stopping": {
+      "enabled": true,
+      "monitor": "val_miou",
+      "mode": "max",
+      "patience": 20,
+      "min_delta": 0.001
+    },
+    "extension_at_100": {
+      "enabled": true,
+      "check_epoch": 100,
+      "recent_window": 10,
+      "minimum_recent_gain": 0.001
+    },
+    "scheduler": {
+      "name": "cosine",
+      "horizon_epochs": 200,
+      "min_lr": 1e-05,
+      "unit": "epoch"
+    },
+    "resume_from": "latest complete checkpoint (last.pth), never best.pth; optimizer/RNG/controller restored; lr is a pure function of the epoch (cosine, horizon 200) so it is not reset; sampler indices are a pure function of (seed, epoch)"
+  },
+  "scheduler_compatible": true,
+  "runs_inspected": 24,
+  "runs_to_extend": [],
+  "incompatible_runs": [],
+  "decision_counts": {
+    "NO_EXTENSION_EARLY_STOPPED_AT_50": 24
+  },
+  "replay_matches_original_controller": true,
+  "training_launched": false,
+  "api_requests": 0,
+  "heldout_evaluated": false,
+  "checkpoint_hashes": {
+    "E2 (historical)|Toronto-3D|42": {
+      "last": "b4efaf9a3d6eb56394d742422da68d4340e7b87203b18827b5deee1dcd65ce33",
+      "best": "093a3177227b7a8d22a0e7ac3795d82c8b9ccd4d53f3269a2411244e30bd107a"
+    },
+    "E2 (historical)|Toronto-3D|123": {
+      "last": "80eb8866f05507cb11a25d49783423e2828204a6cea6dfe98a564efb6571df8a",
+      "best": "ac6a8fbbfa44fed32767adb290a8e8f0ac08b29fbe825f78c644a50a12572960"
+    },
+    "E2 (historical)|Toronto-3D|2027": {
+      "last": "5bd9cd99bc6a6917f15606ac4ac6835fdce7b778719d137a341959f9bf4b36b1",
+      "best": "741962a4ae319540dd9b1ce09602e4b29d688b01a98412c61f8e2cc17132eca8"
+    },
+    "E2 (historical)|Paris-Lille-3D|42": {
+      "last": "63363d0e553d37c6cd62f7e1a2ca68ba4295b62aceeb9c619706a4221fef8625",
+      "best": "09cb1f60aba15dd25868f747f2fada8f2190e140d38637777b947a4896d432c2"
+    },
+    "E2 (historical)|Paris-Lille-3D|123": {
+      "last": "f91d306669c9a0dbe43a5c960e0b00ac68bcc7110b1864fbf6b6c7cff7967eb3",
+      "best": "6e29f1af01e45dd709d77a51938606b1793a60eab7cde5480d3ab0055418eaad"
+    },
+    "E2 (historical)|Paris-Lille-3D|2027": {
+      "last": "141ca3cb50fab3a0bb4538302cf5b0408e5ed9dd6cabbc8d43508ab21239feb5",
+      "best": "ca87e9e183015d47dda47134ed3bc143708df5083a9315ea3fa1401b1ebb3d36"
+    },
+    "E3-CPAR|Toronto-3D|42": {
+      "last": "f930120b12d275d5f986b5ee5d331e8a00d5e912f6f02d88e0f9a8c3ed9766e5",
+      "best": "4e8b5083d452b1ccb961939750c696f0692cb85748f8881a62b1c89e7ac0285d"
+    },
+    "E3-CPAR|Toronto-3D|123": {
+      "last": "da604f40433bf5ecb01eaa180629b642d75e8502c7763e8e4753f8dff15f23ed",
+      "best": "87292851723961c356182e2331299a42919caac721e8cf059b96d546275ea6f3"
+    },
+    "E3-CPAR|Toronto-3D|2027": {
+      "last": "64b39ef78f9b7c8a3eb94eb331f6b32208b942ce0190d4b7fa94f9d2ff05dac2",
+      "best": "e7e10d82faf1c260502dfdad4ec411308cfa945d7991564ad97b68efa6177639"
+    },
+    "E3-CPAR|Paris-Lille-3D|42": {
+      "last": "966e0840de9df3122e176b6075371099edba4d027554997d2200739e4e012e77",
+      "best": "4f7ae45714b9e42cdbd62e7f439eff7dbc19fe98283c65d92890220628517e3a"
+    },
+    "E3-CPAR|Paris-Lille-3D|123": {
+      "last": "a63539d46be0b11951dedb1c70b94eb66714f4e42e3bc7872abec2435ec09dc3",
+      "best": "2dea9b8d3932b72c9e9c6993dde7de3af2f021aac6a9d2e54508048629468aa1"
+    },
+    "E3-CPAR|Paris-Lille-3D|2027": {
+      "last": "74ce18556b66bf9ecdcee1ecda459b5a59bdfa77358802e84f5205cadaea3918",
+      "best": "127f6fe3d1f59b7d60e63a792925d619acc6a04bff240e72f6740feb218b36e7"
+    },
+    "E4-Rule|Toronto-3D|42": {
+      "last": "cda4803c64d8596ca87e7217fdf77b73fffe4856dc2d2a53215e7a641c5362cf",
+      "best": "4066a2bf993870e31b1f033894333a64a34f439a40007fed8f42025bb86d8266"
+    },
+    "E4-Rule|Toronto-3D|123": {
+      "last": "5a33777ad747ff4f4d3bd091124d50c53a4b181903987b53f4d87a9d9dd67942",
+      "best": "ff4b917b9da968e4411974ea6dc4057dac309803fbff144a994ae952173df5fc"
+    },
+    "E4-Rule|Toronto-3D|2027": {
+      "last": "6b5170a443d6ded2825b6a89a85aea47e596ed7492c9ce95e539b30d9082a694",
+      "best": "8d93efd938f65a25419e9894d1f5f48b1533ac8f67e5e850e07f5cd820e198c5"
+    },
+    "E4-Rule|Paris-Lille-3D|42": {
+      "last": "61eb7b83d303cb7b450018662fefe15f7a307a8d61ca925fcba58bb4daaf583e",
+      "best": "d8e109a7d876fc93fbf0f64a000a63be6c4241dc2d7f756a3e8cabbb7b36ed5f"
+    },
+    "E4-Rule|Paris-Lille-3D|123": {
+      "last": "a514aa2ee2644856cd0116d9d9dc2be4f0fcc4af218e2aba5dd2af717fca8890",
+      "best": "911ec6a3edb500788b339c24e03a052f6c18e7c7c192a1a886e29a7db43cbe61"
+    },
+    "E4-Rule|Paris-Lille-3D|2027": {
+      "last": "579c5bd1d32917abc442342882a7dada87994d6961ebc387c10664e90b4cce56",
+      "best": "3be0024e07cfa8abcfcbb8923d0ba5ec7013999c7d319eeeb11f3826a52ef710"
+    },
+    "E4-LG-CPAR|Toronto-3D|42": {
+      "last": "691d0128524d4e654c20b1606c6883d6f78fc34795d326b02db39547b0560420",
+      "best": "c73fd540578bbf76beb941ecbf89b3c989f40388ee091a42310e4357d128fd5c"
+    },
+    "E4-LG-CPAR|Toronto-3D|123": {
+      "last": "2d337cbe8a1e4e9d5fb16e7f3a0f05ece6b4f1e16972ae0eb96468ba850f1dc1",
+      "best": "4b1c8d04e0f733c12dc403c122617fb6122226401a8f3eb06fbe2892bb44ce99"
+    },
+    "E4-LG-CPAR|Toronto-3D|2027": {
+      "last": "c82ad9cd59c0bbebc42d6b675e615fcabeca3fecc6e81867a4a6207a362d752e",
+      "best": "a9d142a88a99c1078db8af160e9f38425b824beb4e3bf9be6bb5bd3e9dfedc1b"
+    },
+    "E4-LG-CPAR|Paris-Lille-3D|42": {
+      "last": "0ef55a307970ae8fab853ecdca93030a55420746a371ba907de739056784f17e",
+      "best": "4b8845539a2030a5262f532f07912806e39f0b273f3b2a4b5c8f1f19d4b4576f"
+    },
+    "E4-LG-CPAR|Paris-Lille-3D|123": {
+      "last": "ba4a0ffa7b734f3c6c862ca74f982fc4771ef69a7c3ff006540480d87882a810",
+      "best": "847d922eb899017414a3221dab437f9a713171e9e0d77cfd2f13d0cdb78f103d"
+    },
+    "E4-LG-CPAR|Paris-Lille-3D|2027": {
+      "last": "2f471bd66b46ff93c5badef56fa5e1bf4f65a9c7ba9457a27d563854ad182e3c",
+      "best": "c1e56b26f83958a159d00cf862fc049b68e3278cc950e26b2464b8bb43386230"
+    }
+  }
+}

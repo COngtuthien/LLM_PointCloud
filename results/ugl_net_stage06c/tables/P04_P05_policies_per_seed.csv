@@ -1,0 +1,523 @@
+dataset,role,policy,threshold,band,seed,n,accuracy,I2C_vs_E0,C2I_vs_E0,net_corrected_vs_E0,teacher_usage_rate,overrides_of_E2,beneficial_overrides,harmful_overrides,net_vs_E2,beneficial_override_rate,harmful_override_rate
+ParisLille3D,pilot_label_balanced,E0 (Top-1),,,-,50,0.5,0,0,0,,,,,,,
+ParisLille3D,pilot_label_balanced,historical teacher (abstain -> Top-1),,,-,50,0.68,10,1,9,,,,,,,
+ParisLille3D,pilot_label_balanced,"probability-only, matched count",,,-,50,0.6,8,3,5,,,,,,,
+ParisLille3D,pilot_label_balanced,E2 conditional,,,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-0: E2 fallback,,,42,50,0.88,21,2,19,0.52,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.6,,42,50,0.88,21,2,19,0.52,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.6,,42,50,0.88,21,2,19,0.12,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,42,50,0.94,24,2,22,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.7,,42,50,0.88,21,2,19,0.52,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.7,,42,50,0.88,21,2,19,0.12,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,42,50,0.94,24,2,22,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.8,,42,50,0.88,21,2,19,0.48,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.8,,42,50,0.88,21,2,19,0.12,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,42,50,0.94,24,2,22,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.9,,42,50,0.94,23,1,22,0.32,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.9,,42,50,0.94,23,1,22,0.06,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,42,50,0.94,24,2,22,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.95,,42,50,0.94,23,1,22,0.2,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.95,,42,50,0.94,23,1,22,0.06,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,42,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,42,50,0.94,24,2,22,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_label_balanced,E2 5 % gate (deployment convention),,,42,50,0.92,23,2,21,,,,,,,
+ParisLille3D,pilot_label_balanced,E2 conditional,,,123,50,0.9,22,2,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-0: E2 fallback,,,123,50,0.86,20,2,18,0.52,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.6,,123,50,0.86,20,2,18,0.52,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.6,,123,50,0.86,20,2,18,0.12,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,123,50,0.9,22,2,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,123,50,0.88,21,2,19,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,123,50,0.88,21,2,19,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.7,,123,50,0.86,20,2,18,0.52,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.7,,123,50,0.86,20,2,18,0.12,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,123,50,0.9,22,2,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,123,50,0.88,21,2,19,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,123,50,0.88,21,2,19,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.8,,123,50,0.86,20,2,18,0.48,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.8,,123,50,0.86,20,2,18,0.12,6.0,2.0,4.0,-2.0,0.3333333333333333,0.6666666666666666
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,123,50,0.9,22,2,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,123,50,0.88,21,2,19,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,123,50,0.88,21,2,19,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.9,,123,50,0.9,21,1,20,0.32,2.0,1.0,1.0,0.0,0.5,0.5
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.9,,123,50,0.9,21,1,20,0.04,2.0,1.0,1.0,0.0,0.5,0.5
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,123,50,0.9,22,2,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,123,50,0.9,22,2,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,123,50,0.9,22,2,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.95,,123,50,0.9,21,1,20,0.2,2.0,1.0,1.0,0.0,0.5,0.5
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.95,,123,50,0.9,21,1,20,0.04,2.0,1.0,1.0,0.0,0.5,0.5
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,123,50,0.9,22,2,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,123,50,0.9,22,2,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,123,50,0.9,22,2,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,E2 5 % gate (deployment convention),,,123,50,0.9,22,2,20,,,,,,,
+ParisLille3D,pilot_label_balanced,E2 conditional,,,2027,50,0.98,25,1,24,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-0: E2 fallback,,,2027,50,0.92,22,1,21,0.52,5.0,1.0,4.0,-3.0,0.2,0.8
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.6,,2027,50,0.92,22,1,21,0.52,5.0,1.0,4.0,-3.0,0.2,0.8
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.6,,2027,50,0.92,22,1,21,0.1,5.0,1.0,4.0,-3.0,0.2,0.8
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,2027,50,1.0,25,0,25,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,2027,50,1.0,25,0,25,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,2027,50,0.98,24,0,24,0.04,2.0,1.0,1.0,0.0,0.5,0.5
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.7,,2027,50,0.92,22,1,21,0.52,5.0,1.0,4.0,-3.0,0.2,0.8
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.7,,2027,50,0.92,22,1,21,0.1,5.0,1.0,4.0,-3.0,0.2,0.8
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,2027,50,1.0,25,0,25,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,2027,50,1.0,25,0,25,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,2027,50,0.98,24,0,24,0.04,2.0,1.0,1.0,0.0,0.5,0.5
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.8,,2027,50,0.9,22,2,20,0.48,4.0,0.0,4.0,-4.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.8,,2027,50,0.9,22,2,20,0.08,4.0,0.0,4.0,-4.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,2027,50,0.98,25,1,24,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,2027,50,0.98,25,1,24,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,2027,50,0.96,24,1,23,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.9,,2027,50,0.96,24,1,23,0.32,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.9,,2027,50,0.96,24,1,23,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,2027,50,0.98,25,1,24,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,2027,50,0.98,25,1,24,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,2027,50,0.98,25,1,24,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-1: strength >= t,0.95,,2027,50,0.96,24,1,23,0.2,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.95,,2027,50,0.96,24,1,23,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,2027,50,0.98,25,1,24,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,2027,50,0.98,25,1,24,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,2027,50,0.98,25,1,24,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_label_balanced,E2 5 % gate (deployment convention),,,2027,50,0.98,25,1,24,,,,,,,
+ParisLille3D,pilot_natural,E0 (Top-1),,,-,167,0.7365269461077845,0,0,0,,,,,,,
+ParisLille3D,pilot_natural,historical teacher (abstain -> Top-1),,,-,167,0.7844311377245509,11,3,8,,,,,,,
+ParisLille3D,pilot_natural,"probability-only, matched count",,,-,167,0.718562874251497,7,10,-3,,,,,,,
+ParisLille3D,pilot_natural,E2 conditional,,,42,167,0.8862275449101796,29,4,25,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-0: E2 fallback,,,42,167,0.8622754491017964,27,6,21,0.6766467065868264,8.0,1.0,5.0,-4.0,0.125,0.625
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.6,,42,167,0.8622754491017964,27,6,21,0.6766467065868264,8.0,1.0,5.0,-4.0,0.125,0.625
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.6,,42,167,0.8622754491017964,27,6,21,0.04790419161676647,8.0,1.0,5.0,-4.0,0.125,0.625
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,42,167,0.8802395209580839,29,5,24,0.005988023952095809,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,42,167,0.8802395209580839,29,5,24,0.005988023952095809,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,42,167,0.874251497005988,28,5,23,0.011976047904191617,2.0,0.0,2.0,-2.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.7,,42,167,0.8622754491017964,27,6,21,0.6766467065868264,8.0,1.0,5.0,-4.0,0.125,0.625
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.7,,42,167,0.8622754491017964,27,6,21,0.04790419161676647,8.0,1.0,5.0,-4.0,0.125,0.625
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,42,167,0.8802395209580839,29,5,24,0.005988023952095809,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,42,167,0.8802395209580839,29,5,24,0.005988023952095809,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,42,167,0.874251497005988,28,5,23,0.011976047904191617,2.0,0.0,2.0,-2.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.8,,42,167,0.874251497005988,28,5,23,0.5988023952095808,5.0,1.0,3.0,-2.0,0.2,0.6
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.8,,42,167,0.874251497005988,28,5,23,0.029940119760479042,5.0,1.0,3.0,-2.0,0.2,0.6
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,42,167,0.8862275449101796,29,4,25,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,42,167,0.8862275449101796,29,4,25,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,42,167,0.8802395209580839,28,4,24,0.005988023952095809,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.9,,42,167,0.8802395209580839,29,5,24,0.40718562874251496,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.9,,42,167,0.8802395209580839,29,5,24,0.005988023952095809,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,42,167,0.8862275449101796,29,4,25,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,42,167,0.8862275449101796,29,4,25,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,42,167,0.8862275449101796,29,4,25,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.95,,42,167,0.8862275449101796,29,4,25,0.33532934131736525,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.95,,42,167,0.8862275449101796,29,4,25,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,42,167,0.8862275449101796,29,4,25,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,42,167,0.8862275449101796,29,4,25,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,42,167,0.8862275449101796,29,4,25,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,E2 5 % gate (deployment convention),,,42,167,0.8862275449101796,29,4,25,,,,,,,
+ParisLille3D,pilot_natural,E2 conditional,,,123,167,0.8562874251497006,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-0: E2 fallback,,,123,167,0.844311377245509,24,6,18,0.6766467065868264,10.0,3.0,5.0,-2.0,0.3,0.5
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.6,,123,167,0.844311377245509,24,6,18,0.6766467065868264,10.0,3.0,5.0,-2.0,0.3,0.5
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.6,,123,167,0.844311377245509,24,6,18,0.059880239520958084,10.0,3.0,5.0,-2.0,0.3,0.5
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,123,167,0.8562874251497006,24,4,20,0.011976047904191617,2.0,1.0,1.0,0.0,0.5,0.5
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,123,167,0.8622754491017964,25,4,21,0.017964071856287425,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,123,167,0.8682634730538922,25,3,22,0.023952095808383235,4.0,3.0,1.0,2.0,0.75,0.25
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.7,,123,167,0.844311377245509,24,6,18,0.6766467065868264,10.0,3.0,5.0,-2.0,0.3,0.5
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.7,,123,167,0.844311377245509,24,6,18,0.059880239520958084,10.0,3.0,5.0,-2.0,0.3,0.5
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,123,167,0.8562874251497006,24,4,20,0.011976047904191617,2.0,1.0,1.0,0.0,0.5,0.5
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,123,167,0.8622754491017964,25,4,21,0.017964071856287425,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,123,167,0.8682634730538922,25,3,22,0.023952095808383235,4.0,3.0,1.0,2.0,0.75,0.25
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.8,,123,167,0.8502994011976048,24,5,19,0.5988023952095808,6.0,2.0,3.0,-1.0,0.3333333333333333,0.5
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.8,,123,167,0.8502994011976048,24,5,19,0.03592814371257485,6.0,2.0,3.0,-1.0,0.3333333333333333,0.5
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,123,167,0.8562874251497006,24,4,20,0.011976047904191617,2.0,1.0,1.0,0.0,0.5,0.5
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,123,167,0.8562874251497006,24,4,20,0.011976047904191617,2.0,1.0,1.0,0.0,0.5,0.5
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,123,167,0.8622754491017964,24,3,21,0.017964071856287425,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.9,,123,167,0.8502994011976048,25,6,19,0.40718562874251496,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.9,,123,167,0.8502994011976048,25,6,19,0.005988023952095809,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,123,167,0.8562874251497006,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,123,167,0.8562874251497006,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,123,167,0.8562874251497006,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.95,,123,167,0.8562874251497006,25,5,20,0.33532934131736525,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.95,,123,167,0.8562874251497006,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,123,167,0.8562874251497006,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,123,167,0.8562874251497006,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,123,167,0.8562874251497006,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,E2 5 % gate (deployment convention),,,123,167,0.8562874251497006,25,5,20,,,,,,,
+ParisLille3D,pilot_natural,E2 conditional,,,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-0: E2 fallback,,,2027,167,0.8682634730538922,26,4,22,0.6766467065868264,7.0,1.0,5.0,-4.0,0.14285714285714285,0.7142857142857143
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.6,,2027,167,0.8682634730538922,26,4,22,0.6766467065868264,7.0,1.0,5.0,-4.0,0.14285714285714285,0.7142857142857143
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.6,,2027,167,0.8682634730538922,26,4,22,0.041916167664670656,7.0,1.0,5.0,-4.0,0.14285714285714285,0.7142857142857143
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,2027,167,0.8982035928143712,28,1,27,0.005988023952095809,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,2027,167,0.8982035928143712,28,1,27,0.005988023952095809,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,2027,167,0.8982035928143712,28,1,27,0.005988023952095809,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.7,,2027,167,0.8682634730538922,26,4,22,0.6766467065868264,7.0,1.0,5.0,-4.0,0.14285714285714285,0.7142857142857143
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.7,,2027,167,0.8682634730538922,26,4,22,0.041916167664670656,7.0,1.0,5.0,-4.0,0.14285714285714285,0.7142857142857143
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,2027,167,0.8982035928143712,28,1,27,0.005988023952095809,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,2027,167,0.8982035928143712,28,1,27,0.005988023952095809,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,2027,167,0.8982035928143712,28,1,27,0.005988023952095809,1.0,1.0,0.0,1.0,1.0,0.0
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.8,,2027,167,0.874251497005988,26,3,23,0.5988023952095808,4.0,0.0,3.0,-3.0,0.0,0.75
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.8,,2027,167,0.874251497005988,26,3,23,0.023952095808383235,4.0,0.0,3.0,-3.0,0.0,0.75
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.9,,2027,167,0.8862275449101796,27,2,25,0.40718562874251496,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.9,,2027,167,0.8862275449101796,27,2,25,0.005988023952095809,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-1: strength >= t,0.95,,2027,167,0.8922155688622755,27,1,26,0.33532934131736525,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.95,,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,2027,167,0.8922155688622755,27,1,26,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,pilot_natural,E2 5 % gate (deployment convention),,,2027,167,0.8922155688622755,27,1,26,,,,,,,
+ParisLille3D,prompt_development,E0 (Top-1),,,-,30,0.7333333333333333,0,0,0,,,,,,,
+ParisLille3D,prompt_development,historical teacher (abstain -> Top-1),,,-,30,0.6666666666666666,0,2,-2,,,,,,,
+ParisLille3D,prompt_development,"probability-only, matched count",,,-,30,0.6666666666666666,0,2,-2,,,,,,,
+ParisLille3D,prompt_development,E2 conditional,,,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-0: E2 fallback,,,42,30,0.7666666666666667,4,3,1,0.5333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.6,,42,30,0.7666666666666667,4,3,1,0.5333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.6,,42,30,0.7666666666666667,4,3,1,0.1,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,42,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.7,,42,30,0.7666666666666667,4,3,1,0.5333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.7,,42,30,0.7666666666666667,4,3,1,0.1,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,42,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.8,,42,30,0.8,5,3,2,0.5,2.0,0.0,2.0,-2.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.8,,42,30,0.8,5,3,2,0.06666666666666667,2.0,0.0,2.0,-2.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,42,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.9,,42,30,0.8333333333333334,5,2,3,0.4,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.9,,42,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,42,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.95,,42,30,0.8666666666666667,5,1,4,0.2,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.95,,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,42,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,E2 5 % gate (deployment convention),,,42,30,0.8666666666666667,5,1,4,,,,,,,
+ParisLille3D,prompt_development,E2 conditional,,,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-0: E2 fallback,,,123,30,0.7666666666666667,3,2,1,0.5333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.6,,123,30,0.7666666666666667,3,2,1,0.5333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.6,,123,30,0.7666666666666667,3,2,1,0.1,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.7,,123,30,0.7666666666666667,3,2,1,0.5333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.7,,123,30,0.7666666666666667,3,2,1,0.1,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.8,,123,30,0.8,4,2,2,0.5,2.0,0.0,2.0,-2.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.8,,123,30,0.8,4,2,2,0.06666666666666667,2.0,0.0,2.0,-2.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.9,,123,30,0.8333333333333334,4,1,3,0.4,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.9,,123,30,0.8333333333333334,4,1,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.95,,123,30,0.8666666666666667,4,0,4,0.2,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.95,,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,123,30,0.8666666666666667,4,0,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,E2 5 % gate (deployment convention),,,123,30,0.8666666666666667,4,0,4,,,,,,,
+ParisLille3D,prompt_development,E2 conditional,,,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-0: E2 fallback,,,2027,30,0.7666666666666667,4,3,1,0.5333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.6,,2027,30,0.7666666666666667,4,3,1,0.5333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.6,,2027,30,0.7666666666666667,4,3,1,0.1,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,2027,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,2027,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.7,,2027,30,0.7666666666666667,4,3,1,0.5333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.7,,2027,30,0.7666666666666667,4,3,1,0.1,3.0,0.0,3.0,-3.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,2027,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,2027,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.8,,2027,30,0.8,5,3,2,0.5,2.0,0.0,2.0,-2.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.8,,2027,30,0.8,5,3,2,0.06666666666666667,2.0,0.0,2.0,-2.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,2027,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,2027,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.9,,2027,30,0.8333333333333334,5,2,3,0.4,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.9,,2027,30,0.8333333333333334,5,2,3,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-1: strength >= t,0.95,,2027,30,0.8666666666666667,5,1,4,0.2,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-2: disagree & strength >= t,0.95,,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,2027,30,0.8666666666666667,5,1,4,0.0,0.0,0.0,0.0,0.0,,
+ParisLille3D,prompt_development,E2 5 % gate (deployment convention),,,2027,30,0.8666666666666667,5,1,4,,,,,,,
+Toronto3D,pilot_label_balanced,E0 (Top-1),,,-,50,0.5,0,0,0,,,,,,,
+Toronto3D,pilot_label_balanced,historical teacher (abstain -> Top-1),,,-,50,0.7,10,0,10,,,,,,,
+Toronto3D,pilot_label_balanced,"probability-only, matched count",,,-,50,0.5,5,5,0,,,,,,,
+Toronto3D,pilot_label_balanced,E2 conditional,,,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-0: E2 fallback,,,42,50,0.8,20,5,15,0.54,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.6,,42,50,0.8,20,5,15,0.54,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.6,,42,50,0.8,20,5,15,0.1,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,42,50,0.88,24,5,19,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.7,,42,50,0.8,20,5,15,0.54,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.7,,42,50,0.8,20,5,15,0.1,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,42,50,0.88,24,5,19,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.8,,42,50,0.82,21,5,16,0.44,4.0,0.0,4.0,-4.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.8,,42,50,0.82,21,5,16,0.08,4.0,0.0,4.0,-4.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.9,,42,50,0.86,23,5,18,0.18,2.0,0.0,2.0,-2.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.9,,42,50,0.86,23,5,18,0.04,2.0,0.0,2.0,-2.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.95,,42,50,0.88,24,5,19,0.1,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.95,,42,50,0.88,24,5,19,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,42,50,0.9,25,5,20,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,E2 5 % gate (deployment convention),,,42,50,0.9,25,5,20,,,,,,,
+Toronto3D,pilot_label_balanced,E2 conditional,,,123,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-0: E2 fallback,,,123,50,0.86,19,1,18,0.54,7.0,2.0,5.0,-3.0,0.2857142857142857,0.7142857142857143
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.6,,123,50,0.86,19,1,18,0.54,7.0,2.0,5.0,-3.0,0.2857142857142857,0.7142857142857143
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.6,,123,50,0.86,19,1,18,0.14,7.0,2.0,5.0,-3.0,0.2857142857142857,0.7142857142857143
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,123,50,0.96,24,1,23,0.04,2.0,2.0,0.0,2.0,1.0,0.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,123,50,0.94,23,1,22,0.06,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,123,50,0.92,22,1,21,0.08,4.0,2.0,2.0,0.0,0.5,0.5
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.7,,123,50,0.86,19,1,18,0.54,7.0,2.0,5.0,-3.0,0.2857142857142857,0.7142857142857143
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.7,,123,50,0.86,19,1,18,0.14,7.0,2.0,5.0,-3.0,0.2857142857142857,0.7142857142857143
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,123,50,0.96,24,1,23,0.04,2.0,2.0,0.0,2.0,1.0,0.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,123,50,0.94,23,1,22,0.06,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,123,50,0.92,22,1,21,0.08,4.0,2.0,2.0,0.0,0.5,0.5
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.8,,123,50,0.86,20,2,18,0.44,5.0,1.0,4.0,-3.0,0.2,0.8
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.8,,123,50,0.86,20,2,18,0.1,5.0,1.0,4.0,-3.0,0.2,0.8
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,123,50,0.94,24,2,22,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,123,50,0.94,24,2,22,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,123,50,0.92,23,2,21,0.04,2.0,1.0,1.0,0.0,0.5,0.5
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.9,,123,50,0.9,22,2,20,0.18,3.0,1.0,2.0,-1.0,0.3333333333333333,0.6666666666666666
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.9,,123,50,0.9,22,2,20,0.06,3.0,1.0,2.0,-1.0,0.3333333333333333,0.6666666666666666
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,123,50,0.94,24,2,22,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,123,50,0.94,24,2,22,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,123,50,0.94,24,2,22,0.02,1.0,1.0,0.0,1.0,1.0,0.0
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.95,,123,50,0.9,22,2,20,0.1,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.95,,123,50,0.9,22,2,20,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,123,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,123,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,123,50,0.92,23,2,21,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,E2 5 % gate (deployment convention),,,123,50,0.94,23,1,22,,,,,,,
+Toronto3D,pilot_label_balanced,E2 conditional,,,2027,50,1.0,25,0,25,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-0: E2 fallback,,,2027,50,0.9,20,0,20,0.54,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.6,,2027,50,0.9,20,0,20,0.54,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.6,,2027,50,0.9,20,0,20,0.1,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,2027,50,0.98,24,0,24,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,2027,50,0.98,24,0,24,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,2027,50,0.98,24,0,24,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.7,,2027,50,0.9,20,0,20,0.54,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.7,,2027,50,0.9,20,0,20,0.1,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,2027,50,0.98,24,0,24,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,2027,50,0.98,24,0,24,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,2027,50,0.98,24,0,24,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.8,,2027,50,0.92,21,0,21,0.44,4.0,0.0,4.0,-4.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.8,,2027,50,0.92,21,0,21,0.08,4.0,0.0,4.0,-4.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,2027,50,1.0,25,0,25,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,2027,50,1.0,25,0,25,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,2027,50,1.0,25,0,25,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.9,,2027,50,0.96,23,0,23,0.18,2.0,0.0,2.0,-2.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.9,,2027,50,0.96,23,0,23,0.04,2.0,0.0,2.0,-2.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,2027,50,1.0,25,0,25,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,2027,50,1.0,25,0,25,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,2027,50,1.0,25,0,25,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-1: strength >= t,0.95,,2027,50,0.98,24,0,24,0.1,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-2: disagree & strength >= t,0.95,,2027,50,0.98,24,0,24,0.02,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,2027,50,1.0,25,0,25,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,2027,50,1.0,25,0,25,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,2027,50,1.0,25,0,25,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_label_balanced,E2 5 % gate (deployment convention),,,2027,50,1.0,25,0,25,,,,,,,
+Toronto3D,pilot_natural,E0 (Top-1),,,-,170,0.47058823529411764,0,0,0,,,,,,,
+Toronto3D,pilot_natural,historical teacher (abstain -> Top-1),,,-,170,0.5588235294117647,19,4,15,,,,,,,
+Toronto3D,pilot_natural,"probability-only, matched count",,,-,170,0.4764705882352941,14,13,1,,,,,,,
+Toronto3D,pilot_natural,E2 conditional,,,42,170,0.7294117647058823,51,7,44,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-0: E2 fallback,,,42,170,0.6764705882352942,44,9,35,0.4588235294117647,14.0,1.0,10.0,-9.0,0.07142857142857142,0.7142857142857143
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.6,,42,170,0.6764705882352942,44,9,35,0.4588235294117647,14.0,1.0,10.0,-9.0,0.07142857142857142,0.7142857142857143
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.6,,42,170,0.6764705882352942,44,9,35,0.08235294117647059,14.0,1.0,10.0,-9.0,0.07142857142857142,0.7142857142857143
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,42,170,0.7294117647058823,51,7,44,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,42,170,0.7235294117647059,50,7,43,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,42,170,0.7294117647058823,50,6,44,0.011764705882352941,2.0,1.0,1.0,0.0,0.5,0.5
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.7,,42,170,0.6764705882352942,44,9,35,0.4588235294117647,14.0,1.0,10.0,-9.0,0.07142857142857142,0.7142857142857143
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.7,,42,170,0.6764705882352942,44,9,35,0.08235294117647059,14.0,1.0,10.0,-9.0,0.07142857142857142,0.7142857142857143
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,42,170,0.7294117647058823,51,7,44,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,42,170,0.7235294117647059,50,7,43,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,42,170,0.7294117647058823,50,6,44,0.011764705882352941,2.0,1.0,1.0,0.0,0.5,0.5
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.8,,42,170,0.6882352941176471,46,9,37,0.40588235294117647,11.0,1.0,8.0,-7.0,0.09090909090909091,0.7272727272727273
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.8,,42,170,0.6882352941176471,46,9,37,0.06470588235294118,11.0,1.0,8.0,-7.0,0.09090909090909091,0.7272727272727273
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,42,170,0.7294117647058823,51,7,44,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,42,170,0.7235294117647059,50,7,43,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,42,170,0.7294117647058823,50,6,44,0.011764705882352941,2.0,1.0,1.0,0.0,0.5,0.5
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.9,,42,170,0.7176470588235294,50,8,42,0.18235294117647058,2.0,0.0,2.0,-2.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.9,,42,170,0.7176470588235294,50,8,42,0.011764705882352941,2.0,0.0,2.0,-2.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,42,170,0.7294117647058823,51,7,44,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,42,170,0.7294117647058823,51,7,44,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,42,170,0.7294117647058823,51,7,44,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.95,,42,170,0.7235294117647059,51,8,43,0.08823529411764706,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.95,,42,170,0.7235294117647059,51,8,43,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,42,170,0.7294117647058823,51,7,44,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,42,170,0.7294117647058823,51,7,44,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,42,170,0.7294117647058823,51,7,44,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,E2 5 % gate (deployment convention),,,42,170,0.711764705882353,48,7,41,,,,,,,
+Toronto3D,pilot_natural,E2 conditional,,,123,170,0.7411764705882353,50,4,46,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-0: E2 fallback,,,123,170,0.6941176470588235,44,6,38,0.4588235294117647,16.0,3.0,11.0,-8.0,0.1875,0.6875
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.6,,123,170,0.6941176470588235,44,6,38,0.4588235294117647,16.0,3.0,11.0,-8.0,0.1875,0.6875
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.6,,123,170,0.6941176470588235,44,6,38,0.09411764705882353,16.0,3.0,11.0,-8.0,0.1875,0.6875
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,123,170,0.7411764705882353,50,4,46,0.011764705882352941,2.0,1.0,1.0,0.0,0.5,0.5
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,123,170,0.7470588235294118,50,3,47,0.01764705882352941,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,123,170,0.7411764705882353,49,3,46,0.023529411764705882,4.0,2.0,2.0,0.0,0.5,0.5
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.7,,123,170,0.6941176470588235,44,6,38,0.4588235294117647,16.0,3.0,11.0,-8.0,0.1875,0.6875
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.7,,123,170,0.6941176470588235,44,6,38,0.09411764705882353,16.0,3.0,11.0,-8.0,0.1875,0.6875
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,123,170,0.7411764705882353,50,4,46,0.011764705882352941,2.0,1.0,1.0,0.0,0.5,0.5
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,123,170,0.7470588235294118,50,3,47,0.01764705882352941,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,123,170,0.7411764705882353,49,3,46,0.023529411764705882,4.0,2.0,2.0,0.0,0.5,0.5
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.8,,123,170,0.7058823529411765,46,6,40,0.40588235294117647,13.0,3.0,9.0,-6.0,0.23076923076923078,0.6923076923076923
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.8,,123,170,0.7058823529411765,46,6,40,0.07647058823529412,13.0,3.0,9.0,-6.0,0.23076923076923078,0.6923076923076923
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,123,170,0.7411764705882353,50,4,46,0.011764705882352941,2.0,1.0,1.0,0.0,0.5,0.5
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,123,170,0.7470588235294118,50,3,47,0.01764705882352941,3.0,2.0,1.0,1.0,0.6666666666666666,0.3333333333333333
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,123,170,0.7411764705882353,49,3,46,0.023529411764705882,4.0,2.0,2.0,0.0,0.5,0.5
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.9,,123,170,0.7235294117647059,49,6,43,0.18235294117647058,3.0,0.0,3.0,-3.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.9,,123,170,0.7235294117647059,49,6,43,0.01764705882352941,3.0,0.0,3.0,-3.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,123,170,0.7352941176470589,50,5,45,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,123,170,0.7352941176470589,50,5,45,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,123,170,0.7352941176470589,50,5,45,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.95,,123,170,0.7352941176470589,50,5,45,0.08823529411764706,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.95,,123,170,0.7352941176470589,50,5,45,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,123,170,0.7411764705882353,50,4,46,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,123,170,0.7411764705882353,50,4,46,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,123,170,0.7411764705882353,50,4,46,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,E2 5 % gate (deployment convention),,,123,170,0.7235294117647059,47,4,43,,,,,,,
+Toronto3D,pilot_natural,E2 conditional,,,2027,170,0.7588235294117647,52,3,49,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-0: E2 fallback,,,2027,170,0.6941176470588235,45,7,38,0.4588235294117647,14.0,0.0,11.0,-11.0,0.0,0.7857142857142857
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.6,,2027,170,0.6941176470588235,45,7,38,0.4588235294117647,14.0,0.0,11.0,-11.0,0.0,0.7857142857142857
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.6,,2027,170,0.6941176470588235,45,7,38,0.08235294117647059,14.0,0.0,11.0,-11.0,0.0,0.7857142857142857
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.7,,2027,170,0.6941176470588235,45,7,38,0.4588235294117647,14.0,0.0,11.0,-11.0,0.0,0.7857142857142857
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.7,,2027,170,0.6941176470588235,45,7,38,0.08235294117647059,14.0,0.0,11.0,-11.0,0.0,0.7857142857142857
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.8,,2027,170,0.7058823529411765,47,7,40,0.40588235294117647,11.0,0.0,9.0,-9.0,0.0,0.8181818181818182
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.8,,2027,170,0.7058823529411765,47,7,40,0.06470588235294118,11.0,0.0,9.0,-9.0,0.0,0.8181818181818182
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.9,,2027,170,0.7411764705882353,51,5,46,0.18235294117647058,3.0,0.0,3.0,-3.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.9,,2027,170,0.7411764705882353,51,5,46,0.01764705882352941,3.0,0.0,3.0,-3.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,2027,170,0.7529411764705882,51,3,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-1: strength >= t,0.95,,2027,170,0.7529411764705882,52,4,48,0.08823529411764706,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-2: disagree & strength >= t,0.95,,2027,170,0.7529411764705882,52,4,48,0.0058823529411764705,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,2027,170,0.7588235294117647,52,3,49,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,2027,170,0.7588235294117647,52,3,49,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,2027,170,0.7588235294117647,52,3,49,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,pilot_natural,E2 5 % gate (deployment convention),,,2027,170,0.7411764705882353,49,3,46,,,,,,,
+Toronto3D,prompt_development,E0 (Top-1),,,-,30,0.5,0,0,0,,,,,,,
+Toronto3D,prompt_development,historical teacher (abstain -> Top-1),,,-,30,0.5333333333333333,5,4,1,,,,,,,
+Toronto3D,prompt_development,"probability-only, matched count",,,-,30,0.5,5,5,0,,,,,,,
+Toronto3D,prompt_development,E2 conditional,,,42,30,0.8333333333333334,11,1,10,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-0: E2 fallback,,,42,30,0.6666666666666666,10,5,5,0.5666666666666667,6.0,0.0,5.0,-5.0,0.0,0.8333333333333334
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.6,,42,30,0.6666666666666666,10,5,5,0.5666666666666667,6.0,0.0,5.0,-5.0,0.0,0.8333333333333334
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.6,,42,30,0.6666666666666666,10,5,5,0.2,6.0,0.0,5.0,-5.0,0.0,0.8333333333333334
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,42,30,0.8,11,2,9,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,42,30,0.8,11,2,9,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,42,30,0.8,11,2,9,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.7,,42,30,0.6666666666666666,10,5,5,0.5666666666666667,6.0,0.0,5.0,-5.0,0.0,0.8333333333333334
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.7,,42,30,0.6666666666666666,10,5,5,0.2,6.0,0.0,5.0,-5.0,0.0,0.8333333333333334
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,42,30,0.8,11,2,9,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,42,30,0.8,11,2,9,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,42,30,0.8,11,2,9,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.8,,42,30,0.6666666666666666,10,5,5,0.5333333333333333,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.8,,42,30,0.6666666666666666,10,5,5,0.16666666666666666,5.0,0.0,5.0,-5.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,42,30,0.8,11,2,9,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,42,30,0.8,11,2,9,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,42,30,0.8,11,2,9,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.9,,42,30,0.7333333333333333,10,3,7,0.3333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.9,,42,30,0.7333333333333333,10,3,7,0.1,3.0,0.0,3.0,-3.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,42,30,0.8333333333333334,11,1,10,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,42,30,0.8333333333333334,11,1,10,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,42,30,0.8333333333333334,11,1,10,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.95,,42,30,0.8,11,2,9,0.13333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.95,,42,30,0.8,11,2,9,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,42,30,0.8333333333333334,11,1,10,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,42,30,0.8333333333333334,11,1,10,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,42,30,0.8333333333333334,11,1,10,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,E2 5 % gate (deployment convention),,,42,30,0.8333333333333334,11,1,10,,,,,,,
+Toronto3D,prompt_development,E2 conditional,,,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-0: E2 fallback,,,123,30,0.6666666666666666,10,5,5,0.5666666666666667,5.0,1.0,3.0,-2.0,0.2,0.6
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.6,,123,30,0.6666666666666666,10,5,5,0.5666666666666667,5.0,1.0,3.0,-2.0,0.2,0.6
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.6,,123,30,0.6666666666666666,10,5,5,0.16666666666666666,5.0,1.0,3.0,-2.0,0.2,0.6
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,123,30,0.7666666666666667,11,3,8,0.03333333333333333,1.0,1.0,0.0,1.0,1.0,0.0
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.7,,123,30,0.6666666666666666,10,5,5,0.5666666666666667,5.0,1.0,3.0,-2.0,0.2,0.6
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.7,,123,30,0.6666666666666666,10,5,5,0.16666666666666666,5.0,1.0,3.0,-2.0,0.2,0.6
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,123,30,0.7666666666666667,11,3,8,0.03333333333333333,1.0,1.0,0.0,1.0,1.0,0.0
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.8,,123,30,0.6666666666666666,10,5,5,0.5333333333333333,4.0,1.0,3.0,-2.0,0.25,0.75
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.8,,123,30,0.6666666666666666,10,5,5,0.13333333333333333,4.0,1.0,3.0,-2.0,0.25,0.75
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,123,30,0.7666666666666667,11,3,8,0.03333333333333333,1.0,1.0,0.0,1.0,1.0,0.0
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.9,,123,30,0.6666666666666666,10,5,5,0.3333333333333333,4.0,1.0,3.0,-2.0,0.25,0.75
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.9,,123,30,0.6666666666666666,10,5,5,0.13333333333333333,4.0,1.0,3.0,-2.0,0.25,0.75
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,123,30,0.7666666666666667,11,3,8,0.03333333333333333,1.0,1.0,0.0,1.0,1.0,0.0
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.95,,123,30,0.7,11,5,6,0.13333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.95,,123,30,0.7,11,5,6,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,123,30,0.7333333333333333,11,4,7,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,E2 5 % gate (deployment convention),,,123,30,0.7333333333333333,11,4,7,,,,,,,
+Toronto3D,prompt_development,E2 conditional,,,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-0: E2 fallback,,,2027,30,0.7,10,4,6,0.5666666666666667,4.0,0.0,3.0,-3.0,0.0,0.75
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.6,,2027,30,0.7,10,4,6,0.5666666666666667,4.0,0.0,3.0,-3.0,0.0,0.75
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.6,,2027,30,0.7,10,4,6,0.13333333333333333,4.0,0.0,3.0,-3.0,0.0,0.75
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.1,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.2,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.6,0.3,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.7,,2027,30,0.7,10,4,6,0.5666666666666667,4.0,0.0,3.0,-3.0,0.0,0.75
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.7,,2027,30,0.7,10,4,6,0.13333333333333333,4.0,0.0,3.0,-3.0,0.0,0.75
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.1,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.2,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.7,0.3,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.8,,2027,30,0.7,10,4,6,0.5333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.8,,2027,30,0.7,10,4,6,0.1,3.0,0.0,3.0,-3.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.1,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.2,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.8,0.3,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.9,,2027,30,0.7,10,4,6,0.3333333333333333,3.0,0.0,3.0,-3.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.9,,2027,30,0.7,10,4,6,0.1,3.0,0.0,3.0,-3.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.1,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.2,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.9,0.3,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-1: strength >= t,0.95,,2027,30,0.7666666666666667,11,3,8,0.13333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-2: disagree & strength >= t,0.95,,2027,30,0.7666666666666667,11,3,8,0.03333333333333333,1.0,0.0,1.0,-1.0,0.0,1.0
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.1,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.2,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,Hybrid-3: disagree & strength >= t & |p_E2-0.5| < band,0.95,0.3,2027,30,0.8,11,2,9,0.0,0.0,0.0,0.0,0.0,,
+Toronto3D,prompt_development,E2 5 % gate (deployment convention),,,2027,30,0.8,11,2,9,,,,,,,

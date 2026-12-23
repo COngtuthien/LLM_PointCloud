@@ -1,0 +1,11 @@
+{
+  "secondary_yield": {},
+  "soft_scores": {
+    "Toronto3D": {
+      "skipped": "no meaningful complementary decisions (B - C < 3 or C/B > 0.5)"
+    },
+    "ParisLille3D": {
+      "skipped": "no meaningful complementary decisions (B - C < 3 or C/B > 0.5)"
+    }
+  }
+}

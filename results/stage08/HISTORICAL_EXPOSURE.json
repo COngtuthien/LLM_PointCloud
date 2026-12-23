@@ -1,0 +1,21 @@
+{
+  "baselines_best_pth": {
+    "heldout_evaluated_before_stage08": true,
+    "when": "original training final_evaluation (2026-12-11/12)",
+    "reported_in": "results/PREVIOUS_WORK_FINAL_REPORT*.md, heldout_metrics.json"
+  },
+  "E0_pointnet2_R2_best": {
+    "heldout_evaluated_before_stage08": true,
+    "when": "Stage 03 (2026-12-12), single_pass + multipass_r2, reporting only"
+  },
+  "baselines_last_pth": {
+    "heldout_evaluated_before_stage08": false
+  },
+  "refinement_E1_to_E6_and_CrossFit": {
+    "heldout_evaluated_before_stage08": false,
+    "note": "Stage 05-07B protocols never processed held-out scenes"
+  },
+  "decisions_informed_by_heldout_before_stage08": "none recorded (all selection on validation)",
+  "after_stage08": "L002 and Lille2 are EXPOSED for every method; any later design or threshold change informed by Stage 08 needs an independent untouched evaluation set",
+  "refinement_heldout_prediction_dirs_found": []
+}

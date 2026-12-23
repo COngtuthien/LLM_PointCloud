@@ -1,0 +1,1049 @@
+{
+ "bank_version": "cpar_prior_bank_v1",
+ "classes": [
+  "Ground",
+  "Building",
+  "Pole",
+  "Bollard",
+  "Trash_can",
+  "Barrier",
+  "Pedestrian",
+  "Car",
+  "Natural"
+ ],
+ "content_sha256": "9c05c51dcb71b3f9c0bf1a5eeab2f4ef4f1b36184b713f4725eac1315eff5b79",
+ "dataset": "ParisLille3D",
+ "entries": {
+  "Barrier__Car": {
+   "fallback": false,
+   "prior": [
+    0.1,
+    0.1,
+    -0.4,
+    0.6,
+    0.1,
+    -0.4,
+    -0.4,
+    -0.4,
+    0.6,
+    0.1
+   ],
+   "ratings": [
+    2,
+    2,
+    1,
+    3,
+    2,
+    1,
+    1,
+    1,
+    3,
+    2
+   ]
+  },
+  "Barrier__Natural": {
+   "fallback": false,
+   "prior": [
+    -0.85,
+    0.65,
+    0.15,
+    0.15,
+    0.65,
+    -0.35,
+    -0.35,
+    0.15,
+    0.15,
+    -0.35
+   ],
+   "ratings": [
+    1,
+    4,
+    3,
+    3,
+    4,
+    2,
+    2,
+    3,
+    3,
+    2
+   ]
+  },
+  "Barrier__Pedestrian": {
+   "fallback": false,
+   "prior": [
+    -0.45,
+    0.55,
+    0.05,
+    -0.45,
+    0.55,
+    -0.45,
+    -0.45,
+    0.05,
+    0.55,
+    0.05
+   ],
+   "ratings": [
+    1,
+    3,
+    2,
+    1,
+    3,
+    1,
+    1,
+    2,
+    3,
+    2
+   ]
+  },
+  "Bollard__Barrier": {
+   "fallback": false,
+   "prior": [
+    0.2,
+    0.7,
+    -0.3,
+    -0.3,
+    0.2,
+    -0.3,
+    0.2,
+    -0.3,
+    -0.3,
+    0.2
+   ],
+   "ratings": [
+    2,
+    3,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2
+   ]
+  },
+  "Bollard__Car": {
+   "fallback": false,
+   "prior": [
+    0.55,
+    0.05,
+    -0.45,
+    0.55,
+    -0.45,
+    -0.45,
+    0.05,
+    -0.45,
+    0.55,
+    0.05
+   ],
+   "ratings": [
+    3,
+    2,
+    1,
+    3,
+    1,
+    1,
+    2,
+    1,
+    3,
+    2
+   ]
+  },
+  "Bollard__Natural": {
+   "fallback": false,
+   "prior": [
+    -0.3,
+    -0.3,
+    0.2,
+    0.2,
+    0.2,
+    -0.3,
+    0.2,
+    0.2,
+    0.2,
+    -0.3
+   ],
+   "ratings": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2
+   ]
+  },
+  "Bollard__Pedestrian": {
+   "fallback": false,
+   "prior": [
+    0.1,
+    -0.4,
+    0.1,
+    -0.4,
+    0.1,
+    -0.4,
+    0.1,
+    0.1,
+    0.6,
+    0.1
+   ],
+   "ratings": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    3,
+    2
+   ]
+  },
+  "Bollard__Trash_can": {
+   "fallback": false,
+   "prior": [
+    0.7,
+    0.2,
+    -0.3,
+    0.2,
+    0.2,
+    -0.3,
+    -0.3,
+    -0.3,
+    -0.3,
+    0.2
+   ],
+   "ratings": [
+    3,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2
+   ]
+  },
+  "Building__Barrier": {
+   "fallback": false,
+   "prior": [
+    -0.1,
+    -0.1,
+    -0.1,
+    -0.6,
+    -0.6,
+    -0.1,
+    0.4,
+    0.9,
+    0.4,
+    -0.1
+   ],
+   "ratings": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    3,
+    4,
+    3,
+    2
+   ]
+  },
+  "Building__Bollard": {
+   "fallback": false,
+   "prior": [
+    0.15,
+    0.65,
+    -0.35,
+    -0.85,
+    -0.35,
+    -0.35,
+    0.65,
+    0.65,
+    0.15,
+    -0.35
+   ],
+   "ratings": [
+    3,
+    4,
+    2,
+    1,
+    2,
+    2,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Building__Car": {
+   "fallback": false,
+   "prior": [
+    -0.75,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25,
+    -0.25,
+    0.25,
+    0.75,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    1,
+    3,
+    2,
+    3,
+    2,
+    2,
+    3,
+    4,
+    3,
+    2
+   ]
+  },
+  "Building__Natural": {
+   "fallback": false,
+   "prior": [
+    -0.35,
+    0.65,
+    0.65,
+    0.15,
+    0.65,
+    -0.85,
+    -0.35,
+    -0.35,
+    0.15,
+    -0.35
+   ],
+   "ratings": [
+    2,
+    4,
+    4,
+    3,
+    4,
+    1,
+    2,
+    2,
+    3,
+    2
+   ]
+  },
+  "Building__Pedestrian": {
+   "fallback": false,
+   "prior": [
+    -0.3,
+    0.7,
+    0.2,
+    -0.8,
+    0.2,
+    -0.3,
+    0.2,
+    0.2,
+    0.2,
+    -0.3
+   ],
+   "ratings": [
+    2,
+    4,
+    3,
+    1,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2
+   ]
+  },
+  "Building__Pole": {
+   "fallback": false,
+   "prior": [
+    0.95,
+    0.95,
+    -0.55,
+    -0.55,
+    -0.05,
+    -0.55,
+    -0.55,
+    -0.05,
+    0.45,
+    -0.05
+   ],
+   "ratings": [
+    4,
+    4,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    3,
+    2
+   ]
+  },
+  "Building__Trash_can": {
+   "fallback": false,
+   "prior": [
+    -0.8,
+    0.2,
+    -0.3,
+    -0.3,
+    0.2,
+    -0.3,
+    0.7,
+    0.7,
+    0.2,
+    -0.3
+   ],
+   "ratings": [
+    1,
+    3,
+    2,
+    2,
+    3,
+    2,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Car__Natural": {
+   "fallback": false,
+   "prior": [
+    -0.2,
+    0.3,
+    0.3,
+    -0.7,
+    0.3,
+    -0.2,
+    -0.2,
+    0.3,
+    0.3,
+    -0.2
+   ],
+   "ratings": [
+    2,
+    3,
+    3,
+    1,
+    3,
+    2,
+    2,
+    3,
+    3,
+    2
+   ]
+  },
+  "Ground__Barrier": {
+   "fallback": false,
+   "prior": [
+    -0.25,
+    -0.25,
+    0.25,
+    0.75,
+    -0.25,
+    -0.25,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    2,
+    2,
+    3,
+    4,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2
+   ]
+  },
+  "Ground__Bollard": {
+   "fallback": false,
+   "prior": [
+    0.1,
+    0.6,
+    0.1,
+    0.6,
+    0.1,
+    -0.4,
+    -0.4,
+    -0.4,
+    0.1,
+    -0.4
+   ],
+   "ratings": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2
+   ]
+  },
+  "Ground__Building": {
+   "fallback": false,
+   "prior": [
+    -0.8,
+    -0.8,
+    -0.3,
+    0.7,
+    -0.3,
+    0.2,
+    0.7,
+    0.7,
+    0.2,
+    -0.3
+   ],
+   "ratings": [
+    1,
+    1,
+    2,
+    4,
+    2,
+    3,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Ground__Car": {
+   "fallback": false,
+   "prior": [
+    -0.75,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    1,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2
+   ]
+  },
+  "Ground__Natural": {
+   "fallback": false,
+   "prior": [
+    -0.65,
+    0.35,
+    0.35,
+    -0.15,
+    0.35,
+    -0.15,
+    0.35,
+    0.35,
+    -0.15,
+    -0.65
+   ],
+   "ratings": [
+    2,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Ground__Pedestrian": {
+   "fallback": false,
+   "prior": [
+    -0.55,
+    0.45,
+    0.45,
+    0.45,
+    0.45,
+    -0.55,
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.55
+   ],
+   "ratings": [
+    2,
+    4,
+    4,
+    4,
+    4,
+    2,
+    3,
+    3,
+    3,
+    2
+   ]
+  },
+  "Ground__Pole": {
+   "fallback": false,
+   "prior": [
+    0.35,
+    0.35,
+    -0.65,
+    0.35,
+    -0.15,
+    -0.15,
+    0.35,
+    0.35,
+    -0.15,
+    -0.65
+   ],
+   "ratings": [
+    4,
+    4,
+    2,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Ground__Trash_can": {
+   "fallback": false,
+   "prior": [
+    -0.8,
+    0.2,
+    0.2,
+    0.7,
+    0.7,
+    -0.3,
+    -0.3,
+    -0.3,
+    0.2,
+    -0.3
+   ],
+   "ratings": [
+    1,
+    3,
+    3,
+    4,
+    4,
+    2,
+    2,
+    2,
+    3,
+    2
+   ]
+  },
+  "Pedestrian__Car": {
+   "fallback": false,
+   "prior": [
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    -0.5,
+    -0.5,
+    0.0,
+    0.5,
+    0.0
+   ],
+   "ratings": [
+    2,
+    2,
+    2,
+    3,
+    2,
+    1,
+    1,
+    2,
+    3,
+    2
+   ]
+  },
+  "Pedestrian__Natural": {
+   "fallback": false,
+   "prior": [
+    -0.55,
+    -0.05,
+    -0.05,
+    0.45,
+    -0.05,
+    -0.05,
+    -0.05,
+    -0.05,
+    0.45,
+    -0.05
+   ],
+   "ratings": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2
+   ]
+  },
+  "Pole__Barrier": {
+   "fallback": false,
+   "prior": [
+    0.4,
+    0.4,
+    -0.1,
+    -0.6,
+    -0.1,
+    -0.1,
+    0.4,
+    0.4,
+    -0.6,
+    -0.1
+   ],
+   "ratings": [
+    3,
+    3,
+    2,
+    1,
+    2,
+    2,
+    3,
+    3,
+    1,
+    2
+   ]
+  },
+  "Pole__Bollard": {
+   "fallback": false,
+   "prior": [
+    0.047619,
+    -0.428571,
+    0.047619,
+    -0.428571,
+    -0.428571,
+    0.047619,
+    1.0,
+    0.52381,
+    -0.428571,
+    0.047619
+   ],
+   "ratings": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    4,
+    3,
+    1,
+    2
+   ]
+  },
+  "Pole__Car": {
+   "fallback": false,
+   "prior": [
+    0.75,
+    -0.25,
+    -0.25,
+    0.25,
+    -0.75,
+    -0.25,
+    0.25,
+    0.25,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    4,
+    2,
+    2,
+    3,
+    1,
+    2,
+    3,
+    3,
+    3,
+    2
+   ]
+  },
+  "Pole__Natural": {
+   "fallback": false,
+   "prior": [
+    0.3,
+    -0.2,
+    0.8,
+    0.3,
+    0.3,
+    -0.7,
+    -0.2,
+    -0.7,
+    0.3,
+    -0.2
+   ],
+   "ratings": [
+    3,
+    2,
+    4,
+    3,
+    3,
+    1,
+    2,
+    1,
+    3,
+    2
+   ]
+  },
+  "Pole__Pedestrian": {
+   "fallback": false,
+   "prior": [
+    0.4,
+    -0.6,
+    0.4,
+    -0.6,
+    -0.1,
+    -0.1,
+    0.4,
+    -0.1,
+    0.4,
+    -0.1
+   ],
+   "ratings": [
+    3,
+    1,
+    3,
+    1,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2
+   ]
+  },
+  "Pole__Trash_can": {
+   "fallback": false,
+   "prior": [
+    0.8,
+    -0.2,
+    -0.2,
+    -0.2,
+    -0.2,
+    -0.2,
+    0.8,
+    0.3,
+    -0.7,
+    -0.2
+   ],
+   "ratings": [
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    3,
+    1,
+    2
+   ]
+  },
+  "Trash_can__Barrier": {
+   "fallback": false,
+   "prior": [
+    0.15,
+    0.15,
+    -0.35,
+    0.15,
+    0.65,
+    -0.35,
+    0.15,
+    -0.35,
+    -0.35,
+    0.15
+   ],
+   "ratings": [
+    2,
+    2,
+    1,
+    2,
+    3,
+    1,
+    2,
+    1,
+    1,
+    2
+   ]
+  },
+  "Trash_can__Car": {
+   "fallback": false,
+   "prior": [
+    -0.3,
+    -0.3,
+    -0.3,
+    0.2,
+    0.2,
+    -0.3,
+    0.2,
+    -0.3,
+    0.7,
+    0.2
+   ],
+   "ratings": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    3,
+    2
+   ]
+  },
+  "Trash_can__Natural": {
+   "fallback": false,
+   "prior": [
+    -0.25,
+    0.25,
+    0.25,
+    -0.25,
+    -0.25,
+    -0.25,
+    0.25,
+    0.25,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    2
+   ]
+  },
+  "Trash_can__Pedestrian": {
+   "fallback": false,
+   "prior": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    -0.45,
+    -0.45,
+    0.05,
+    0.05,
+    0.55,
+    0.05
+   ],
+   "ratings": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    3,
+    2
+   ]
+  }
+ },
+ "group_ids": [
+  "linearity",
+  "planarity",
+  "scattering",
+  "orientation",
+  "local_extent",
+  "density",
+  "local_vertical_offset",
+  "column_height",
+  "semantic_context",
+  "candidate_support"
+ ],
+ "kind": "rule",
+ "meta": {
+  "authorship": "deterministic rule-based control written by the AI coding agent; no LLM pair-prior responses used",
+  "rule_reason": {
+   "Barrier__Car": "archetype differences",
+   "Barrier__Natural": "archetype differences",
+   "Barrier__Pedestrian": "archetype differences",
+   "Bollard__Barrier": "archetype differences",
+   "Bollard__Car": "archetype differences",
+   "Bollard__Natural": "archetype differences",
+   "Bollard__Pedestrian": "archetype differences",
+   "Bollard__Trash_can": "archetype differences",
+   "Building__Barrier": "archetype differences",
+   "Building__Bollard": "archetype differences",
+   "Building__Car": "archetype differences",
+   "Building__Natural": "archetype differences",
+   "Building__Pedestrian": "archetype differences",
+   "Building__Pole": "archetype differences",
+   "Building__Trash_can": "archetype differences",
+   "Car__Natural": "archetype differences",
+   "Ground__Barrier": "archetype differences",
+   "Ground__Bollard": "archetype differences",
+   "Ground__Building": "archetype differences",
+   "Ground__Car": "archetype differences",
+   "Ground__Natural": "archetype differences",
+   "Ground__Pedestrian": "archetype differences",
+   "Ground__Pole": "archetype differences",
+   "Ground__Trash_can": "archetype differences",
+   "Pedestrian__Car": "archetype differences",
+   "Pedestrian__Natural": "archetype differences",
+   "Pole__Barrier": "archetype differences",
+   "Pole__Bollard": "archetype differences",
+   "Pole__Car": "archetype differences",
+   "Pole__Natural": "archetype differences",
+   "Pole__Pedestrian": "archetype differences",
+   "Pole__Trash_can": "archetype differences",
+   "Trash_can__Barrier": "archetype differences",
+   "Trash_can__Car": "archetype differences",
+   "Trash_can__Natural": "archetype differences",
+   "Trash_can__Pedestrian": "archetype differences"
+  },
+  "rule_version": "rule_prior_v1",
+  "source": "configs/ugl_net/rule_prior.yaml"
+ },
+ "n_fallback": 0,
+ "n_pairs": 36,
+ "transform": "v=(r-2)/2; v-=mean_g v; p=v/max(1,max|v|)"
+}

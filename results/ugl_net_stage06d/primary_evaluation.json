@@ -1,0 +1,375 @@
+{
+  "Toronto3D": {
+    "evaluation": {
+      "n": 120,
+      "missing_joins": [],
+      "status_counts": {
+        "ABSTAIN": 67,
+        "VALID": 53
+      },
+      "valid_rate": 1.0,
+      "answered": 53,
+      "coverage": 0.44166666666666665,
+      "abstentions": 67,
+      "abstention_rate": 0.5583333333333333,
+      "gt_outside_top2": 4,
+      "gt_top1": 79,
+      "gt_top2": 37,
+      "accuracy": {
+        "E0": 0.6583333333333333,
+        "E2_Historical": 0.9166666666666666,
+        "E2_CrossFit": 0.75,
+        "GPT_Direct": 0.7083333333333334,
+        "Hybrid_0": 0.7583333333333333,
+        "Control_nonLLM": 0.7583333333333333
+      },
+      "correct": {
+        "E0": 79,
+        "E2_Historical": 110,
+        "E2_CrossFit": 90,
+        "GPT_Direct": 85,
+        "Hybrid_0": 91,
+        "Control_nonLLM": 91
+      },
+      "accuracy_gated5": {
+        "E2_Historical": 0.8583333333333333,
+        "E2_CrossFit": 0.7583333333333333,
+        "GPT_Direct": 0.7083333333333334,
+        "Hybrid_0": 0.7583333333333333,
+        "Control_nonLLM": 0.7666666666666667
+      },
+      "gate5_anchors": 59,
+      "matched_answered": {
+        "n": 53,
+        "GPT": 0.9245283018867925,
+        "E2_CrossFit": 0.9056603773584906,
+        "E2_Historical": 0.9433962264150944,
+        "gap_pp": 1.8867924528301883
+      },
+      "complementarity": {
+        "A": 46,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "abstain_E2CF_correct": 42,
+        "abstain_E2CF_wrong": 25,
+        "not_well_formed": 0,
+        "B_minus_C": 1,
+        "B_per_request": 0.025,
+        "C_over_B": 0.6666666666666666,
+        "B_pairs": {
+          "Natural->Pole": 1,
+          "Road->Natural": 1,
+          "Road->Car": 1
+        },
+        "C_pairs": {
+          "Building->Natural": 1,
+          "Road->Natural": 1
+        },
+        "n_B_pairs": 3,
+        "denominator": "A+B+C+D = answered anchors; B/request over all primary anchors"
+      },
+      "hybrid_gain_pp": 0.8333333333333304,
+      "overrides": {
+        "GPT_vs_E2CF": {
+          "overrides": 5,
+          "beneficial": 3,
+          "harmful": 2,
+          "net": 1
+        },
+        "Control_vs_E2CF": {
+          "overrides": 5,
+          "beneficial": 3,
+          "harmful": 2,
+          "net": 1
+        },
+        "k": 5
+      },
+      "net_hybrid": 1,
+      "net_control": 1,
+      "random_matched": {
+        "draws": 1000,
+        "mean_net": -2.645,
+        "share_ge_hybrid": 0.075
+      },
+      "bootstrap": {
+        "mean_pp": 0.8333333333333334,
+        "ci_low_pp": -1.9419051821964437,
+        "ci_high_pp": 3.9690476190476143,
+        "blocks": 48,
+        "reps": 2000,
+        "seed": 20261214,
+        "level": 0.95,
+        "method": "percentile, 20 m block bootstrap",
+        "sufficient_blocks": true
+      },
+      "hist_vs_cf_disagreements": 27,
+      "switch_rates": {
+        "E0": 0.0,
+        "E2_Historical": 0.3416666666666667,
+        "E2_CrossFit": 0.4166666666666667,
+        "GPT_Direct": 0.06666666666666667,
+        "Hybrid_0": 0.39166666666666666,
+        "Control_nonLLM": 0.425
+      },
+      "teacher_scores": {
+        "n": 53,
+        "distinct": 25,
+        "std": 0.2616293389518003
+      },
+      "spatial": {
+        "blocks": 48,
+        "scenes": 3
+      }
+    },
+    "criteria": {
+      "C01_valid_rate": {
+        "value": 1.0,
+        "threshold": ">= 0.98",
+        "result": "PASS"
+      },
+      "C02_B": {
+        "value": 3,
+        "threshold": ">= 6",
+        "result": "FAIL"
+      },
+      "C03_B_minus_C": {
+        "value": 1,
+        "threshold": ">= 3",
+        "result": "FAIL"
+      },
+      "C04_C_over_B": {
+        "value": 0.6666666666666666,
+        "threshold": "<= 0.5",
+        "result": "FAIL"
+      },
+      "C05_hybrid_gain_pp": {
+        "value": 0.8333333333333304,
+        "threshold": ">= 2.0",
+        "result": "FAIL"
+      },
+      "C06_ci_low_pp": {
+        "value": -1.9419051821964437,
+        "threshold": ">= -1.0",
+        "result": "FAIL"
+      },
+      "C07_net_vs_control": {
+        "value": 0,
+        "threshold": ">= 2",
+        "result": "FAIL"
+      },
+      "C08_matched_answered_gap_pp": {
+        "value": 1.8867924528301883,
+        "threshold": ">= -2.0",
+        "result": "PASS"
+      },
+      "C09_B_per_request": {
+        "value": 0.025,
+        "threshold": ">= 0.05",
+        "result": "FAIL"
+      },
+      "C10_B_pairs": {
+        "value": 3,
+        "threshold": ">= 3",
+        "result": "PASS"
+      },
+      "C11_comparator_quality": {
+        "value": true,
+        "threshold": "frozen sanity checks pass",
+        "result": "PASS"
+      },
+      "C12_stage_cost": {
+        "value": 0.195125,
+        "threshold": "<= 0.6",
+        "result": "PASS"
+      }
+    },
+    "verdict": "FAIL"
+  },
+  "ParisLille3D": {
+    "evaluation": {
+      "n": 120,
+      "missing_joins": [],
+      "status_counts": {
+        "ABSTAIN": 15,
+        "VALID": 105
+      },
+      "valid_rate": 1.0,
+      "answered": 105,
+      "coverage": 0.875,
+      "abstentions": 15,
+      "abstention_rate": 0.125,
+      "gt_outside_top2": 0,
+      "gt_top1": 111,
+      "gt_top2": 9,
+      "accuracy": {
+        "E0": 0.925,
+        "E2_Historical": 0.95,
+        "E2_CrossFit": 0.9416666666666667,
+        "GPT_Direct": 0.9416666666666667,
+        "Hybrid_0": 0.9416666666666667,
+        "Control_nonLLM": 0.9416666666666667
+      },
+      "correct": {
+        "E0": 111,
+        "E2_Historical": 114,
+        "E2_CrossFit": 113,
+        "GPT_Direct": 113,
+        "Hybrid_0": 113,
+        "Control_nonLLM": 113
+      },
+      "accuracy_gated5": {
+        "E2_Historical": 0.9583333333333334,
+        "E2_CrossFit": 0.9416666666666667,
+        "GPT_Direct": 0.9416666666666667,
+        "Hybrid_0": 0.9416666666666667,
+        "Control_nonLLM": 0.9416666666666667
+      },
+      "gate5_anchors": 53,
+      "matched_answered": {
+        "n": 105,
+        "GPT": 0.9428571428571428,
+        "E2_CrossFit": 0.9428571428571428,
+        "E2_Historical": 0.9619047619047619,
+        "gap_pp": 0.0
+      },
+      "complementarity": {
+        "A": 97,
+        "B": 2,
+        "C": 2,
+        "D": 4,
+        "abstain_E2CF_correct": 14,
+        "abstain_E2CF_wrong": 1,
+        "not_well_formed": 0,
+        "B_minus_C": 0,
+        "B_per_request": 0.016666666666666666,
+        "C_over_B": 1.0,
+        "B_pairs": {
+          "Building->Trash_can": 1,
+          "Building->Ground": 1
+        },
+        "C_pairs": {
+          "Building->Ground": 1,
+          "Ground->Natural": 1
+        },
+        "n_B_pairs": 2,
+        "denominator": "A+B+C+D = answered anchors; B/request over all primary anchors"
+      },
+      "hybrid_gain_pp": 0.0,
+      "overrides": {
+        "GPT_vs_E2CF": {
+          "overrides": 4,
+          "beneficial": 2,
+          "harmful": 2,
+          "net": 0
+        },
+        "Control_vs_E2CF": {
+          "overrides": 4,
+          "beneficial": 2,
+          "harmful": 2,
+          "net": 0
+        },
+        "k": 4
+      },
+      "net_hybrid": 0,
+      "net_control": 0,
+      "random_matched": {
+        "draws": 1000,
+        "mean_net": -3.596,
+        "share_ge_hybrid": 0.003
+      },
+      "bootstrap": {
+        "mean_pp": 0.0,
+        "ci_low_pp": -3.125,
+        "ci_high_pp": 3.419540229885054,
+        "blocks": 24,
+        "reps": 2000,
+        "seed": 20261214,
+        "level": 0.95,
+        "method": "percentile, 20 m block bootstrap",
+        "sufficient_blocks": true
+      },
+      "hist_vs_cf_disagreements": 5,
+      "switch_rates": {
+        "E0": 0.0,
+        "E2_Historical": 0.075,
+        "E2_CrossFit": 0.05,
+        "GPT_Direct": 0.03333333333333333,
+        "Hybrid_0": 0.05,
+        "Control_nonLLM": 0.06666666666666667
+      },
+      "teacher_scores": {
+        "n": 105,
+        "distinct": 21,
+        "std": 0.16737898393477763
+      },
+      "spatial": {
+        "blocks": 24,
+        "scenes": 3
+      }
+    },
+    "criteria": {
+      "C01_valid_rate": {
+        "value": 1.0,
+        "threshold": ">= 0.98",
+        "result": "PASS"
+      },
+      "C02_B": {
+        "value": 2,
+        "threshold": ">= 6",
+        "result": "FAIL"
+      },
+      "C03_B_minus_C": {
+        "value": 0,
+        "threshold": ">= 3",
+        "result": "FAIL"
+      },
+      "C04_C_over_B": {
+        "value": 1.0,
+        "threshold": "<= 0.5",
+        "result": "FAIL"
+      },
+      "C05_hybrid_gain_pp": {
+        "value": 0.0,
+        "threshold": ">= 2.0",
+        "result": "FAIL"
+      },
+      "C06_ci_low_pp": {
+        "value": -3.125,
+        "threshold": ">= -1.0",
+        "result": "FAIL"
+      },
+      "C07_net_vs_control": {
+        "value": 0,
+        "threshold": ">= 2",
+        "result": "FAIL"
+      },
+      "C08_matched_answered_gap_pp": {
+        "value": 0.0,
+        "threshold": ">= -2.0",
+        "result": "PASS"
+      },
+      "C09_B_per_request": {
+        "value": 0.016666666666666666,
+        "threshold": ">= 0.05",
+        "result": "FAIL"
+      },
+      "C10_B_pairs": {
+        "value": 2,
+        "threshold": ">= 3",
+        "result": "FAIL"
+      },
+      "C11_comparator_quality": {
+        "value": true,
+        "threshold": "frozen sanity checks pass",
+        "result": "PASS"
+      },
+      "C12_stage_cost": {
+        "value": 0.195125,
+        "threshold": "<= 0.6",
+        "result": "PASS"
+      }
+    },
+    "verdict": "FAIL"
+  }
+}

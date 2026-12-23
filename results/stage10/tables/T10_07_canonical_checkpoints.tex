@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Track A - canonical validation-selected checkpoints (selection frozen before held-out evaluation)}
+\label{tab:T10_07_canonical_checkpoints}
+\begin{tabular}{lllllllllllllllllll}
+\toprule
+dataset & method & run & checkpoint & aliases & epoch & checkpoint\_sha256 & val\_mIoU\_sub\_training & val\_mIoU\_raw\_stage10 & val\_mIoU\_raw\_stage09 & reproduction & reproduction\_max\_abs\_diff & heldout\_mIoU & heldout\_OA & heldout\_mAcc & heldout\_macro\_F1 & heldout\_voxel\_mIoU & raw\_points\_evaluated & raw\_prediction\_coverage \\
+\midrule
+Toronto3D & PTv3 & ptv3\_toronto\_seed42 & best.pth & best.pth & 92 & 81345de3e09933ea & 0.7767 & 0.7892 & 0.7931 & REPRODUCED & 0.0039 & 0.7317 & 0.9393 & 0.8079 & 0.8006 & 0.7296 & 9987518.0000 & 1.0000 \\
+Toronto3D & LitePT & litept\_toronto\_seed42 & best.pth & best.pth & 66 & ee7115315194fb4f & 0.7897 & 0.7985 & 0.8028 & REPRODUCED & 0.0043 & 0.7231 & 0.9318 & 0.7992 & 0.7901 & 0.7222 & 9987518.0000 & 1.0000 \\
+ParisLille3D & PTv3 & ptv3\_paris\_seed42 & best.pth & best.pth & 85 & 0c32beb3fca9c8b2 & 0.9178 & 0.9251 & 0.9283 & REPRODUCED & 0.0032 & 0.8166 & 0.9863 & 0.9567 & 0.8889 & 0.8239 & 21222580.0000 & 1.0000 \\
+ParisLille3D & LitePT & litept\_paris\_seed42 & best.pth & best.pth & 82 & b3ba74aaebce3fd4 & 0.9241 & 0.9341 & 0.9341 & REPRODUCED & 0.0012 & 0.8649 & 0.9879 & 0.9459 & 0.9221 & 0.8747 & 21222580.0000 & 1.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

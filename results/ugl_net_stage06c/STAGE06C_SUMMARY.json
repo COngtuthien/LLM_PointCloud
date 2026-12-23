@@ -1,0 +1,282 @@
+{
+  "stage": "06C",
+  "created": "2026-12-12T23:39:00+07:00",
+  "responses_analysed": 497,
+  "roles": {
+    "Toronto3D": {
+      "pilot_natural": 170,
+      "pilot_label_balanced": 50,
+      "prompt_development": 30
+    },
+    "ParisLille3D": {
+      "pilot_natural": 167,
+      "pilot_label_balanced": 50,
+      "prompt_development": 30
+    }
+  },
+  "population_checks": {
+    "Toronto3D": {
+      "saved_rows": 250,
+      "recomputed_max_abs_diff": 0.0,
+      "top1_consistent": true,
+      "n": 250,
+      "records_joined": 250,
+      "roles": {
+        "pilot_natural": 170,
+        "pilot_label_balanced": 50,
+        "prompt_development": 30
+      },
+      "in_e2_training_pool": 250,
+      "unique_cells": 250
+    },
+    "ParisLille3D": {
+      "saved_rows": 247,
+      "recomputed_max_abs_diff": 0.0,
+      "top1_consistent": true,
+      "n": 247,
+      "records_joined": 247,
+      "roles": {
+        "pilot_natural": 167,
+        "pilot_label_balanced": 50,
+        "prompt_development": 30
+      },
+      "in_e2_training_pool": 247,
+      "unique_cells": 247
+    }
+  },
+  "provenance": {
+    "Toronto3D": {
+      "root": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/llm_teacher_openai",
+      "pilot_batch_id_real": true,
+      "pilot_provider_status": "completed",
+      "pilot_records": 220,
+      "pilot_request_ids_uuid": 220,
+      "dev_ledger_entries": 30,
+      "dev_response_ids_real": 30,
+      "all_real": true
+    },
+    "ParisLille3D": {
+      "root": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/llm_teacher_openai",
+      "pilot_batch_id_real": true,
+      "pilot_provider_status": "completed",
+      "pilot_records": 217,
+      "pilot_request_ids_uuid": 217,
+      "dev_ledger_entries": 30,
+      "dev_response_ids_real": 30,
+      "all_real": true
+    }
+  },
+  "E2_out_of_sample_reference": {
+    "Toronto3D": {
+      "dataset": "Toronto3D",
+      "subset": "natural: all",
+      "n_pilot": 170,
+      "validation_pool_voxels": 158527,
+      "GPT_acc_pilot (abstain -> Top-1)": 0.5588235294117647,
+      "natural_pilot_mass_covered": 0.9882352941176471,
+      "E0_acc_validation_reweighted": 0.4372242263421468,
+      "E2_acc_validation_reweighted_mean": 0.5242808068947732,
+      "E2_acc_validation_reweighted_per_seed": [
+        0.522999978646807,
+        0.5261265483472204,
+        0.5237158936902921
+      ],
+      "E0_acc_pilot_in_sample": 0.47058823529411764,
+      "E2_acc_pilot_in_sample_mean": 0.7431372549019608,
+      "GT_in_top2_validation_reweighted": 0.7626043790092772,
+      "GT_in_top2_pilot": 0.7823529411764706,
+      "note": "voxel majority labels; anchor-like voxels matched by (pair, margin quartile); descriptive only"
+    },
+    "ParisLille3D": {
+      "dataset": "ParisLille3D",
+      "subset": "natural: all",
+      "n_pilot": 167,
+      "validation_pool_voxels": 403600,
+      "GPT_acc_pilot (abstain -> Top-1)": 0.7844311377245509,
+      "natural_pilot_mass_covered": 0.9820359281437125,
+      "E0_acc_validation_reweighted": 0.6968939172411548,
+      "E2_acc_validation_reweighted_mean": 0.7827553534024991,
+      "E2_acc_validation_reweighted_per_seed": [
+        0.785152925473127,
+        0.7783742475194271,
+        0.784738887214943
+      ],
+      "E0_acc_pilot_in_sample": 0.7365269461077845,
+      "E2_acc_pilot_in_sample_mean": 0.878243512974052,
+      "GT_in_top2_validation_reweighted": 0.9405891116808094,
+      "GT_in_top2_pilot": 0.9101796407185628,
+      "note": "voxel majority labels; anchor-like voxels matched by (pair, margin quartile); descriptive only"
+    }
+  },
+  "within_group_score_correlations": {
+    "ParisLille3D": {
+      "|y - p_E2| (E2 error magnitude)": {
+        "spearman": -0.1638566299171554,
+        "p": 0.04812679950242168,
+        "n": 146
+      },
+      "p_Top2 (backbone)": {
+        "spearman": -0.33457845045273094,
+        "p": 3.666089473479971e-05,
+        "n": 146
+      },
+      "margin (backbone)": {
+        "spearman": 0.3282222735675398,
+        "p": 5.244318356777382e-05,
+        "n": 146
+      },
+      "p_E2 mean": {
+        "spearman": -0.1473210656232079,
+        "p": 0.07598350836132092,
+        "n": 146
+      }
+    },
+    "Toronto3D": {
+      "|y - p_E2| (E2 error magnitude)": {
+        "spearman": -0.0649187764760757,
+        "p": 0.502433351499816,
+        "n": 109
+      },
+      "p_Top2 (backbone)": {
+        "spearman": -0.03590382014489912,
+        "p": 0.7109020519346054,
+        "n": 109
+      },
+      "margin (backbone)": {
+        "spearman": 0.06782129440068764,
+        "p": 0.48347825719495796,
+        "n": 109
+      },
+      "p_E2 mean": {
+        "spearman": 0.08086079679190858,
+        "p": 0.40324008359910446,
+        "n": 109
+      }
+    }
+  },
+  "supervision_density_measured": {
+    "Toronto3D": {
+      "pool": 913244,
+      "switch_share_policyA_natural": 0.3392857142857143
+    },
+    "ParisLille3D": {
+      "pool": 2286866,
+      "switch_share_policyA_natural": 0.10891089108910891
+    }
+  },
+  "budget_per_phase": {
+    "preflight": {
+      "requests": 2,
+      "usd": 0.0028105,
+      "input_tokens_mean": 1207.0,
+      "output_tokens_mean": 149.0,
+      "reasoning_tokens_mean": 92.5,
+      "usd_per_request": 0.00140525
+    },
+    "prompt_development": {
+      "requests": 60,
+      "usd": 0.10135399999999997,
+      "input_tokens_mean": 1224.65,
+      "output_tokens_mean": 92.91666666666667,
+      "reasoning_tokens_mean": 35.583333333333336,
+      "usd_per_request": 0.0016892333333333328
+    },
+    "pilot": {
+      "requests": 437,
+      "usd": 0.37154149999999997,
+      "input_tokens_mean": 1227.7528604118993,
+      "output_tokens_mean": 94.53318077803203,
+      "reasoning_tokens_mean": 36.995423340961096,
+      "usd_per_request": 0.0008502093821510297
+    }
+  },
+  "fresh_pilot": {
+    "Toronto3D": {
+      "fresh_prompt_development": 30,
+      "fresh_natural_in_pool": 90,
+      "fresh_near_pool_out_of_sample": 120,
+      "overlap_with_historical_ids": 0,
+      "overlap_with_historical_cells": 0,
+      "duplicate_cells_within_inventory": 0,
+      "near_pool_band_voxels_available": 476538,
+      "distinct_pairs": 38,
+      "scenes": 3
+    },
+    "ParisLille3D": {
+      "fresh_prompt_development": 30,
+      "fresh_natural_in_pool": 90,
+      "fresh_near_pool_out_of_sample": 120,
+      "overlap_with_historical_ids": 0,
+      "overlap_with_historical_cells": 0,
+      "duplicate_cells_within_inventory": 0,
+      "near_pool_band_voxels_available": 1242378,
+      "distinct_pairs": 45,
+      "scenes": 3
+    },
+    "inventory_sha256": "4d08e4c50c9c584f33fe139d126df763a241ca08f617ca0a15b6715d07939809",
+    "status": "PREPARED LOCALLY FOR REFERENCE \u2014 NOT AUTHORISED, NOT SENT, NO PAYLOADS BUILT"
+  },
+  "recommendation": {
+    "recommendation": "RECOMMEND_ADDITIONAL_EVIDENCE_REQUIRED",
+    "mechanical_rule_output": "RECOMMEND_STOP_LLM_DIRECTION",
+    "rule_flags": {
+      "stop": true,
+      "b_plus": false,
+      "c": false,
+      "original_b": false,
+      "stop_inputs_dominated_by_in_sample_bias": true
+    },
+    "bias_operationalisation": "E2 in-sample inflation = (E2 - E0 on the pilot, in-sample) - (E2 - E0 on validation gate voxels re-weighted to the pilot pair x margin-quartile mix) > E2 advantage over Hybrid-0, on both datasets; fixed after the first exploratory pass (reported transparently, not pre-declared)",
+    "per_dataset": {
+      "Toronto3D": {
+        "net_B_minus_C": -9.333333333333334,
+        "hybrid0_acc": 0.688235294117647,
+        "E2_acc": 0.7431372549019608,
+        "hybrid0_minus_E2_pp": -5.490196078431387,
+        "evidence_codes_with_signal": 1,
+        "score_within_group_spearman_vs_E2_error": -0.0649187764760757,
+        "score_n": 109,
+        "E2_in_sample_gap_raw_pp": 21.88564480071876,
+        "E2_in_sample_inflation_pp": 18.549243905521678,
+        "E2_advantage_over_hybrid0_pp": 5.490196078431387,
+        "comparison_dominated_by_in_sample_bias": true
+      },
+      "ParisLille3D": {
+        "net_B_minus_C": -3.3333333333333335,
+        "hybrid0_acc": 0.8582834331337326,
+        "E2_acc": 0.8782435129740519,
+        "hybrid0_minus_E2_pp": -1.9960079840319334,
+        "evidence_codes_with_signal": 0,
+        "score_within_group_spearman_vs_E2_error": -0.1638566299171554,
+        "score_n": 146,
+        "E2_in_sample_gap_raw_pp": 9.548815957155288,
+        "E2_in_sample_inflation_pp": 5.58551307049232,
+        "E2_advantage_over_hybrid0_pp": 1.9960079840319334,
+        "comparison_dominated_by_in_sample_bias": true
+      }
+    },
+    "rule": {
+      "min_net_complementarity": 3,
+      "min_hybrid0_gain_pp": 1.0,
+      "evidence_min_abs_auc_delta": 0.15,
+      "evidence_min_cases": 10,
+      "score_min_abs_spearman": 0.2,
+      "score_min_n": 30
+    },
+    "rule_source": "configs/ugl_net/stage06c.yaml (written before any 06C number)"
+  },
+  "additional_api_cost_usd": 0.0,
+  "api_client_created": false,
+  "training_runs": 0,
+  "held_out_read": false,
+  "integrity": {
+    "checkpoints_unchanged": true,
+    "n_checkpoints": 14,
+    "teacher_files_unchanged": true,
+    "n_teacher_files": 10,
+    "historical_stage06_07_reports_unchanged": true,
+    "openai_module_imported": false,
+    "seconds": 25.1
+  },
+  "stage_status": "STAGE06C_COMPLETED_WITH_LIMITATIONS"
+}

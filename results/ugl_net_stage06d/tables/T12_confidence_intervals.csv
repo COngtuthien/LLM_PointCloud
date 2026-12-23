@@ -1,0 +1,3 @@
+dataset,diff_mean_pp,ci_low_pp,ci_high_pp,blocks,reps,seed,sufficient_blocks
+Toronto-3D,0.8333333333333334,-1.9419051821964437,3.9690476190476143,48,2000,20261214,True
+Paris-Lille-3D,0.0,-3.125,3.419540229885054,24,2000,20261214,True

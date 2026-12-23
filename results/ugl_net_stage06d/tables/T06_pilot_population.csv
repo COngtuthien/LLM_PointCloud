@@ -1,0 +1,21 @@
+dataset,pair,pool_share,primary_share
+Toronto-3D,Road->Road_marking,0.345,0.208
+Toronto-3D,Natural->Building,0.209,0.292
+Toronto-3D,Building->Natural,0.092,0.125
+Toronto-3D,Building->Fence,0.075,0.092
+Toronto-3D,Fence->Building,0.053,0.067
+Toronto-3D,Road_marking->Road,0.048,0.033
+Toronto-3D,Road->Natural,0.021,0.033
+Toronto-3D,Natural->Road,0.018,0.017
+Toronto-3D,margin quartiles (pool | primary),"[0.0846, 0.1692, 0.2556]","[0.1073, 0.1756, 0.2679]"
+Toronto-3D,primary / secondary / blocks / scenes / pairs,,120 / 90 / 48 / 3 / 18
+Paris-Lille-3D,Natural->Barrier,0.192,0.083
+Paris-Lille-3D,Ground->Natural,0.093,0.133
+Paris-Lille-3D,Barrier->Natural,0.089,0.042
+Paris-Lille-3D,Building->Barrier,0.088,0.108
+Paris-Lille-3D,Natural->Ground,0.077,0.042
+Paris-Lille-3D,Ground->Barrier,0.058,0.05
+Paris-Lille-3D,Ground->Building,0.046,0.075
+Paris-Lille-3D,Barrier->Ground,0.045,0.05
+Paris-Lille-3D,margin quartiles (pool | primary),"[0.8035, 0.9572, 0.9858]","[0.8214, 0.9666, 0.9881]"
+Paris-Lille-3D,primary / secondary / blocks / scenes / pairs,,120 / 90 / 24 / 3 / 22

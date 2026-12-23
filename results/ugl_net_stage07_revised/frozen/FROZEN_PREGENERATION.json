@@ -1,0 +1,27 @@
+{
+  "stage": "stage07_revised",
+  "frozen_before": "any Stage 07 Revised API request",
+  "time": "2026-12-13T06:51:10+07:00",
+  "sha256": {
+    "feature_groups_Toronto3D": "66f1d7cbdb5c6f27c1e97bd7878537a8e651e1bf0b40c9607a80183d4666b0b8",
+    "feature_groups_ParisLille3D": "3ecc068f8f186c7e3505ed15d48cddbf7823f8a384e81921b8f2ca5acc8c3d46",
+    "neutral_bank_Toronto3D": "705fa448b63dd9a60974b64d1d3b7ba6a336cee70891dc2c08203ba73d65555d",
+    "neutral_bank_ParisLille3D": "b252348c2b437ee9aeca3695310c97cffce7caf225420ed9f0a83d0af6b45cbb",
+    "rule_bank_Toronto3D": "a2b116b829c71d1aef1ff5a8514987221f1a7d17ea518341fcfce1f42ef781ea",
+    "rule_bank_ParisLille3D": "6f59e17a2ed0628a0a09524ee688a3378fa34df5c0558d1f2ea2abf0a7b8547a",
+    "rule_prior_yaml": "f5a69ecd674d84f6e918a0f0e7829012ad8c9fb68d863146fc4e90ad4a4c9396",
+    "semantic_config": "a232adebb3a9831691376b20a20576d2bb7e460def1f93f503216aa4d80f9772",
+    "semantic_prompts_py": "c5b63b71db5a566fec818e3fcfa16af5110f856083e5f718cdcbad1ae612236e",
+    "semantic_schema_py": "299f2ead4a783ad1245a56469552d3ea024ffac5378fa74e4b11f5b3adee6c90",
+    "semantic_generation_py": "03afa19a7166c6001d868b8c483a9b972562fb38f4e739895e61814261239e6c",
+    "prior_bank_py": "e9e57026b67e7abd9939a989dab10e6d7313029590275083908345f5e2cc9b7e",
+    "rule_bank_py": "51530debe0218f5ca1dc99203e3a7432997d27574a82916bee515e9c4282eef6"
+  },
+  "bank_content_sha256": {
+    "neutral_Toronto3D": "ebb181ff3e88e5d6159004071815acb5463ba1013d217900a16977204a798d0c",
+    "neutral_ParisLille3D": "14af8c037ef912c4c4da84ff4500afa2091c5b9f22021a85a054e6055421f146",
+    "rule_Toronto3D": "e00024f627cb16832137a14d7a6ee203d82b4a885aea30de52daca240030b21a",
+    "rule_ParisLille3D": "9c05c51dcb71b3f9c0bf1a5eeab2f4ef4f1b36184b713f4725eac1315eff5b79"
+  },
+  "git_commit": "b2db547de4ebc6fe41863a73ee5f2ca31d15e616"
+}

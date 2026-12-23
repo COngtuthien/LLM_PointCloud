@@ -1,0 +1,39 @@
+{
+  "status": "STAGE06_07_COMPLETED_TEACHER_REJECTED",
+  "datasets": {
+    "Toronto3D": {
+      "pilot": "FAIL",
+      "excluded_pairs": [
+        "Building->Natural",
+        "Car->Road",
+        "Natural->Car",
+        "Road->Natural",
+        "Road->Road_marking"
+      ]
+    },
+    "ParisLille3D": {
+      "pilot": "FAIL",
+      "excluded_pairs": [
+        "Car->Ground",
+        "Ground->Building"
+      ]
+    }
+  },
+  "budget": {
+    "authorized_application_budget_usd": 4.5,
+    "safety_reserve_usd": 0.2,
+    "reconciled_cost_usd": 0.47570599999999996,
+    "unresolved_reservations_usd": 0,
+    "remaining_safe_budget_usd": 3.824294,
+    "entries": 64,
+    "unresolved_entries": 0,
+    "input_tokens": 612421,
+    "output_tokens": 47184,
+    "reasoning_tokens": 18487,
+    "note": "application-side estimate; NOT the provider balance and NOT a billing hard stop"
+  },
+  "pilot": {
+    "Toronto3D": "FAIL",
+    "ParisLille3D": "FAIL"
+  }
+}

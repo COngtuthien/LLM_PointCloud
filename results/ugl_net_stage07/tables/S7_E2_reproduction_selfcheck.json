@@ -1,0 +1,41 @@
+{
+  "max_abs_diff_mIoU": 0.0,
+  "per_run": {
+    "Toronto3D_seed42": {
+      "historical_mIoU": 0.7784834041181893,
+      "recomputed_mIoU": 0.7784834041181893,
+      "abs_diff": 0.0,
+      "abs_diff_OA": 0.0
+    },
+    "Toronto3D_seed123": {
+      "historical_mIoU": 0.7790139359816239,
+      "recomputed_mIoU": 0.7790139359816239,
+      "abs_diff": 0.0,
+      "abs_diff_OA": 0.0
+    },
+    "Toronto3D_seed2027": {
+      "historical_mIoU": 0.7789403371601646,
+      "recomputed_mIoU": 0.7789403371601646,
+      "abs_diff": 0.0,
+      "abs_diff_OA": 0.0
+    },
+    "ParisLille3D_seed42": {
+      "historical_mIoU": 0.9115641851247402,
+      "recomputed_mIoU": 0.9115641851247402,
+      "abs_diff": 0.0,
+      "abs_diff_OA": 0.0
+    },
+    "ParisLille3D_seed123": {
+      "historical_mIoU": 0.9138992089068846,
+      "recomputed_mIoU": 0.9138992089068846,
+      "abs_diff": 0.0,
+      "abs_diff_OA": 0.0
+    },
+    "ParisLille3D_seed2027": {
+      "historical_mIoU": 0.913151990735015,
+      "recomputed_mIoU": 0.913151990735015,
+      "abs_diff": 0.0,
+      "abs_diff_OA": 0.0
+    }
+  }
+}

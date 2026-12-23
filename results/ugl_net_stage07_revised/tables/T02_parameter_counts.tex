@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Trainable parameters (refinement head; frozen backbone excluded)}
+\label{tab:T02_parameter_counts}
+\begin{tabular}{llllll}
+\toprule
+dataset & method & trainable\_parameters & overhead\_vs\_E2 & prior\_buffer\_bytes & identical\_common\_init\_to\_E2 \\
+\midrule
+Toronto-3D & E2 & 108865 & 0 & 0 & reference \\
+Toronto-3D & E3-CPAR & 110251 & 1386 & 2560 & yes \\
+Toronto-3D & E4-Rule & 110251 & 1386 & 2560 & yes \\
+Toronto-3D & E4-LG-CPAR & 110251 & 1386 & 2560 & yes \\
+Paris-Lille-3D & E2 & 109153 & 0 & 0 & reference \\
+Paris-Lille-3D & E3-CPAR & 110539 & 1386 & 3240 & yes \\
+Paris-Lille-3D & E4-Rule & 110539 & 1386 & 3240 & yes \\
+Paris-Lille-3D & E4-LG-CPAR & 110539 & 1386 & 3240 & yes \\
+\bottomrule
+\end{tabular}
+\end{table}

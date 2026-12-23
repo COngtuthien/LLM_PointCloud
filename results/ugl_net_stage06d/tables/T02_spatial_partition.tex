@@ -1,0 +1,13 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Spatial partition of the original training split (40 m pilot tiles, 20 m blocks)}
+\label{tab:T02_spatial_partition}
+\begin{tabular}{lllllllllllllll}
+\toprule
+dataset & tile\_m & buffer\_m & pilot\_tiles & pilot\_blocks\_20m & buffer\_blocks\_touched & training\_blocks & pilot\_voxels & buffer\_voxels & original\_pool & crossfit\_pool & excluded\_pool & crossfit\_share & k32\_radius\_q999\_m & max\_class\_weight\_change \\
+\midrule
+Toronto-3D & 40.0000 & 5.0000 & 34 & 104 & 116 & 292 & 1552835 & 319439 & 913244 & 734789 & 178455 & 0.8046 & 3.1366 & 0.6350 \\
+Paris-Lille-3D & 40.0000 & 5.0000 & 13 & 30 & 64 & 197 & 3366772 & 2026831 & 2286866 & 1747644 & 539222 & 0.7642 & 1.1240 & 1.1310 \\
+\bottomrule
+\end{tabular}
+\end{table}

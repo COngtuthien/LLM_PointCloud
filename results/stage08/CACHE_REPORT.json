@@ -1,0 +1,138 @@
+{
+  "Toronto3D": {
+    "feature_cache": {
+      "schema": "ugl_feature_cache_v1",
+      "scenes": [
+        "L002"
+      ],
+      "sizes": [
+        4255054
+      ],
+      "source_checkpoint_sha256": "03fe65f0d60e821d0e2abc24ae7fc9481b09ea54f2136942ea1ca00f9ac4412e",
+      "backbone_state_sha256": "6bb5004cda95a755ecc5131bf47e8bb0a2c59008622afd7b5b5983d4359d660c",
+      "inference_config_hash": "a36befdf11143b1d",
+      "extraction_seconds_total": 31.269938468933105,
+      "disk_bytes": 1370128540,
+      "peak_gpu_memory_GB": 4.266364097595215
+    },
+    "context_cache": {
+      "schema": "ugl_context_cache_v1",
+      "sizes": [
+        4255054
+      ],
+      "uses_ground_truth": false,
+      "split_restricted": true,
+      "construction_seconds": 55.92216086387634,
+      "disk_bytes": 1123334384,
+      "nonfinite_replaced": {
+        "L002": 0
+      }
+    },
+    "unlocked_extractors": [
+      {
+        "function": "src.ugl_net.feature_cache.extract_split",
+        "removed_line": "assert split in (\"train\", \"validation\"), \"Stage 05 never processes held-out scenes\"",
+        "source_sha256": "0b5ec73779172f6cf38a5f0f98d9ccf715a94c109b5b4d36c242955c7366bc8f",
+        "unlocked_source_sha256": "521a4c903f9cc15fe3ff340284343739a14dc61929755396645c165b2fadbe3e",
+        "lines_original": 131,
+        "lines_unlocked": 130
+      },
+      {
+        "function": "src.ugl_net.context_features.build_split",
+        "removed_line": "assert split in (\"train\", \"validation\")",
+        "source_sha256": "3893fcaf86cee33a41c04ca99f27e3ccd08621d782f658dc5868d9e979d421b5",
+        "unlocked_source_sha256": "842df0e9271d71ae1d5816f519975d0fd7b4d7a1467cf93efd52ae7c97e9494e",
+        "lines_original": 81,
+        "lines_unlocked": 80
+      }
+    ],
+    "wall_seconds": {
+      "feature": 31.872650623321533,
+      "context": 56.63069534301758
+    },
+    "stage03_reproduction": {
+      "scenes": {
+        "L002": {
+          "n": 4255054,
+          "pred_mismatch": 0,
+          "top2_mismatch": 0,
+          "logit_max_abs_diff_vs_fp16_reference": 0.00390625
+        }
+      },
+      "n_voxels": 4255054,
+      "pred_mismatch": 0,
+      "pred_mismatch_rate": 0.0,
+      "top2_mismatch": 0,
+      "logit_max_abs_diff": 0.00390625,
+      "reference": "<REMOTE_PROJECT_ROOT>/outputs/inference_refinement/PointNet2_MSG/Toronto3D/multipass_r2/heldout/predictions"
+    }
+  },
+  "ParisLille3D": {
+    "feature_cache": {
+      "schema": "ugl_feature_cache_v1",
+      "scenes": [
+        "Lille2"
+      ],
+      "sizes": [
+        5558814
+      ],
+      "source_checkpoint_sha256": "5b64cd8b15ee114054533cabdab8cbd7c6115a56f7422377ed9aa114fda1f7d9",
+      "backbone_state_sha256": "acce23e883c9a3ec26487873cd8e64177e75bf5848d78029da9f0829e2b3d445",
+      "inference_config_hash": "a36befdf11143b1d",
+      "extraction_seconds_total": 39.46849799156189,
+      "disk_bytes": 1812174516,
+      "peak_gpu_memory_GB": 5.579044342041016
+    },
+    "context_cache": {
+      "schema": "ugl_context_cache_v1",
+      "sizes": [
+        5558814
+      ],
+      "uses_ground_truth": false,
+      "split_restricted": true,
+      "construction_seconds": 60.189969301223755,
+      "disk_bytes": 1511997536,
+      "nonfinite_replaced": {
+        "Lille2": 0
+      }
+    },
+    "unlocked_extractors": [
+      {
+        "function": "src.ugl_net.feature_cache.extract_split",
+        "removed_line": "assert split in (\"train\", \"validation\"), \"Stage 05 never processes held-out scenes\"",
+        "source_sha256": "0b5ec73779172f6cf38a5f0f98d9ccf715a94c109b5b4d36c242955c7366bc8f",
+        "unlocked_source_sha256": "521a4c903f9cc15fe3ff340284343739a14dc61929755396645c165b2fadbe3e",
+        "lines_original": 131,
+        "lines_unlocked": 130
+      },
+      {
+        "function": "src.ugl_net.context_features.build_split",
+        "removed_line": "assert split in (\"train\", \"validation\")",
+        "source_sha256": "3893fcaf86cee33a41c04ca99f27e3ccd08621d782f658dc5868d9e979d421b5",
+        "unlocked_source_sha256": "842df0e9271d71ae1d5816f519975d0fd7b4d7a1467cf93efd52ae7c97e9494e",
+        "lines_original": 81,
+        "lines_unlocked": 80
+      }
+    ],
+    "wall_seconds": {
+      "feature": 40.63009595870972,
+      "context": 60.30293583869934
+    },
+    "stage03_reproduction": {
+      "scenes": {
+        "Lille2": {
+          "n": 5558814,
+          "pred_mismatch": 0,
+          "top2_mismatch": 0,
+          "logit_max_abs_diff_vs_fp16_reference": 0.0052089691162109375
+        }
+      },
+      "n_voxels": 5558814,
+      "pred_mismatch": 0,
+      "pred_mismatch_rate": 0.0,
+      "top2_mismatch": 0,
+      "logit_max_abs_diff": 0.0052089691162109375,
+      "reference": "<REMOTE_PROJECT_ROOT>/outputs/inference_refinement/PointNet2_MSG/ParisLille3D/multipass_r2/heldout/predictions"
+    }
+  }
+}

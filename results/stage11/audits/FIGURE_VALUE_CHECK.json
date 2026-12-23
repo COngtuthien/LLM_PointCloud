@@ -1,0 +1,1935 @@
+{
+ "created": "2026-12-23T10:42:34+07:00",
+ "n_checks": 214,
+ "n_failed": 0,
+ "tolerance": "absolute 1e-3 in plotted units (pp, %, s or thousand points): source CSV tables store 6 significant digits, so re-derived values differ by up to ~1e-4",
+ "max_abs_diff": 5.676666666936184e-05,
+ "checks": [
+  {
+   "figure": "FigS11_01",
+   "panel": "Toronto-3D",
+   "item": "PointNet++ MSG",
+   "plotted": -0.038866666666666674,
+   "source": -0.038866666666666674,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Toronto-3D",
+   "item": "DGCNN",
+   "plotted": -0.13206666666666367,
+   "source": -0.13206666666666367,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Toronto-3D",
+   "item": "RandLA-Net",
+   "plotted": 0.23733333333333753,
+   "source": 0.23733333333333753,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Toronto-3D",
+   "item": "KPConv",
+   "plotted": 0.12739999999999602,
+   "source": 0.12739999999999602,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Toronto-3D",
+   "item": "PTv3",
+   "plotted": 0.11696666666666244,
+   "source": 0.11696666666666244,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Toronto-3D",
+   "item": "LitePT",
+   "plotted": -0.07143333333333723,
+   "source": -0.07143333333333723,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Paris-Lille-3D",
+   "item": "PointNet++ MSG",
+   "plotted": -0.025733333333333164,
+   "source": -0.025733333333333164,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Paris-Lille-3D",
+   "item": "DGCNN",
+   "plotted": -0.2700333333333268,
+   "source": -0.2700333333333268,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Paris-Lille-3D",
+   "item": "RandLA-Net",
+   "plotted": -0.02783333333333064,
+   "source": -0.02783333333333064,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Paris-Lille-3D",
+   "item": "KPConv",
+   "plotted": 0.3373333333333265,
+   "source": 0.3373333333333265,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Paris-Lille-3D",
+   "item": "PTv3",
+   "plotted": -0.022933333333334062,
+   "source": -0.022933333333334062,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01",
+   "panel": "Paris-Lille-3D",
+   "item": "LitePT",
+   "plotted": -0.0018999999999954238,
+   "source": -0.0018999999999954238,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "PointNet++ MSG heldout",
+   "plotted": -0.038866666666666674,
+   "source": -0.038815699999999995,
+   "abs_diff": 5.0966666666679705e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "DGCNN heldout",
+   "plotted": -0.13206666666666367,
+   "source": -0.132073,
+   "abs_diff": 6.3333333363280175e-06,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "RandLA-Net heldout",
+   "plotted": 0.23733333333333753,
+   "source": 0.23734300000000003,
+   "abs_diff": 9.666666662494494e-06,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "KPConv heldout",
+   "plotted": 0.12739999999999602,
+   "source": 0.12744,
+   "abs_diff": 4.0000000003981295e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "PTv3 heldout",
+   "plotted": 0.11696666666666244,
+   "source": 0.11699,
+   "abs_diff": 2.3333333337552387e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "LitePT heldout",
+   "plotted": -0.07143333333333723,
+   "source": -0.07141800000000001,
+   "abs_diff": 1.5333333337225197e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "PointNet++ MSG validation",
+   "plotted": 0.02650000000000337,
+   "source": 0.0264918,
+   "abs_diff": 8.200000003372176e-06,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "DGCNN validation",
+   "plotted": -0.017999999999999496,
+   "source": -0.018035,
+   "abs_diff": 3.500000000050338e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "RandLA-Net validation",
+   "plotted": 0.061700000000001566,
+   "source": 0.0617408,
+   "abs_diff": 4.079999999843237e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "KPConv validation",
+   "plotted": 0.056633333333333535,
+   "source": 0.0566272,
+   "abs_diff": 6.133333333532831e-06,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "PTv3 validation",
+   "plotted": 0.03896666666666586,
+   "source": 0.038928,
+   "abs_diff": 3.8666666665861105e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Toronto-3D",
+   "item": "LitePT validation",
+   "plotted": 0.07760000000000358,
+   "source": 0.0776186,
+   "abs_diff": 1.8599999996413152e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "PointNet++ MSG heldout",
+   "plotted": -0.025733333333333164,
+   "source": -0.025714400000000002,
+   "abs_diff": 1.893333333316191e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "DGCNN heldout",
+   "plotted": -0.2700333333333268,
+   "source": -0.270054,
+   "abs_diff": 2.0666666673219147e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "RandLA-Net heldout",
+   "plotted": -0.02783333333333064,
+   "source": -0.0278901,
+   "abs_diff": 5.676666666936184e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "KPConv heldout",
+   "plotted": 0.3373333333333265,
+   "source": 0.337299,
+   "abs_diff": 3.4333333326475035e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "PTv3 heldout",
+   "plotted": -0.022933333333334062,
+   "source": -0.0228957,
+   "abs_diff": 3.7633333334060465e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "LitePT heldout",
+   "plotted": -0.0018999999999954238,
+   "source": -0.0019176699999999998,
+   "abs_diff": 1.7670000004575996e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "PointNet++ MSG validation",
+   "plotted": -0.030933333333330964,
+   "source": -0.0309043,
+   "abs_diff": 2.903333333096475e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "DGCNN validation",
+   "plotted": -0.13303333333333223,
+   "source": -0.133083,
+   "abs_diff": 4.96666666677803e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "RandLA-Net validation",
+   "plotted": 0.023633333333328288,
+   "source": 0.0236799,
+   "abs_diff": 4.656666667171225e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "KPConv validation",
+   "plotted": -0.09486666666667087,
+   "source": -0.09487709999999999,
+   "abs_diff": 1.0433333329118444e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "PTv3 validation",
+   "plotted": 0.06943333333333154,
+   "source": 0.0694166,
+   "abs_diff": 1.6733333331547806e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_01 vs T11C_09",
+   "panel": "Paris-Lille-3D",
+   "item": "LitePT validation",
+   "plotted": -0.026633333333333137,
+   "source": -0.026645199999999997,
+   "abs_diff": 1.186666666685987e-05,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_03 total",
+   "panel": "Toronto-3D",
+   "item": "E0 backbone reference",
+   "plotted": 26.2515,
+   "source": 26.2515,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_03 total",
+   "panel": "Toronto-3D",
+   "item": "E1 Context Refinement",
+   "plotted": 64.9416,
+   "source": 64.9416,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_03 total",
+   "panel": "Toronto-3D",
+   "item": "E3-CPAR Neutral Prior (full context)",
+   "plotted": 61.5769,
+   "source": 61.5769,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_03 total",
+   "panel": "Toronto-3D",
+   "item": "LG-CPAR Full Context",
+   "plotted": 61.5263,
+   "source": 61.5263,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_03 total",
+   "panel": "Toronto-3D",
+   "item": "LG-CPAR Selective Context",
+   "plotted": 29.3205,
+   "source": 29.3205,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_03 total",
+   "panel": "Paris-Lille-3D",
+   "item": "E0 backbone reference",
+   "plotted": 34.3691,
+   "source": 34.3691,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_03 total",
+   "panel": "Paris-Lille-3D",
+   "item": "E1 Context Refinement",
+   "plotted": 86.5547,
+   "source": 86.5547,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_03 total",
+   "panel": "Paris-Lille-3D",
+   "item": "E3-CPAR Neutral Prior (full context)",
+   "plotted": 80.3948,
+   "source": 80.3948,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_03 total",
+   "panel": "Paris-Lille-3D",
+   "item": "LG-CPAR Full Context",
+   "plotted": 80.3587,
+   "source": 80.3587,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_03 total",
+   "panel": "Paris-Lille-3D",
+   "item": "LG-CPAR Selective Context",
+   "plotted": 37.8542,
+   "source": 37.8542,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Toronto-3D",
+   "item": "PointNet++ MSG",
+   "plotted": -28129.666666666668,
+   "source": -28129.666666666668,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Toronto-3D",
+   "item": "DGCNN",
+   "plotted": -19674.0,
+   "source": -19674.0,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Toronto-3D",
+   "item": "RandLA-Net",
+   "plotted": 2555.0,
+   "source": 2555.0,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Toronto-3D",
+   "item": "KPConv",
+   "plotted": 19243.333333333332,
+   "source": 19243.333333333332,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Toronto-3D",
+   "item": "PTv3",
+   "plotted": -21737.333333333332,
+   "source": -21737.333333333332,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Toronto-3D",
+   "item": "LitePT",
+   "plotted": 91665.33333333333,
+   "source": 91665.33333333333,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Paris-Lille-3D",
+   "item": "PointNet++ MSG",
+   "plotted": 18592.666666666668,
+   "source": 18592.666666666668,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Paris-Lille-3D",
+   "item": "DGCNN",
+   "plotted": 71385.0,
+   "source": 71385.0,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Paris-Lille-3D",
+   "item": "RandLA-Net",
+   "plotted": 11985.666666666666,
+   "source": 11985.666666666666,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Paris-Lille-3D",
+   "item": "KPConv",
+   "plotted": 119997.33333333333,
+   "source": 119997.33333333333,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Paris-Lille-3D",
+   "item": "PTv3",
+   "plotted": 22428.0,
+   "source": 22428.0,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "FigS11_06 net",
+   "panel": "Paris-Lille-3D",
+   "item": "LitePT",
+   "plotted": 1545.3333333333333,
+   "source": 1545.3333333333333,
+   "abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D validation",
+   "item": "PointNet++ MSG",
+   "plotted": 0.6274332714283348,
+   "source": 0.627433,
+   "abs_diff": 2.7142833480819917e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D validation",
+   "item": "DGCNN",
+   "plotted": 0.9276587055575954,
+   "source": 0.9276589999999999,
+   "abs_diff": 2.9444240445819503e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D validation",
+   "item": "RandLA-Net",
+   "plotted": 0.20021847804798654,
+   "source": 0.200218,
+   "abs_diff": 4.780479865296172e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D validation",
+   "item": "KPConv",
+   "plotted": 0.6420304858019402,
+   "source": 0.64203,
+   "abs_diff": 4.858019402309566e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D validation",
+   "item": "PTv3",
+   "plotted": 0.4874674348463189,
+   "source": 0.48746700000000004,
+   "abs_diff": 4.348463188419416e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D validation",
+   "item": "LitePT",
+   "plotted": 0.20138063765111994,
+   "source": 0.201381,
+   "abs_diff": 3.623488800674757e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D validation",
+   "item": "PointNet++ MSG",
+   "plotted": 1.0938165559161606,
+   "source": 1.09382,
+   "abs_diff": 3.4440838394544926e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D validation",
+   "item": "DGCNN",
+   "plotted": 1.9526326812238242,
+   "source": 1.95263,
+   "abs_diff": 2.6812238240747632e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D validation",
+   "item": "RandLA-Net",
+   "plotted": 1.2282309574559929,
+   "source": 1.22823,
+   "abs_diff": 9.574559929337312e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D validation",
+   "item": "KPConv",
+   "plotted": 2.02644936691021,
+   "source": 2.02645,
+   "abs_diff": 6.330897899253785e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D validation",
+   "item": "PTv3",
+   "plotted": 1.1763804598514411,
+   "source": 1.17638,
+   "abs_diff": 4.598514411480181e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D validation",
+   "item": "LitePT",
+   "plotted": 0.6133770884000208,
+   "source": 0.6133770000000001,
+   "abs_diff": 8.84000207479474e-08,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D heldout",
+   "item": "PointNet++ MSG",
+   "plotted": 1.0002700542926697,
+   "source": 1.00027,
+   "abs_diff": 5.429266969336766e-08,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D heldout",
+   "item": "DGCNN",
+   "plotted": 1.1066405593924282,
+   "source": 1.10664,
+   "abs_diff": 5.593924281566132e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D heldout",
+   "item": "RandLA-Net",
+   "plotted": 0.2853566143691884,
+   "source": 0.285357,
+   "abs_diff": 3.8563081161679946e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D heldout",
+   "item": "KPConv",
+   "plotted": 1.5259453007224124,
+   "source": 1.5259500000000001,
+   "abs_diff": 4.6992775877274795e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D heldout",
+   "item": "PTv3",
+   "plotted": 0.6541204836982284,
+   "source": 0.6541199999999999,
+   "abs_diff": 4.836982284706082e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Toronto-3D heldout",
+   "item": "LitePT",
+   "plotted": 0.2664006493248346,
+   "source": 0.266401,
+   "abs_diff": 3.506751654058782e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D heldout",
+   "item": "PointNet++ MSG",
+   "plotted": 2.246750454440024,
+   "source": 2.24675,
+   "abs_diff": 4.544400238337687e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D heldout",
+   "item": "DGCNN",
+   "plotted": 3.527899492824904,
+   "source": 3.5279,
+   "abs_diff": 5.071750956986421e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D heldout",
+   "item": "RandLA-Net",
+   "plotted": 0.9430099091353469,
+   "source": 0.94301,
+   "abs_diff": 9.086465313501435e-08,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D heldout",
+   "item": "KPConv",
+   "plotted": 3.5934369338814887,
+   "source": 3.5934399999999997,
+   "abs_diff": 3.066118511085847e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D heldout",
+   "item": "PTv3",
+   "plotted": 2.3522759329642615,
+   "source": 2.35228,
+   "abs_diff": 4.06703573840872e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11C_02 vs T11C_05",
+   "panel": "Paris-Lille-3D heldout",
+   "item": "LitePT",
+   "plotted": 1.511128244436751,
+   "source": 1.5111299999999999,
+   "abs_diff": 1.7555632487731287e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Toronto-3D - validation",
+   "item": "PointNet++ MSG",
+   "plotted": 76.16634895340896,
+   "source": 76.16629999999999,
+   "abs_diff": 4.8953408963825495e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Toronto-3D - validation",
+   "item": "DGCNN",
+   "plotted": 75.76106692397605,
+   "source": 75.7611,
+   "abs_diff": 3.30760239535266e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Toronto-3D - validation",
+   "item": "RandLA-Net",
+   "plotted": 73.22377969062673,
+   "source": 73.22380000000001,
+   "abs_diff": 2.0309373283566856e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Toronto-3D - validation",
+   "item": "KPConv",
+   "plotted": 74.50148755555425,
+   "source": 74.5015,
+   "abs_diff": 1.2444445744108634e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Toronto-3D - validation",
+   "item": "PTv3",
+   "plotted": 78.41697187035811,
+   "source": 78.417,
+   "abs_diff": 2.8129641890473067e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Toronto-3D - validation",
+   "item": "LitePT",
+   "plotted": 79.70779457201166,
+   "source": 79.70779999999999,
+   "abs_diff": 5.427988327255662e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Paris-Lille-3D - validation",
+   "item": "PointNet++ MSG",
+   "plotted": 89.73801198245538,
+   "source": 89.738,
+   "abs_diff": 1.1982455376369217e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Paris-Lille-3D - validation",
+   "item": "DGCNN",
+   "plotted": 79.57530623105028,
+   "source": 79.5753,
+   "abs_diff": 6.231050278415751e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Paris-Lille-3D - validation",
+   "item": "RandLA-Net",
+   "plotted": 85.39618176439745,
+   "source": 85.3962,
+   "abs_diff": 1.8235602539107276e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Paris-Lille-3D - validation",
+   "item": "KPConv",
+   "plotted": 82.7828244638348,
+   "source": 82.7828,
+   "abs_diff": 2.4463834805033002e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Paris-Lille-3D - validation",
+   "item": "PTv3",
+   "plotted": 91.3554628886808,
+   "source": 91.3555,
+   "abs_diff": 3.711131920169919e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11B_01 vs T11B_03",
+   "panel": "Paris-Lille-3D - validation",
+   "item": "LitePT",
+   "plotted": 93.5406250298999,
+   "source": 93.5406,
+   "abs_diff": 2.502989990205151e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.01 E0 (backbone)",
+   "plotted": 68.88314325584254,
+   "source": 68.8831,
+   "abs_diff": 4.3255842541611855e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.03 E0 (backbone)",
+   "plotted": 54.560301042678574,
+   "source": 54.5603,
+   "abs_diff": 1.0426785763684165e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.05 E0 (backbone)",
+   "plotted": 35.417125300536725,
+   "source": 35.417100000000005,
+   "abs_diff": 2.5300536719896627e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.01 E1",
+   "plotted": 69.85926453312207,
+   "source": 69.8593,
+   "abs_diff": 3.546687793232195e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.03 E1",
+   "plotted": 55.70020385003724,
+   "source": 55.7002,
+   "abs_diff": 3.8500372383509784e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.05 E1",
+   "plotted": 36.5962441640377,
+   "source": 36.5962,
+   "abs_diff": 4.4164037696248215e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.01 E2",
+   "plotted": 69.46740068447959,
+   "source": 69.4674,
+   "abs_diff": 6.844795876759235e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.03 E2",
+   "plotted": 55.30979562842481,
+   "source": 55.309799999999996,
+   "abs_diff": 4.371575187178678e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.05 E2",
+   "plotted": 35.94779097034091,
+   "source": 35.9478,
+   "abs_diff": 9.029659089776487e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.01 E3-CPAR (neutral prior)",
+   "plotted": 69.31055190240271,
+   "source": 69.3106,
+   "abs_diff": 4.80975972863007e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.03 E3-CPAR (neutral prior)",
+   "plotted": 54.89395931960428,
+   "source": 54.894,
+   "abs_diff": 4.068039572047155e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.05 E3-CPAR (neutral prior)",
+   "plotted": 35.79170608092371,
+   "source": 35.7917,
+   "abs_diff": 6.080923711238029e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.01 LG-CPAR",
+   "plotted": 69.5420833611942,
+   "source": 69.54209999999999,
+   "abs_diff": 1.6638805789170874e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.03 LG-CPAR",
+   "plotted": 54.88476516189983,
+   "source": 54.8848,
+   "abs_diff": 3.4838100170020425e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "noise 0.05 LG-CPAR",
+   "plotted": 35.94603566548004,
+   "source": 35.946,
+   "abs_diff": 3.5665480041302544e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.01 E0 (backbone)",
+   "plotted": 80.05316908038105,
+   "source": 80.0532,
+   "abs_diff": 3.091961895052009e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.03 E0 (backbone)",
+   "plotted": 67.29186187462726,
+   "source": 67.2919,
+   "abs_diff": 3.8125372739727936e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.05 E0 (backbone)",
+   "plotted": 40.00391943489858,
+   "source": 40.003899999999994,
+   "abs_diff": 1.943489858291514e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.01 E1",
+   "plotted": 79.88111099722576,
+   "source": 79.8811,
+   "abs_diff": 1.0997225757591877e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.03 E1",
+   "plotted": 65.90847801265669,
+   "source": 65.9085,
+   "abs_diff": 2.1987343316709484e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.05 E1",
+   "plotted": 38.616522001062954,
+   "source": 38.616499999999995,
+   "abs_diff": 2.20010629590206e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.01 E2",
+   "plotted": 80.29516904704434,
+   "source": 80.2952,
+   "abs_diff": 3.0952955654584e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.03 E2",
+   "plotted": 65.61772402265518,
+   "source": 65.6177,
+   "abs_diff": 2.402265518242075e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.05 E2",
+   "plotted": 39.10892069067571,
+   "source": 39.108900000000006,
+   "abs_diff": 2.069067570431571e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.01 E3-CPAR (neutral prior)",
+   "plotted": 80.46577258035978,
+   "source": 80.4658,
+   "abs_diff": 2.7419640218795394e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.03 E3-CPAR (neutral prior)",
+   "plotted": 65.79016996820984,
+   "source": 65.7902,
+   "abs_diff": 3.0031790160478522e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.05 E3-CPAR (neutral prior)",
+   "plotted": 39.453426042226724,
+   "source": 39.4534,
+   "abs_diff": 2.604222672175638e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.01 LG-CPAR",
+   "plotted": 80.6948858468327,
+   "source": 80.6949,
+   "abs_diff": 1.4153167299468805e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.03 LG-CPAR",
+   "plotted": 65.82152957961723,
+   "source": 65.8215,
+   "abs_diff": 2.957961723382141e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_01 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "noise 0.05 LG-CPAR",
+   "plotted": 39.16286476836006,
+   "source": 39.1629,
+   "abs_diff": 3.5231639941457615e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.1 E0 (backbone)",
+   "plotted": 67.92139680595675,
+   "source": 67.9214,
+   "abs_diff": 3.194043259213686e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.3 E0 (backbone)",
+   "plotted": 67.11150005340384,
+   "source": 67.1115,
+   "abs_diff": 5.340383779639524e-08,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.5 E0 (backbone)",
+   "plotted": 65.26877630284156,
+   "source": 65.2688,
+   "abs_diff": 2.3697158439972554e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.1 E1",
+   "plotted": 69.25752775789566,
+   "source": 69.25750000000001,
+   "abs_diff": 2.7757895651348008e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.3 E1",
+   "plotted": 68.04765831467834,
+   "source": 68.0477,
+   "abs_diff": 4.168532166204386e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.5 E1",
+   "plotted": 66.35895244813895,
+   "source": 66.359,
+   "abs_diff": 4.755186104432596e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.1 E2",
+   "plotted": 68.76307510639435,
+   "source": 68.7631,
+   "abs_diff": 2.4893605640841088e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.3 E2",
+   "plotted": 67.7930370251766,
+   "source": 67.793,
+   "abs_diff": 3.702517659576188e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.5 E2",
+   "plotted": 65.71772623045555,
+   "source": 65.71770000000001,
+   "abs_diff": 2.6230455546283338e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.1 E3-CPAR (neutral prior)",
+   "plotted": 68.89406851921859,
+   "source": 68.89410000000001,
+   "abs_diff": 3.148078141634869e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.3 E3-CPAR (neutral prior)",
+   "plotted": 67.82228732030283,
+   "source": 67.8223,
+   "abs_diff": 1.2679697164230674e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.5 E3-CPAR (neutral prior)",
+   "plotted": 65.7386548582296,
+   "source": 65.73870000000001,
+   "abs_diff": 4.5141770414147686e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.1 LG-CPAR",
+   "plotted": 68.9290079687686,
+   "source": 68.929,
+   "abs_diff": 7.968768599653231e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.3 LG-CPAR",
+   "plotted": 67.90855467213986,
+   "source": 67.90859999999999,
+   "abs_diff": 4.5327860135557785e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "dropout 0.5 LG-CPAR",
+   "plotted": 65.7226912879402,
+   "source": 65.7227,
+   "abs_diff": 8.712059809568018e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.1 E0 (backbone)",
+   "plotted": 80.15123823423083,
+   "source": 80.1512,
+   "abs_diff": 3.823423082849331e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.3 E0 (backbone)",
+   "plotted": 81.17442952075704,
+   "source": 81.1744,
+   "abs_diff": 2.952075703888113e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.5 E0 (backbone)",
+   "plotted": 81.16422644741243,
+   "source": 81.1642,
+   "abs_diff": 2.644741243784665e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.1 E1",
+   "plotted": 80.97655531162862,
+   "source": 80.9766,
+   "abs_diff": 4.46883713891566e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.3 E1",
+   "plotted": 81.92379454157997,
+   "source": 81.9238,
+   "abs_diff": 5.458420034187839e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.5 E1",
+   "plotted": 82.10800663675145,
+   "source": 82.108,
+   "abs_diff": 6.636751450628253e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.1 E2",
+   "plotted": 81.08210372584449,
+   "source": 81.0821,
+   "abs_diff": 3.7258444933740975e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.3 E2",
+   "plotted": 82.0350800693522,
+   "source": 82.0351,
+   "abs_diff": 1.9930647795263212e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.5 E2",
+   "plotted": 82.10222470406833,
+   "source": 82.1022,
+   "abs_diff": 2.470406833765537e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.1 E3-CPAR (neutral prior)",
+   "plotted": 81.09291777254454,
+   "source": 81.0929,
+   "abs_diff": 1.7772544538274815e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.3 E3-CPAR (neutral prior)",
+   "plotted": 82.09597128298168,
+   "source": 82.096,
+   "abs_diff": 2.8717018324186938e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.5 E3-CPAR (neutral prior)",
+   "plotted": 82.16276615687636,
+   "source": 82.1628,
+   "abs_diff": 3.384312364573816e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.1 LG-CPAR",
+   "plotted": 81.43213948703716,
+   "source": 81.43209999999999,
+   "abs_diff": 3.9487037170715666e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.3 LG-CPAR",
+   "plotted": 82.27466185429519,
+   "source": 82.2747,
+   "abs_diff": 3.8145704806424874e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_02 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "dropout 0.5 LG-CPAR",
+   "plotted": 82.20161183437403,
+   "source": 82.2016,
+   "abs_diff": 1.1834374035402107e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.25 E0 (backbone)",
+   "plotted": 67.49017675825247,
+   "source": 67.4902,
+   "abs_diff": 2.324174752743602e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.5 E0 (backbone)",
+   "plotted": 65.75859214640623,
+   "source": 65.7586,
+   "abs_diff": 7.853593771756096e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.75 E0 (backbone)",
+   "plotted": 60.77360785728035,
+   "source": 60.7736,
+   "abs_diff": 7.857280351686313e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.25 E1",
+   "plotted": 68.661295843913,
+   "source": 68.6613,
+   "abs_diff": 4.156087001661035e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.5 E1",
+   "plotted": 66.77676887883592,
+   "source": 66.77680000000001,
+   "abs_diff": 3.112116408487964e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.75 E1",
+   "plotted": 62.48626952396702,
+   "source": 62.48629999999999,
+   "abs_diff": 3.04760329754572e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.25 E2",
+   "plotted": 68.31181721322234,
+   "source": 68.3118,
+   "abs_diff": 1.7213222335499268e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.5 E2",
+   "plotted": 66.34383646366867,
+   "source": 66.3438,
+   "abs_diff": 3.646366866405515e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.75 E2",
+   "plotted": 61.38352582077186,
+   "source": 61.383500000000005,
+   "abs_diff": 2.5820771853091173e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.25 E3-CPAR (neutral prior)",
+   "plotted": 68.30186160996217,
+   "source": 68.3019,
+   "abs_diff": 3.8390037829572066e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.5 E3-CPAR (neutral prior)",
+   "plotted": 66.36830544006807,
+   "source": 66.3683,
+   "abs_diff": 5.440068065354353e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.75 E3-CPAR (neutral prior)",
+   "plotted": 61.40232355195747,
+   "source": 61.4023,
+   "abs_diff": 2.3551957475831387e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.25 LG-CPAR",
+   "plotted": 68.35196357986545,
+   "source": 68.352,
+   "abs_diff": 3.6420134549075556e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.5 LG-CPAR",
+   "plotted": 66.37490785899371,
+   "source": 66.3749,
+   "abs_diff": 7.858993711806761e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "density 0.75 LG-CPAR",
+   "plotted": 61.4506728912695,
+   "source": 61.450700000000005,
+   "abs_diff": 2.7108730506597567e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.25 E0 (backbone)",
+   "plotted": 81.41793969349833,
+   "source": 81.4179,
+   "abs_diff": 3.9693498322890264e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.5 E0 (backbone)",
+   "plotted": 77.0977912609872,
+   "source": 77.0978,
+   "abs_diff": 8.739012812952751e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.75 E0 (backbone)",
+   "plotted": 77.47100709292347,
+   "source": 77.471,
+   "abs_diff": 7.092923468121626e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.25 E1",
+   "plotted": 82.43450833510381,
+   "source": 82.4345,
+   "abs_diff": 8.335103814260947e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.5 E1",
+   "plotted": 78.20651775199981,
+   "source": 78.2065,
+   "abs_diff": 1.7751999806137064e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.75 E1",
+   "plotted": 78.32748959627008,
+   "source": 78.3275,
+   "abs_diff": 1.040372991667482e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.25 E2",
+   "plotted": 82.3406929046904,
+   "source": 82.3407,
+   "abs_diff": 7.095309598526001e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.5 E2",
+   "plotted": 78.43290822909138,
+   "source": 78.4329,
+   "abs_diff": 8.229091378098019e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.75 E2",
+   "plotted": 78.56078655725179,
+   "source": 78.5608,
+   "abs_diff": 1.3442748212355582e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.25 E3-CPAR (neutral prior)",
+   "plotted": 82.56892981340019,
+   "source": 82.5689,
+   "abs_diff": 2.981340018948231e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.5 E3-CPAR (neutral prior)",
+   "plotted": 78.38855734081469,
+   "source": 78.3886,
+   "abs_diff": 4.265918531132229e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.75 E3-CPAR (neutral prior)",
+   "plotted": 78.93705718022686,
+   "source": 78.9371,
+   "abs_diff": 4.281977314235519e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.25 LG-CPAR",
+   "plotted": 82.72078066309011,
+   "source": 82.72080000000001,
+   "abs_diff": 1.933690990085779e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.5 LG-CPAR",
+   "plotted": 78.45841602744991,
+   "source": 78.4584,
+   "abs_diff": 1.6027449916578007e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_03 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "density 0.75 LG-CPAR",
+   "plotted": 78.5504179874573,
+   "source": 78.5504,
+   "abs_diff": 1.798745729786333e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.1 E0 (backbone)",
+   "plotted": 68.20845555765457,
+   "source": 68.2085,
+   "abs_diff": 4.4442345426887186e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.2 E0 (backbone)",
+   "plotted": 67.68238219956415,
+   "source": 67.6824,
+   "abs_diff": 1.7800435855974683e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.3 E0 (backbone)",
+   "plotted": 67.37013198023209,
+   "source": 67.3701,
+   "abs_diff": 3.1980232094497296e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.1 E1",
+   "plotted": 69.1715726484305,
+   "source": 69.1716,
+   "abs_diff": 2.7351569499955986e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.2 E1",
+   "plotted": 68.57196110605548,
+   "source": 68.572,
+   "abs_diff": 3.889394452016859e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.3 E1",
+   "plotted": 68.19762169152348,
+   "source": 68.19760000000001,
+   "abs_diff": 2.169152347164527e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.1 E2",
+   "plotted": 69.15798894080987,
+   "source": 69.158,
+   "abs_diff": 1.1059190129003582e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.2 E2",
+   "plotted": 68.66750209359765,
+   "source": 68.6675,
+   "abs_diff": 2.0935976436931014e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.3 E2",
+   "plotted": 68.30032495077053,
+   "source": 68.30030000000001,
+   "abs_diff": 2.495077052344641e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.1 E3-CPAR (neutral prior)",
+   "plotted": 69.21454467478277,
+   "source": 69.2145,
+   "abs_diff": 4.467478277092596e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.2 E3-CPAR (neutral prior)",
+   "plotted": 68.67289559241968,
+   "source": 68.6729,
+   "abs_diff": 4.407580320275883e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.3 E3-CPAR (neutral prior)",
+   "plotted": 68.30485377104512,
+   "source": 68.3049,
+   "abs_diff": 4.6228954886373685e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.1 LG-CPAR",
+   "plotted": 69.26787949446576,
+   "source": 69.2679,
+   "abs_diff": 2.050553423771362e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.2 LG-CPAR",
+   "plotted": 68.74155098711142,
+   "source": 68.7416,
+   "abs_diff": 4.90128885815011e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Toronto-3D",
+   "item": "occlusion 0.3 LG-CPAR",
+   "plotted": 68.37602813642823,
+   "source": 68.376,
+   "abs_diff": 2.8136428227298893e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.1 E0 (backbone)",
+   "plotted": 81.15279548424596,
+   "source": 81.1528,
+   "abs_diff": 4.515754042699882e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.2 E0 (backbone)",
+   "plotted": 79.39988556936713,
+   "source": 79.3999,
+   "abs_diff": 1.4430632873541072e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.3 E0 (backbone)",
+   "plotted": 79.30773317857516,
+   "source": 79.3077,
+   "abs_diff": 3.3178575165493385e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.1 E1",
+   "plotted": 82.15792610463751,
+   "source": 82.1579,
+   "abs_diff": 2.6104637512958107e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.2 E1",
+   "plotted": 80.5198991192805,
+   "source": 80.5199,
+   "abs_diff": 8.807195115423383e-07,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.3 E1",
+   "plotted": 80.10399477692883,
+   "source": 80.104,
+   "abs_diff": 5.223071170235016e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.1 E2",
+   "plotted": 81.89396540783682,
+   "source": 81.894,
+   "abs_diff": 3.459216318901781e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.2 E2",
+   "plotted": 80.58940405862253,
+   "source": 80.5894,
+   "abs_diff": 4.0586225367178486e-06,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.3 E2",
+   "plotted": 80.35103234942817,
+   "source": 80.351,
+   "abs_diff": 3.2349428167322e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.1 E3-CPAR (neutral prior)",
+   "plotted": 82.14917334399517,
+   "source": 82.1492,
+   "abs_diff": 2.6656004820324597e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.2 E3-CPAR (neutral prior)",
+   "plotted": 80.43805865710141,
+   "source": 80.4381,
+   "abs_diff": 4.1342898597918065e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.3 E3-CPAR (neutral prior)",
+   "plotted": 79.85431689915885,
+   "source": 79.8543,
+   "abs_diff": 1.689915885094706e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.1 LG-CPAR",
+   "plotted": 82.19163210647345,
+   "source": 82.1916,
+   "abs_diff": 3.210647345497364e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.2 LG-CPAR",
+   "plotted": 80.73171916068729,
+   "source": 80.73169999999999,
+   "abs_diff": 1.916068730167808e-05,
+   "ok": true
+  },
+  {
+   "figure": "Fig11D_04 vs T11D_03",
+   "panel": "Paris-Lille-3D",
+   "item": "occlusion 0.3 LG-CPAR",
+   "plotted": 80.55218974950996,
+   "source": 80.5522,
+   "abs_diff": 1.0250490035446091e-05,
+   "ok": true
+  }
+ ]
+}

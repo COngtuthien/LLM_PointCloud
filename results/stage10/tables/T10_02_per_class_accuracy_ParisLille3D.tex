@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Paris-Lille-3D held-out per-class accuracy (recall, \%), mAcc and OA}
+\label{tab:T10_02_per_class_accuracy_ParisLille3D}
+\begin{tabular}{llllllllllll}
+\toprule
+method & Ground & Building & Pole & Bollard & Trash\_can & Barrier & Pedestrian & Car & Natural & mAcc & OA \\
+\midrule
+PointNet++ MSG & 99.52 & 99.02 & 87.65 & 91.74 & 94.40 & 79.08 & 95.33 & 97.59 & 79.85 & 91.58 & 98.29 \\
+DGCNN & 99.57 & 98.67 & 86.07 & 85.69 & 85.86 & 78.61 & 83.12 & 96.91 & 78.20 & 88.08 & 98.03 \\
+RandLA-Net & 99.30 & 99.06 & 79.45 & 83.71 & 90.47 & 69.74 & 97.01 & 96.53 & 79.52 & 88.31 & 98.03 \\
+KPConv & 99.81 & 91.61 & 74.24 & 86.56 & 82.44 & 84.20 & 87.62 & 96.83 & 80.50 & 87.09 & 95.81 \\
+Point Transformer V3 & 99.62 & 99.09 & 95.24 & 98.42 & 97.01 & 90.72 & 99.29 & 98.20 & 83.42 & 95.67 & 98.63 \\
+LitePT & 99.75 & 99.60 & 93.74 & 97.11 & 90.87 & 90.84 & 98.55 & 99.59 & 81.31 & 94.59 & 98.79 \\
+LG-CPAR (Proposed) & 99.65 & 99.20 & 80.37 & 94.28 & 90.97 & 75.92 & 96.58 & 97.83 & 81.19 & 90.67 & 98.42 \\
+\bottomrule
+\end{tabular}
+\end{table}

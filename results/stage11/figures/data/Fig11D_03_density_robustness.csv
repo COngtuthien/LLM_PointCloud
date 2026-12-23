@@ -1,0 +1,41 @@
+panel,series,x,y,err,xlabel,ylabel,logx,logy
+Toronto-3D,E0 (backbone),0.0,68.0477254819613,0.0,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.25,67.49017675825247,0.7941411665372164,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.5,65.75859214640623,0.226583376342558,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.75,60.77360785728035,1.0818528507630212,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.0,69.07717428844228,0.0,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.25,68.661295843913,1.0899207551422896,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.5,66.77676887883592,0.5129539617981386,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.75,62.48626952396702,1.941507360089164,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.0,69.16421437500728,0.0,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.25,68.31181721322234,0.8525316953240523,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.5,66.34383646366867,0.3308403947056895,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.75,61.38352582077186,1.177100964819436,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.0,69.24373495681748,0.0,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.25,68.30186160996217,0.8898982811169285,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.5,66.36830544006807,0.3262826810472353,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.75,61.40232355195747,1.1605500919066423,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.0,69.26704073319792,0.0,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.25,68.35196357986545,0.8485996388689295,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.5,66.37490785899371,0.3388925995139325,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.75,61.4506728912695,1.2047040673562421,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.0,80.03785526625876,0.0,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.25,81.41793969349833,1.1238872689513795,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.5,77.0977912609872,5.480882208345837,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.75,77.47100709292347,1.8527681842589159,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.0,81.17618551913526,0.0,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.25,82.43450833510381,1.69378573133117,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.5,78.20651775199981,5.73129369503608,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.75,78.32748959627008,2.720968715974534,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.0,81.22205647369776,0.0,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.25,82.3406929046904,1.5205953158942624,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.5,78.43290822909138,5.743905973622094,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.75,78.56078655725179,2.0829911212294543,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.0,81.28008696015905,0.0,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.25,82.56892981340019,1.720086556988875,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.5,78.38855734081469,5.807873979083014,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.75,78.93705718022686,2.3042469466811526,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.0,81.51192444084762,0.0,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.25,82.72078066309011,1.822818175428464,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.5,78.45841602744991,5.902490282864658,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.75,78.5504179874573,2.38886184491852,Non-uniform density reduction (mean fraction removed),mIoU (%),0,0

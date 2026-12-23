@@ -1,0 +1,9 @@
+dataset,quantity,definition,n,value_pct,stored_pct
+Toronto-3D,"GPT accuracy, Stage 06 'candidate accuracy'","answered (VALID, non-abstained) natural-pilot anchors whose GT is Top-1 or Top-2",67,83.5820895522388,83.5820895522388
+Toronto-3D,"GPT accuracy, Stage 06C 'matched non-abstained'",all answered natural-pilot anchors; GT outside Top-2 counted wrong,78,71.7948717948718,
+Toronto-3D,E2 raw in-sample gap,"E2 acc (pilot, in-sample, 3-seed mean) - E2 acc (validation voxels re-weighted to pilot mix)",170,21.88564480071876,21.88564480071876
+Toronto-3D,E2 in-sample inflation (difference-in-differences),(E2 - E0) on pilot - (E2 - E0) on re-weighted validation; removes the population difficulty shift E0_pilot - E0_val,170,18.549243905521678,18.549243905521678
+Paris-Lille-3D,"GPT accuracy, Stage 06 'candidate accuracy'","answered (VALID, non-abstained) natural-pilot anchors whose GT is Top-1 or Top-2",106,95.28301886792453,95.28301886792453
+Paris-Lille-3D,"GPT accuracy, Stage 06C 'matched non-abstained'",all answered natural-pilot anchors; GT outside Top-2 counted wrong,113,89.38053097345133,
+Paris-Lille-3D,E2 raw in-sample gap,"E2 acc (pilot, in-sample, 3-seed mean) - E2 acc (validation voxels re-weighted to pilot mix)",167,9.548815957155288,9.548815957155288
+Paris-Lille-3D,E2 in-sample inflation (difference-in-differences),(E2 - E0) on pilot - (E2 - E0) on re-weighted validation; removes the population difficulty shift E0_pilot - E0_val,167,5.58551307049232,5.58551307049232

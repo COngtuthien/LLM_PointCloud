@@ -1,0 +1,18 @@
+{
+  "outcome": "C",
+  "decision": "Stop the current LLM teacher direction",
+  "per_dataset": {
+    "Toronto3D": "FAIL",
+    "ParisLille3D": "FAIL"
+  },
+  "e3_bplus_proposal": null,
+  "non_llm_alternative": {
+    "name": "Class-pair-aware selective refinement (pair-conditioned SWITCH thresholds + pair-balanced sampling)",
+    "mechanism": "E2 already decides KEEP/SWITCH almost perfectly on its own training anchors but its benefit is concentrated in a few directed pairs and limited by Top-2 availability. A pair-conditioned head (directed-pair embedding, pair-balanced batches) with per-pair thresholds chosen on validation addresses the dominant confusions (Toronto Road<->Road_marking, Natural<->Building; Paris Natural<->Barrier, Ground<->Natural) without any external teacher.",
+    "evidence": "Stage 05B error diagnostics (pair-concentrated errors), Stage 06C pair analysis, Stage 06D E2-CrossFit vs E0 per-pair corrections",
+    "status": "proposal only \u2014 not implemented or trained in Stage 06D"
+  },
+  "further_paid_experiments": "not recommended",
+  "authorized": false,
+  "auto_launch": false
+}

@@ -1,0 +1,7 @@
+dataset,role,subset_type,samples,distinct_pairs,selection_used_labels,margin_median,top1_correct_share,top2_correct_share,outside_top2_share,scenes
+Toronto-3D,pilot_assessment,pilot_label_balanced,50,21,True,0.0404354855418205,0.5,0.5,0.0,3
+Toronto-3D,pilot_assessment,pilot_natural,170,41,False,0.0469156056642532,0.4705882352941176,0.3117647058823529,0.2176470588235294,3
+Toronto-3D,prompt_development,prompt_development,30,28,False,0.0188807249069213,0.5,0.3666666666666666,0.1333333333333333,3
+Paris-Lille-3D,pilot_assessment,pilot_label_balanced,50,20,True,0.0432512909173965,0.5,0.5,0.0,3
+Paris-Lille-3D,pilot_assessment,pilot_natural,167,58,False,0.4259626865386963,0.7365269461077845,0.1736526946107784,0.0898203592814371,3
+Paris-Lille-3D,prompt_development,prompt_development,30,30,False,0.2166985124349594,0.7333333333333333,0.1666666666666666,0.1,3

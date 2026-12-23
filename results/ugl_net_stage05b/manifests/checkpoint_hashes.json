@@ -1,0 +1,64 @@
+{
+  "before": {
+    "time": "2026-12-12T21:00:59+07:00",
+    "hashes": {
+      "backbone_Toronto3D": {
+        "path": "outputs/previous_work/Toronto3D/PointNet2_MSG/checkpoints/best.pth",
+        "sha256": "03fe65f0d60e821d0e2abc24ae7fc9481b09ea54f2136942ea1ca00f9ac4412e"
+      },
+      "backbone_ParisLille3D": {
+        "path": "outputs/previous_work/ParisLille3D/PointNet2_MSG/checkpoints/best.pth",
+        "sha256": "5b64cd8b15ee114054533cabdab8cbd7c6115a56f7422377ed9aa114fda1f7d9"
+      },
+      "E1_Toronto3D_seed42": {
+        "path": "outputs/ugl_net/E1/Toronto3D/seed42/checkpoints/best.pth",
+        "sha256": "71e37315351e59082ec95959fd29d3eb1cca48df614f74cd5cc592d1687ce36c"
+      },
+      "E1_Toronto3D_seed123": {
+        "path": "outputs/ugl_net/E1/Toronto3D/seed123/checkpoints/best.pth",
+        "sha256": "f7160eefb8895caa30ebe777a2a3439fea9a42e5fdadde2d5769914060b0f985"
+      },
+      "E1_Toronto3D_seed2027": {
+        "path": "outputs/ugl_net/E1/Toronto3D/seed2027/checkpoints/best.pth",
+        "sha256": "6add770194c70ffdc4f5fbf13d69f06c3a578ca89dbac14453a4d372bed3a716"
+      },
+      "E1_ParisLille3D_seed42": {
+        "path": "outputs/ugl_net/E1/ParisLille3D/seed42/checkpoints/best.pth",
+        "sha256": "77375730bff5a616b25610370661609288a21d888302f75e9b8bc518d5f876d6"
+      },
+      "E1_ParisLille3D_seed123": {
+        "path": "outputs/ugl_net/E1/ParisLille3D/seed123/checkpoints/best.pth",
+        "sha256": "42094da6e49a8fc52223f1092cffaab32b3bc02914286aec4e824b133c059230"
+      },
+      "E1_ParisLille3D_seed2027": {
+        "path": "outputs/ugl_net/E1/ParisLille3D/seed2027/checkpoints/best.pth",
+        "sha256": "8d1cfc7f6ce3cc06c237b83812614fc6df510f543641a6ead6c8f726cfa4d824"
+      },
+      "E2_Toronto3D_seed42": {
+        "path": "outputs/ugl_net/E2/Toronto3D/seed42/checkpoints/best.pth",
+        "sha256": "093a3177227b7a8d22a0e7ac3795d82c8b9ccd4d53f3269a2411244e30bd107a"
+      },
+      "E2_Toronto3D_seed123": {
+        "path": "outputs/ugl_net/E2/Toronto3D/seed123/checkpoints/best.pth",
+        "sha256": "ac6a8fbbfa44fed32767adb290a8e8f0ac08b29fbe825f78c644a50a12572960"
+      },
+      "E2_Toronto3D_seed2027": {
+        "path": "outputs/ugl_net/E2/Toronto3D/seed2027/checkpoints/best.pth",
+        "sha256": "741962a4ae319540dd9b1ce09602e4b29d688b01a98412c61f8e2cc17132eca8"
+      },
+      "E2_ParisLille3D_seed42": {
+        "path": "outputs/ugl_net/E2/ParisLille3D/seed42/checkpoints/best.pth",
+        "sha256": "09cb1f60aba15dd25868f747f2fada8f2190e140d38637777b947a4896d432c2"
+      },
+      "E2_ParisLille3D_seed123": {
+        "path": "outputs/ugl_net/E2/ParisLille3D/seed123/checkpoints/best.pth",
+        "sha256": "6e29f1af01e45dd709d77a51938606b1793a60eab7cde5480d3ab0055418eaad"
+      },
+      "E2_ParisLille3D_seed2027": {
+        "path": "outputs/ugl_net/E2/ParisLille3D/seed2027/checkpoints/best.pth",
+        "sha256": "ca87e9e183015d47dda47134ed3bc143708df5083a9315ea3fa1401b1ebb3d36"
+      }
+    }
+  },
+  "after": null
+}

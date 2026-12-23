@@ -1,0 +1,18 @@
+{
+  "status": "STAGE06_07_COMPLETED_TEACHER_REJECTED",
+  "verdict": {},
+  "runs": {
+    "E3_Toronto3D_seed42": "NOT_STARTED",
+    "E3_Toronto3D_seed123": "NOT_STARTED",
+    "E3_Toronto3D_seed2027": "NOT_STARTED",
+    "E3_ParisLille3D_seed42": "NOT_STARTED",
+    "E3_ParisLille3D_seed123": "NOT_STARTED",
+    "E3_ParisLille3D_seed2027": "NOT_STARTED",
+    "E2_Smooth_Toronto3D_seed42": "NOT_STARTED",
+    "E2_Smooth_Toronto3D_seed123": "NOT_STARTED",
+    "E2_Smooth_Toronto3D_seed2027": "NOT_STARTED",
+    "E2_Smooth_ParisLille3D_seed42": "NOT_STARTED",
+    "E2_Smooth_ParisLille3D_seed123": "NOT_STARTED",
+    "E2_Smooth_ParisLille3D_seed2027": "NOT_STARTED"
+  }
+}

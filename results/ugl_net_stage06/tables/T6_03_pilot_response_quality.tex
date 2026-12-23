@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Frozen pilot response quality and teacher-E2 paired accuracy difference (anchor bootstrap)}
+\label{tab:T6_03_pilot_response_quality}
+\begin{tabular}{llllllllllllllll}
+\toprule
+dataset & population & n & valid\_rate & non\_abstention\_coverage & abstentions & invalid & gt\_in\_top2 & teacher\_candidate\_accuracy & teacher\_AUROC & teacher\_minus\_E2\_acc\_pp & CI95\_low & CI95\_high & teacher\_vs\_E2\_disagree & cost\_usd & cost\_per\_beneficial\_usd \\
+\midrule
+Toronto-3D & natural & 170 & 1.000 & 0.459 & 92 & 0 & 0.782 & 0.836 & 0.872 & -18.431 & -25.294 & -12.157 & 57.333 & 0.144 & 0.008 \\
+Toronto-3D & label\_balanced & 50 & 1.000 & 0.540 & 23 & 0 & 1.000 & 0.815 & 0.869 & -24.000 & -38.667 & -10.000 & 17.333 & 0.042 & 0.004 \\
+Paris-Lille-3D & natural & 167 & 1.000 & 0.677 & 54 & 0 & 0.910 & 0.953 & 0.976 & -9.381 & -14.770 & -4.192 & 28.000 & 0.142 & 0.013 \\
+Paris-Lille-3D & label\_balanced & 50 & 1.000 & 0.520 & 24 & 0 & 1.000 & 0.846 & 0.917 & -25.333 & -39.333 & -12.650 & 17.333 & 0.043 & 0.004 \\
+\bottomrule
+\end{tabular}
+\end{table}

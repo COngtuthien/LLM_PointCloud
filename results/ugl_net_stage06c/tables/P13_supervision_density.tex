@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{P13\_supervision\_density}
+\label{tab:P13_supervision_density}
+\begin{tabular}{llllllllllllllll}
+\toprule
+dataset & accepted\_targets & E2\_training\_pool & fraction\_of\_pool & hits\_per\_step\_analytic & hits\_per\_step\_measured\_mean & hits\_per\_step\_measured\_min & empty\_KD\_steps\_measured & empty\_KD\_prob\_analytic & unique\_targets\_seen\_epoch1 & unique\_share\_epoch1 & SWITCH\_hits\_per\_step\_expected & exposures\_per\_target\_50\_epochs & KD\_share\_of\_batch\_samples & per\_target\_weight\_vs\_supervised\_sample & source \\
+\midrule
+Toronto3D & 250 & 913244 & 0.000 & 17.940 & 18.004 & 8 & 0 & 0.000 & 250 & 1.000 & 6.087 & 1794.044 & 0.000 & 1092.024 & measured: real E2 sampler (seed 42, epoch 1, 500 x 65,536), hypothetical targets = first N anchors of the frozen label-free generation order \\
+Toronto3D & 500 & 913244 & 0.001 & 35.881 & 35.840 & 20 & 0 & 0.000 & 500 & 1.000 & 12.174 & 1794.044 & 0.001 & 548.571 & measured: real E2 sampler (seed 42, epoch 1, 500 x 65,536), hypothetical targets = first N anchors of the frozen label-free generation order \\
+Toronto3D & 1000 & 913244 & 0.001 & 71.762 & 71.516 & 46 & 0 & 0.000 & 1000 & 1.000 & 24.348 & 1794.044 & 0.001 & 274.915 & measured: real E2 sampler (seed 42, epoch 1, 500 x 65,536), hypothetical targets = first N anchors of the frozen label-free generation order \\
+Toronto3D & 1500 & 913244 & 0.002 & 107.643 & 107.844 & 81 & 0 & 0.000 & 1500 & 1.000 & 36.522 & 1794.044 & 0.002 & 182.308 & measured: real E2 sampler (seed 42, epoch 1, 500 x 65,536), hypothetical targets = first N anchors of the frozen label-free generation order \\
+Toronto3D & 3000 & 913244 & 0.003 & 215.285 & 215.390 & 176 & 0 & 0.000 & 3000 & 1.000 & 73.043 & 1794.044 & 0.003 & 91.280 & measured: real E2 sampler (seed 42, epoch 1, 500 x 65,536), hypothetical targets = first N anchors of the frozen label-free generation order \\
+ParisLille3D & 250 & 2286866 & 0.000 & 7.164 & 7.070 & 0 & 1 & 0.001 & 250 & 1.000 & 0.780 & 716.439 & 0.000 & 2780.877 & measured: real E2 sampler (seed 42, epoch 1, 500 x 65,536), hypothetical targets = first N anchors of the frozen label-free generation order \\
+ParisLille3D & 500 & 2286866 & 0.000 & 14.329 & 14.206 & 3 & 0 & 0.000 & 500 & 1.000 & 1.561 & 716.439 & 0.000 & 1383.979 & measured: real E2 sampler (seed 42, epoch 1, 500 x 65,536), hypothetical targets = first N anchors of the frozen label-free generation order \\
+ParisLille3D & 1000 & 2286866 & 0.000 & 28.658 & 28.594 & 13 & 0 & 0.000 & 1000 & 1.000 & 3.121 & 716.439 & 0.000 & 687.585 & measured: real E2 sampler (seed 42, epoch 1, 500 x 65,536), hypothetical targets = first N anchors of the frozen label-free generation order \\
+ParisLille3D & 1500 & 2286866 & 0.001 & 42.986 & 42.898 & 25 & 0 & 0.000 & 1500 & 1.000 & 4.682 & 716.439 & 0.001 & 458.315 & measured: real E2 sampler (seed 42, epoch 1, 500 x 65,536), hypothetical targets = first N anchors of the frozen label-free generation order \\
+ParisLille3D & 3000 & 2286866 & 0.001 & 85.973 & 85.724 & 66 & 0 & 0.000 & 3000 & 1.000 & 9.363 & 716.439 & 0.001 & 229.350 & measured: real E2 sampler (seed 42, epoch 1, 500 x 65,536), hypothetical targets = first N anchors of the frozen label-free generation order \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{P10\_teacher\_vs\_E2\_scores}
+\label{tab:P10_teacher_vs_E2_scores}
+\begin{tabular}{lllllllllllllllllllll}
+\toprule
+dataset & role & n & n\_switch & AUROC\_teacher & AUROC\_E2\_mean & AUROC\_p\_top2 & AUROC\_no\_fit\_average(teacher,E2) & AUROC\_E2\_seed42 & AUROC\_E2\_seed123 & AUROC\_E2\_seed2027 & spearman\_teacher\_vs\_E2\_mean & spearman\_teacher\_vs\_p\_top2 & spearman\_teacher\_vs\_margin & Brier\_teacher & Brier\_E2\_mean & ECE5\_teacher & ECE5\_E2\_mean & n\_E2\_uncertain(|p-0.5|<0.3) & AUROC\_teacher\_E2\_uncertain & AUROC\_E2\_E2\_uncertain \\
+\midrule
+ParisLille3D & pilot\_label\_balanced & 26 & 13 & 0.917 & 1.000 & 0.917 & 1.000 & 0.970 & 0.953 & 1.000 & 0.705 & 0.780 & -0.731 & 0.131 & 0.040 & 0.114 & 0.056 & 6 & 0.875 & 1.000 \\
+ParisLille3D & pilot\_natural & 106 & 13 & 0.976 & 1.000 & 0.905 & 0.999 & 0.995 & 0.993 & 1.000 & 0.577 & 0.693 & -0.688 & 0.042 & 0.010 & 0.056 & 0.023 & 8 & 0.833 & 1.000 \\
+ParisLille3D & prompt\_development & 14 & 1 & 0.846 & 1.000 & 0.846 & 1.000 & 1.000 & 1.000 & 1.000 & 0.567 & 0.652 & -0.711 & 0.164 & 0.002 & 0.230 & 0.023 & 0 & -- & -- \\
+Toronto3D & pilot\_label\_balanced & 27 & 15 & 0.869 & 1.000 & 0.767 & 1.000 & 1.000 & 0.994 & 1.000 & 0.509 & 0.236 & -0.213 & 0.153 & 0.018 & 0.155 & 0.059 & 3 & 1.000 & 1.000 \\
+Toronto3D & pilot\_natural & 67 & 26 & 0.872 & 0.999 & 0.850 & 0.990 & 0.997 & 0.996 & 1.000 & 0.647 & 0.630 & -0.562 & 0.135 & 0.016 & 0.086 & 0.032 & 5 & 0.333 & 0.833 \\
+Toronto3D & prompt\_development & 15 & 6 & 0.667 & 1.000 & 0.537 & 0.963 & 1.000 & 1.000 & 1.000 & 0.244 & 0.452 & -0.652 & 0.282 & 0.064 & 0.238 & 0.143 & 4 & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

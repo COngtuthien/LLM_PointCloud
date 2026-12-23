@@ -1,0 +1,250 @@
+{
+  "stage": "stage05b",
+  "status": "STAGE05B_COMPLETED_WITH_LIMITATIONS",
+  "created": "2026-12-12T21:26:07+07:00",
+  "figures": [
+    "BF01_threshold_vs_mIoU",
+    "BF02_threshold_vs_OA",
+    "BF03_threshold_vs_corrections",
+    "BF04_mIoU_OA_pareto",
+    "BF05_budget_vs_performance",
+    "BF06_three_seed_robustness",
+    "BF07_per_class_IoU_difference",
+    "BF08_class_pair_heatmap",
+    "BF09_Road_marking_tradeoff",
+    "BF10_probability_only_vs_head",
+    "BF11_oracle_headroom",
+    "BF12_train_vs_validation_uncertainty",
+    "BF13_teacher_sample_distribution",
+    "BF14_switch_rate_vs_net_corrected"
+  ],
+  "files": [
+    "CALIBRATION_REPORT.md",
+    "CALIBRATION_SUMMARY.json",
+    "CLASS_PAIR_DIAGNOSTICS.md",
+    "DISTRIBUTION_SHIFT_REPORT.md",
+    "E3_MATCHED_COMPARISON_PROTOCOL.md",
+    "GEMINI_TEACHER_READINESS.md",
+    "ORACLE_HEADROOM_REPORT.md",
+    "PROBABILITY_ONLY_CONTROL_REPORT.md",
+    "SELECTED_E2_PROTOCOL.json",
+    "STAGE05B_FINAL_REPORT.md",
+    "STAGE05B_FINAL_REPORT_EN.md",
+    "STAGE05B_MANIFEST.json",
+    "STAGE05B_SUMMARY.xlsx",
+    "figures/BF01_threshold_vs_mIoU.pdf",
+    "figures/BF01_threshold_vs_mIoU.png",
+    "figures/BF02_threshold_vs_OA.pdf",
+    "figures/BF02_threshold_vs_OA.png",
+    "figures/BF03_threshold_vs_corrections.pdf",
+    "figures/BF03_threshold_vs_corrections.png",
+    "figures/BF04_mIoU_OA_pareto.pdf",
+    "figures/BF04_mIoU_OA_pareto.png",
+    "figures/BF05_budget_vs_performance.pdf",
+    "figures/BF05_budget_vs_performance.png",
+    "figures/BF06_three_seed_robustness.pdf",
+    "figures/BF06_three_seed_robustness.png",
+    "figures/BF07_per_class_IoU_difference.pdf",
+    "figures/BF07_per_class_IoU_difference.png",
+    "figures/BF08_class_pair_heatmap.pdf",
+    "figures/BF08_class_pair_heatmap.png",
+    "figures/BF09_Road_marking_tradeoff.pdf",
+    "figures/BF09_Road_marking_tradeoff.png",
+    "figures/BF10_probability_only_vs_head.pdf",
+    "figures/BF10_probability_only_vs_head.png",
+    "figures/BF11_oracle_headroom.pdf",
+    "figures/BF11_oracle_headroom.png",
+    "figures/BF12_train_vs_validation_uncertainty.pdf",
+    "figures/BF12_train_vs_validation_uncertainty.png",
+    "figures/BF13_teacher_sample_distribution.pdf",
+    "figures/BF13_teacher_sample_distribution.png",
+    "figures/BF14_switch_rate_vs_net_corrected.pdf",
+    "figures/BF14_switch_rate_vs_net_corrected.png",
+    "manifests/checkpoint_hashes.json",
+    "manifests/partition_summary.json",
+    "tables/C01_original_result_reproduction.csv",
+    "tables/C01_original_result_reproduction.md",
+    "tables/C01_original_result_reproduction.tex",
+    "tables/C02_subset_inventory.csv",
+    "tables/C02_subset_inventory.md",
+    "tables/C02_subset_inventory.tex",
+    "tables/C03_threshold_budget_grid.csv",
+    "tables/C03_threshold_budget_grid.md",
+    "tables/C03_threshold_budget_grid.tex",
+    "tables/C04_three_seed_aggregate.csv",
+    "tables/C04_three_seed_aggregate.md",
+    "tables/C04_three_seed_aggregate.tex",
+    "tables/C05_selected_operating_points.csv",
+    "tables/C05_selected_operating_points.md",
+    "tables/C05_selected_operating_points.tex",
+    "tables/C06_original_vs_calibrated_E2.csv",
+    "tables/C06_original_vs_calibrated_E2.md",
+    "tables/C06_original_vs_calibrated_E2.tex",
+    "tables/C07_correction_statistics.csv",
+    "tables/C07_correction_statistics.md",
+    "tables/C07_correction_statistics.tex",
+    "tables/C08_per_class_IoU.csv",
+    "tables/C08_per_class_IoU.md",
+    "tables/C08_per_class_IoU.tex",
+    "tables/C09_directed_candidate_pairs.csv",
+    "tables/C09_directed_candidate_pairs.md",
+    "tables/C09_directed_candidate_pairs.tex",
+    "tables/C10_Road_marking_analysis.csv",
+    "tables/C10_Road_marking_analysis.md",
+    "tables/C10_Road_marking_analysis.tex",
+    "tables/C11_probability_only_control.csv",
+    "tables/C11_probability_only_control.md",
+    "tables/C11_probability_only_control.tex",
+    "tables/C11b_matched_count_comparison.csv",
+    "tables/C11b_matched_count_comparison.md",
+    "tables/C11b_matched_count_comparison.tex",
+    "tables/C12_oracle_headroom.csv",
+    "tables/C12_oracle_headroom.md",
+    "tables/C12_oracle_headroom.tex",
+    "tables/C13_train_validation_shift.csv",
+    "tables/C13_train_validation_shift.md",
+    "tables/C13_train_validation_shift.tex",
+    "tables/C13b_shift_distances.csv",
+    "tables/C13b_shift_distances.md",
+    "tables/C13b_shift_distances.tex",
+    "tables/C14_teacher_sample_inventory.csv",
+    "tables/C14_teacher_sample_inventory.md",
+    "tables/C14_teacher_sample_inventory.tex",
+    "tables/C15_E2_E3_matched_protocol.csv",
+    "tables/C15_E2_E3_matched_protocol.md",
+    "tables/C15_E2_E3_matched_protocol.tex"
+  ],
+  "code_sha256": {
+    "src/ugl_net/calibration.py": "543b679e7d358ff16b9b480cbf8f9be8a5dd34c213826f489736d8fe647427d3",
+    "src/ugl_net/error_diagnostics.py": "afee0a311875ffd6106586bdcd5c128dde87127e5ebaa1706e36fde44353b556",
+    "src/ugl_net/teacher_sample_preparation.py": "593a7471d8f8c4729d559350d6573f3e9c25d899febecc66e535320b8cb0396f",
+    "src/ugl_net/stage05b.py": "16eb9384d80e72a291be0327a0bbe0e4bf52bec03b94c26f91ebf7c8f67dbf8c",
+    "src/ugl_net/stage05b_report.py": "de7b3cd90879427d2ae7ea24b601ff85d7b60d641acd33a67afedaea09680072",
+    "src/ugl_net/stage05b_texts.py": "af29dee748b2efb8f451979ec7b9e1487a520e5f00553a2ee4c1185123bc2ee0",
+    "configs/ugl_net/stage05b.yaml": "ee8cac9e4f6b5c66364b7f44b2d4b28dd5dc58e18cb873ebc52402b5a9da6311",
+    "tests/ugl_net/test_stage05b.py": "6845b5fc76fd1ef03a03be8a7f6e023800951214b6ad320da34ea9222f3b21ea"
+  },
+  "config": {
+    "stage": "stage05b",
+    "inputs": {
+      "experiments": [
+        "E1",
+        "E2"
+      ],
+      "datasets": [
+        "Toronto3D",
+        "ParisLille3D"
+      ],
+      "seeds": [
+        42,
+        123,
+        2027
+      ],
+      "checkpoint": "best.pth",
+      "score_precision": "bf16 autocast"
+    },
+    "decision": {
+      "rule": ">=",
+      "thresholds": [
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95,
+        0.99
+      ],
+      "keep_all_reference": true,
+      "budgets_E2": [
+        0.02,
+        0.05,
+        0.1
+      ],
+      "budgets_E1": [
+        "all",
+        0.02,
+        0.05,
+        0.1
+      ]
+    },
+    "partition": {
+      "method": "equal_count_stripes_principal_axis",
+      "stripes_per_scene": 6,
+      "assignment": "even stripe index -> calibration, odd -> assessment",
+      "buffer_half_width_m": 1.0,
+      "random_seed": null
+    },
+    "selection": {
+      "candidates": "E2",
+      "data": "calibration",
+      "primary": "mean mIoU > E0 mIoU and mean OA >= E0 OA; maximise mean mIoU",
+      "tie_tolerance_pp": 0.05,
+      "tie_break": [
+        "higher_mean_OA",
+        "lower_mean_corrupted_points",
+        "smaller_budget",
+        "higher_threshold"
+      ],
+      "secondary": "mean dmIoU > 0, mean dOA >= -0.10 pp, mean HCR <= 0.8 x HCR of the original E2 (5 %, 0.5) on calibration",
+      "secondary_max_OA_drop_pp": 0.1,
+      "secondary_hcr_ratio_max": 0.8,
+      "otherwise": "retain the original E2 protocol (budget 5 %, threshold 0.5)"
+    },
+    "diagnostics": {
+      "min_pair_raw_points": 2000,
+      "auroc_domains": [
+        "all",
+        0.02,
+        0.05,
+        0.1
+      ],
+      "shift_subsample": 1000000,
+      "shift_seed": 20261212
+    },
+    "teacher": {
+      "source_split": "train",
+      "candidate_pool_budget": 0.1,
+      "tile_m": 20.0,
+      "tile_edge_exclusion_m": 1.0,
+      "role_fractions": {
+        "prompt_development": 0.1,
+        "pilot_assessment": 0.2,
+        "teacher_generation": 0.7
+      },
+      "role_seed": 20261213,
+      "cluster_cell_m": 5.0,
+      "pilot_per_dataset": {
+        "prompt_development": 30,
+        "pilot_natural": 170,
+        "pilot_label_balanced": 50
+      },
+      "sample_seed": 20261214,
+      "future_teacher": {
+        "model": "Gemini 3.5 Flash-Lite (availability and terms to be verified)",
+        "max_budget_usd": 5
+      }
+    }
+  },
+  "integrity": {
+    "training": false,
+    "checkpoints_modified": false,
+    "heldout_accessed": false,
+    "E3": false,
+    "llm_api_calls": 0,
+    "api_cost_usd": 0,
+    "public_push": false
+  },
+  "private_outputs_not_in_results": [
+    "outputs/ugl_net/stage05b/scores",
+    "outputs/ugl_net/stage05b/partition/*.npz",
+    "outputs/ugl_net/stage05b/teacher_candidates"
+  ]
+}

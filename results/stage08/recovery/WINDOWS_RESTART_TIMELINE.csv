@@ -1,0 +1,27 @@
+true_local_time,logged_time,record_id,log,provider,event_id,classification,summary
+2026-12-13 01:01:48,2026-12-13 01:01:48,65760,System,Microsoft-Windows-WindowsUpdateClient,44,update_activity,Windows Update started downloading an update (5 updates found)
+2026-12-13 03:13:35,,,Claude session log,58fb51d7 (Stage 06D/07 session),,claude_activity,Last tool call of session 58fb51d7 (tmux kill-session of Stage06D monitor); no restart command
+2026-12-13 05:14:33,2026-12-13 05:14:33,65775,System,EventLog,6006,clean_shutdown,Event Log service stopped (clean shutdown) - restart #1
+2026-12-13 05:14:37,2026-12-13 05:14:37,65791,System,Microsoft-Windows-Kernel-Power,109,shutdown_transition,Kernel power manager initiated shutdown transition: Power Action Reboot / Reason: Kernel API
+2026-12-13 05:14:38,2026-12-13 05:14:38,65793,System,Microsoft-Windows-Kernel-General,13,shutdown,Operating system shutting down - no User32 1074 recorded for restart #1
+2026-12-13 06:00:39,2026-12-12 23:00:39,65794,System,Microsoft-Windows-Kernel-General,12,boot,OS started (logged with RTC 7 h behind; true time from 12:00:00 uptime counter = 21560 s)
+2026-12-13 06:00:39,2026-12-12 23:00:39,65799,System,Microsoft-Windows-Kernel-Boot,20,boot,Last shutdown success status = true; last boot success status = true
+2026-12-13 06:00:54,2026-12-12 23:00:54,65786,System,EventLog,6005,boot,Event Log service started
+2026-12-13 06:03:06,2026-12-12 23:03:06,66003,System,Microsoft-Windows-WindowsUpdateClient,19,update_installed,Installation Successful: 2026-12 Security Update (KB5143579) (26300.10251)
+2026-12-13 06:05:36,2026-12-13 06:05:36,66016,System,Microsoft-Windows-Kernel-General,1,clock_correction,System time corrected by +25200193 ms (7 h)
+2026-12-13 06:30:45,2026-12-13 06:30:45,66030,System,Microsoft-Windows-WindowsUpdateClient,43,update_activity,Installation Started: 2026-12 Update (KB5143899) (26300.10253)
+2026-12-13 11:51:35,,,GPU server,run_stage08.sh,,stage08,Stage 08 controller started on <SSH_HOST> (tmux <TMUX_SESSION>; PID 985300)
+2026-12-13 12:00:00,2026-12-13 12:00:00,66044,System,EventLog,6013,uptime,System uptime 21560 s (boot at 06:00:40)
+2026-12-13 12:00:34,,,Claude session log,75635a22 (Stage 08 session),,claude_activity,Last tool call: Monitor (ssh tail -F of Stage 08 MASTER_EXECUTION.log); passive monitoring only
+2026-12-13 12:17:52,,,Claude session log,75635a22 (Stage 08 session),,claude_activity,Last assistant message (S10 OK notification); session file last written 12:21
+2026-12-13 12:22:11,2026-12-13 12:22:11,66047,System,User32,1074,planned_restart_initiator,"C:\WINDOWS\uus\AMD64\MoUsoCoreWorker.exe initiated the restart on behalf of NT AUTHORITY\SYSTEM; reason Operating System: Service pack (Planned) 0x80020010; type restart"
+2026-12-13 12:22:19,2026-12-13 12:22:19,66054,System,EventLog,6006,clean_shutdown,Event Log service stopped (clean shutdown) - restart #2
+2026-12-13 12:22:22,2026-12-13 12:22:22,66072,System,Microsoft-Windows-Kernel-Power,109,shutdown_transition,Power Action Reboot / Reason: Kernel API
+2026-12-13 12:22:24,2026-12-13 12:22:24,66074,System,Microsoft-Windows-Kernel-General,13,shutdown,Operating system shutting down
+2026-12-13 12:25:59,2026-12-13 05:25:59,66075,System,Microsoft-Windows-Kernel-General,12,boot,OS started (logged with RTC 7 h behind); LastBootUpTime = 12:25:59
+2026-12-13 12:25:59,2026-12-13 05:25:59,66080,System,Microsoft-Windows-Kernel-Boot,20,boot,Last shutdown success status = true; last boot success status = true
+2026-12-13 12:26:13,2026-12-13 05:26:13,66067,System,EventLog,6005,boot,Event Log service started
+2026-12-13 12:27:09,2026-12-13 12:27:09,66244,System,Microsoft-Windows-Kernel-General,1,clock_correction,System time corrected by +25200146 ms (7 h)
+2026-12-13 12:27:09,2026-12-13 12:27:09,,Application,Windows Error Reporting,1001,non_fatal_report,Re-queued LiveKernelEvent reports 0x193 / 0x15E (same P3 addresses as earlier days; live dumps - not crashes)
+2026-12-13 12:27:17,2026-12-13 12:27:17,66248,System,Microsoft-Windows-WindowsUpdateClient,19,update_installed,Installation Successful: 2026-12 Update (KB5143899) (26300.10253)
+2026-12-13 12:35:58,,,GPU server,Stage 08 controller,,stage08,Controller PID 985300 still running (S12); unaffected by the Windows restart

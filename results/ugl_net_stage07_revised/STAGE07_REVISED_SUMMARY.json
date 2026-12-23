@@ -1,0 +1,126 @@
+{
+  "stage": "stage07_revised",
+  "method": "LG-CPAR",
+  "generated": "2026-12-13T08:48:28+07:00",
+  "final_status": "STAGE07_REVISED_COMPLETED_NO_IMPROVEMENT",
+  "outcome": "E",
+  "outcome_label": "no meaningful improvement",
+  "selected_method": "E2",
+  "stage08_readiness": "NOT_RECOMMENDED_WITHOUT_FURTHER_EVIDENCE",
+  "lg_available": true,
+  "protocol_sha256": "9deaa738be8bbdf8e35d7f01552ae2cadf5786babe985525e0d46516149873fa",
+  "budget": {
+    "stage07r_spent_usd": 0.24880100000000002,
+    "historical_spend_usd": 0.670831,
+    "cumulative_spend_usd": 0.919632,
+    "outstanding_reservations_usd": 0,
+    "remaining_safe_application_budget_usd": 3.380368
+  },
+  "runs_completed": 18,
+  "mean_mIoU": {
+    "Toronto3D": {
+      "E2": 0.7788125590866594,
+      "E3_CPAR": 0.7785172003496993,
+      "E4_Rule": 0.7784607467669273,
+      "E4_LG_CPAR": 0.7787780372564072
+    },
+    "ParisLille3D": {
+      "E2": 0.9128717949222133,
+      "E3_CPAR": 0.9133891440775591,
+      "E4_Rule": 0.913204965074392,
+      "E4_LG_CPAR": 0.9136874777535459
+    }
+  },
+  "mean_OA": {
+    "Toronto3D": {
+      "E2": 0.9331072309693345,
+      "E3_CPAR": 0.9323887037452803,
+      "E4_Rule": 0.9315427430882623,
+      "E4_LG_CPAR": 0.9325925637909273
+    },
+    "ParisLille3D": {
+      "E2": 0.9886377155265181,
+      "E3_CPAR": 0.9887494557211957,
+      "E4_Rule": 0.9886159166741396,
+      "E4_LG_CPAR": 0.9886174341633107
+    }
+  },
+  "E0": {
+    "Toronto3D": {
+      "mIoU": 0.7665899486482488,
+      "OA": 0.9377028618588976
+    },
+    "ParisLille3D": {
+      "mIoU": 0.9053975020637854,
+      "OA": 0.988326533897926
+    }
+  },
+  "answers": {
+    "1": "E3-CPAR \u2212 E2: Toronto-3D -0.03 pp (W/T/L 0/2/1); Paris-Lille-3D +0.05 pp (W/T/L 2/0/1)",
+    "2": "E4-Rule \u2212 E3-CPAR: Toronto-3D -0.01 pp (W/T/L 0/3/0); Paris-Lille-3D -0.02 pp (W/T/L 0/3/0)",
+    "3": "E4-LG-CPAR \u2212 E3-CPAR: Toronto-3D +0.03 pp (W/T/L 1/2/0); Paris-Lille-3D +0.03 pp (W/T/L 1/2/0)",
+    "4": "E4-LG-CPAR \u2212 E4-Rule (primary language-prior comparison): Toronto-3D +0.03 pp (W/T/L 1/2/0); Paris-Lille-3D +0.05 pp (W/T/L 1/2/0)",
+    "5": "Toronto-3D E3_minus_E2: per-seed +0.01, -0.06, -0.04; Toronto-3D Rule_minus_E3: per-seed -0.00, +0.00, -0.01; Toronto-3D LG_minus_E3: per-seed +0.05, +0.04, -0.02; Toronto-3D LG_minus_Rule: per-seed +0.06, +0.04, -0.00; Paris-Lille-3D E3_minus_E2: per-seed +0.18, -0.08, +0.05; Paris-Lille-3D Rule_minus_E3: per-seed -0.02, +0.01, -0.04; Paris-Lille-3D LG_minus_E3: per-seed -0.04, -0.03, +0.16; Paris-Lille-3D LG_minus_Rule: per-seed -0.02, -0.04, +0.20",
+    "6": "Toronto OA vs E2: E3-CPAR -0.07 pp, E4-Rule -0.16 pp, E4-LG-CPAR -0.05 pp",
+    "7": "Toronto 7-class mean (excl. Road_marking) differences: E3_minus_E2 -0.05 pp; Rule_minus_E3 -0.04 pp; LG_minus_E3 +0.04 pp; LG_minus_Rule +0.08 pp",
+    "8": "Toronto-3D E3-CPAR: Road\u2013Building (+32 pts vs E2); Toronto-3D E4-Rule: Natural\u2013Building (+91 pts vs E2); Toronto-3D E4-LG-CPAR: Natural\u2013Building (+88 pts vs E2); Paris-Lille-3D E3-CPAR: Building\u2013Barrier (+485 pts vs E2); Paris-Lille-3D E4-Rule: Ground\u2013Barrier (+232 pts vs E2); Paris-Lille-3D E4-LG-CPAR: Building\u2013Natural (+79 pts vs E2)",
+    "9": "Toronto-3D E3-CPAR: Road\u2013Road_marking (-2418 pts vs E2); Toronto-3D E4-Rule: Road\u2013Road_marking (-5515 pts vs E2); Toronto-3D E4-LG-CPAR: Road\u2013Road_marking (-2075 pts vs E2); Paris-Lille-3D E3-CPAR: Ground\u2013Trash_can (-54 pts vs E2); Paris-Lille-3D E4-Rule: Ground\u2013Building (-326 pts vs E2); Paris-Lille-3D E4-LG-CPAR: Ground\u2013Natural (-329 pts vs E2)",
+    "10": "Toronto-3D E4-Rule: |learned| 0.171 vs |prior| 0.112, corr(learned, prior) +0.05; Toronto-3D E4-LG-CPAR: |learned| 0.188 vs |prior| 0.119, corr(learned, prior) +0.03; Paris-Lille-3D E4-Rule: |learned| 0.203 vs |prior| 0.100, corr(learned, prior) -0.01; Paris-Lille-3D E4-LG-CPAR: |learned| 0.222 vs |prior| 0.108, corr(learned, prior) -0.18 (corr > 0: learned part reinforces the prior; < 0: compensates; \u2248 0: independent)",
+    "11": "Inference-only prior swaps in trained E4-LG-CPAR: Toronto-3D: neutral +0.050 pp, rule +0.076 pp, shuffled_llm -0.026 pp; Paris-Lille-3D: neutral -0.150 pp, rule -0.052 pp, shuffled_llm -0.200 pp",
+    "12": "Capacity control: all three variants have identical trainable parameters and differ only in the frozen prior. Gains common to E3/Rule/LG are attributable to the modulation architecture; only LG \u2212 Rule and LG \u2212 E3 isolate the GPT prior (see Q3/Q4).",
+    "13": "Offline inference check passed=True: openai imported=False, API key env present=False, network attempts=0",
+    "14": "Toronto: +1386 trainable parameters, head latency 0.081s \u2192 0.089s on 1.9 M voxels; prior buffer 2560 bytes",
+    "15": "Stage 07 Revised 0.2488 USD; cumulative 0.9196 USD; remaining safe 3.3804 USD",
+    "16": "Suitable as a small-conference contribution only to the extent supported by outcome E (no meaningful improvement); report as validation evidence with three refinement seeds, a single frozen backbone and no held-out confirmation yet.",
+    "17": "Frozen rule selects E2; Stage 08 readiness: NOT_RECOMMENDED_WITHOUT_FURTHER_EVIDENCE (decision for the research owner; Stage 08 is not launched)."
+  },
+  "tables": [
+    "T01_architecture_comparison",
+    "T02_parameter_counts",
+    "T03_feature_groups",
+    "T04_prior_bank_summary",
+    "T05_llm_bank_coverage_quality",
+    "T06_rule_gpt_agreement",
+    "T07_api_expenditure",
+    "T08_training_inventory",
+    "T09_main_validation_comparison",
+    "T10_per_seed_results",
+    "T11_mean_and_sample_sd",
+    "T12_paired_differences",
+    "T13_per_class_iou",
+    "T14_toronto_seven_class",
+    "T15_candidate_pair_corrections",
+    "T16_beneficial_harmful_switches",
+    "T17_fixed_operating_points",
+    "T18_modulation_statistics",
+    "T19_prior_interventions",
+    "T20_computational_efficiency",
+    "T21_decision_matrix"
+  ],
+  "figures": [
+    "F01_lgcpar_architecture",
+    "F02_modulation_mechanism",
+    "F03_prior_bank_comparison",
+    "F04_pair_prior_heatmaps",
+    "F05_rule_gpt_agreement",
+    "F06_effective_modulation",
+    "F07_training_curves",
+    "F08_multiseed_miou",
+    "F09_oa_miou_tradeoff",
+    "F10_per_class_iou_delta",
+    "F11_beneficial_harmful",
+    "F12_candidate_pair_performance",
+    "F13_prior_intervention",
+    "F14_parameters_latency",
+    "F15_api_expenditure"
+  ],
+  "integrity": {
+    "historical_checkpoints_unchanged": true,
+    "historical_files_unchanged": true,
+    "changed": [],
+    "historical_ledger_preserved": true,
+    "new_checkpoints_match_registry": true,
+    "final_status": "STAGE07_REVISED_COMPLETED_NO_IMPROVEMENT"
+  },
+  "heldout_evaluated": false
+}

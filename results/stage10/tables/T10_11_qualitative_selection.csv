@@ -1,0 +1,11 @@
+dataset,tile,kind,voxels,file
+Toronto3D,32,success,11607,server-only:outputs/stage10/qualitative_private/Q10_Toronto3D_success_tile32.png
+Toronto3D,102,success,6720,server-only:outputs/stage10/qualitative_private/Q10_Toronto3D_success_tile102.png
+Toronto3D,74,failure,220719,server-only:outputs/stage10/qualitative_private/Q10_Toronto3D_failure_tile74.png
+Toronto3D,52,failure,129342,server-only:outputs/stage10/qualitative_private/Q10_Toronto3D_failure_tile52.png
+Toronto3D,75,geometry_densest,326119,server-only:outputs/stage10/qualitative_private/Q10_Toronto3D_geometry_densest_tile75.png
+ParisLille3D,1,success,246168,server-only:outputs/stage10/qualitative_private/Q10_ParisLille3D_success_tile1.png
+ParisLille3D,33,success,370509,server-only:outputs/stage10/qualitative_private/Q10_ParisLille3D_success_tile33.png
+ParisLille3D,32,failure,343878,server-only:outputs/stage10/qualitative_private/Q10_ParisLille3D_failure_tile32.png
+ParisLille3D,8,failure,336392,server-only:outputs/stage10/qualitative_private/Q10_ParisLille3D_failure_tile8.png
+ParisLille3D,33,geometry_densest,370509,server-only:outputs/stage10/qualitative_private/Q10_ParisLille3D_geometry_densest_tile33.png

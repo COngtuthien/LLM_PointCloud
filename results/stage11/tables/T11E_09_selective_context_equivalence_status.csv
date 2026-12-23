@@ -1,0 +1,8 @@
+item,status,evidence
+Selected voxel indices,"identical by construction (code), NOT empirically compared","src/stage11/pipeline.py run(): the 5 % scene-wise lowest-margin gate (sel05) is computed from the backbone output BEFORE the context step, by the same code in both scopes; requires a deterministic backbone pass (PointNet++ multipass_r2 caches were bit-identical across runs)."
+Context descriptors,"expected identical (same row-wise functions), NOT verified","src/stage11/context.py: 'gated' calls geometry_scene/semantic_scene with centres = gated rows: same KD-tree (whole scene), same k, same column features (computed on all voxels, indexed); chunk composition differs from the 'all' path, so floating-point equality is plausible but was never tested; tests/stage11 contain no all-vs-gated test."
+Context normalisation,identical by construction,z-score buffers ctx_mean / ctx_std (and struct_mean / struct_std) are frozen in the trained head (src/models/ugl_net.py register_buffer); no statistic is recomputed from the evaluated rows.
+Refinement scores P(SWITCH),NOT measured,"the end-to-end runs (src/stage11/latency.py full_scene_warm / cold) discard the predictions (`comp, _ = full_run(...)`); no score comparison was stored."
+Final point predictions,NOT measured,as above: raw predictions discarded.
+mIoU / OA of Selective Context,NOT measured,"no accuracy evaluation used context_scope = 'gated' (11C/11D and all head evaluations use full context); the docstring claim 'output-identical for the candidates' is a design statement, not a verified result."
+Runtime,"measured (11A, exclusive GPU, 5 warm + 3 cold runs)","T11A_03 / T11A_04, T11E_08."

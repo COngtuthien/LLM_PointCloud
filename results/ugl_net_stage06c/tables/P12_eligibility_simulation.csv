@@ -1,0 +1,25 @@
+dataset,role,policy,requests,eligible,yield_per_request,SWITCH_targets,KEEP_targets,pairs,cells,scenes,score_sd,score_distinct,top_pair_share,cost_per_eligible_usd,uses_ground_truth,uses_E2_decision
+ParisLille3D,pilot_label_balanced,"A: valid, answered, GT in Top-2, teacher correct",50,22,0.44,10,12,13,22,3,0.42380378382707623,16,0.13636363636363635,0.0019322940503432493,True,False
+ParisLille3D,pilot_label_balanced,B: A and E2 (majority) wrong,50,1,0.02,0,1,1,1,1,,1,1.0,0.042510469107551484,True,True
+ParisLille3D,pilot_label_balanced,"C: all B + up to 2x A-with-E2-correct (random, label-free draw)",50,3,0.06,1,2,3,3,1,0.40360872141221127,3,0.3333333333333333,0.014170156369183827,True,True
+ParisLille3D,pilot_natural,"A: valid, answered, GT in Top-2, teacher correct",167,101,0.6047904191616766,11,90,45,101,3,0.2593809687133832,31,0.0594059405940594,0.0014057917506853659,True,False
+ParisLille3D,pilot_natural,B: A and E2 (majority) wrong,167,1,0.005988023952095809,1,0,1,1,1,,1,1.0,0.14198496681922196,True,True
+ParisLille3D,pilot_natural,"C: all B + up to 2x A-with-E2-correct (random, label-free draw)",167,3,0.017964071856287425,1,2,3,3,2,0.4078320732850716,3,0.3333333333333333,0.047328322273073986,True,True
+ParisLille3D,prompt_development,"A: valid, answered, GT in Top-2, teacher correct",30,11,0.36666666666666664,0,11,11,11,3,0.04111513766795078,7,0.09090909090909091,0.002318752860411899,True,False
+ParisLille3D,prompt_development,B: A and E2 (majority) wrong,30,0,0.0,0,0,0,0,0,,0,,,True,True
+ParisLille3D,prompt_development,"C: all B + up to 2x A-with-E2-correct (random, label-free draw)",30,0,0.0,0,0,0,0,0,,0,,,True,True
+Toronto3D,pilot_label_balanced,"A: valid, answered, GT in Top-2, teacher correct",50,22,0.44,10,12,14,22,3,0.3744794366648835,16,0.13636363636363635,0.0019322940503432493,True,False
+Toronto3D,pilot_label_balanced,B: A and E2 (majority) wrong,50,0,0.0,0,0,0,0,0,,0,,,True,True
+Toronto3D,pilot_label_balanced,"C: all B + up to 2x A-with-E2-correct (random, label-free draw)",50,0,0.0,0,0,0,0,0,,0,,,True,True
+Toronto3D,pilot_natural,"A: valid, answered, GT in Top-2, teacher correct",170,56,0.32941176470588235,19,37,31,56,3,0.3677874386109455,31,0.07142857142857142,0.0025809927672441973,True,False
+Toronto3D,pilot_natural,B: A and E2 (majority) wrong,170,1,0.0058823529411764705,0,1,1,1,1,,1,1.0,0.14453559496567506,True,True
+Toronto3D,pilot_natural,"C: all B + up to 2x A-with-E2-correct (random, label-free draw)",170,3,0.01764705882352941,1,2,3,3,2,0.4764801499887832,3,0.3333333333333333,0.04817853165522502,True,True
+Toronto3D,prompt_development,"A: valid, answered, GT in Top-2, teacher correct",30,10,0.3333333333333333,5,5,10,10,3,0.4286931044206074,8,0.1,0.0025506281464530893,True,False
+Toronto3D,prompt_development,B: A and E2 (majority) wrong,30,0,0.0,0,0,0,0,0,,0,,,True,True
+Toronto3D,prompt_development,"C: all B + up to 2x A-with-E2-correct (random, label-free draw)",30,0,0.0,0,0,0,0,0,,0,,,True,True
+ParisLille3D,all roles,"A: valid, answered, GT in Top-2, teacher correct",247,134,0.5425101214574899,21,113,47,134,3,0.300586703539872,37,0.07462686567164178,0.001567176995457495,True,False
+ParisLille3D,all roles,B: A and E2 (majority) wrong,247,2,0.008097165991902834,1,1,2,2,1,0.5161879502661797,2,0.5,0.10500085869565216,True,True
+ParisLille3D,all roles,"C: all B + up to 2x A-with-E2-correct (random, label-free draw)",247,6,0.024291497975708502,1,5,6,6,3,0.2743294855947254,5,0.16666666666666666,0.03500028623188405,True,True
+Toronto3D,all roles,"A: valid, answered, GT in Top-2, teacher correct",250,88,0.352,34,54,33,88,3,0.37496399200163966,38,0.09090909090909091,0.0024153675629290617,True,False
+Toronto3D,all roles,B: A and E2 (majority) wrong,250,1,0.004,0,1,1,1,1,,1,1.0,0.21255234553775743,True,True
+Toronto3D,all roles,"C: all B + up to 2x A-with-E2-correct (random, label-free draw)",250,3,0.012,1,2,3,3,2,0.44643028571099436,3,0.3333333333333333,0.07085078184591914,True,True

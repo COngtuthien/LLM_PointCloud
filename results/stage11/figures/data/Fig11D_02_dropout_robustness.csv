@@ -1,0 +1,41 @@
+panel,series,x,y,err,xlabel,ylabel,logx,logy
+Toronto-3D,E0 (backbone),0.0,68.0477254819613,0.0,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.1,67.92139680595675,0.4784981258684511,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.3,67.11150005340384,0.5648871621186375,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.5,65.26877630284156,0.7966910661903797,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.0,69.07717428844228,0.0,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.1,69.25752775789566,0.12244698738151966,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.3,68.04765831467834,0.6315988360860554,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.5,66.35895244813895,0.6510444519349574,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.0,69.16421437500728,0.0,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.1,68.76307510639435,0.556011887955977,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.3,67.7930370251766,0.5974164488897197,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.5,65.71772623045555,0.640705888124373,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.0,69.24373495681748,0.0,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.1,68.89406851921859,0.5206064888044732,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.3,67.82228732030283,0.5532354851471678,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.5,65.7386548582296,0.6762545161624004,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.0,69.26704073319792,0.0,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.1,68.9290079687686,0.5072379078496252,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.3,67.90855467213986,0.568069406979759,Random point dropout (fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.5,65.7226912879402,0.6550856966717248,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.0,80.03785526625876,0.0,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.1,80.15123823423083,0.3757745599373603,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.3,81.17442952075704,0.48088972876971875,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.5,81.16422644741243,0.5084274193974303,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.0,81.17618551913526,0.0,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.1,80.97655531162862,0.16263140818578548,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.3,81.92379454157997,0.27563995935948754,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.5,82.10800663675145,0.18941369133911637,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.0,81.22205647369776,0.0,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.1,81.08210372584449,0.1687456259597568,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.3,82.0350800693522,0.13944939549677368,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.5,82.10222470406833,0.43810978614537976,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.0,81.28008696015905,0.0,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.1,81.09291777254454,0.37462812975374604,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.3,82.09597128298168,0.03326612424195525,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.5,82.16276615687636,0.3022149269645051,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.0,81.51192444084762,0.0,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.1,81.43213948703716,0.31664071901520974,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.3,82.27466185429519,0.2120822774801121,Random point dropout (fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.5,82.20161183437403,0.5024053665394496,Random point dropout (fraction removed),mIoU (%),0,0

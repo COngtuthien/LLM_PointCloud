@@ -1,0 +1,29 @@
+{
+  "integrity": {
+    "before_files": 987,
+    "after_files": 987,
+    "missing_after": [],
+    "new_after": [],
+    "n_new_after": 0,
+    "changed": [],
+    "unchanged": true
+  },
+  "ledger_sha256_before": "7c1362eef6e42e1ac1907161e2365656610c759cb868a2341d40431318aceb81",
+  "ledger_sha256_after": "7c1362eef6e42e1ac1907161e2365656610c759cb868a2341d40431318aceb81",
+  "ledger_unchanged": true,
+  "api_spend_usd_stage08": 0.0,
+  "training_runs_stage08": 0,
+  "jobs": {
+    "total_jobs": 166,
+    "completed": 166,
+    "pending": 0,
+    "failed_job_groups_recorded": 0,
+    "baseline_jobs": 16,
+    "r2_jobs": 4,
+    "refinement_state_jobs": 144,
+    "reference_jobs": 2
+  },
+  "final_status": "STAGE08_COMPLETED_ALL_EVALUATIONS",
+  "protocol_sha256": "ce83d46895ab0728028ed1440211a6542ac3a5126d6592a365e5c3dfdce61a4f",
+  "time": "2026-12-13 12:41:16"
+}

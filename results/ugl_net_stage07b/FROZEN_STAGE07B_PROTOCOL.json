@@ -1,0 +1,1714 @@
+{
+  "stage": "stage07b",
+  "method": "Dynamic LG-CPAR",
+  "frozen_at": "2026-12-13T09:25:24+07:00",
+  "frozen_before": "the first main (non-smoke) training run; no main outcome existed",
+  "experiments": [
+    "E5_Dynamic",
+    "E6_Dynamic_Rule",
+    "E6_Dynamic_LG"
+  ],
+  "datasets": [
+    "Toronto3D",
+    "ParisLille3D"
+  ],
+  "seeds": [
+    42,
+    123,
+    2027
+  ],
+  "run_order": [
+    [
+      "E5_Dynamic",
+      "Toronto3D",
+      42
+    ],
+    [
+      "E6_Dynamic_Rule",
+      "Toronto3D",
+      42
+    ],
+    [
+      "E6_Dynamic_LG",
+      "Toronto3D",
+      42
+    ],
+    [
+      "E5_Dynamic",
+      "Toronto3D",
+      123
+    ],
+    [
+      "E6_Dynamic_Rule",
+      "Toronto3D",
+      123
+    ],
+    [
+      "E6_Dynamic_LG",
+      "Toronto3D",
+      123
+    ],
+    [
+      "E5_Dynamic",
+      "Toronto3D",
+      2027
+    ],
+    [
+      "E6_Dynamic_Rule",
+      "Toronto3D",
+      2027
+    ],
+    [
+      "E6_Dynamic_LG",
+      "Toronto3D",
+      2027
+    ],
+    [
+      "E5_Dynamic",
+      "ParisLille3D",
+      42
+    ],
+    [
+      "E6_Dynamic_Rule",
+      "ParisLille3D",
+      42
+    ],
+    [
+      "E6_Dynamic_LG",
+      "ParisLille3D",
+      42
+    ],
+    [
+      "E5_Dynamic",
+      "ParisLille3D",
+      123
+    ],
+    [
+      "E6_Dynamic_Rule",
+      "ParisLille3D",
+      123
+    ],
+    [
+      "E6_Dynamic_LG",
+      "ParisLille3D",
+      123
+    ],
+    [
+      "E5_Dynamic",
+      "ParisLille3D",
+      2027
+    ],
+    [
+      "E6_Dynamic_Rule",
+      "ParisLille3D",
+      2027
+    ],
+    [
+      "E6_Dynamic_LG",
+      "ParisLille3D",
+      2027
+    ]
+  ],
+  "configs": {
+    "common": {
+      "stage": "stage05",
+      "backbone": {
+        "name": "PointNet2_MSG",
+        "frozen": true,
+        "checkpoint": "outputs/previous_work/{dataset}/PointNet2_MSG/checkpoints/best.pth",
+        "inference_protocol": "multipass_r2",
+        "feature": "fp1 output (128-D, input of the segmentation head), mean over the direct R2 predictions of a voxel"
+      },
+      "context": {
+        "neighbourhoods_k": [
+          16,
+          32
+        ],
+        "column_cells_m": [
+          2.0,
+          5.0
+        ],
+        "semantic_source": "frozen structural predictions (no ground truth)"
+      },
+      "model": {
+        "struct_dim": 128,
+        "context_dim": 64,
+        "context_hidden": 128,
+        "class_embedding_dim": 16,
+        "head_hidden": [
+          256,
+          128
+        ],
+        "dropout": 0.1,
+        "init_bias": -2.0
+      },
+      "decision_threshold": 0.5,
+      "gate": {
+        "score": "margin = p_top1 - p_top2 (frozen structural branch)",
+        "unit": "scene-wise voxel budget, stable ascending margin, ties by voxel position",
+        "eval_budgets": [
+          0.02,
+          0.05,
+          0.1
+        ]
+      },
+      "training": {
+        "seeds": [
+          42,
+          123,
+          2027
+        ],
+        "backbone_frozen": true,
+        "min_epochs": 50,
+        "initial_max_epochs": 100,
+        "absolute_max_epochs": 200,
+        "early_stopping": {
+          "enabled": true,
+          "monitor": "val_miou",
+          "mode": "max",
+          "patience": 20,
+          "min_delta": 0.001
+        },
+        "extension": {
+          "enabled": true,
+          "check_epoch": 100,
+          "recent_window": 10,
+          "minimum_recent_gain": 0.001
+        },
+        "optimizer": {
+          "name": "AdamW",
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001
+        },
+        "scheduler": {
+          "name": "cosine",
+          "horizon_epochs": 200,
+          "min_lr": 1e-05,
+          "unit": "epoch"
+        },
+        "batch_size": 16,
+        "points_per_sample": 4096,
+        "steps_per_epoch": 500,
+        "mixed_precision": "bf16",
+        "gradient_clipping": 1.0,
+        "checkpoint_monitor": "val_miou",
+        "save_best": true,
+        "save_last": true,
+        "llm_enabled": false,
+        "loss": {
+          "name": "masked_weighted_bce_top2",
+          "class_weights": "train_inv_sqrt_freq"
+        },
+        "data_device": "auto"
+      },
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "smoke": {
+        "training": {
+          "steps_per_epoch": 5,
+          "min_epochs": 1,
+          "initial_max_epochs": 2,
+          "absolute_max_epochs": 3
+        },
+        "smoke_max_rows": 50000
+      }
+    },
+    "E2": {
+      "experiment": "E2",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05
+    },
+    "E5_Dynamic": {
+      "experiment": "E5_Dynamic",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05,
+      "dynamic": {
+        "prior_bank": "neutral",
+        "prior_coef": 0.3,
+        "learned_coef": 0.35,
+        "encoder_hidden": [
+          64,
+          32
+        ],
+        "encoder_activation": "silu",
+        "gate_init": 0.5,
+        "init_seed_offset": 104729
+      }
+    },
+    "E6_Dynamic_Rule": {
+      "experiment": "E6_Dynamic_Rule",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05,
+      "dynamic": {
+        "prior_bank": "rule",
+        "prior_coef": 0.3,
+        "learned_coef": 0.35,
+        "encoder_hidden": [
+          64,
+          32
+        ],
+        "encoder_activation": "silu",
+        "gate_init": 0.5,
+        "init_seed_offset": 104729
+      }
+    },
+    "E6_Dynamic_LG": {
+      "experiment": "E6_Dynamic_LG",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05,
+      "dynamic": {
+        "prior_bank": "llm",
+        "prior_coef": 0.3,
+        "learned_coef": 0.35,
+        "encoder_hidden": [
+          64,
+          32
+        ],
+        "encoder_activation": "silu",
+        "gate_init": 0.5,
+        "init_seed_offset": 104729
+      }
+    },
+    "stage07b": {
+      "stage": "stage07b",
+      "experiments": [
+        "E5_Dynamic",
+        "E6_Dynamic_Rule",
+        "E6_Dynamic_LG"
+      ],
+      "datasets": [
+        "Toronto3D",
+        "ParisLille3D"
+      ],
+      "seeds": [
+        42,
+        123,
+        2027
+      ],
+      "run_order": "per dataset (Toronto3D, ParisLille3D) -> per seed (42, 123, 2027) -> E5_Dynamic, E6_Dynamic_Rule, E6_Dynamic_LG",
+      "api": {
+        "authorised_usd": 0.0,
+        "openai_calls": "forbidden",
+        "key_access": "forbidden"
+      },
+      "knowledge_banks": "reuse the frozen Stage 07 Revised banks (outputs/ugl_net/cpar_knowledge/manifests/FROZEN_BANKS.json)",
+      "milestone_checkpoints": [
+        50,
+        100
+      ],
+      "evaluation": {
+        "primary": {
+          "budget": 0.05,
+          "threshold": 0.5
+        },
+        "secondary_operating_points_source": "results/ugl_net_stage05b/SELECTED_E2_PROTOCOL.json",
+        "table_A_checkpoint": "best_upto_e050.pth",
+        "table_B_checkpoint": "best.pth",
+        "validation_only": true,
+        "heldout": "never"
+      },
+      "comparison": {
+        "tie_tolerance_pp": 0.05,
+        "block_bootstrap": {
+          "block_m": 20.0,
+          "reps": 1000,
+          "seed": 20261213
+        }
+      },
+      "decision": {
+        "meaningful_gain_vs_E2_pp": 0.5,
+        "max_oa_drop_vs_E2_pp": 0.2,
+        "min_positive_seeds": 2,
+        "max_class_iou_drop_vs_E2_pp": 1.0,
+        "lg_min_advantage_pp": 0.1,
+        "lg_min_positive_seeds": 2,
+        "lg_max_net_points_loss": 2000
+      },
+      "interventions": {
+        "shuffle_seed": 20261213,
+        "banks": [
+          "llm",
+          "neutral",
+          "rule",
+          "shuffled_llm",
+          "llm_magnitude_matched_to_rule"
+        ],
+        "gate_constants": [
+          0.5,
+          1.0
+        ]
+      },
+      "dynamic_analysis": {
+        "population": "primary-gate selected validation voxels (5 %), the only voxels whose label can change",
+        "min_pair_voxels": 200,
+        "max_voxels_per_pair": 20000,
+        "seed": 20261213
+      },
+      "efficiency": {
+        "warmup_iters": 3,
+        "timed_iters": 10
+      }
+    },
+    "E3_CPAR": {
+      "experiment": "E3_CPAR",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05,
+      "training": {
+        "initial_max_epochs": 50,
+        "absolute_max_epochs": 50,
+        "extension": {
+          "enabled": false
+        }
+      },
+      "cpar": {
+        "prior_bank": "neutral",
+        "prior_coef": 0.3,
+        "learned_coef": 0.35,
+        "modulator_hidden": 32,
+        "modulator_activation": "silu",
+        "modulator_init_seed_offset": 7919
+      }
+    },
+    "E4_Rule": {
+      "experiment": "E4_Rule",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05,
+      "training": {
+        "initial_max_epochs": 50,
+        "absolute_max_epochs": 50,
+        "extension": {
+          "enabled": false
+        }
+      },
+      "cpar": {
+        "prior_bank": "rule",
+        "prior_coef": 0.3,
+        "learned_coef": 0.35,
+        "modulator_hidden": 32,
+        "modulator_activation": "silu",
+        "modulator_init_seed_offset": 7919
+      }
+    },
+    "E4_LG_CPAR": {
+      "experiment": "E4_LG_CPAR",
+      "structural_branch": true,
+      "context_branch": true,
+      "refinement_head": true,
+      "selective_gate": true,
+      "llm_teacher": false,
+      "knowledge_distillation": false,
+      "backbone_frozen": true,
+      "train_pool": 0.1,
+      "primary_eval": 0.05,
+      "training": {
+        "initial_max_epochs": 50,
+        "absolute_max_epochs": 50,
+        "extension": {
+          "enabled": false
+        }
+      },
+      "cpar": {
+        "prior_bank": "llm",
+        "prior_coef": 0.3,
+        "learned_coef": 0.35,
+        "modulator_hidden": 32,
+        "modulator_activation": "silu",
+        "modulator_init_seed_offset": 7919
+      }
+    }
+  },
+  "config_sha256": {
+    "common": "d6ec2a6d237aeafac8771e3b25b46dd8e0994909ee5318388da3aca59f9868f0",
+    "E2": "99f5232c874669681ef3e3f380aef1477983e0aee5c39589a8ab12e3964ae818",
+    "E5_Dynamic": "e9ce34dba40eb89d101eb3792f2ed57f4a4ead62ab3434548a817b17d35ed584",
+    "E6_Dynamic_Rule": "316b1e8cf277eb59f64261634197d872ffe13d6ba6c4626fd73c49c01476cd75",
+    "E6_Dynamic_LG": "c03d994fdc5fbea294d1c58d4811cdba8ca307dccc1040c579c27283a97520e3",
+    "stage07b": "fcec12738f13963e9a620daae5669ce0b46bb2df07e525bd86d4c5bb3311931b",
+    "E3_CPAR": "95dd3341945bbe3e13044367502e84b27f7aa8c53ec04e4d0e408a8d7066e92f",
+    "E4_Rule": "a0e68c9181d4e72fcf2c12a861aeaee35173c36ad409a061f43d02f4a8f1652c",
+    "E4_LG_CPAR": "7298d5b812ede21c48081e9842bac25f414f1835d378c1aefcee36f2a4527ba5"
+  },
+  "architecture": {
+    "conditioning": "u = [normalised context x (all D columns) | e1(top1) | e2(top2)]",
+    "encoder": "Linear(D+32, 64) - SiLU - Linear(64, 32) - SiLU",
+    "heads": "mod_head Linear(32, G) zero-init; gate_head Linear(32, G) weight 0, bias logit(0.5)",
+    "modulation": "learned = g*tanh(a), semantic = g*P[c1,c2], both centred over groups; log_w = 0.35*learned + 0.30*semantic; w = exp(log_w); protected columns 1",
+    "identity": "a == 0 and P == 0 -> w == 1 -> E2 computation exactly",
+    "initial_prior_strength": "gate 0.5 halves the initial semantic contribution relative to static CPAR (intentional difference)"
+  },
+  "architecture_verification": {
+    "checks": {
+      "Toronto3D/E5_Dynamic/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic: prior finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic: prior is a buffer, not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D: neutral bank is zero": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed42: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed42: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/seed42: identity E5(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "Toronto3D/E5_Dynamic/seed42: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed42: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.00036904250737279654,
+          0.0003854076494462788,
+          0.0004333254473749548,
+          0.00047332432586699724
+        ]
+      },
+      "Toronto3D/E5_Dynamic/seed42: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            0.0,
+            1.2033051461912692e-06,
+            1.6041276467149146e-06,
+            2.0801917344215326e-06
+          ],
+          "encoder": [
+            0.0,
+            3.4809523640433326e-05,
+            6.272386235650629e-05,
+            9.197391045745462e-05
+          ]
+        }
+      },
+      "Toronto3D: different voxels of the same pair get different weights": {
+        "ok": true,
+        "detail": {
+          "log_w_sd": 0.0008082870626822114,
+          "gate_sd": 0.0002280351473018527
+        }
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule: prior finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule: prior is a buffer, not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed42: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed42: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed42: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed42: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.0003826005558948964,
+          0.0003999389591626823,
+          0.00043343371362425387,
+          0.0005165540496818721
+        ]
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed42: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            5.87462964176666e-05,
+            8.878747030394152e-05,
+            7.06408463884145e-05,
+            9.66034276643768e-05
+          ],
+          "encoder": [
+            0.0,
+            4.0880684537114576e-05,
+            7.114391337381676e-05,
+            0.00011180908768437803
+          ]
+        }
+      },
+      "Toronto3D/E6_Dynamic_LG/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG: prior finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG: prior is a buffer, not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed42: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed42: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed42: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed42: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.0003798648831434548,
+          0.0004054984892718494,
+          0.00038568125455640256,
+          0.0004844144859816879
+        ]
+      },
+      "Toronto3D/E6_Dynamic_LG/seed42: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            7.851207919884473e-05,
+            7.02446122886613e-05,
+            8.032858750084415e-05,
+            9.767103620106354e-05
+          ],
+          "encoder": [
+            0.0,
+            3.8412581488955766e-05,
+            6.723096885252744e-05,
+            0.00011501113476697356
+          ]
+        }
+      },
+      "Toronto3D/seed42: identical dynamic-modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E5_Dynamic": "caa0170faf6d33566132d56c5635360ecddaf573ef84d36bfa3376f75345c575",
+          "E6_Dynamic_Rule": "caa0170faf6d33566132d56c5635360ecddaf573ef84d36bfa3376f75345c575",
+          "E6_Dynamic_LG": "caa0170faf6d33566132d56c5635360ecddaf573ef84d36bfa3376f75345c575"
+        }
+      },
+      "Toronto3D/E5_Dynamic/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed123: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed123: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/seed123: identity E5(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "Toronto3D/E5_Dynamic/seed123: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed123: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.0003782246494665742,
+          0.00025506538804620504,
+          0.0003699390799738467,
+          0.0005645703058689833
+        ]
+      },
+      "Toronto3D/E5_Dynamic/seed123: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            0.0,
+            7.94996481090493e-07,
+            1.9286826500319876e-06,
+            4.356876161182299e-06
+          ],
+          "encoder": [
+            0.0,
+            3.4422861062921584e-05,
+            3.4019569284282625e-05,
+            0.00010420352919027209
+          ]
+        }
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed123: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed123: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed123: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed123: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.0003707945579662919,
+          0.00024492875672876835,
+          0.0003722721303347498,
+          0.0005986054893583059
+        ]
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed123: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            7.596801879117265e-05,
+            4.962291131960228e-05,
+            6.699771620333195e-05,
+            0.0001249343913514167
+          ],
+          "encoder": [
+            0.0,
+            3.2036365155363455e-05,
+            4.0242164686787874e-05,
+            0.00013117658090777695
+          ]
+        }
+      },
+      "Toronto3D/E6_Dynamic_LG/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed123: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed123: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed123: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed123: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.00039340072544291615,
+          0.0002575663384050131,
+          0.00041741953464224935,
+          0.0006210746942088008
+        ]
+      },
+      "Toronto3D/E6_Dynamic_LG/seed123: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            6.477050919784233e-05,
+            5.739655898651108e-05,
+            7.303449820028618e-05,
+            0.0001264395978068933
+          ],
+          "encoder": [
+            0.0,
+            3.500033199088648e-05,
+            4.3014224502258e-05,
+            0.00013077707262709737
+          ]
+        }
+      },
+      "Toronto3D/seed123: identical dynamic-modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E5_Dynamic": "f29a5c293c4f88a14fd2cc246bf14f6a003d25aae2d78207093533e0648a6ced",
+          "E6_Dynamic_Rule": "f29a5c293c4f88a14fd2cc246bf14f6a003d25aae2d78207093533e0648a6ced",
+          "E6_Dynamic_LG": "f29a5c293c4f88a14fd2cc246bf14f6a003d25aae2d78207093533e0648a6ced"
+        }
+      },
+      "Toronto3D/E5_Dynamic/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed2027: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed2027: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/seed2027: identity E5(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "Toronto3D/E5_Dynamic/seed2027: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E5_Dynamic/seed2027: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.0005752779543399811,
+          0.0003180615312885493,
+          0.00035920162918046117,
+          0.0008198654395528138
+        ]
+      },
+      "Toronto3D/E5_Dynamic/seed2027: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            0.0,
+            1.6167583680726239e-06,
+            2.3291720481211087e-06,
+            8.649669325677678e-06
+          ],
+          "encoder": [
+            0.0,
+            1.3865604159946088e-05,
+            2.5201570679200813e-05,
+            7.285580068128183e-05
+          ]
+        }
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed2027: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed2027: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed2027: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed2027: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.0005360851646400988,
+          0.00032590029877610505,
+          0.00039963499875739217,
+          0.0008075695368461311
+        ]
+      },
+      "Toronto3D/E6_Dynamic_Rule/seed2027: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            9.611990390112624e-05,
+            4.6913115511415526e-05,
+            7.326077320612967e-05,
+            0.00013556232443079352
+          ],
+          "encoder": [
+            0.0,
+            1.4502404155791737e-05,
+            3.31547053065151e-05,
+            8.018621883820742e-05
+          ]
+        }
+      },
+      "Toronto3D/E6_Dynamic_LG/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed2027: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed2027: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed2027: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D/E6_Dynamic_LG/seed2027: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.0005626685451716185,
+          0.0003488555666990578,
+          0.00036484820884652436,
+          0.0008558342233300209
+        ]
+      },
+      "Toronto3D/E6_Dynamic_LG/seed2027: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            8.569253259338439e-05,
+            6.0556467360584065e-05,
+            7.299056596821174e-05,
+            0.00016211756155826151
+          ],
+          "encoder": [
+            0.0,
+            1.4800587450736202e-05,
+            3.413427111809142e-05,
+            9.848136687651277e-05
+          ]
+        }
+      },
+      "Toronto3D/seed2027: identical dynamic-modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E5_Dynamic": "a05b233729be025c34b057dc42b4230974332e8457379ae6b390513e545f0813",
+          "E6_Dynamic_Rule": "a05b233729be025c34b057dc42b4230974332e8457379ae6b390513e545f0813",
+          "E6_Dynamic_LG": "a05b233729be025c34b057dc42b4230974332e8457379ae6b390513e545f0813"
+        }
+      },
+      "Toronto3D: rule and GPT priors differ": {
+        "ok": true,
+        "detail": null
+      },
+      "Toronto3D: equal trainable parameter count across variants and seeds": {
+        "ok": true,
+        "detail": [
+          117941
+        ]
+      },
+      "ParisLille3D/E5_Dynamic/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic: prior finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic: prior is a buffer, not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D: neutral bank is zero": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed42: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed42: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/seed42: identity E5(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "ParisLille3D/E5_Dynamic/seed42: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed42: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.00020496887736953795,
+          0.00017676418065093458,
+          0.00023690651869401336,
+          0.00042567195487208664
+        ]
+      },
+      "ParisLille3D/E5_Dynamic/seed42: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            0.0,
+            2.4463236059091287e-07,
+            6.274214001678047e-07,
+            1.4325373740575742e-06
+          ],
+          "encoder": [
+            0.0,
+            1.4600938811781816e-05,
+            4.068141424795613e-05,
+            5.285503721097484e-05
+          ]
+        }
+      },
+      "ParisLille3D: different voxels of the same pair get different weights": {
+        "ok": true,
+        "detail": {
+          "log_w_sd": 0.0003159748448524624,
+          "gate_sd": 8.021228131838143e-05
+        }
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule: prior finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule: prior is a buffer, not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed42: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed42: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed42: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed42: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.00021496889530681074,
+          0.0001652745413593948,
+          0.00020032684551551938,
+          0.0004176842048764229
+        ]
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed42: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            3.736224243766628e-05,
+            2.9503118639695458e-05,
+            4.981201345799491e-05,
+            8.233972039306536e-05
+          ],
+          "encoder": [
+            0.0,
+            1.5948544387356378e-05,
+            3.9382266550092027e-05,
+            5.8707410062197596e-05
+          ]
+        }
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed42: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG: prior finite/symmetric/zero-diagonal": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG: prior is a buffer, not a parameter": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed42: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed42: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed42: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed42: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed42: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.00021633831784129143,
+          0.00017232497339136899,
+          0.0002206958452006802,
+          0.00041815233998931944
+        ]
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed42: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            3.7480611354112625e-05,
+            3.230138827348128e-05,
+            5.68973773624748e-05,
+            0.00010062898945761845
+          ],
+          "encoder": [
+            0.0,
+            1.802664701244794e-05,
+            4.3924916099058464e-05,
+            6.936730642337352e-05
+          ]
+        }
+      },
+      "ParisLille3D/seed42: identical dynamic-modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E5_Dynamic": "e5db7d68e676ac9131d54f797078dd1238f561714d83e03141948ba9b9436361",
+          "E6_Dynamic_Rule": "e5db7d68e676ac9131d54f797078dd1238f561714d83e03141948ba9b9436361",
+          "E6_Dynamic_LG": "e5db7d68e676ac9131d54f797078dd1238f561714d83e03141948ba9b9436361"
+        }
+      },
+      "ParisLille3D/E5_Dynamic/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed123: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed123: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/seed123: identity E5(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "ParisLille3D/E5_Dynamic/seed123: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed123: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.00015008432092145085,
+          0.0002135803078999743,
+          0.00022819061996415257,
+          0.0003047956561204046
+        ]
+      },
+      "ParisLille3D/E5_Dynamic/seed123: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            0.0,
+            2.0947078382960171e-07,
+            4.6337802928064775e-07,
+            8.571348075747665e-07
+          ],
+          "encoder": [
+            0.0,
+            1.391390833305195e-05,
+            3.726746581378393e-05,
+            7.092034502420574e-05
+          ]
+        }
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed123: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed123: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed123: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed123: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.00015103760233614594,
+          0.0002049474132945761,
+          0.00021507585188373923,
+          0.0003007980121765286
+        ]
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed123: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            2.592312011984177e-05,
+            3.9438047679141164e-05,
+            4.561795140034519e-05,
+            6.492980901384726e-05
+          ],
+          "encoder": [
+            0.0,
+            1.4955598089727573e-05,
+            3.914642729796469e-05,
+            7.534345786552876e-05
+          ]
+        }
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed123: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed123: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed123: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed123: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed123: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed123: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.00015450453793164343,
+          0.0002166765625588596,
+          0.00022712475038133562,
+          0.00028357378323562443
+        ]
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed123: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            3.815561285591684e-05,
+            3.8516020140377805e-05,
+            4.770937084686011e-05,
+            5.620301453745924e-05
+          ],
+          "encoder": [
+            0.0,
+            1.5672747395001352e-05,
+            4.1530402086209506e-05,
+            7.74127256590873e-05
+          ]
+        }
+      },
+      "ParisLille3D/seed123: identical dynamic-modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E5_Dynamic": "d8df0e967c3d2af92f8b836dcaec4e08afd5d7a56dbf44b0249c9eec28199b5f",
+          "E6_Dynamic_Rule": "d8df0e967c3d2af92f8b836dcaec4e08afd5d7a56dbf44b0249c9eec28199b5f",
+          "E6_Dynamic_LG": "d8df0e967c3d2af92f8b836dcaec4e08afd5d7a56dbf44b0249c9eec28199b5f"
+        }
+      },
+      "ParisLille3D/E5_Dynamic/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed2027: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed2027: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/seed2027: identity E5(init) == E2(init)": {
+        "ok": true,
+        "detail": 0.0
+      },
+      "ParisLille3D/E5_Dynamic/seed2027: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E5_Dynamic/seed2027: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.00011719579197233543,
+          0.00013683184806723148,
+          0.00020659509755205363,
+          0.00023497611982747912
+        ]
+      },
+      "ParisLille3D/E5_Dynamic/seed2027: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            0.0,
+            1.3426722489384701e-07,
+            2.776843359697523e-07,
+            4.7677184511485393e-07
+          ],
+          "encoder": [
+            0.0,
+            9.57328302320093e-06,
+            2.0459659936022945e-05,
+            3.0160448659444228e-05
+          ]
+        }
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed2027: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed2027: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed2027: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed2027: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.00011753589933505282,
+          0.0001396401203237474,
+          0.00020669416699092835,
+          0.000240199631662108
+        ]
+      },
+      "ParisLille3D/E6_Dynamic_Rule/seed2027: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            2.448251507303212e-05,
+            3.3775668271118775e-05,
+            4.611301119439304e-05,
+            6.556851440109313e-05
+          ],
+          "encoder": [
+            0.0,
+            1.4145472960080951e-05,
+            2.5169407308567315e-05,
+            4.20743235736154e-05
+          ]
+        }
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed2027: common init == historical E2 initial": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed2027: initial gates == gate_init": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed2027: weights positive and bounded": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed2027: protected columns weight 1": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed2027: no gradient on prior buffer": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed2027: modulation head receives gradient at step 1": {
+        "ok": true,
+        "detail": [
+          0.0001232529029948637,
+          0.0001369481615256518,
+          0.00019302344298921525,
+          0.00023887743009254336
+        ]
+      },
+      "ParisLille3D/E6_Dynamic_LG/seed2027: gate and encoder gradients non-zero after a few steps": {
+        "ok": true,
+        "detail": {
+          "gate": [
+            2.2204050765139982e-05,
+            2.5493089196970686e-05,
+            3.553047281457111e-05,
+            4.665230881073512e-05
+          ],
+          "encoder": [
+            0.0,
+            1.2221335055073723e-05,
+            2.129322092514485e-05,
+            3.580197517294437e-05
+          ]
+        }
+      },
+      "ParisLille3D/seed2027: identical dynamic-modulator init across variants": {
+        "ok": true,
+        "detail": {
+          "E5_Dynamic": "2c7460121db0b45af8e7e636e2ee39e3c307fee4231ff25782dbe471c0e33ed2",
+          "E6_Dynamic_Rule": "2c7460121db0b45af8e7e636e2ee39e3c307fee4231ff25782dbe471c0e33ed2",
+          "E6_Dynamic_LG": "2c7460121db0b45af8e7e636e2ee39e3c307fee4231ff25782dbe471c0e33ed2"
+        }
+      },
+      "ParisLille3D: rule and GPT priors differ": {
+        "ok": true,
+        "detail": null
+      },
+      "ParisLille3D: equal trainable parameter count across variants and seeds": {
+        "ok": true,
+        "detail": [
+          118357
+        ]
+      }
+    },
+    "failed": [],
+    "identity_tolerance": 1e-06,
+    "variants": [
+      "E5_Dynamic",
+      "E6_Dynamic_Rule",
+      "E6_Dynamic_LG"
+    ],
+    "per_dataset": {
+      "Toronto3D": {
+        "e2_trainable_parameters": 108865,
+        "dynamic_trainable_parameters": 117941,
+        "overhead_vs_E2": 9076,
+        "overhead_pct_vs_E2": 8.336931061406329,
+        "dynamic_encoder_parameters": 8416,
+        "modulation_head_parameters": 330,
+        "gating_head_parameters": 330,
+        "prior_buffer_bytes": 2560,
+        "ctx_dim": 66,
+        "E5_Dynamic": {
+          "initial_effective_prior_log_weight_mean_abs": 0.0,
+          "static_cpar_prior_log_weight_mean_abs_same_voxels": 0.0,
+          "ratio_dynamic_init_to_static": null
+        },
+        "neutral_gate_grad_step1": 0.0,
+        "neutral_gate_grad_steps": [
+          0.0,
+          1.2033051461912692e-06,
+          1.6041276467149146e-06,
+          2.0801917344215326e-06
+        ],
+        "sample_dependence_after_4_steps": {
+          "pair_voxels": 7097,
+          "within_pair_log_w_sd": 0.0008082870626822114,
+          "within_pair_gate_sd": 0.0002280351473018527
+        },
+        "E6_Dynamic_Rule": {
+          "initial_effective_prior_log_weight_mean_abs": 0.06482663005590439,
+          "static_cpar_prior_log_weight_mean_abs_same_voxels": 0.12965326011180878,
+          "ratio_dynamic_init_to_static": 0.5
+        },
+        "E6_Dynamic_LG": {
+          "initial_effective_prior_log_weight_mean_abs": 0.060974620282649994,
+          "static_cpar_prior_log_weight_mean_abs_same_voxels": 0.12194926291704178,
+          "ratio_dynamic_init_to_static": 0.4999999083563883
+        }
+      },
+      "ParisLille3D": {
+        "e2_trainable_parameters": 109153,
+        "dynamic_trainable_parameters": 118357,
+        "overhead_vs_E2": 9204,
+        "overhead_pct_vs_E2": 8.432200672450596,
+        "dynamic_encoder_parameters": 8544,
+        "modulation_head_parameters": 330,
+        "gating_head_parameters": 330,
+        "prior_buffer_bytes": 3240,
+        "ctx_dim": 68,
+        "E5_Dynamic": {
+          "initial_effective_prior_log_weight_mean_abs": 0.0,
+          "static_cpar_prior_log_weight_mean_abs_same_voxels": 0.0,
+          "ratio_dynamic_init_to_static": null
+        },
+        "neutral_gate_grad_step1": 0.0,
+        "neutral_gate_grad_steps": [
+          0.0,
+          2.4463236059091287e-07,
+          6.274214001678047e-07,
+          1.4325373740575742e-06
+        ],
+        "sample_dependence_after_4_steps": {
+          "pair_voxels": 2865,
+          "within_pair_log_w_sd": 0.0003159748448524624,
+          "within_pair_gate_sd": 8.021228131838143e-05
+        },
+        "E6_Dynamic_Rule": {
+          "initial_effective_prior_log_weight_mean_abs": 0.0640222504734993,
+          "static_cpar_prior_log_weight_mean_abs_same_voxels": 0.1280445009469986,
+          "ratio_dynamic_init_to_static": 0.5
+        },
+        "E6_Dynamic_LG": {
+          "initial_effective_prior_log_weight_mean_abs": 0.0580965019762516,
+          "static_cpar_prior_log_weight_mean_abs_same_voxels": 0.1161930039525032,
+          "ratio_dynamic_init_to_static": 0.5
+        }
+      }
+    },
+    "modulator_init_Toronto3D_seed42": "caa0170faf6d33566132d56c5635360ecddaf573ef84d36bfa3376f75345c575",
+    "e2_initial_trainable_sha256_Toronto3D_seed42": "1d19c207f5b153aa4117e1056f5ab7e13383d55b0afca0ccd7328799e55067d7",
+    "modulator_init_Toronto3D_seed123": "f29a5c293c4f88a14fd2cc246bf14f6a003d25aae2d78207093533e0648a6ced",
+    "e2_initial_trainable_sha256_Toronto3D_seed123": "1a82a0590c2a906c3fd655024aeb98accba0b90e58bb505def1acd4f9fddc2a0",
+    "modulator_init_Toronto3D_seed2027": "a05b233729be025c34b057dc42b4230974332e8457379ae6b390513e545f0813",
+    "e2_initial_trainable_sha256_Toronto3D_seed2027": "90e5bd922aed5a667ccb983bf1007b3140f8b78b04800b05e26d2fd1cd8206de",
+    "modulator_init_ParisLille3D_seed42": "e5db7d68e676ac9131d54f797078dd1238f561714d83e03141948ba9b9436361",
+    "e2_initial_trainable_sha256_ParisLille3D_seed42": "6c6625381c0bc4c0fd957333be5c40d2cabe75437e380c0a29ab19c5b9864db1",
+    "modulator_init_ParisLille3D_seed123": "d8df0e967c3d2af92f8b836dcaec4e08afd5d7a56dbf44b0249c9eec28199b5f",
+    "e2_initial_trainable_sha256_ParisLille3D_seed123": "a8d069809a7f4a104bec5e2c351dabad4fb3ba6f34e0fca9f906952a8345f175",
+    "modulator_init_ParisLille3D_seed2027": "2c7460121db0b45af8e7e636e2ee39e3c307fee4231ff25782dbe471c0e33ed2",
+    "e2_initial_trainable_sha256_ParisLille3D_seed2027": "e3db7cf8ed945422736ba2ff3bce767877223aa970321c58bbc8782937bf128f",
+    "identity_max_abs_diff": 0.0,
+    "passed": true
+  },
+  "knowledge_banks": {
+    "neutral|Toronto3D": {
+      "file_sha256": "705fa448b63dd9a60974b64d1d3b7ba6a336cee70891dc2c08203ba73d65555d",
+      "content_sha256": "ebb181ff3e88e5d6159004071815acb5463ba1013d217900a16977204a798d0c",
+      "pairs": 28,
+      "matches_frozen_file": true,
+      "matches_frozen_content": true
+    },
+    "neutral|ParisLille3D": {
+      "file_sha256": "b252348c2b437ee9aeca3695310c97cffce7caf225420ed9f0a83d0af6b45cbb",
+      "content_sha256": "14af8c037ef912c4c4da84ff4500afa2091c5b9f22021a85a054e6055421f146",
+      "pairs": 36,
+      "matches_frozen_file": true,
+      "matches_frozen_content": true
+    },
+    "rule|Toronto3D": {
+      "file_sha256": "a2b116b829c71d1aef1ff5a8514987221f1a7d17ea518341fcfce1f42ef781ea",
+      "content_sha256": "e00024f627cb16832137a14d7a6ee203d82b4a885aea30de52daca240030b21a",
+      "pairs": 28,
+      "matches_frozen_file": true,
+      "matches_frozen_content": true
+    },
+    "rule|ParisLille3D": {
+      "file_sha256": "6f59e17a2ed0628a0a09524ee688a3378fa34df5c0558d1f2ea2abf0a7b8547a",
+      "content_sha256": "9c05c51dcb71b3f9c0bf1a5eeab2f4ef4f1b36184b713f4725eac1315eff5b79",
+      "pairs": 36,
+      "matches_frozen_file": true,
+      "matches_frozen_content": true
+    },
+    "llm|Toronto3D": {
+      "file_sha256": "b5967f7702c9159302a7aa099bf7107a1005c2009c2fb018c63cfa7c72266c32",
+      "content_sha256": "d9fceb060fc871569615d1d580a865d8cd85e0bcd3bd4715a7a24f4ad10c7dfc",
+      "pairs": 28,
+      "matches_frozen_file": true,
+      "matches_frozen_content": true
+    },
+    "llm|ParisLille3D": {
+      "file_sha256": "9ded6ba7c39717b773e2690ab859fb483152491cb9f7209b901e70b772755019",
+      "content_sha256": "ad68625f5b972eeb813c02b676c9d676edccaa8cf3e8a24cd4140a9920c84223",
+      "pairs": 36,
+      "matches_frozen_file": true,
+      "matches_frozen_content": true
+    }
+  },
+  "loss": "historical E2 masked weighted BCE over KEEP/SWITCH (unchanged; no auxiliary or prior losses)",
+  "training": "historical E2 adaptive protocol (common.yaml): min 50, max 100, extension 100 -> 200 if the best epoch is within 91-100 with >= 0.001 gain, no early stop, finite training and no sustained deterioration (historical criterion d); patience 20, min_delta 0.001; resume from last.pth; cosine horizon 200, no restart",
+  "checkpoints": "best.pth (overall), best_upto_e050.pth, best_upto_e100.pth, epoch050/100/200.pth, last.pth",
+  "evaluation": {
+    "primary": {
+      "budget": 0.05,
+      "threshold": 0.5
+    },
+    "secondary_operating_points_source": "results/ugl_net_stage05b/SELECTED_E2_PROTOCOL.json",
+    "table_A_checkpoint": "best_upto_e050.pth",
+    "table_B_checkpoint": "best.pth",
+    "validation_only": true,
+    "heldout": "never"
+  },
+  "statistics": {
+    "tie_tolerance_pp": 0.05,
+    "block_bootstrap": {
+      "block_m": 20.0,
+      "reps": 1000,
+      "seed": 20261213
+    }
+  },
+  "decision_thresholds": {
+    "meaningful_gain_vs_E2_pp": 0.5,
+    "max_oa_drop_vs_E2_pp": 0.2,
+    "min_positive_seeds": 2,
+    "max_class_iou_drop_vs_E2_pp": 1.0,
+    "lg_min_advantage_pp": 0.1,
+    "lg_min_positive_seeds": 2,
+    "lg_max_net_points_loss": 2000
+  },
+  "decision_rules": {
+    "table": "Table A (best_upto_e050.pth) for every Dynamic run; historical methods from Stage 07 Revised (50 epochs)",
+    "units": "percentage points of full-resolution validation mIoU / OA; seed-paired differences (same seed)",
+    "tie": "|delta| <= 0.05 pp counts as a tie; win = delta > 0.05 pp",
+    "meaningful(variant, dataset)": "mean dmIoU vs E2 >= 0.50 pp AND mean dOA vs E2 >= -0.20 pp AND dmIoU > 0 in >= 2 of 3 seeds AND no class with mean IoU below E2 by more than 1.00 pp",
+    "LG_promising(dataset)": "mean(LG - Dyn) >= 0.10 and mean(LG - DynRule) >= 0.10, each positive (> 0) in >= 2/3 seeds, mean dOA(LG vs E2) >= -0.20 pp, and LG mean net corrected raw points >= min(Dyn, DynRule) - 2000",
+    "LG_strong": "LG_promising on both datasets AND the 95 % paired spatial-block bootstrap intervals of LG - Dyn and LG - DynRule exclude 0 on both datasets (stronger evidence; still validation only)",
+    "outcomes": {
+      "A": "LG meaningful on both datasets AND LG_promising on both datasets -> E6_Dynamic_LG",
+      "B": "Dyn or DynRule meaningful on both datasets, LG_promising on neither -> simpler validated method (E5_Dynamic before E6_Dynamic_Rule)",
+      "C": "any meaningful variant or LG_promising on only one dataset, or meaningful on both but LG_promising on exactly one -> mixed; selection E2 (no reliable new selection)",
+      "D": "no variant meaningful on any dataset and LG_promising on no dataset -> E2; stop the direction"
+    },
+    "order": "A, B, D, C",
+    "status": {
+      "A": "STAGE07B_COMPLETED_DYNAMIC_LG_SUPPORTED",
+      "B": "STAGE07B_COMPLETED_DYNAMIC_ONLY_SUPPORTED",
+      "C": "STAGE07B_COMPLETED_MIXED_RESULTS",
+      "D": "STAGE07B_COMPLETED_NO_IMPROVEMENT"
+    },
+    "final_evaluation_readiness": "selected != E2 and meaningful on both datasets -> READY_FOR_OWNER_DECISION; otherwise NOT_RECOMMENDED_WITHOUT_FURTHER_EVIDENCE"
+  },
+  "interventions": {
+    "shuffle_seed": 20261213,
+    "banks": [
+      "llm",
+      "neutral",
+      "rule",
+      "shuffled_llm",
+      "llm_magnitude_matched_to_rule"
+    ],
+    "gate_constants": [
+      0.5,
+      1.0
+    ]
+  },
+  "dynamic_analysis": {
+    "population": "primary-gate selected validation voxels (5 %), the only voxels whose label can change",
+    "min_pair_voxels": 200,
+    "max_voxels_per_pair": 20000,
+    "seed": 20261213
+  },
+  "dynamic_code_hash": "0bf81a6a433df904",
+  "code_sha256": {
+    "src/ugl_net/cpar/feature_groups.py": "7e442190b5a5b507107935cf6437b692234ef090be8d81c72f965a204542d129",
+    "src/ugl_net/cpar/prior_bank.py": "e9e57026b67e7abd9939a989dab10e6d7313029590275083908345f5e2cc9b7e",
+    "src/ugl_net/cpar/modulation.py": "1362f7539b25a31f39fe7fb7843df6c3159f083f41fd94571b734ea1b3d2e4ad",
+    "src/ugl_net/cpar/dynamic_modulation.py": "58b7f537ff18d462109a9ab7950268a84947cd6791dd637334c17a0a3d09135a",
+    "src/ugl_net/cpar/dynamic_model.py": "d6d95beb4e10b142c9b9bfbac8bd6e2b93c205300517d670790295a07835eda3",
+    "src/ugl_net/cpar/dynamic_trainer.py": "8b56fa5f9e21d535af736b7740c5cf778bbe6d4292c664ced07c4c4920c8efa5",
+    "src/ugl_net/cpar/dynamic_verify.py": "996ab74875487865123e5efc90f054e4c4c697bd5247eccaf959a074363cfafc",
+    "src/ugl_net/cpar/dynamic_analysis.py": "eac47fa5587d8900330e2ffb0b7a14096d2d10ed57345f04331c82d8cce2ca80",
+    "src/ugl_net/cpar/dynamic_decision.py": "54f1f02228133a2fa8703d8e9cc79ab45137e05a23aa05e36d16b4b1191ab467",
+    "src/ugl_net/cpar/dynamic_dryrun.py": "64ff6b6c4beb2032424d270525937181ab0facd092d8c227c6ce63790cea37a0",
+    "src/ugl_net/cpar/analysis.py": "704cde05b9c85aa37e9b3ff789347727f38f1ca8621d19d7c5b6b214ac1312b8",
+    "src/ugl_net/trainer.py": "4d2eeca606df6a95e1c5a9fb0a0c967ef681bdd415824438391b79dee75c616a",
+    "src/ugl_net/early_stopping.py": "8ac7ee22c9cd0d48933dd1f2b2430916ab68259472a76bd105468501ad601839",
+    "src/ugl_net/losses.py": "2fbb0f0aa89aafdcec5aadb2503c6c8642e58e2407f13deb193629f395ce2559",
+    "src/ugl_net/dataset.py": "3a56eb5f20f344c0721d2c3eaa74dd4f4ff3c946fb593cdd959345f83f421418",
+    "src/ugl_net/evaluation.py": "af9732e61100660c11a35e7aec25eefc3cb2e7ea37458029c8d9814472e5719b",
+    "src/models/ugl_net.py": "06c81b1503e4388d6ed2c1a9370fb9c80eb87a8d532f1910e0cc46d8f9fd8adf",
+    "src/ugl_net/stage07b.py": "3e2f8d69703baf903f45eae82de793126f0671d18950953e97cb473231748058"
+  },
+  "api": "USD 0.00 authorised; no OpenAI call, no key access, no new semantic knowledge",
+  "heldout": "never evaluated in Stage 07B"
+}

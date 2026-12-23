@@ -1,0 +1,11 @@
+panel,series,x,y,err,xlabel,ylabel
+Toronto-3D,E0,26.2515,68.0477254819613,0,warm full-scene runtime (s),held-out mIoU (%)
+Toronto-3D,E1,64.9416,69.1067254610969,0.304914119244389,warm full-scene runtime (s),held-out mIoU (%)
+Toronto-3D,E3-CPAR (neutral),61.5769,69.23058120436067,0.06054330269302223,warm full-scene runtime (s),held-out mIoU (%)
+Toronto-3D,LG-CPAR Full,61.5263,69.25080354899657,0.08524128160869097,warm full-scene runtime (s),held-out mIoU (%)
+Toronto-3D,LG-CPAR Selective (runtime only),29.3205,,,,
+Paris-Lille-3D,E0,34.3691,80.03785526625876,0,warm full-scene runtime (s),held-out mIoU (%)
+Paris-Lille-3D,E1,86.5547,81.22524174348229,0.21760216557567785,warm full-scene runtime (s),held-out mIoU (%)
+Paris-Lille-3D,E3-CPAR (neutral),80.3948,81.50408769521053,0.19548835984653035,warm full-scene runtime (s),held-out mIoU (%)
+Paris-Lille-3D,LG-CPAR Full,80.3587,81.6025641528039,0.15418424059916927,warm full-scene runtime (s),held-out mIoU (%)
+Paris-Lille-3D,LG-CPAR Selective (runtime only),37.8542,,,,

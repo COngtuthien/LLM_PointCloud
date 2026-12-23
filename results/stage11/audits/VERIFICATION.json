@@ -1,0 +1,4696 @@
+{
+  "created": "2026-12-23T10:37:38+07:00",
+  "counts": {
+    "PASS": 764,
+    "FAIL": 16,
+    "PENDING": 0
+  },
+  "passed": false,
+  "integrity": {
+    "changed": [],
+    "missing": [],
+    "n": 549
+  },
+  "checks": [
+    {
+      "group": "integrity",
+      "check": "historical artifacts unchanged (sha256 of 549 protected files)",
+      "status": "PASS",
+      "detail": "changed [] missing []"
+    },
+    {
+      "group": "integrity",
+      "check": "dataset split files unchanged",
+      "status": "PASS",
+      "detail": "11 split files"
+    },
+    {
+      "group": "seeds",
+      "check": "PointNet2_MSG/Toronto3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/Toronto3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "DGCNN/Toronto3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "DGCNN/Toronto3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "DGCNN/ParisLille3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "DGCNN/ParisLille3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "RandLANet/Toronto3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "RandLANet/Toronto3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "RandLANet/ParisLille3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "RandLANet/ParisLille3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "KPConv/Toronto3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "KPConv/Toronto3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "KPConv/ParisLille3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "KPConv/ParisLille3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "PTv3/Toronto3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['run_name', 'seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "PTv3/Toronto3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['run_name', 'seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "PTv3/ParisLille3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['run_name', 'seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "PTv3/ParisLille3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['run_name', 'seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "LitePT/Toronto3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['run_name', 'seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "LitePT/Toronto3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['run_name', 'seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "LitePT/ParisLille3D/seed123 seed assignment",
+      "status": "PASS",
+      "detail": "config 123 status 123"
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed123 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['run_name', 'seed']; documented overrides: []"
+    },
+    {
+      "group": "seeds",
+      "check": "LitePT/ParisLille3D/seed2027 seed assignment",
+      "status": "PASS",
+      "detail": "config 2027 status 2027"
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed2027 config equals seed-42 config except seed/paths",
+      "status": "PASS",
+      "detail": "differences: ['run_name', 'seed']; documented overrides: []"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.762138 vs 0.762138"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.669832 vs 0.669832"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.770111 vs 0.770111"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.685057 vs 0.685057"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/Toronto3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "PointNet2_MSG/Toronto3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.752742 vs 0.752742"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.669155 vs 0.669155"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.899040 vs 0.899040"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.784523 vs 0.784523"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.897480 vs 0.897480"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.767168 vs 0.767168"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.895621 vs 0.895621"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.790562 vs 0.790562"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.755420 vs 0.755420"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.692602 vs 0.692602"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.758063 vs 0.758063"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.690652 vs 0.690652"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/Toronto3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "DGCNN/Toronto3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.759349 vs 0.759349"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.695191 vs 0.695191"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/Toronto3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "DGCNN/Toronto3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.791471 vs 0.791471"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.714982 vs 0.714982"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.794353 vs 0.794353"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.719192 vs 0.719192"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/ParisLille3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "DGCNN/ParisLille3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.801435 vs 0.801435"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.726004 vs 0.726004"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/ParisLille3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "DGCNN/ParisLille3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.750088 vs 0.750088"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.684270 vs 0.684270"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.732380 vs 0.732380"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.678015 vs 0.678015"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/Toronto3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "RandLANet/Toronto3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.714245 vs 0.714245"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.675847 vs 0.675847"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/Toronto3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "RandLANet/Toronto3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.856716 vs 0.856716"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.735112 vs 0.735112"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.842094 vs 0.842094"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.730579 vs 0.730579"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/ParisLille3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "RandLANet/ParisLille3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.863075 vs 0.863075"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.763632 vs 0.763632"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/ParisLille3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "RandLANet/ParisLille3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.729186 vs 0.729186"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.673477 vs 0.673477"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.744974 vs 0.744974"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.672870 vs 0.672870"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/Toronto3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "KPConv/Toronto3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.760885 vs 0.760885"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.692188 vs 0.692188"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/Toronto3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "KPConv/Toronto3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.822923 vs 0.822923"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.705389 vs 0.705389"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.867824 vs 0.867824"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.740573 vs 0.740573"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/ParisLille3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "KPConv/ParisLille3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.792738 vs 0.792738"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.661869 vs 0.661869"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/ParisLille3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "KPConv/ParisLille3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.789205 vs 0.789205"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.731712 vs 0.731712"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.796084 vs 0.796084"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.733428 vs 0.733428"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/Toronto3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "PTv3/Toronto3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.767221 vs 0.767221"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.711236 vs 0.711236"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/Toronto3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "PTv3/Toronto3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.925088 vs 0.925088"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.816587 vs 0.816587"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.898172 vs 0.898172"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.782445 vs 0.782445"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/ParisLille3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "PTv3/ParisLille3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.917404 vs 0.917404"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.827340 vs 0.827340"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/ParisLille3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "PTv3/ParisLille3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.798524 vs 0.798524"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.723134 vs 0.723134"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.799067 vs 0.799067"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.737348 vs 0.737348"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/Toronto3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "LitePT/Toronto3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.793642 vs 0.793642"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.747609 vs 0.747609"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/Toronto3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "LitePT/Toronto3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed42 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.934070 vs 0.934070"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed42 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.864940 vs 0.864940"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed123 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.933577 vs 0.933577"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed123 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.864307 vs 0.864307"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/ParisLille3D/seed123 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "LitePT/ParisLille3D/seed123 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed2027 validation mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.938572 vs 0.938572"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed2027 heldout mIoU/OA recomputed from CM",
+      "status": "PASS",
+      "detail": "0.865467 vs 0.865467"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/ParisLille3D/seed2027 backbone parameters unchanged by evaluation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "LitePT/ParisLille3D/seed2027 held-out CM == historical full_resolution_eval",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.685057 vs 0.685057"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.669155 vs 0.669155"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.690652 vs 0.690652"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.695191 vs 0.695191"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.678015 vs 0.678015"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.675847 vs 0.675847"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.672870 vs 0.672870"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.692188 vs 0.692188"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.733428 vs 0.733428"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.711236 vs 0.711236"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.737348 vs 0.737348"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.747609 vs 0.747609"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.767168 vs 0.767168"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.790562 vs 0.790562"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.719192 vs 0.719192"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.726004 vs 0.726004"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.730579 vs 0.730579"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.763632 vs 0.763632"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.740573 vs 0.740573"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.661869 vs 0.661869"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.782445 vs 0.782445"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.827340 vs 0.827340"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed123 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.864307 vs 0.864307"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed2027 heldout mIoU recomputed from saved predictions",
+      "status": "PASS",
+      "detail": "0.865467 vs 0.865467"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/Toronto3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/Toronto3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/Toronto3D/seed42 validation Stage 11 cache bit-identical to historical cache",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/Toronto3D/seed42 heldout Stage 11 cache bit-identical to historical cache",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/Toronto3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/Toronto3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/Toronto3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/Toronto3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/Toronto3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/Toronto3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/Toronto3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/Toronto3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/Toronto3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9772126144455747"
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/Toronto3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9813327868459484"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9772749303606334"
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/Toronto3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9812235050365988"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 validation Stage 11 cache bit-identical to historical cache",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/ParisLille3D/seed42 heldout Stage 11 cache bit-identical to historical cache",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9894370929159536"
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/ParisLille3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9890678119469369"
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9881423779968826"
+    },
+    {
+      "group": "alignment",
+      "check": "PointNet2_MSG/ParisLille3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9885090596663245"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/Toronto3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/Toronto3D/seed42 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed42 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed42 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/Toronto3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/Toronto3D/seed42 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed42 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed42 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/Toronto3D/seed42 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/Toronto3D/seed42 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/Toronto3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/Toronto3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/Toronto3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/Toronto3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/Toronto3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/Toronto3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/Toronto3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/Toronto3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/Toronto3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/Toronto3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/Toronto3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/Toronto3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/Toronto3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/Toronto3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/ParisLille3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/ParisLille3D/seed42 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed42 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed42 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/ParisLille3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/ParisLille3D/seed42 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed42 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed42 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/ParisLille3D/seed42 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/ParisLille3D/seed42 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/ParisLille3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/ParisLille3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/ParisLille3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/ParisLille3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/ParisLille3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/ParisLille3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "DGCNN/ParisLille3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/ParisLille3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/ParisLille3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "DGCNN/ParisLille3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "DGCNN/ParisLille3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "DGCNN/ParisLille3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/ParisLille3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "DGCNN/ParisLille3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/Toronto3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/Toronto3D/seed42 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed42 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed42 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/Toronto3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/Toronto3D/seed42 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed42 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed42 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/Toronto3D/seed42 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9999989347706828"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/Toronto3D/seed42 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/Toronto3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/Toronto3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/Toronto3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/Toronto3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/Toronto3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/Toronto3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/Toronto3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/Toronto3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/Toronto3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/Toronto3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/Toronto3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/Toronto3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/Toronto3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9999994673853414"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/Toronto3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/ParisLille3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/ParisLille3D/seed42 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed42 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed42 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/ParisLille3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/ParisLille3D/seed42 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed42 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed42 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/ParisLille3D/seed42 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/ParisLille3D/seed42 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/ParisLille3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/ParisLille3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/ParisLille3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/ParisLille3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/ParisLille3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/ParisLille3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "RandLANet/ParisLille3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/ParisLille3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/ParisLille3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "RandLANet/ParisLille3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "RandLANet/ParisLille3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "RandLANet/ParisLille3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/ParisLille3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "RandLANet/ParisLille3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/Toronto3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/Toronto3D/seed42 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed42 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed42 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/Toronto3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/Toronto3D/seed42 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed42 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed42 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/Toronto3D/seed42 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9999659126618483"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/Toronto3D/seed42 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/Toronto3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/Toronto3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/Toronto3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/Toronto3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/Toronto3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9999440754608449"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/Toronto3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/Toronto3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/Toronto3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/Toronto3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/Toronto3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/Toronto3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/Toronto3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/Toronto3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9999494016074311"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/Toronto3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/ParisLille3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/ParisLille3D/seed42 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed42 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed42 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/ParisLille3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/ParisLille3D/seed42 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed42 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed42 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/ParisLille3D/seed42 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9999425299538033"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/ParisLille3D/seed42 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/ParisLille3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/ParisLille3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/ParisLille3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/ParisLille3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/ParisLille3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9999667853725402"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/ParisLille3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "KPConv/ParisLille3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/ParisLille3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/ParisLille3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "KPConv/ParisLille3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "KPConv/ParisLille3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "KPConv/ParisLille3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/ParisLille3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "FAIL",
+      "detail": "agreement 0.9999626335441079"
+    },
+    {
+      "group": "alignment",
+      "check": "KPConv/ParisLille3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/Toronto3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/Toronto3D/seed42 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed42 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed42 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/Toronto3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/Toronto3D/seed42 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed42 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed42 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/Toronto3D/seed42 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/Toronto3D/seed42 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/Toronto3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/Toronto3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/Toronto3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/Toronto3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/Toronto3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/Toronto3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/Toronto3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/Toronto3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/Toronto3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/Toronto3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/Toronto3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/Toronto3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/Toronto3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/Toronto3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/ParisLille3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/ParisLille3D/seed42 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed42 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed42 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/ParisLille3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/ParisLille3D/seed42 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed42 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed42 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/ParisLille3D/seed42 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/ParisLille3D/seed42 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/ParisLille3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/ParisLille3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/ParisLille3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/ParisLille3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/ParisLille3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/ParisLille3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "PTv3/ParisLille3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/ParisLille3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/ParisLille3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "PTv3/ParisLille3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "PTv3/ParisLille3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "PTv3/ParisLille3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/ParisLille3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "PTv3/ParisLille3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/Toronto3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/Toronto3D/seed42 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed42 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed42 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/Toronto3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/Toronto3D/seed42 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed42 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed42 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/Toronto3D/seed42 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/Toronto3D/seed42 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/Toronto3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/Toronto3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/Toronto3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/Toronto3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/Toronto3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/Toronto3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/Toronto3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/Toronto3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/Toronto3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/Toronto3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/Toronto3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/Toronto3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/Toronto3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/Toronto3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed42 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed42 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed42 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed42 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed42 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed42 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/ParisLille3D/seed42 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/ParisLille3D/seed42 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed42 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed42 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/ParisLille3D/seed42 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 42"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/ParisLille3D/seed42 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed42 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed42 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/ParisLille3D/seed42 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/ParisLille3D/seed42 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed123 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed123 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed123 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed123 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed123 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed123 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/ParisLille3D/seed123 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/ParisLille3D/seed123 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed123 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed123 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/ParisLille3D/seed123 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 123"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/ParisLille3D/seed123 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed123 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed123 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/ParisLille3D/seed123 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/ParisLille3D/seed123 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed2027 LG validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed2027 NEUTRAL validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed2027 reference validation mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed2027 LG heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed2027 NEUTRAL heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "metrics",
+      "check": "LitePT/ParisLille3D/seed2027 reference heldout mIoU recomputed from CM",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/ParisLille3D/seed2027 LG head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/ParisLille3D/seed2027 LG trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed2027 LG prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed2027 LG canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "pairing",
+      "check": "LitePT/ParisLille3D/seed2027 NEUTRAL head seed == backbone seed",
+      "status": "PASS",
+      "detail": "head seed 2027"
+    },
+    {
+      "group": "freezing",
+      "check": "LitePT/ParisLille3D/seed2027 NEUTRAL trained on the evaluated frozen backbone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed2027 NEUTRAL prior bank = frozen historical bank (no new LLM prior)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "config",
+      "check": "LitePT/ParisLille3D/seed2027 NEUTRAL canonical LG-CPAR settings",
+      "status": "PASS",
+      "detail": "mismatch {}"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/ParisLille3D/seed2027 validation cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "alignment",
+      "check": "LitePT/ParisLille3D/seed2027 heldout cached features/logits top-1 == BASE prediction",
+      "status": "PASS",
+      "detail": "agreement 1.0"
+    },
+    {
+      "group": "reconstruction",
+      "check": "Toronto3D 11D in-memory pipeline (clean) reproduces cached-path held-out mIoU (E0, E3, LG)",
+      "status": "PASS",
+      "detail": "E0 0.680477/0.680477 LG 0.692670/0.692670"
+    },
+    {
+      "group": "reconstruction",
+      "check": "Toronto3D Stage 08 LG-CPAR seed-42 record found",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "Toronto3D LG-CPAR seed-42 held-out == Stage 08 record",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "ParisLille3D 11D in-memory pipeline (clean) reproduces cached-path held-out mIoU (E0, E3, LG)",
+      "status": "PASS",
+      "detail": "E0 0.800379/0.800379 LG 0.815119/0.815119"
+    },
+    {
+      "group": "reconstruction",
+      "check": "ParisLille3D Stage 08 LG-CPAR seed-42 record found",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "reconstruction",
+      "check": "ParisLille3D LG-CPAR seed-42 held-out == Stage 08 record",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "ground_truth",
+      "check": "Toronto3D predictions invariant to label permutation / removal (all 5 methods)",
+      "status": "PASS",
+      "detail": "241719 voxels"
+    },
+    {
+      "group": "ground_truth",
+      "check": "ParisLille3D predictions invariant to label permutation / removal (all 5 methods)",
+      "status": "PASS",
+      "detail": "390987 voxels"
+    },
+    {
+      "group": "statistics",
+      "check": "mean / sample SD (ddof=1) recomputed with the statistics module",
+      "status": "PASS",
+      "detail": "12/12 rows"
+    },
+    {
+      "group": "statistics",
+      "check": "paired deltas formed per seed, then averaged (recomputed)",
+      "status": "PASS",
+      "detail": "24/24 rows"
+    },
+    {
+      "group": "timing",
+      "check": "instrumented head breakdown reproduces the timed output",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "timing",
+      "check": ">= 10 warm-up and >= 30 timed head runs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "timing",
+      "check": ">= 10 warm-up and >= 30 timed fixed-input runs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "timing",
+      "check": "end-to-end components sum to the measured total (unaccounted < 5 %)",
+      "status": "PASS",
+      "detail": "worst unaccounted fraction 0.005"
+    },
+    {
+      "group": "timing",
+      "check": ">= 5 timed warm full-scene runs per variant",
+      "status": "PASS",
+      "detail": "5"
+    },
+    {
+      "group": "llm",
+      "check": "11A head: 0 online LLM calls, no LLM client module loaded",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "group": "llm",
+      "check": "11A fixed: 0 online LLM calls, no LLM client module loaded",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "group": "llm",
+      "check": "11A e2e_warm: 0 online LLM calls, no LLM client module loaded",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "group": "llm",
+      "check": "11A e2e_cold: 0 online LLM calls, no LLM client module loaded",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "group": "llm",
+      "check": "Stage 11 code imports no LLM / HTTP client",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "group": "unit_tests",
+      "check": "UNIT_TESTS_taps.json",
+      "status": "PASS",
+      "detail": "24 passed / 0 failed"
+    },
+    {
+      "group": "unit_tests",
+      "check": "UNIT_TESTS_adapter_corruption_gate_voxelise.json",
+      "status": "PASS",
+      "detail": "28 passed / 0 failed"
+    }
+  ]
+}

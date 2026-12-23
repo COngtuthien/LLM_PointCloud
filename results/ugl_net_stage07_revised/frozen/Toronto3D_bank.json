@@ -1,0 +1,824 @@
+{
+ "bank_version": "cpar_prior_bank_v1",
+ "classes": [
+  "Road",
+  "Road_marking",
+  "Natural",
+  "Building",
+  "Utility_line",
+  "Pole",
+  "Car",
+  "Fence"
+ ],
+ "content_sha256": "e00024f627cb16832137a14d7a6ee203d82b4a885aea30de52daca240030b21a",
+ "dataset": "Toronto3D",
+ "entries": {
+  "Building__Car": {
+   "fallback": false,
+   "prior": [
+    -0.75,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25,
+    -0.25,
+    0.25,
+    0.75,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    1,
+    3,
+    2,
+    3,
+    2,
+    2,
+    3,
+    4,
+    3,
+    2
+   ]
+  },
+  "Building__Fence": {
+   "fallback": false,
+   "prior": [
+    -0.1,
+    -0.1,
+    -0.1,
+    -0.6,
+    -0.6,
+    -0.1,
+    0.4,
+    0.9,
+    0.4,
+    -0.1
+   ],
+   "ratings": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    3,
+    4,
+    3,
+    2
+   ]
+  },
+  "Building__Pole": {
+   "fallback": false,
+   "prior": [
+    0.95,
+    0.95,
+    -0.55,
+    -0.55,
+    -0.05,
+    -0.55,
+    -0.55,
+    -0.05,
+    0.45,
+    -0.05
+   ],
+   "ratings": [
+    4,
+    4,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    3,
+    2
+   ]
+  },
+  "Building__Utility_line": {
+   "fallback": false,
+   "prior": [
+    0.6,
+    0.6,
+    -0.9,
+    0.6,
+    -0.4,
+    0.1,
+    0.6,
+    -0.9,
+    0.1,
+    -0.4
+   ],
+   "ratings": [
+    4,
+    4,
+    1,
+    4,
+    2,
+    3,
+    4,
+    1,
+    3,
+    2
+   ]
+  },
+  "Car__Fence": {
+   "fallback": false,
+   "prior": [
+    0.1,
+    0.1,
+    -0.4,
+    0.6,
+    0.1,
+    -0.4,
+    -0.4,
+    -0.4,
+    0.6,
+    0.1
+   ],
+   "ratings": [
+    2,
+    2,
+    1,
+    3,
+    2,
+    1,
+    1,
+    1,
+    3,
+    2
+   ]
+  },
+  "Natural__Building": {
+   "fallback": false,
+   "prior": [
+    -0.35,
+    0.65,
+    0.65,
+    0.15,
+    0.65,
+    -0.85,
+    -0.35,
+    -0.35,
+    0.15,
+    -0.35
+   ],
+   "ratings": [
+    2,
+    4,
+    4,
+    3,
+    4,
+    1,
+    2,
+    2,
+    3,
+    2
+   ]
+  },
+  "Natural__Car": {
+   "fallback": false,
+   "prior": [
+    -0.2,
+    0.3,
+    0.3,
+    -0.7,
+    0.3,
+    -0.2,
+    -0.2,
+    0.3,
+    0.3,
+    -0.2
+   ],
+   "ratings": [
+    2,
+    3,
+    3,
+    1,
+    3,
+    2,
+    2,
+    3,
+    3,
+    2
+   ]
+  },
+  "Natural__Fence": {
+   "fallback": false,
+   "prior": [
+    -0.85,
+    0.65,
+    0.15,
+    0.15,
+    0.65,
+    -0.35,
+    -0.35,
+    0.15,
+    0.15,
+    -0.35
+   ],
+   "ratings": [
+    1,
+    4,
+    3,
+    3,
+    4,
+    2,
+    2,
+    3,
+    3,
+    2
+   ]
+  },
+  "Natural__Pole": {
+   "fallback": false,
+   "prior": [
+    0.3,
+    -0.2,
+    0.8,
+    0.3,
+    0.3,
+    -0.7,
+    -0.2,
+    -0.7,
+    0.3,
+    -0.2
+   ],
+   "ratings": [
+    3,
+    2,
+    4,
+    3,
+    3,
+    1,
+    2,
+    1,
+    3,
+    2
+   ]
+  },
+  "Natural__Utility_line": {
+   "fallback": false,
+   "prior": [
+    0.5,
+    -1.0,
+    0.5,
+    0.0,
+    0.5,
+    0.0,
+    0.5,
+    -0.5,
+    0.0,
+    -0.5
+   ],
+   "ratings": [
+    4,
+    1,
+    4,
+    3,
+    4,
+    3,
+    4,
+    2,
+    3,
+    2
+   ]
+  },
+  "Pole__Car": {
+   "fallback": false,
+   "prior": [
+    0.75,
+    -0.25,
+    -0.25,
+    0.25,
+    -0.75,
+    -0.25,
+    0.25,
+    0.25,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    4,
+    2,
+    2,
+    3,
+    1,
+    2,
+    3,
+    3,
+    3,
+    2
+   ]
+  },
+  "Pole__Fence": {
+   "fallback": false,
+   "prior": [
+    0.4,
+    0.4,
+    -0.1,
+    -0.6,
+    -0.1,
+    -0.1,
+    0.4,
+    0.4,
+    -0.6,
+    -0.1
+   ],
+   "ratings": [
+    3,
+    3,
+    2,
+    1,
+    2,
+    2,
+    3,
+    3,
+    1,
+    2
+   ]
+  },
+  "Road__Building": {
+   "fallback": false,
+   "prior": [
+    -0.8,
+    -0.8,
+    -0.3,
+    0.7,
+    -0.3,
+    0.2,
+    0.7,
+    0.7,
+    0.2,
+    -0.3
+   ],
+   "ratings": [
+    1,
+    1,
+    2,
+    4,
+    2,
+    3,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Road__Car": {
+   "fallback": false,
+   "prior": [
+    -0.75,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    1,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2
+   ]
+  },
+  "Road__Fence": {
+   "fallback": false,
+   "prior": [
+    -0.25,
+    -0.25,
+    0.25,
+    0.75,
+    -0.25,
+    -0.25,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    2,
+    2,
+    3,
+    4,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2
+   ]
+  },
+  "Road__Natural": {
+   "fallback": false,
+   "prior": [
+    -0.65,
+    0.35,
+    0.35,
+    -0.15,
+    0.35,
+    -0.15,
+    0.35,
+    0.35,
+    -0.15,
+    -0.65
+   ],
+   "ratings": [
+    2,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Road__Pole": {
+   "fallback": false,
+   "prior": [
+    0.35,
+    0.35,
+    -0.65,
+    0.35,
+    -0.15,
+    -0.15,
+    0.35,
+    0.35,
+    -0.15,
+    -0.65
+   ],
+   "ratings": [
+    4,
+    4,
+    2,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Road__Road_marking": {
+   "fallback": false,
+   "prior": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ratings": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "Road__Utility_line": {
+   "fallback": false,
+   "prior": [
+    0.7,
+    0.7,
+    -0.3,
+    -0.8,
+    -0.8,
+    0.7,
+    -0.8,
+    0.7,
+    0.2,
+    -0.3
+   ],
+   "ratings": [
+    4,
+    4,
+    2,
+    1,
+    1,
+    4,
+    1,
+    4,
+    3,
+    2
+   ]
+  },
+  "Road_marking__Building": {
+   "fallback": false,
+   "prior": [
+    -0.8,
+    -0.8,
+    -0.3,
+    0.7,
+    -0.3,
+    0.2,
+    0.7,
+    0.7,
+    0.2,
+    -0.3
+   ],
+   "ratings": [
+    1,
+    1,
+    2,
+    4,
+    2,
+    3,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Road_marking__Car": {
+   "fallback": false,
+   "prior": [
+    -0.75,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    1,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2
+   ]
+  },
+  "Road_marking__Fence": {
+   "fallback": false,
+   "prior": [
+    -0.25,
+    -0.25,
+    0.25,
+    0.75,
+    -0.25,
+    -0.25,
+    0.25,
+    -0.25,
+    0.25,
+    -0.25
+   ],
+   "ratings": [
+    2,
+    2,
+    3,
+    4,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2
+   ]
+  },
+  "Road_marking__Natural": {
+   "fallback": false,
+   "prior": [
+    -0.65,
+    0.35,
+    0.35,
+    -0.15,
+    0.35,
+    -0.15,
+    0.35,
+    0.35,
+    -0.15,
+    -0.65
+   ],
+   "ratings": [
+    2,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Road_marking__Pole": {
+   "fallback": false,
+   "prior": [
+    0.35,
+    0.35,
+    -0.65,
+    0.35,
+    -0.15,
+    -0.15,
+    0.35,
+    0.35,
+    -0.15,
+    -0.65
+   ],
+   "ratings": [
+    4,
+    4,
+    2,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  "Road_marking__Utility_line": {
+   "fallback": false,
+   "prior": [
+    0.7,
+    0.7,
+    -0.3,
+    -0.8,
+    -0.8,
+    0.7,
+    -0.8,
+    0.7,
+    0.2,
+    -0.3
+   ],
+   "ratings": [
+    4,
+    4,
+    2,
+    1,
+    1,
+    4,
+    1,
+    4,
+    3,
+    2
+   ]
+  },
+  "Utility_line__Car": {
+   "fallback": false,
+   "prior": [
+    0.45,
+    -0.05,
+    -0.55,
+    -0.05,
+    -0.05,
+    0.45,
+    -0.05,
+    0.45,
+    -0.05,
+    -0.55
+   ],
+   "ratings": [
+    4,
+    3,
+    2,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    2
+   ]
+  },
+  "Utility_line__Fence": {
+   "fallback": false,
+   "prior": [
+    0.4,
+    0.4,
+    -0.6,
+    0.4,
+    -0.6,
+    0.4,
+    -0.1,
+    0.4,
+    -0.1,
+    -0.6
+   ],
+   "ratings": [
+    4,
+    4,
+    2,
+    4,
+    2,
+    4,
+    3,
+    4,
+    3,
+    2
+   ]
+  },
+  "Utility_line__Pole": {
+   "fallback": false,
+   "prior": [
+    -0.3,
+    -0.3,
+    -0.8,
+    0.7,
+    0.2,
+    0.2,
+    0.7,
+    -0.3,
+    0.2,
+    -0.3
+   ],
+   "ratings": [
+    2,
+    2,
+    1,
+    4,
+    3,
+    3,
+    4,
+    2,
+    3,
+    2
+   ]
+  }
+ },
+ "group_ids": [
+  "linearity",
+  "planarity",
+  "scattering",
+  "orientation",
+  "local_extent",
+  "density",
+  "local_vertical_offset",
+  "column_height",
+  "semantic_context",
+  "candidate_support"
+ ],
+ "kind": "rule",
+ "meta": {
+  "authorship": "deterministic rule-based control written by the AI coding agent; no LLM pair-prior responses used",
+  "rule_reason": {
+   "Building__Car": "archetype differences",
+   "Building__Fence": "archetype differences",
+   "Building__Pole": "archetype differences",
+   "Building__Utility_line": "archetype differences",
+   "Car__Fence": "archetype differences",
+   "Natural__Building": "archetype differences",
+   "Natural__Car": "archetype differences",
+   "Natural__Fence": "archetype differences",
+   "Natural__Pole": "archetype differences",
+   "Natural__Utility_line": "archetype differences",
+   "Pole__Car": "archetype differences",
+   "Pole__Fence": "archetype differences",
+   "Road__Building": "archetype differences",
+   "Road__Car": "archetype differences",
+   "Road__Fence": "archetype differences",
+   "Road__Natural": "archetype differences",
+   "Road__Pole": "archetype differences",
+   "Road__Road_marking": "xyz_indistinguishable exception (neutral)",
+   "Road__Utility_line": "archetype differences",
+   "Road_marking__Building": "archetype differences",
+   "Road_marking__Car": "archetype differences",
+   "Road_marking__Fence": "archetype differences",
+   "Road_marking__Natural": "archetype differences",
+   "Road_marking__Pole": "archetype differences",
+   "Road_marking__Utility_line": "archetype differences",
+   "Utility_line__Car": "archetype differences",
+   "Utility_line__Fence": "archetype differences",
+   "Utility_line__Pole": "archetype differences"
+  },
+  "rule_version": "rule_prior_v1",
+  "source": "configs/ugl_net/rule_prior.yaml"
+ },
+ "n_fallback": 0,
+ "n_pairs": 28,
+ "transform": "v=(r-2)/2; v-=mean_g v; p=v/max(1,max|v|)"
+}

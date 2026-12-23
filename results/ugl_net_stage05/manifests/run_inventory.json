@@ -1,0 +1,110 @@
+[
+  {
+    "run": "E1_Toronto3D_seed42",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E1/Toronto3D/seed42",
+    "best_sha256": "71e37315351e59082ec95959fd29d3eb1cca48df614f74cd5cc592d1687ce36c",
+    "config_hash": "1e0f1955206bda9c",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "9c62c3d3234a92ebb8a7cf2fe9f738904fd47237156e3dd8d34eb96a2518a538"
+  },
+  {
+    "run": "E1_Toronto3D_seed123",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E1/Toronto3D/seed123",
+    "best_sha256": "f7160eefb8895caa30ebe777a2a3439fea9a42e5fdadde2d5769914060b0f985",
+    "config_hash": "dcb484e376556145",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "587c4a34f13d81bfd372fea02dd9f39ff3d3055f4ebe312c2128a9449f99b012"
+  },
+  {
+    "run": "E1_Toronto3D_seed2027",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E1/Toronto3D/seed2027",
+    "best_sha256": "6add770194c70ffdc4f5fbf13d69f06c3a578ca89dbac14453a4d372bed3a716",
+    "config_hash": "b07c291154b2b662",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "cd396e99eadf1259e061d39c4bf748ed7f745eebe250959d9dd667a8ce4e4ad7"
+  },
+  {
+    "run": "E1_ParisLille3D_seed42",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E1/ParisLille3D/seed42",
+    "best_sha256": "77375730bff5a616b25610370661609288a21d888302f75e9b8bc518d5f876d6",
+    "config_hash": "d3f727235edb6d64",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "f6e02aa93e8edbf978aee32a8d585ec23f2a733d63994354594c914c032a979c"
+  },
+  {
+    "run": "E1_ParisLille3D_seed123",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E1/ParisLille3D/seed123",
+    "best_sha256": "42094da6e49a8fc52223f1092cffaab32b3bc02914286aec4e824b133c059230",
+    "config_hash": "c5b0815dac8be529",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "42578dc3c4e95f0d852ba7fec54a1a94dadfda3eec2fb73c238ab5d5f5298362"
+  },
+  {
+    "run": "E1_ParisLille3D_seed2027",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E1/ParisLille3D/seed2027",
+    "best_sha256": "8d1cfc7f6ce3cc06c237b83812614fc6df510f543641a6ead6c8f726cfa4d824",
+    "config_hash": "726834be60db7742",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "88a9f7691ded7d08dae194e8f432b0f6fbda90f569258288423433ab63720a60"
+  },
+  {
+    "run": "E2_Toronto3D_seed42",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E2/Toronto3D/seed42",
+    "best_sha256": "093a3177227b7a8d22a0e7ac3795d82c8b9ccd4d53f3269a2411244e30bd107a",
+    "config_hash": "00d5bcdca6fb5262",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "9c62c3d3234a92ebb8a7cf2fe9f738904fd47237156e3dd8d34eb96a2518a538"
+  },
+  {
+    "run": "E2_Toronto3D_seed123",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E2/Toronto3D/seed123",
+    "best_sha256": "ac6a8fbbfa44fed32767adb290a8e8f0ac08b29fbe825f78c644a50a12572960",
+    "config_hash": "8614c0564823f433",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "587c4a34f13d81bfd372fea02dd9f39ff3d3055f4ebe312c2128a9449f99b012"
+  },
+  {
+    "run": "E2_Toronto3D_seed2027",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E2/Toronto3D/seed2027",
+    "best_sha256": "741962a4ae319540dd9b1ce09602e4b29d688b01a98412c61f8e2cc17132eca8",
+    "config_hash": "32323e9d19de6b9f",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "cd396e99eadf1259e061d39c4bf748ed7f745eebe250959d9dd667a8ce4e4ad7"
+  },
+  {
+    "run": "E2_ParisLille3D_seed42",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E2/ParisLille3D/seed42",
+    "best_sha256": "09cb1f60aba15dd25868f747f2fada8f2190e140d38637777b947a4896d432c2",
+    "config_hash": "0cc2efaa7df83722",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "f6e02aa93e8edbf978aee32a8d585ec23f2a733d63994354594c914c032a979c"
+  },
+  {
+    "run": "E2_ParisLille3D_seed123",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E2/ParisLille3D/seed123",
+    "best_sha256": "6e29f1af01e45dd709d77a51938606b1793a60eab7cde5480d3ab0055418eaad",
+    "config_hash": "df5aa8fb65d8258c",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "42578dc3c4e95f0d852ba7fec54a1a94dadfda3eec2fb73c238ab5d5f5298362"
+  },
+  {
+    "run": "E2_ParisLille3D_seed2027",
+    "status": "COMPLETED",
+    "dir": "<REMOTE_PROJECT_ROOT>/outputs/ugl_net/E2/ParisLille3D/seed2027",
+    "best_sha256": "ca87e9e183015d47dda47134ed3bc143708df5083a9315ea3fa1401b1ebb3d36",
+    "config_hash": "f62fb797a2cde32e",
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "initial_state_sha256": "88a9f7691ded7d08dae194e8f432b0f6fbda90f569258288423433ab63720a60"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "status": "STAGE11_PARTIAL_COMPLETE",
+  "criteria": {
+    "11A latency (head, fixed-input, end-to-end warm + cold) completed and verified": true,
+    "36/36 baseline seed combinations valid (have 36)": true,
+    "36/36 primary LG-CPAR combinations valid (have 36)": true,
+    "mandatory 11D corruption evaluations (72/72 conditions)": true,
+    "historical artifacts unchanged": true,
+    "mandatory tables generated": true,
+    "independent verification passed (0 FAIL)": false
+  },
+  "neutral_controls_evaluated": 36,
+  "unfinished": [],
+  "resume": "ssh <SSH_HOST>; cd <REMOTE_PROJECT_ROOT>; tmux new-session -d -s <TMUX_SESSION> \"bash scripts/run_stage11.sh\"   # restart-safe; finished jobs are skipped",
+  "controller_counts": {
+    "COMPLETED": 248,
+    "SKIPPED_VALID_EXISTING": 16
+  },
+  "verification_counts": {
+    "PASS": 764,
+    "FAIL": 16,
+    "PENDING": 0
+  },
+  "figures": [
+    "Fig11A_03_latency_scaling",
+    "Fig11A_01_latency_comparison",
+    "Fig11A_02_runtime_breakdown",
+    "Fig11B_01_mIoU_mean_std",
+    "Fig11B_02_OA_mean_std",
+    "Fig11B_03_training_curves",
+    "Fig11B_04_seed_variability",
+    "Fig11C_01_cross_backbone_mIoU",
+    "Fig11C_02_cross_backbone_delta_mIoU",
+    "Fig11C_03_accuracy_efficiency_tradeoff",
+    "Fig11C_04_top2_correctability",
+    "Fig11D_01_noise_robustness",
+    "Fig11D_02_dropout_robustness",
+    "Fig11D_03_density_robustness",
+    "Fig11D_04_occlusion_robustness",
+    "Fig11D_05_robustness_summary"
+  ],
+  "combined_html": "results/stage11/PointCloud_Complete_Research_Report_Stage00_11.html",
+  "created": "2026-12-23T10:37:45+07:00"
+}

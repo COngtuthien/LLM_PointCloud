@@ -1,0 +1,103 @@
+{
+ "final_status": "STAGE10_COMPLETED",
+ "n_checks": 19,
+ "failed": 0,
+ "skipped": 0,
+ "checks": [
+  {
+   "check": "all evaluation jobs completed",
+   "ok": true,
+   "detail": "12/12"
+  },
+  {
+   "check": "every job REPRODUCED or not applicable, cross-check equal",
+   "ok": true,
+   "detail": "12 jobs"
+  },
+  {
+   "check": "mIoU = mean of per-class IoU (all Stage 10 rows)",
+   "ok": true,
+   "detail": "24 rows; bad []"
+  },
+  {
+   "check": "OA and mIoU recomputed from held-out confusion matrices",
+   "ok": true,
+   "detail": "12 matrices; bad []"
+  },
+  {
+   "check": "canonical CSV = long CSV = extract summary",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Table I = extract summary (rounded 2 dp)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Table I best-value flags correct (not forced to LG-CPAR)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "historical values re-read from Stage 08 long CSV (8 methods x 2 datasets)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "mean class-wise ΔIoU = Δ mIoU (8 / 9 classes)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no NaN / inf presented in result tables",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "frozen protocol sha256 matches file",
+   "ok": true,
+   "detail": "91596d3f1199994b"
+  },
+  {
+   "check": "every job JSON carries the frozen protocol sha",
+   "ok": true,
+   "detail": "12 job files"
+  },
+  {
+   "check": "HTML: versioned = consolidated copy, Stage 10 rows match canonical CSV, best cells bold, offline",
+   "ok": true,
+   "detail": "S10 rows 24, same True, values True, bold True, offline True"
+  },
+  {
+   "check": "HTML: previous version archived and Stage 08 original kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "HTML: all 33 historical sections kept + Stage 10 sections",
+   "ok": true,
+   "detail": "50 sections"
+  },
+  {
+   "check": "XLSX: Stage 08 sheets kept, S10 sheets present, Table I sheet = CSV",
+   "ok": true,
+   "detail": "50 sheets (24 S10); mismatches []"
+  },
+  {
+   "check": "notebook 06 executed, 0 errors, Table I values in outputs",
+   "ok": true,
+   "detail": "18 code cells; errors 0"
+  },
+  {
+   "check": "notebook 06 contains no absolute server path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "integrity: protected historical files unchanged after reporting",
+   "ok": true,
+   "detail": "462 files; changed []; missing []"
+  }
+ ]
+}

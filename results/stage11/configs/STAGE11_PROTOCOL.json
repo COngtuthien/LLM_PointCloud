@@ -1,0 +1,188 @@
+{
+  "stage": "stage11",
+  "frozen": "2026-12-18T00:24:19+07:00",
+  "datasets": {
+    "Toronto3D": {
+      "development": [
+        "L001",
+        "L003",
+        "L004"
+      ],
+      "heldout": [
+        "L002"
+      ]
+    },
+    "ParisLille3D": {
+      "development": [
+        "Lille1_1",
+        "Lille1_2",
+        "Paris"
+      ],
+      "heldout": [
+        "Lille2"
+      ]
+    }
+  },
+  "heldout_exposure": "L002 / Lille2 were already inspected in Stages 08-10; Stage 11 EXTENDS evaluation on these scenes and is NOT an untouched final test. No Stage 11 decision (hyper-parameter, threshold, architecture, checkpoint) uses held-out results.",
+  "input": "XYZ only; no RGB / intensity / external data / pretrained weights",
+  "selection": "validation only (historical rules of every model family)",
+  "evaluation": "raw-point resolution via raw_to_sub, ignore label 255 excluded (Stage 08 metrics)",
+  "seeds": {
+    "historical": [
+      42
+    ],
+    "new": [
+      123,
+      2027
+    ]
+  },
+  "11A": {
+    "head_sizes": [
+      1024,
+      4096,
+      16384,
+      65536
+    ],
+    "fixed_blocks": [
+      4096,
+      16384,
+      65536
+    ],
+    "fixed_support_margin_m": 10.0,
+    "head_warmup": 10,
+    "head_timed": 50,
+    "fixed_warmup": 10,
+    "fixed_timed": 30,
+    "e2e_warm": {
+      "warmup": 1,
+      "timed": 5
+    },
+    "e2e_cold_processes": 3,
+    "precision": "bf16 autocast (historical inference precision)",
+    "batch": "single batch",
+    "methods": [
+      "E0",
+      "E1",
+      "E2 (head only)",
+      "E3_CPAR",
+      "LG_CPAR"
+    ],
+    "contention_policy": "prefer a window without foreign GPU compute processes; otherwise run last and flag every row with the recorded contention"
+  },
+  "11B": {
+    "architectures": [
+      "PointNet2_MSG",
+      "DGCNN",
+      "RandLANet",
+      "KPConv",
+      "PTv3",
+      "LitePT"
+    ],
+    "matrix": "6 x 2 datasets x seeds {42 (existing), 123, 2027}",
+    "rule": "the seed is the only intentional change; historical training command / config per family; OOM recovery = historical policy (halve batch, double accumulation, recorded)",
+    "aggregation": "sample mean and sample SD (ddof=1) over the 3 seeds; min, max, range, individual"
+  },
+  "11C": {
+    "variants": {
+      "LG": "E4_LG_CPAR",
+      "NEUTRAL": "E3_CPAR"
+    },
+    "matched_seeds": "head seed = backbone seed",
+    "reuse": "PointNet++ seed-42 LG / NEUTRAL heads = Stage 07 Revised seed-42 runs",
+    "feature_taps": {
+      "PointNet2_MSG": {
+        "layer": "fp1 output (input of the segmentation head)",
+        "dim": 128
+      },
+      "DGCNN": {
+        "layer": "conv8 output (256-D, before dropout + conv9 classifier)",
+        "dim": 256
+      },
+      "RandLANet": {
+        "layer": "head[1] output (32-D 'feat32', before dropout + classifier)",
+        "dim": 32
+      },
+      "KPConv": {
+        "layer": "head[0] output (128-D Unary, before the head_softmax Unary)",
+        "dim": 128
+      },
+      "PTv3": {
+        "layer": "backbone point.feat (64-D decoder output, input of seg_head)",
+        "dim": 64
+      },
+      "LitePT": {
+        "layer": "backbone point.feat (72-D decoder output, input of seg_head)",
+        "dim": 72
+      }
+    },
+    "adapter": "identity if D == 128 else one nn.Linear(D, 128) after training-split z-score",
+    "canonical_found_in_configs": {
+      "train_budget": 0.1,
+      "eval_budget": 0.05,
+      "learned_coef": 0.35,
+      "prior_coef": 0.3,
+      "threshold": 0.5,
+      "threshold_rule": ">",
+      "struct_dim": 128,
+      "epochs": 50
+    },
+    "canonical_discrepancies": {},
+    "reference": "matched unrefined reference = top-1 of the same cached base logits",
+    "protocols": {
+      "PointNet2_MSG": "multipass_r2",
+      "others": "native coverage inference (BASE)"
+    }
+  },
+  "11D": {
+    "corruptions": {
+      "noise": {
+        "param": "sigma_m",
+        "levels": [
+          0.01,
+          0.03,
+          0.05
+        ]
+      },
+      "dropout": {
+        "param": "drop_fraction",
+        "levels": [
+          0.1,
+          0.3,
+          0.5
+        ]
+      },
+      "density": {
+        "param": "reduction_fraction",
+        "levels": [
+          0.25,
+          0.5,
+          0.75
+        ]
+      },
+      "occlusion": {
+        "param": "occluded_fraction_target",
+        "levels": [
+          0.1,
+          0.2,
+          0.3
+        ]
+      }
+    },
+    "corruption_seeds": [
+      42,
+      123,
+      2027
+    ],
+    "density_cell_m": 10.0,
+    "occlusion_radius_m": 5.0,
+    "scope": "held-out L002 / Lille2; PointNet++ seed-42 family (E0, E1, E2, E3-CPAR, LG-CPAR)",
+    "support": "same retained labelled raw points for clean vs corrupted",
+    "formulae": {
+      "absolute_degradation_pp": "100*(clean mIoU - corrupted mIoU)",
+      "relative_retention_pct": "100 * corrupted mIoU / clean mIoU"
+    }
+  },
+  "completion": "STAGE11_COMPLETED only if 11A verified, 36/36 baselines valid, 36/36 primary LG-CPAR combinations valid, mandatory 11D done, historical artifacts unchanged, tables generated, verification passed; otherwise STAGE11_PARTIAL_COMPLETE",
+  "stage11_frozen_code_sha256": "90f429ad72a4caf83332ffeef4540b6eef4f82e119689f24334bbd94f90049e7",
+  "historical_code_sha256": "3a9a18f94ed06969c5d4e4e92eee0424c1bed3a8b9b427e044d8312f08c1edff"
+}

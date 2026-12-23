@@ -1,0 +1,176 @@
+{
+  "stage": "stage06d",
+  "generated": "2026-12-13T03:12:15+07:00",
+  "final_status": "STAGE06D_COMPLETED_TEACHER_DIRECTION_REJECTED",
+  "evaluation_type": "REFINEMENT-HEAD-OUT-OF-SAMPLE",
+  "limitation": "REFINEMENT-HEAD-OUT-OF-SAMPLE evaluation: the frozen PointNet++ backbone was trained on the whole original training split (pilot tiles included); not a fully out-of-sample evaluation of the segmentation system.",
+  "protocol_sha256": "accbfb04499f580a1037d8a245dc3ab0a3e40a04c6738d71b6c034710e4a708c",
+  "reconciliation_errata_required": false,
+  "leakage_audit_passed": true,
+  "crossfit": {
+    "Toronto3D": {
+      "crossfit_mIoU": 0.775939589166925,
+      "historical_mIoU": 0.7784834041181893,
+      "drop_pp": 0.25438149512643227,
+      "epochs": 50,
+      "updates": 25000,
+      "best_epoch": 1,
+      "passed": true
+    },
+    "ParisLille3D": {
+      "crossfit_mIoU": 0.9123064092381481,
+      "historical_mIoU": 0.9115641851247402,
+      "drop_pp": -0.07422241134078522,
+      "epochs": 50,
+      "updates": 25000,
+      "best_epoch": 21,
+      "passed": true
+    }
+  },
+  "pilot": {
+    "Toronto3D": {
+      "n": 120,
+      "valid_rate": 1.0,
+      "abstention_rate": 0.5583333333333333,
+      "accuracy": {
+        "E0": 0.6583333333333333,
+        "E2_Historical": 0.9166666666666666,
+        "E2_CrossFit": 0.75,
+        "GPT_Direct": 0.7083333333333334,
+        "Hybrid_0": 0.7583333333333333,
+        "Control_nonLLM": 0.7583333333333333
+      },
+      "matched_answered": {
+        "n": 53,
+        "GPT": 0.9245283018867925,
+        "E2_CrossFit": 0.9056603773584906,
+        "E2_Historical": 0.9433962264150944,
+        "gap_pp": 1.8867924528301883
+      },
+      "complementarity": {
+        "A": 46,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "B_minus_C": 1,
+        "C_over_B": 0.6666666666666666,
+        "n_B_pairs": 3
+      },
+      "hybrid_gain_pp": 0.8333333333333304,
+      "net_hybrid": 1,
+      "net_control": 1,
+      "ci": [
+        -1.9419051821964437,
+        3.9690476190476143
+      ],
+      "blocks": 48
+    },
+    "ParisLille3D": {
+      "n": 120,
+      "valid_rate": 1.0,
+      "abstention_rate": 0.125,
+      "accuracy": {
+        "E0": 0.925,
+        "E2_Historical": 0.95,
+        "E2_CrossFit": 0.9416666666666667,
+        "GPT_Direct": 0.9416666666666667,
+        "Hybrid_0": 0.9416666666666667,
+        "Control_nonLLM": 0.9416666666666667
+      },
+      "matched_answered": {
+        "n": 105,
+        "GPT": 0.9428571428571428,
+        "E2_CrossFit": 0.9428571428571428,
+        "E2_Historical": 0.9619047619047619,
+        "gap_pp": 0.0
+      },
+      "complementarity": {
+        "A": 97,
+        "B": 2,
+        "C": 2,
+        "D": 4,
+        "B_minus_C": 0,
+        "C_over_B": 1.0,
+        "n_B_pairs": 2
+      },
+      "hybrid_gain_pp": 0.0,
+      "net_hybrid": 0,
+      "net_control": 0,
+      "ci": [
+        -3.125,
+        3.419540229885054
+      ],
+      "blocks": 24
+    }
+  },
+  "verdicts": {
+    "Toronto3D": "FAIL",
+    "ParisLille3D": "FAIL"
+  },
+  "criteria": {
+    "Toronto3D": {
+      "C01_valid_rate": "PASS",
+      "C02_B": "FAIL",
+      "C03_B_minus_C": "FAIL",
+      "C04_C_over_B": "FAIL",
+      "C05_hybrid_gain_pp": "FAIL",
+      "C06_ci_low_pp": "FAIL",
+      "C07_net_vs_control": "FAIL",
+      "C08_matched_answered_gap_pp": "PASS",
+      "C09_B_per_request": "FAIL",
+      "C10_B_pairs": "PASS",
+      "C11_comparator_quality": "PASS",
+      "C12_stage_cost": "PASS"
+    },
+    "ParisLille3D": {
+      "C01_valid_rate": "PASS",
+      "C02_B": "FAIL",
+      "C03_B_minus_C": "FAIL",
+      "C04_C_over_B": "FAIL",
+      "C05_hybrid_gain_pp": "FAIL",
+      "C06_ci_low_pp": "FAIL",
+      "C07_net_vs_control": "FAIL",
+      "C08_matched_answered_gap_pp": "PASS",
+      "C09_B_per_request": "FAIL",
+      "C10_B_pairs": "FAIL",
+      "C11_comparator_quality": "PASS",
+      "C12_stage_cost": "PASS"
+    }
+  },
+  "outcome": "C",
+  "decision": "Stop the current LLM teacher direction",
+  "budget": {
+    "historical_spend_usd": 0.47570599999999996,
+    "stage06d_spent_usd": 0.195125,
+    "cumulative_spend_usd": 0.670831,
+    "outstanding_reservations_usd": 0,
+    "remaining_safe_application_budget_usd": 3.629169
+  },
+  "secondary": {
+    "Toronto3D": {
+      "status": "SKIPPED",
+      "reason": "primary verdict FAIL: secondary cache-yield requests have no scientific value (pre-declared rule)"
+    },
+    "ParisLille3D": {
+      "status": "SKIPPED",
+      "reason": "primary verdict FAIL: secondary cache-yield requests have no scientific value (pre-declared rule)"
+    }
+  },
+  "extra": {
+    "secondary_yield": {},
+    "soft_scores": {
+      "Toronto3D": {
+        "skipped": "no meaningful complementary decisions (B - C < 3 or C/B > 0.5)"
+      },
+      "ParisLille3D": {
+        "skipped": "no meaningful complementary decisions (B - C < 3 or C/B > 0.5)"
+      }
+    }
+  },
+  "deviations": [
+    "Protocol commit order: FROZEN_STAGE06D_PROTOCOL.json was frozen and committed in a private git repository on the server (commit 26b21b69) before the first paid request; the commit in the Windows research repository (318d6e0) was made about one minute after the Toronto primary batch was submitted, before any response was read. The file is byte-identical (same sha256).",
+    "S05 smoke step failed once on restart (an already-completed smoke run did not reload data); the wrapper was fixed before training and before the protocol was frozen; the frozen code hashes include the fix.",
+    "Toronto E2-CrossFit: the validation-selected checkpoint is epoch 1 (flat validation curve, within 0.2 pp over 50 epochs); used as frozen, not retuned. The final-budget checkpoint is kept separately.",
+    "Primary anchors are one per 5 m cell, so the directed-pair mix is cell-weighted rather than voxel-weighted (T06)."
+  ]
+}

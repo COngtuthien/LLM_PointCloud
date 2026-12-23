@@ -1,0 +1,41 @@
+panel,series,x,y,err,xlabel,ylabel,logx,logy
+Toronto-3D,E0 (backbone),0.0,68.0477254819613,0.0,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.1,68.20845555765457,1.0160452806929396,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.2,67.68238219956415,0.7434486732177513,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E0 (backbone),0.3,67.37013198023209,0.5834006295617828,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.0,69.07717428844228,0.0,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.1,69.1715726484305,1.0028700922302272,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.2,68.57196110605548,0.9873219209731143,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E1,0.3,68.19762169152348,0.46407526914823627,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.0,69.16421437500728,0.0,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.1,69.15798894080987,0.9873164028133355,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.2,68.66750209359765,0.7674372599639607,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E2,0.3,68.30032495077053,0.5873867374389731,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.0,69.24373495681748,0.0,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.1,69.21454467478277,1.0088825688740488,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.2,68.67289559241968,0.7533127496549309,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,E3-CPAR (neutral prior),0.3,68.30485377104512,0.5909210210533294,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.0,69.26704073319792,0.0,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.1,69.26787949446576,0.9784921565532315,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.2,68.74155098711142,0.7554089041776051,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Toronto-3D,LG-CPAR,0.3,68.37602813642823,0.6098130986813144,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.0,80.03785526625876,0.0,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.1,81.15279548424596,1.1050177271117416,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.2,79.39988556936713,2.561198393941517,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E0 (backbone),0.3,79.30773317857516,2.390495140663341,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.0,81.17618551913526,0.0,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.1,82.15792610463751,1.5020182900437213,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.2,80.5198991192805,1.973702917790205,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E1,0.3,80.10399477692883,2.7938197088549344,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.0,81.22205647369776,0.0,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.1,81.89396540783682,1.3874020943389658,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.2,80.58940405862253,1.8563220029990797,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E2,0.3,80.35103234942817,2.8855499580322794,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.0,81.28008696015905,0.0,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.1,82.14917334399517,1.426913894246575,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.2,80.43805865710141,2.119354937261001,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,E3-CPAR (neutral prior),0.3,79.85431689915885,3.3762178904966946,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.0,81.51192444084762,0.0,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.1,82.19163210647345,1.2466204521695885,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.2,80.73171916068729,1.86611638459844,Cylindrical occlusion (target fraction removed),mIoU (%),0,0
+Paris-Lille-3D,LG-CPAR,0.3,80.55218974950996,3.0131033430987704,Cylindrical occlusion (target fraction removed),mIoU (%),0,0

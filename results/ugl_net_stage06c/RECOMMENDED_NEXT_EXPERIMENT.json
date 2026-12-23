@@ -1,0 +1,62 @@
+{
+  "recommendation": "RECOMMEND_ADDITIONAL_EVIDENCE_REQUIRED",
+  "decided_by": "pre-declared rule in configs/ugl_net/stage06c.yaml",
+  "evidence": {
+    "Toronto3D": {
+      "net_B_minus_C": -9.333333333333334,
+      "hybrid0_acc": 0.688235294117647,
+      "E2_acc": 0.7431372549019608,
+      "hybrid0_minus_E2_pp": -5.490196078431387,
+      "evidence_codes_with_signal": 1,
+      "score_within_group_spearman_vs_E2_error": -0.0649187764760757,
+      "score_n": 109,
+      "E2_in_sample_gap_raw_pp": 21.88564480071876,
+      "E2_in_sample_inflation_pp": 18.549243905521678,
+      "E2_advantage_over_hybrid0_pp": 5.490196078431387,
+      "comparison_dominated_by_in_sample_bias": true
+    },
+    "ParisLille3D": {
+      "net_B_minus_C": -3.3333333333333335,
+      "hybrid0_acc": 0.8582834331337326,
+      "E2_acc": 0.8782435129740519,
+      "hybrid0_minus_E2_pp": -1.9960079840319334,
+      "evidence_codes_with_signal": 0,
+      "score_within_group_spearman_vs_E2_error": -0.1638566299171554,
+      "score_n": 146,
+      "E2_in_sample_gap_raw_pp": 9.548815957155288,
+      "E2_in_sample_inflation_pp": 5.58551307049232,
+      "E2_advantage_over_hybrid0_pp": 1.9960079840319334,
+      "comparison_dominated_by_in_sample_bias": true
+    }
+  },
+  "authorised": false,
+  "api_spend_now_usd": 0.0,
+  "next": "see E3_DESIGN_RECOMMENDATION.md",
+  "fresh_pilot": {
+    "Toronto3D": {
+      "fresh_prompt_development": 30,
+      "fresh_natural_in_pool": 90,
+      "fresh_near_pool_out_of_sample": 120,
+      "overlap_with_historical_ids": 0,
+      "overlap_with_historical_cells": 0,
+      "duplicate_cells_within_inventory": 0,
+      "near_pool_band_voxels_available": 476538,
+      "distinct_pairs": 38,
+      "scenes": 3
+    },
+    "ParisLille3D": {
+      "fresh_prompt_development": 30,
+      "fresh_natural_in_pool": 90,
+      "fresh_near_pool_out_of_sample": 120,
+      "overlap_with_historical_ids": 0,
+      "overlap_with_historical_cells": 0,
+      "duplicate_cells_within_inventory": 0,
+      "near_pool_band_voxels_available": 1242378,
+      "distinct_pairs": 45,
+      "scenes": 3
+    },
+    "inventory_sha256": "4d08e4c50c9c584f33fe139d126df763a241ca08f617ca0a15b6715d07939809",
+    "status": "PREPARED LOCALLY FOR REFERENCE \u2014 NOT AUTHORISED, NOT SENT, NO PAYLOADS BUILT"
+  },
+  "estimated_usd": 0.45844194050343245
+}

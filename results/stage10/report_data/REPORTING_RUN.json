@@ -1,0 +1,108 @@
+{
+  "created": "2026-12-14 09:39:06",
+  "qualitative": [
+    {
+      "dataset": "Toronto3D",
+      "tile": 32,
+      "kind": "success",
+      "voxels": 11607,
+      "file": "outputs/stage10/qualitative_private/Q10_Toronto3D_success_tile32.png"
+    },
+    {
+      "dataset": "Toronto3D",
+      "tile": 102,
+      "kind": "success",
+      "voxels": 6720,
+      "file": "outputs/stage10/qualitative_private/Q10_Toronto3D_success_tile102.png"
+    },
+    {
+      "dataset": "Toronto3D",
+      "tile": 74,
+      "kind": "failure",
+      "voxels": 220719,
+      "file": "outputs/stage10/qualitative_private/Q10_Toronto3D_failure_tile74.png"
+    },
+    {
+      "dataset": "Toronto3D",
+      "tile": 52,
+      "kind": "failure",
+      "voxels": 129342,
+      "file": "outputs/stage10/qualitative_private/Q10_Toronto3D_failure_tile52.png"
+    },
+    {
+      "dataset": "Toronto3D",
+      "tile": 75,
+      "kind": "geometry_densest",
+      "voxels": 326119,
+      "file": "outputs/stage10/qualitative_private/Q10_Toronto3D_geometry_densest_tile75.png"
+    },
+    {
+      "dataset": "ParisLille3D",
+      "tile": 1,
+      "kind": "success",
+      "voxels": 246168,
+      "file": "outputs/stage10/qualitative_private/Q10_ParisLille3D_success_tile1.png"
+    },
+    {
+      "dataset": "ParisLille3D",
+      "tile": 33,
+      "kind": "success",
+      "voxels": 370509,
+      "file": "outputs/stage10/qualitative_private/Q10_ParisLille3D_success_tile33.png"
+    },
+    {
+      "dataset": "ParisLille3D",
+      "tile": 32,
+      "kind": "failure",
+      "voxels": 343878,
+      "file": "outputs/stage10/qualitative_private/Q10_ParisLille3D_failure_tile32.png"
+    },
+    {
+      "dataset": "ParisLille3D",
+      "tile": 8,
+      "kind": "failure",
+      "voxels": 336392,
+      "file": "outputs/stage10/qualitative_private/Q10_ParisLille3D_failure_tile8.png"
+    },
+    {
+      "dataset": "ParisLille3D",
+      "tile": 33,
+      "kind": "geometry_densest",
+      "voxels": 370509,
+      "file": "outputs/stage10/qualitative_private/Q10_ParisLille3D_geometry_densest_tile33.png"
+    }
+  ],
+  "workbook": {
+    "file": "results/stage10/Stage10_Complete_Evaluation.xlsx",
+    "historical_sheets": [
+      "Executive Summary",
+      "Model Inventory",
+      "Checkpoint Inventory",
+      "All Checkpoint Results",
+      "All Seed Results",
+      "Validation Best",
+      "First 50 Epochs",
+      "Final Checkpoints",
+      "Best Seed by mIoU",
+      "Best Checkpoint by mIoU",
+      "Best OA",
+      "Best Macro F1",
+      "Mean and Std",
+      "Toronto Results",
+      "Paris Results",
+      "Validation vs Held-Out",
+      "Toronto Per-Class",
+      "Paris Per-Class",
+      "Beneficial Switches",
+      "Harmful Switches",
+      "Class Pair Analysis",
+      "Oracle Results",
+      "Efficiency",
+      "Prior Diagnostics",
+      "Final Comparison",
+      "Evaluation Integrity"
+    ],
+    "n_sheets": 50
+  },
+  "extract": "results/stage10/report_data/STAGE10_EXTRACT.json"
+}

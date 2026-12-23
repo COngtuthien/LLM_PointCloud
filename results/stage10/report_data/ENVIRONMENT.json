@@ -1,0 +1,18 @@
+{
+  "python": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "torch": "2.4.1+cu121",
+  "cuda": "12.1",
+  "cudnn": 90100,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "hostname": "nd-System-Product-Name",
+  "executable": "<REMOTE_PROJECT_ROOT>/environments/stage09-ptv3/bin/python",
+  "spconv": "2.3.6",
+  "torch_scatter": "2.1.2+pt24cu121",
+  "cumm": "0.4.11",
+  "addict": "2.4.0",
+  "numpy": "1.26.4",
+  "yaml": "6.0.2",
+  "nvidia_smi": "NVIDIA GeForce RTX 3090, 580.178.04, 24576 MiB",
+  "hdd": "/dev/sda2 <STORAGE_UUID>  2.4T"
+}

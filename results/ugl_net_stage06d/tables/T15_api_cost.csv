@@ -1,0 +1,7 @@
+entry,status,n_requests,reserved_usd,actual_usd,input_tokens,output_tokens,reasoning_tokens
+s06d_primary_Toronto3D,RECONCILED,120.0,0.36774,0.09868650000000001,146703.0,10134.0,3417.0
+s06d_primary_ParisLille3D,RECONCILED,120.0,0.36576,0.0964385,146462.0,9283.0,2417.0
+Stage 06D total,,,0.195125,0.195125,,,
+historical (Stage 06/07),,,,0.47570599999999996,,,
+cumulative,,,,0.670831,,,
+remaining safe application budget,,,,3.629169,,,

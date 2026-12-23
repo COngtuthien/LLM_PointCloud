@@ -1,0 +1,58 @@
+{
+  "classification": "WINDOWS_RESTART_CAUSE_CONFIRMED",
+  "investigation_mode": "read-only (Get-WinEvent, Win32_OperatingSystem, Win32_ReliabilityRecords, registry read of Windows Update UX settings, project/Claude-log text search); no administrator rights used; nothing modified",
+  "timezone": "SE Asia Standard Time (UTC+07:00)",
+  "current_boot_time_local": "2026-12-13 12:25:59",
+  "previous_boot_time_local": "2026-12-13 06:00:39 (logged as 2026-12-12 23:00:39 because the RTC was read 7 h behind until the time service corrected it at 06:05:36)",
+  "restart_affecting_stage08": {
+    "initiated_local": "2026-12-13 12:22:11",
+    "shutdown_complete_local": "2026-12-13 12:22:24",
+    "back_up_local": "2026-12-13 12:25:59",
+    "planned": true,
+    "initiator_process": "C:\\WINDOWS\\uus\\AMD64\\MoUsoCoreWorker.exe (Windows Update Orchestrator worker)",
+    "initiator_account": "NT AUTHORITY\\SYSTEM",
+    "reason": "Operating System: Service pack (Planned), reason code 0x80020010, shutdown type restart",
+    "update": "2026-12 Update (KB5143899) (26300.10253): install started 06:30:45, reported successful 12:27:17 after the restart",
+    "active_hours_setting": "ActiveHoursStart 15, ActiveHoursEnd 9 (15:00-09:00); the 12:22 restart fell outside active hours, which is when Windows Update is allowed to restart automatically",
+    "claude_running": true,
+    "claude_activity": "Session 75635a22 (Stage 08) was passively monitoring the server log through ssh; its last tool call was a Monitor (tail -F) at 12:00:34. No restart command was issued.",
+    "stage08_impact": "none on the server: the controller (PID 985300, tmux <TMUX_SESSION>) kept running; only the Windows-side Claude monitor and its ssh link were lost"
+  },
+  "earlier_restart_same_day": {
+    "shutdown_local": "2026-12-13 05:14:38",
+    "back_up_local": "2026-12-13 06:00:39",
+    "planned_clean_shutdown": true,
+    "initiator_recorded": false,
+    "likely_cause": "Windows Update servicing (KB5143579 reported installed at 06:03:06, right after the boot); LIKELY, not confirmed, because no User32 1074 event was logged",
+    "claude_activity": "Session 58fb51d7 was idle (last tool call 03:13:35); no restart command"
+  },
+  "checks": {
+    "kernel_power_41_last_7_days": 0,
+    "eventlog_6008_last_7_days": 0,
+    "bugcheck_events_last_7_days": 0,
+    "whea_logger_events_last_7_days": 0,
+    "display_4101_last_7_days": 0,
+    "disk_storport_ntfs_errors_last_7_days": 0,
+    "minidumps": "C:\\Windows\\Minidump empty; no C:\\Windows\\MEMORY.DMP",
+    "live_kernel_events": "WER LiveKernelEvent 0x193 and 0x15E reports are re-queued at each boot with identical parameters (non-fatal live dumps, system kept running); not associated with either restart",
+    "kernel_boot_20": "last shutdown success = true and last boot success = true for both boots"
+  },
+  "claude_or_project_involvement": {
+    "restart_command_in_project_scripts": false,
+    "restart_command_in_claude_tool_calls": false,
+    "scanned": "<LOCAL_PROJECT_ROOT> *.py/*.sh/*.ps1/*.bat/*.cmd/*.ipynb/*.yaml/*.json/*.md; tool_use inputs of Claude sessions 58fb51d7, 1b9a8e84, 75635a22",
+    "windows_recorded_initiating_process": "MoUsoCoreWorker.exe (Windows Update), not Claude, ssh, python, or any project script",
+    "project_scheduled_tasks_found": false
+  },
+  "recommendations_not_applied": [
+    "Settings > Windows Update > Advanced options > Active hours: set a window that covers the hours you run long jobs (the maximum span is 18 h), or set it to 'Automatically'",
+    "Settings > Windows Update: 'Pause updates' (1-5 weeks) during critical multi-hour sessions, then resume and install",
+    "Turn on 'Notify me when a restart is required' so a pending restart is visible in advance",
+    "Keep long jobs server-side in tmux (as Stage 08 did) so a Windows restart only interrupts monitoring, not computation"
+  ],
+  "limitations": [
+    "No administrator access: Windows Update ETL logs and the CBS servicing log were not read",
+    "The 05:14 restart has no initiator event, so its cause is only LIKELY",
+    "Clock skew of 7 h at each boot means raw timestamps of boot-time events are wrong; true times were reconstructed from RecordId order and the 6013 uptime counter"
+  ]
+}

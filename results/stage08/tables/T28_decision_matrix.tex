@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Final research decision matrix (held-out, validation\_best; no aggregate score)}
+\label{tab:T28_decision_matrix}
+\begin{tabular}{lllllllllllllllllllll}
+\toprule
+method & Toronto3D\_mIoU & Toronto3D\_OA & Toronto3D\_rare3\_classes & Toronto3D\_harmful\_raw & Toronto3D\_net\_raw & ParisLille3D\_mIoU & ParisLille3D\_OA & ParisLille3D\_rare3\_classes & ParisLille3D\_harmful\_raw & ParisLille3D\_net\_raw & seed\_sd\_mIoU\_pp\_mean & val\_minus\_heldout\_gap\_pp\_mean & rare3\_mean\_IoU & extra\_params\_vs\_backbone & head\_seconds\_heldout & complexity & api\_dependence & llm\_evidence\_role & LG\_minus\_Rule\_pp & nondominated\_accuracy\_4metrics \\
+\midrule
+PointNet2\_MSG & 0.6698 & 0.9400 & Fence, Utility\_line, Pole & 0.0000 & 0.0000 & 0.7845 & 0.9829 & Bollard, Pedestrian, Barrier & 0.0000 & 0.0000 & N/A & 10.3411 & 0.6057 & 0 & N/A & low & none & n/a & N/A & False \\
+DGCNN & 0.6926 & 0.9465 & Fence, Utility\_line, Pole & 0.0000 & 0.0000 & 0.7150 & 0.9803 & Bollard, Pedestrian, Barrier & 0.0000 & 0.0000 & N/A & 6.9653 & 0.5932 & 0 & N/A & low & none & n/a & N/A & True \\
+RandLANet & 0.6843 & 0.9511 & Fence, Utility\_line, Pole & 0.0000 & 0.0000 & 0.7351 & 0.9803 & Bollard, Pedestrian, Barrier & 0.0000 & 0.0000 & N/A & 9.3711 & 0.5808 & 0 & N/A & low & none & n/a & N/A & True \\
+KPConv & 0.6735 & 0.9461 & Fence, Utility\_line, Pole & 0.0000 & 0.0000 & 0.7054 & 0.9581 & Bollard, Pedestrian, Barrier & 0.0000 & 0.0000 & N/A & 8.6621 & 0.5477 & 0 & N/A & low & none & n/a & N/A & False \\
+E0 & 0.6805 & 0.9430 & Fence, Utility\_line, Pole & 0.0000 & 0.0000 & 0.8004 & 0.9835 & Bollard, Pedestrian, Barrier & 0.0000 & 0.0000 & N/A & 9.5566 & 0.6261 & 0 & N/A & low (inference protocol only) & none & n/a & N/A & True \\
+E1 & 0.6911 & 0.9114 & Fence, Utility\_line, Pole & 483076.3333 & -315300.0000 & 0.8123 & 0.9842 & Bollard, Pedestrian, Barrier & 47631.3333 & 13089.6667 & 0.2613 & 9.1380 & 0.6541 & 108865 & 0.2153 & medium (context branch + Top-2 head) & none & n/a & N/A & False \\
+E2 & 0.6917 & 0.9368 & Fence, Utility\_line, Pole & 144053.6667 & -61879.3333 & 0.8139 & 0.9841 & Bollard, Pedestrian, Barrier & 53759.6667 & 12663.3333 & 0.2523 & 9.3046 & 0.6551 & 108865 & 0.2167 & medium (E1 + label-free margin gate) & none & n/a & N/A & False \\
+E3\_CPAR & 0.6923 & 0.9365 & Fence, Utility\_line, Pole & 143789.3333 & -65178.6667 & 0.8150 & 0.9844 & Bollard, Pedestrian, Barrier & 42295.6667 & 17118.0000 & 0.1280 & 9.2280 & 0.6556 & 110251 & 0.2356 & higher (E2 + pair modulator) & none & control (neutral prior) & N/A & True \\
+E4\_Rule & 0.6926 & 0.9353 & Fence, Utility\_line, Pole & 152095.6667 & -76816.3333 & 0.8150 & 0.9843 & Bollard, Pedestrian, Barrier & 50833.6667 & 15924.3333 & 0.1311 & 9.2049 & 0.6543 & 110251 & 0.2331 & higher (E2 + pair modulator + rule prior) & none & control (rule prior) & N/A & True \\
+E4\_LG\_CPAR & 0.6925 & 0.9366 & Fence, Utility\_line, Pole & 143117.6667 & -63459.6667 & 0.8160 & 0.9842 & Bollard, Pedestrian, Barrier & 51554.3333 & 14581.3333 & 0.1197 & 9.1966 & 0.6548 & 110251 & 0.2346 & higher (E2 + pair modulator + GPT prior) & offline prior generated once (USD 0.249); inference offline & see LG−Rule & Toronto3D: -0.009; ParisLille3D: +0.106 & True \\
+E5\_Dynamic & 0.6926 & 0.9364 & Fence, Utility\_line, Pole & 147564.6667 & -65493.3333 & 0.8135 & 0.9841 & Bollard, Pedestrian, Barrier & 49859.0000 & 12079.3333 & 0.1136 & 9.2557 & 0.6543 & 117941 & 0.2488 & highest (E2 + dynamic encoder + gates) & none & control (neutral prior) & N/A & True \\
+E6\_Dynamic\_Rule & 0.6919 & 0.9374 & Fence, Utility\_line, Pole & 134380.6667 & -56074.0000 & 0.8156 & 0.9843 & Bollard, Pedestrian, Barrier & 50427.6667 & 15987.3333 & 0.1138 & 9.2261 & 0.6544 & 117941 & 0.2504 & highest (dynamic + rule prior) & none & control (rule prior) & N/A & True \\
+E6\_Dynamic\_LG & 0.6924 & 0.9370 & Fence, Utility\_line, Pole & 140038.6667 & -60228.6667 & 0.8142 & 0.9843 & Bollard, Pedestrian, Barrier & 47624.6667 & 15341.6667 & 0.1697 & 9.2465 & 0.6538 & 117941 & 0.2502 & highest (dynamic + GPT prior) & offline prior reused from Stage 07R; inference offline & see LG−Rule & Toronto3D: +0.051; ParisLille3D: -0.144 & True \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,125 @@
+{
+  "created": "2026-12-18T00:21:44+07:00",
+  "groups": [
+    "adapter",
+    "corruption",
+    "gate",
+    "voxelise"
+  ],
+  "passed": 28,
+  "failed": 0,
+  "results": {
+    "adapter.D128_identical_initial_state": {
+      "pass": true,
+      "detail": ""
+    },
+    "adapter.D128_rng_stream_unchanged": {
+      "pass": true,
+      "detail": ""
+    },
+    "adapter.D256_common_modules_equal_historical_init": {
+      "pass": true,
+      "detail": ""
+    },
+    "adapter.D256_rng_stream_unchanged": {
+      "pass": true,
+      "detail": ""
+    },
+    "adapter.D256_params": {
+      "pass": true,
+      "detail": "32896"
+    },
+    "adapter.forward_shape": {
+      "pass": true,
+      "detail": ""
+    },
+    "adapter.native_norm_buffers": {
+      "pass": true,
+      "detail": ""
+    },
+    "adapter.D128_equals_historical_LG_initial_trainables": {
+      "pass": true,
+      "detail": "25 tensors"
+    },
+    "corruption.noise0.03.reproducible": {
+      "pass": true,
+      "detail": ""
+    },
+    "corruption.noise0.03.seed_dependent": {
+      "pass": true,
+      "detail": ""
+    },
+    "corruption.noise.sigma": {
+      "pass": true,
+      "detail": "0.0300"
+    },
+    "corruption.dropout0.3.reproducible": {
+      "pass": true,
+      "detail": ""
+    },
+    "corruption.dropout0.3.seed_dependent": {
+      "pass": true,
+      "detail": ""
+    },
+    "corruption.dropout0.3.fraction": {
+      "pass": true,
+      "detail": "realised 0.300"
+    },
+    "corruption.density0.5.reproducible": {
+      "pass": true,
+      "detail": ""
+    },
+    "corruption.density0.5.seed_dependent": {
+      "pass": true,
+      "detail": ""
+    },
+    "corruption.density0.5.fraction": {
+      "pass": true,
+      "detail": "realised 0.500"
+    },
+    "corruption.density0.75.reproducible": {
+      "pass": true,
+      "detail": ""
+    },
+    "corruption.density0.75.seed_dependent": {
+      "pass": true,
+      "detail": ""
+    },
+    "corruption.density0.75.fraction": {
+      "pass": true,
+      "detail": "realised 0.749"
+    },
+    "corruption.occlusion0.2.reproducible": {
+      "pass": true,
+      "detail": ""
+    },
+    "corruption.occlusion0.2.seed_dependent": {
+      "pass": true,
+      "detail": ""
+    },
+    "corruption.occlusion0.2.fraction": {
+      "pass": true,
+      "detail": "realised 0.201"
+    },
+    "corruption.density.non_uniform": {
+      "pass": true,
+      "detail": "sd 0.292"
+    },
+    "gate.equals_historical": {
+      "pass": true,
+      "detail": ""
+    },
+    "voxelise.raw_to_sub_equal": {
+      "pass": true,
+      "detail": ""
+    },
+    "voxelise.sub_xyz_equal": {
+      "pass": true,
+      "detail": ""
+    },
+    "voxelise.sub_labels_equal": {
+      "pass": true,
+      "detail": ""
+    }
+  }
+}

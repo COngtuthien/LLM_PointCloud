@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Training summary of the six previous-work baselines (seed 42; development-validation sub-resolution mIoU)}
+\label{tab:T10_06_training_summary_six_baselines}
+\begin{tabular}{llllllll}
+\toprule
+dataset & method & epochs\_trained & best\_epoch & stop\_reason & optimizer\_updates & training\_hours & best\_val\_mIoU\_sub \\
+\midrule
+Toronto3D & PointNet++ MSG & 80 & 60 & early\_stopping & 40000 & 1.2020 & 0.7410 \\
+Toronto3D & DGCNN & 117 & 115 & early\_stopping & 58500 & 2.6807 & 0.7432 \\
+Toronto3D & RandLA-Net & 60 & 40 & early\_stopping & 30000 & 2.1672 & 0.7370 \\
+Toronto3D & KPConv & 66 & 46 & early\_stopping & 33000 & 1.6633 & 0.7159 \\
+Toronto3D & PTv3 & 100 & 92 & max\_epochs (100) & 49977 & 3.4311 & 0.7767 \\
+Toronto3D & LitePT & 86 & 66 & early\_stopping (no improvement > 0.001 for 20 epochs) & 42984 & 2.0317 & 0.7897 \\
+ParisLille3D & PointNet++ MSG & 100 & 82 & max\_epochs & 50000 & 1.7544 & 0.8837 \\
+ParisLille3D & DGCNN & 100 & 100 & max\_epochs & 50000 & 2.5644 & 0.7824 \\
+ParisLille3D & RandLA-Net & 93 & 73 & early\_stopping & 46500 & 3.7210 & 0.8380 \\
+ParisLille3D & KPConv & 65 & 45 & early\_stopping & 32500 & 1.4921 & 0.8001 \\
+ParisLille3D & PTv3 & 100 & 85 & max\_epochs (100) & 49981 & 3.3824 & 0.9178 \\
+ParisLille3D & LitePT & 100 & 82 & max\_epochs (100) & 49983 & 2.0769 & 0.9241 \\
+\bottomrule
+\end{tabular}
+\end{table}

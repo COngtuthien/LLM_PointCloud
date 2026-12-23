@@ -1,0 +1,12 @@
+\begin{table}
+\caption{Stage 05 experiment configuration}
+\label{tab:U01_experiment_configuration}
+\begin{tabular}{lrrrrrrrlllrrlrrllrl}
+\toprule
+experiment & structural & context & refinement\_head & selective\_gate & llm\_teacher & knowledge\_distillation & backbone\_frozen & train\_pool & checkpoint\_selection\_setting & optimizer & lr & weight\_decay & schedule & batch\_voxels & steps\_per\_epoch & epochs(min/init/abs) & patience/min\_delta & threshold & seeds \\
+\midrule
+E1 & True & True & True & False & False & False & True & all & all & AdamW & 0.001000 & 0.000100 & cosine/200 ep & 65536 & 500 & 50/100/200 & 20/0.001 & 0.500000 & 42,123,2027 \\
+E2 & True & True & True & True & False & False & True & 0.100000 & 0.050000 & AdamW & 0.001000 & 0.000100 & cosine/200 ep & 65536 & 500 & 50/100/200 & 20/0.001 & 0.500000 & 42,123,2027 \\
+\bottomrule
+\end{tabular}
+\end{table}

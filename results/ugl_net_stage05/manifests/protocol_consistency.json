@@ -1,0 +1,407 @@
+{
+  "distinct_protocol_code_hashes": [
+    "01b6f4f5e48137b4"
+  ],
+  "consistent": true,
+  "smoke_report": {
+    "passed": true,
+    "runs": [
+      {
+        "experiment": "E1",
+        "dataset": "Toronto3D",
+        "checks": {
+          "epoch1_interrupted_resumable": true,
+          "checkpoints_saved": true,
+          "resumed_and_completed": true,
+          "resume_logged": true,
+          "history_epochs_1_2": true,
+          "optimizer_updates": true,
+          "finite_losses": true,
+          "reload_reproduces_predictions": true,
+          "validation_metrics_written": true,
+          "evaluation_files": true,
+          "backbone_unchanged": true,
+          "duplicate_run_skipped": true
+        },
+        "initial_state_sha256": "9c62c3d3234a92ebb8a7cf2fe9f738904fd47237156e3dd8d34eb96a2518a538",
+        "trainable_parameters": 108865,
+        "E0_mIoU": 0.7665899486482488,
+        "smoke_primary_mIoU": 0.7665899486482488,
+        "seconds": {
+          "phase1": 14.261810302734375,
+          "phase2": 10.300457239151001
+        },
+        "peak_gpu_memory_GB": 5.642072677612305,
+        "passed": true
+      },
+      {
+        "experiment": "E2",
+        "dataset": "Toronto3D",
+        "checks": {
+          "epoch1_interrupted_resumable": true,
+          "checkpoints_saved": true,
+          "resumed_and_completed": true,
+          "resume_logged": true,
+          "history_epochs_1_2": true,
+          "optimizer_updates": true,
+          "finite_losses": true,
+          "reload_reproduces_predictions": true,
+          "validation_metrics_written": true,
+          "evaluation_files": true,
+          "backbone_unchanged": true,
+          "duplicate_run_skipped": true
+        },
+        "initial_state_sha256": "9c62c3d3234a92ebb8a7cf2fe9f738904fd47237156e3dd8d34eb96a2518a538",
+        "trainable_parameters": 108865,
+        "E0_mIoU": 0.7665899486482488,
+        "smoke_primary_mIoU": 0.7665899486482488,
+        "seconds": {
+          "phase1": 5.12081241607666,
+          "phase2": 7.978603839874268
+        },
+        "peak_gpu_memory_GB": 5.609592437744141,
+        "passed": true
+      },
+      {
+        "experiment": "E1",
+        "dataset": "ParisLille3D",
+        "checks": {
+          "epoch1_interrupted_resumable": true,
+          "checkpoints_saved": true,
+          "resumed_and_completed": true,
+          "resume_logged": true,
+          "history_epochs_1_2": true,
+          "optimizer_updates": true,
+          "finite_losses": true,
+          "reload_reproduces_predictions": true,
+          "validation_metrics_written": true,
+          "evaluation_files": true,
+          "backbone_unchanged": true,
+          "duplicate_run_skipped": true
+        },
+        "initial_state_sha256": "f6e02aa93e8edbf978aee32a8d585ec23f2a733d63994354594c914c032a979c",
+        "trainable_parameters": 109153,
+        "E0_mIoU": 0.9053975020637854,
+        "smoke_primary_mIoU": 0.9053975020637854,
+        "seconds": {
+          "phase1": 14.89596152305603,
+          "phase2": 18.172222137451172
+        },
+        "peak_gpu_memory_GB": 6.965463161468506,
+        "passed": true
+      },
+      {
+        "experiment": "E2",
+        "dataset": "ParisLille3D",
+        "checks": {
+          "epoch1_interrupted_resumable": true,
+          "checkpoints_saved": true,
+          "resumed_and_completed": true,
+          "resume_logged": true,
+          "history_epochs_1_2": true,
+          "optimizer_updates": true,
+          "finite_losses": true,
+          "reload_reproduces_predictions": true,
+          "validation_metrics_written": true,
+          "evaluation_files": true,
+          "backbone_unchanged": true,
+          "duplicate_run_skipped": true
+        },
+        "initial_state_sha256": "f6e02aa93e8edbf978aee32a8d585ec23f2a733d63994354594c914c032a979c",
+        "trainable_parameters": 109153,
+        "E0_mIoU": 0.9053975020637854,
+        "smoke_primary_mIoU": 0.9053975020637854,
+        "seconds": {
+          "phase1": 12.154147624969482,
+          "phase2": 18.567070722579956
+        },
+        "peak_gpu_memory_GB": 6.90493106842041,
+        "passed": true
+      }
+    ],
+    "identical_E1_E2_initial_state": {
+      "Toronto3D": true,
+      "ParisLille3D": true
+    },
+    "protocol_code_hash": "01b6f4f5e48137b4",
+    "note": "smoke runs use 5 steps/epoch and 50k training voxels per scene; their metrics are NOT results",
+    "created": "2026-12-12T15:19:12+07:00"
+  },
+  "tests": {
+    "summary": {
+      "PASSED": 35,
+      "FAILED": 0,
+      "SKIPPED": 0
+    },
+    "results": [
+      {
+        "module": "test_backbone",
+        "test": "test_frozen_parameters_bn_dropout",
+        "status": "PASSED",
+        "seconds": 1.47,
+        "message": ""
+      },
+      {
+        "module": "test_backbone",
+        "test": "test_no_backbone_gradients_in_optimizer",
+        "status": "PASSED",
+        "seconds": 0.33,
+        "message": ""
+      },
+      {
+        "module": "test_backbone",
+        "test": "test_strict_load_and_logits_unchanged",
+        "status": "PASSED",
+        "seconds": 1.54,
+        "message": ""
+      },
+      {
+        "module": "test_context",
+        "test": "test_column_and_semantic_shapes",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_context",
+        "test": "test_degenerate_neighbourhoods_are_finite",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_context",
+        "test": "test_geometry_descriptors_line_plane_volume",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_context",
+        "test": "test_no_ground_truth_in_context_code",
+        "status": "PASSED",
+        "seconds": 0.01,
+        "message": ""
+      },
+      {
+        "module": "test_context",
+        "test": "test_split_restricted_cache_alignment",
+        "status": "PASSED",
+        "seconds": 5.38,
+        "message": ""
+      },
+      {
+        "module": "test_controller",
+        "test": "test_completed_at_100_without_recent_gain",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_controller",
+        "test": "test_early_stop_after_patience",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_controller",
+        "test": "test_early_stop_still_active_after_extension",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_controller",
+        "test": "test_extension_and_maximum",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_controller",
+        "test": "test_extension_rejected_on_deterioration",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_controller",
+        "test": "test_min_epochs_enforced",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_controller",
+        "test": "test_numerical_failure_and_state_roundtrip",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_controller",
+        "test": "test_small_improvements_update_best_but_not_patience",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_evaluation",
+        "test": "test_e0_comparison_zero_when_no_switch",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_evaluation",
+        "test": "test_refinement_accounting",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_evaluation",
+        "test": "test_weighted_confusion_equals_raw_point_confusion",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_feature_cache",
+        "test": "test_cache_metadata_alignment_and_ranking",
+        "status": "PASSED",
+        "seconds": 8.34,
+        "message": ""
+      },
+      {
+        "module": "test_feature_cache",
+        "test": "test_no_cross_split_contamination",
+        "status": "PASSED",
+        "seconds": 4.12,
+        "message": ""
+      },
+      {
+        "module": "test_feature_cache",
+        "test": "test_r2_partition_direct_coverage",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_feature_cache",
+        "test": "test_validation_cache_reproduces_stage03_r2",
+        "status": "PASSED",
+        "seconds": 2.5,
+        "message": ""
+      },
+      {
+        "module": "test_gate",
+        "test": "test_budget_counts_and_nesting",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_gate",
+        "test": "test_deterministic_tie_breaking",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_gate",
+        "test": "test_unselected_unchanged_and_no_forced_switch",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_refinement",
+        "test": "test_conservative_init_keeps_original_prediction",
+        "status": "PASSED",
+        "seconds": 0.01,
+        "message": ""
+      },
+      {
+        "module": "test_refinement",
+        "test": "test_gradients_reach_trainable_modules_only",
+        "status": "PASSED",
+        "seconds": 0.04,
+        "message": ""
+      },
+      {
+        "module": "test_refinement",
+        "test": "test_identical_init_for_same_seed",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_refinement",
+        "test": "test_keep_switch_targets_and_masking",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_refinement",
+        "test": "test_loss_finite_and_masked_points_have_no_effect",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_trainer_infra",
+        "test": "test_cosine_schedule_valid_for_extension",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_trainer_infra",
+        "test": "test_duplicate_run_prevention",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_trainer_infra",
+        "test": "test_primary_settings",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      },
+      {
+        "module": "test_trainer_infra",
+        "test": "test_sample_stream_deterministic",
+        "status": "PASSED",
+        "seconds": 0.0,
+        "message": ""
+      }
+    ],
+    "time": "2026-12-12 15:20:49"
+  },
+  "baseline_hashes": {
+    "checkpoints": {
+      "Toronto3D": "03fe65f0d60e821d0e2abc24ae7fc9481b09ea54f2136942ea1ca00f9ac4412e",
+      "ParisLille3D": "5b64cd8b15ee114054533cabdab8cbd7c6115a56f7422377ed9aa114fda1f7d9"
+    },
+    "run_configs": {
+      "Toronto3D": "80dd63f51b438d39c7b8d5f67e47324579a2d9dea1c0165af90be7d2c55d4121",
+      "ParisLille3D": "3d030adda138e0c61ceb0c3582015aea9c14782fd39f7027c8af3628e5bb9d80"
+    },
+    "critical_configs": {
+      "configs/default.yaml": "8ff343c752f027ae21625f13df39eda5509e0bb4240c3af7f8a3e3b7348f81c5",
+      "configs/models/PointNet2_MSG.yaml": "8a46a437eef8165dd4d51cd64f3f2119877b48bb263b1ad623a16b05b79283dd",
+      "configs/inference/PointNet2_MSG_multipass.yaml": "4131cc3e7bb3d56960dd8916c5d57df996f519f480ab04cb6a23997cecb60b46",
+      "src/datasets/dataset_info.py": "44c60488a36cbeb335fc6e068eae3b929b271e023ba012356789dedc713a4345"
+    },
+    "stage03_r2_validation_metrics": {
+      "Toronto3D": "9cc64915d0411ff1f91099955e58fd65926503373cb747803c6182f8f1509ef2",
+      "ParisLille3D": "023b4ddc1e1bd3f86dc0f809e78cabf982bc047f0e855cbc2dcc6f2747885af4"
+    },
+    "note": "recorded before Stage 05 training; the queue refuses to run if a checkpoint hash changes",
+    "created": "2026-12-12T15:11:01+07:00"
+  }
+}

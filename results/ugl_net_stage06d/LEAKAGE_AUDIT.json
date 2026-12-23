@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "audited": "2026-12-13T02:27:40+07:00",
+  "per_dataset": {
+    "Toronto3D": {
+      "dataset": "Toronto3D",
+      "violations": {
+        "train_supervised \u2229 pilot = \u2205": 0,
+        "train_supervised \u2229 buffer = \u2205": 0,
+        "primary_pilot_in_pilot_tiles": 0,
+        "historical_pilot \u2229 new_pilot = \u2205 (voxels)": 0,
+        "historical_pilot \u2229 new_pilot = \u2205 (sample ids)": 0,
+        "historical_cells \u2229 new_pilot_cells = \u2205": 0,
+        "new_pilot \u2229 validation = \u2205": 0,
+        "new_pilot \u2229 held_out = \u2205": 0,
+        "secondary \u2229 primary = \u2205": 0,
+        "sampler_max_index_within_pool": 0
+      },
+      "passed": true,
+      "sampler_replay": {
+        "epochs": 50,
+        "draws": 1638400000,
+        "pool_size": 734789,
+        "distinct_supervised_voxels": 734789,
+        "max_index": 734788,
+        "generator": "torch.Generator(cpu).manual_seed(42*1000003+epoch) (trainer stream)"
+      },
+      "min_linf_distance_primary_to_supervised_m": 5.6540069580078125,
+      "buffer_m": 5.0,
+      "audited_components": {
+        "dataset_indexing": "CachedSplit(train, pool=0.10) with select() restricted to the permitted region; pool_index == CrossFit pool (crossfit_isolation_audit.json)",
+        "sampling_with_replacement": "sampler replayed for every epoch; all draws index the CrossFit pool",
+        "training_patches": "none: E2 samples individual cached voxels (no spatial patches)",
+        "candidate_targets_and_loss_masks": "targets/masks are computed only for sampled pool voxels",
+        "normalization": "fitted on train minus pilot minus buffer (features only, no labels)",
+        "class_weighting": "preprocess.py formula over permitted labelled voxels",
+        "checkpoint_selection": "original validation split, 5 % budget mIoU (no pilot label)",
+        "hyperparameters": "historical E2 configuration, not tuned"
+      },
+      "disclosed_exposures": {
+        "frozen_backbone": "PointNet++ MSG was trained on the whole original training split, pilot tiles included: REFINEMENT-HEAD-OUT-OF-SAMPLE only",
+        "label_free_context": "context features of voxels near the tile border use neighbouring geometry and frozen structural predictions (no labels); 5 m buffer >= 99.9 % k32 radius and the 2 m / 5 m column cells align with the 40 m tiles",
+        "pilot_payload_features": "payloads use label-free context only"
+      }
+    },
+    "ParisLille3D": {
+      "dataset": "ParisLille3D",
+      "violations": {
+        "train_supervised \u2229 pilot = \u2205": 0,
+        "train_supervised \u2229 buffer = \u2205": 0,
+        "primary_pilot_in_pilot_tiles": 0,
+        "historical_pilot \u2229 new_pilot = \u2205 (voxels)": 0,
+        "historical_pilot \u2229 new_pilot = \u2205 (sample ids)": 0,
+        "historical_cells \u2229 new_pilot_cells = \u2205": 0,
+        "new_pilot \u2229 validation = \u2205": 0,
+        "new_pilot \u2229 held_out = \u2205": 0,
+        "secondary \u2229 primary = \u2205": 0,
+        "sampler_max_index_within_pool": 0
+      },
+      "passed": true,
+      "sampler_replay": {
+        "epochs": 50,
+        "draws": 1638400000,
+        "pool_size": 1747644,
+        "distinct_supervised_voxels": 1747644,
+        "max_index": 1747643,
+        "generator": "torch.Generator(cpu).manual_seed(42*1000003+epoch) (trainer stream)"
+      },
+      "min_linf_distance_primary_to_supervised_m": 5.045307159423828,
+      "buffer_m": 5.0,
+      "audited_components": {
+        "dataset_indexing": "CachedSplit(train, pool=0.10) with select() restricted to the permitted region; pool_index == CrossFit pool (crossfit_isolation_audit.json)",
+        "sampling_with_replacement": "sampler replayed for every epoch; all draws index the CrossFit pool",
+        "training_patches": "none: E2 samples individual cached voxels (no spatial patches)",
+        "candidate_targets_and_loss_masks": "targets/masks are computed only for sampled pool voxels",
+        "normalization": "fitted on train minus pilot minus buffer (features only, no labels)",
+        "class_weighting": "preprocess.py formula over permitted labelled voxels",
+        "checkpoint_selection": "original validation split, 5 % budget mIoU (no pilot label)",
+        "hyperparameters": "historical E2 configuration, not tuned"
+      },
+      "disclosed_exposures": {
+        "frozen_backbone": "PointNet++ MSG was trained on the whole original training split, pilot tiles included: REFINEMENT-HEAD-OUT-OF-SAMPLE only",
+        "label_free_context": "context features of voxels near the tile border use neighbouring geometry and frozen structural predictions (no labels); 5 m buffer >= 99.9 % k32 radius and the 2 m / 5 m column cells align with the 40 m tiles",
+        "pilot_payload_features": "payloads use label-free context only"
+      }
+    }
+  }
+}

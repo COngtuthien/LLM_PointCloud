@@ -1,0 +1,7 @@
+dataset,split,scenes,voxels_0.06m,labelled_raw_points,spatial_tiles_25m,classes,classes_absent_from_ground_truth
+Toronto-3D,validation,"L001, L003, L004",1877530.0,3986395.0,70.0,8,none
+Toronto-3D,heldout,L002,4255054.0,9987518.0,121.0,8,none
+Toronto-3D,train pool (not evaluated),"L001, L003, L004",,,,8,
+Paris-Lille-3D,validation,"Lille1_1, Lille1_2, Paris",4576297.0,13838649.0,39.0,9,none
+Paris-Lille-3D,heldout,Lille2,5558814.0,21222580.0,39.0,9,none
+Paris-Lille-3D,train pool (not evaluated),"Lille1_1, Lille1_2, Paris",,,,9,

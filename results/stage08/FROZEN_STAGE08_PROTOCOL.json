@@ -1,0 +1,1186 @@
+{
+  "stage": "stage08",
+  "frozen_at": "2026-12-13 11:51:11",
+  "status": "frozen BEFORE any new held-out metric was computed",
+  "scope": {
+    "training_runs": 0,
+    "api_calls": 0,
+    "model_modification": "none (eval mode, no_grad/inference_mode, requires_grad False, state hash before/after every job)",
+    "publication": "none"
+  },
+  "dataset_splits": {
+    "Toronto3D": {
+      "train_pool": [
+        "L001",
+        "L003",
+        "L004"
+      ],
+      "heldout": [
+        "L002"
+      ]
+    },
+    "ParisLille3D": {
+      "train_pool": [
+        "Lille1_1",
+        "Lille1_2",
+        "Paris"
+      ],
+      "heldout": [
+        "Lille2"
+      ]
+    },
+    "voxel_m": 0.06,
+    "ignore_label": 255,
+    "class_mapping": "src/datasets/dataset_info.py (frozen)",
+    "official_PL3D_test": "never evaluated (unlabelled)"
+  },
+  "inventory": {
+    "sha256_of_inventory_json": "4fc397ab69d1fd85bb2f006b902ba6c4852a65367d7539ba66f2e1a8654c128c",
+    "summary": {
+      "discovered_files": 364,
+      "eligible_files": 222,
+      "excluded_files": 142,
+      "excluded_by_reason": {
+        "preflight smoke run before the official training": 16,
+        "smoke / unit-test artifact": 126
+      },
+      "trained_runs_with_eligible_checkpoints": 58,
+      "runs_by_method": {
+        "DGCNN": 2,
+        "E1": 6,
+        "E2": 6,
+        "E2_CrossFit": 2,
+        "E3_CPAR": 6,
+        "E4_LG_CPAR": 6,
+        "E4_Rule": 6,
+        "E5_Dynamic": 6,
+        "E6_Dynamic_LG": 6,
+        "E6_Dynamic_Rule": 6,
+        "KPConv": 2,
+        "PointNet2_MSG": 2,
+        "RandLANet": 2
+      },
+      "unique_states": 159,
+      "unique_states_diagnostic_only": 44,
+      "deduplicated_aliases": 63,
+      "states_with_aliases": 44,
+      "cross_method_states": [
+        "ParisLille3D|UGLNetRefiner|42578dc3c4e95f0d852b",
+        "ParisLille3D|UGLNetRefiner|88a9f7691ded7d08dae1",
+        "ParisLille3D|UGLNetRefiner|f6e02aa93e8edbf978ae",
+        "Toronto3D|UGLNetRefiner|587c4a34f13d81bfd372",
+        "Toronto3D|UGLNetRefiner|cd396e99eadf1259e061",
+        "Toronto3D|UGLNetRefiner|9c62c3d3234a92ebb8a7"
+      ]
+    },
+    "states": {
+      "ParisLille3D|DGCNN|cc2081300ca1fc3ba9f3": {
+        "aliases": [
+          "DGCNN|ParisLille3D|s42|best",
+          "DGCNN|ParisLille3D|s42|last"
+        ],
+        "model_state_sha256": "cc2081300ca1fc3ba9f3185d79fc357206659540308eb1d919027e51984a8ffe"
+      },
+      "ParisLille3D|KPConv|ebcf26d5809123feb10f": {
+        "aliases": [
+          "KPConv|ParisLille3D|s42|best"
+        ],
+        "model_state_sha256": "ebcf26d5809123feb10fbd015d5c02cf3a19a9f6e0792d986330ecc149734dbb"
+      },
+      "ParisLille3D|KPConv|a1b1c59d985f63958b98": {
+        "aliases": [
+          "KPConv|ParisLille3D|s42|last"
+        ],
+        "model_state_sha256": "a1b1c59d985f63958b981c93c231811fba785fdd779db9e18d5c46cadbe8983f"
+      },
+      "ParisLille3D|PointNet2_MSG|acce23e883c9a3ec2648": {
+        "aliases": [
+          "PointNet2_MSG|ParisLille3D|s42|best"
+        ],
+        "model_state_sha256": "acce23e883c9a3ec26487873cd8e64177e75bf5848d78029da9f0829e2b3d445"
+      },
+      "ParisLille3D|PointNet2_MSG|528eb8c15d15c3c4b832": {
+        "aliases": [
+          "PointNet2_MSG|ParisLille3D|s42|last"
+        ],
+        "model_state_sha256": "528eb8c15d15c3c4b832b1e2837f68ccfc69603f32bccdc0bed4ae43a9f53e96"
+      },
+      "ParisLille3D|RandLANet|65dfb015c619fde8b06a": {
+        "aliases": [
+          "RandLANet|ParisLille3D|s42|best"
+        ],
+        "model_state_sha256": "65dfb015c619fde8b06a70cf5020a979e4a14e3ea387734af8b8b937ff62d47c"
+      },
+      "ParisLille3D|RandLANet|5bef261e9116aa20208b": {
+        "aliases": [
+          "RandLANet|ParisLille3D|s42|last"
+        ],
+        "model_state_sha256": "5bef261e9116aa20208bb4a22031df2bfec2329f68f1f0ac5897ab94d7c2efe1"
+      },
+      "Toronto3D|DGCNN|9f5aecaae747c1c9f9e4": {
+        "aliases": [
+          "DGCNN|Toronto3D|s42|best"
+        ],
+        "model_state_sha256": "9f5aecaae747c1c9f9e458764d9c3247dbb9f1809c0bf9683a82a113efbd8ccb"
+      },
+      "Toronto3D|DGCNN|346c5c9833b3fae058aa": {
+        "aliases": [
+          "DGCNN|Toronto3D|s42|last"
+        ],
+        "model_state_sha256": "346c5c9833b3fae058aac56713ffa8dd07a0b56929762507df575967831af331"
+      },
+      "Toronto3D|KPConv|bb6bda7554826618aece": {
+        "aliases": [
+          "KPConv|Toronto3D|s42|best"
+        ],
+        "model_state_sha256": "bb6bda7554826618aece4baebd41f174ba9eee823108f5883a467489c5be6487"
+      },
+      "Toronto3D|KPConv|f2dff5bab273f2562b30": {
+        "aliases": [
+          "KPConv|Toronto3D|s42|last"
+        ],
+        "model_state_sha256": "f2dff5bab273f2562b30b8a886d95a3223132bdc2f8325b8b6dcbf6ca8301351"
+      },
+      "Toronto3D|PointNet2_MSG|6bb5004cda95a755ecc5": {
+        "aliases": [
+          "PointNet2_MSG|Toronto3D|s42|best"
+        ],
+        "model_state_sha256": "6bb5004cda95a755ecc5131bf47e8bb0a2c59008622afd7b5b5983d4359d660c"
+      },
+      "Toronto3D|PointNet2_MSG|118db90b74acf53452a3": {
+        "aliases": [
+          "PointNet2_MSG|Toronto3D|s42|last"
+        ],
+        "model_state_sha256": "118db90b74acf53452a3e0af36f016fe3df534adfb95091fd214a74e81bb09bb"
+      },
+      "Toronto3D|RandLANet|0cef2a030f64ebf28c7f": {
+        "aliases": [
+          "RandLANet|Toronto3D|s42|best"
+        ],
+        "model_state_sha256": "0cef2a030f64ebf28c7ffdb8fa15ce7019b5d003657784208463fd6be0ba3ba5"
+      },
+      "Toronto3D|RandLANet|eef31baad58b7a8c89a4": {
+        "aliases": [
+          "RandLANet|Toronto3D|s42|last"
+        ],
+        "model_state_sha256": "eef31baad58b7a8c89a4b44fca865b8f918505017933222a30de7289a0e23d81"
+      },
+      "ParisLille3D|UGLNetRefiner|8af4750fcd3f2e7ce6aa": {
+        "aliases": [
+          "E1|ParisLille3D|s123|best"
+        ],
+        "model_state_sha256": "8af4750fcd3f2e7ce6aade5ce662606a952a1a0a9b1ad2ce57723162133e72e9"
+      },
+      "ParisLille3D|UGLNetRefiner|42578dc3c4e95f0d852b": {
+        "aliases": [
+          "E1|ParisLille3D|s123|initial",
+          "E2|ParisLille3D|s123|initial"
+        ],
+        "model_state_sha256": "42578dc3c4e95f0d852ba7fec54a1a94dadfda3eec2fb73c238ab5d5f5298362"
+      },
+      "ParisLille3D|UGLNetRefiner|a18cfda32c418ed7326a": {
+        "aliases": [
+          "E1|ParisLille3D|s123|last"
+        ],
+        "model_state_sha256": "a18cfda32c418ed7326a12b0696b28e2d4b299849e638664eb4f32664ae65eb9"
+      },
+      "ParisLille3D|UGLNetRefiner|ce8d50cebf9825826ff4": {
+        "aliases": [
+          "E1|ParisLille3D|s2027|best"
+        ],
+        "model_state_sha256": "ce8d50cebf9825826ff43e3bdc8b49cfdd333a309135bed5b39d7e9b0c70d652"
+      },
+      "ParisLille3D|UGLNetRefiner|88a9f7691ded7d08dae1": {
+        "aliases": [
+          "E1|ParisLille3D|s2027|initial",
+          "E2|ParisLille3D|s2027|initial"
+        ],
+        "model_state_sha256": "88a9f7691ded7d08dae194e8f432b0f6fbda90f569258288423433ab63720a60"
+      },
+      "ParisLille3D|UGLNetRefiner|556ac4c6d5f53933c20c": {
+        "aliases": [
+          "E1|ParisLille3D|s2027|last"
+        ],
+        "model_state_sha256": "556ac4c6d5f53933c20c523581329c5348e3cb42c25d81d35126989a5f0eb640"
+      },
+      "ParisLille3D|UGLNetRefiner|285111de81d034d9d716": {
+        "aliases": [
+          "E1|ParisLille3D|s42|best"
+        ],
+        "model_state_sha256": "285111de81d034d9d7166b45c21077b3ced2273c293e45484abd2cc65c226fce"
+      },
+      "ParisLille3D|UGLNetRefiner|f6e02aa93e8edbf978ae": {
+        "aliases": [
+          "E1|ParisLille3D|s42|initial",
+          "E2|ParisLille3D|s42|initial"
+        ],
+        "model_state_sha256": "f6e02aa93e8edbf978aee32a8d585ec23f2a733d63994354594c914c032a979c"
+      },
+      "ParisLille3D|UGLNetRefiner|57256dbd27cdf6f5fcc2": {
+        "aliases": [
+          "E1|ParisLille3D|s42|last"
+        ],
+        "model_state_sha256": "57256dbd27cdf6f5fcc23157c4919b453064b2610ccac7bec138f461fea1d6ab"
+      },
+      "Toronto3D|UGLNetRefiner|eec1894267733edf7862": {
+        "aliases": [
+          "E1|Toronto3D|s123|best"
+        ],
+        "model_state_sha256": "eec1894267733edf786203c75e2c90742e5ade19dda10e24db24b17a164617c2"
+      },
+      "Toronto3D|UGLNetRefiner|587c4a34f13d81bfd372": {
+        "aliases": [
+          "E1|Toronto3D|s123|initial",
+          "E2|Toronto3D|s123|initial"
+        ],
+        "model_state_sha256": "587c4a34f13d81bfd372fea02dd9f39ff3d3055f4ebe312c2128a9449f99b012"
+      },
+      "Toronto3D|UGLNetRefiner|3e3671022ecc755ab8f1": {
+        "aliases": [
+          "E1|Toronto3D|s123|last"
+        ],
+        "model_state_sha256": "3e3671022ecc755ab8f11a864bf923db8cc699ca6a75daf3508f8389f02aadf9"
+      },
+      "Toronto3D|UGLNetRefiner|8e11b56fb9485378b2bb": {
+        "aliases": [
+          "E1|Toronto3D|s2027|best"
+        ],
+        "model_state_sha256": "8e11b56fb9485378b2bbc05288976a31279876549f3b86ee3cf01933ac458135"
+      },
+      "Toronto3D|UGLNetRefiner|cd396e99eadf1259e061": {
+        "aliases": [
+          "E1|Toronto3D|s2027|initial",
+          "E2|Toronto3D|s2027|initial"
+        ],
+        "model_state_sha256": "cd396e99eadf1259e061d39c4bf748ed7f745eebe250959d9dd667a8ce4e4ad7"
+      },
+      "Toronto3D|UGLNetRefiner|1cfee6b9eef7be980aa4": {
+        "aliases": [
+          "E1|Toronto3D|s2027|last"
+        ],
+        "model_state_sha256": "1cfee6b9eef7be980aa4f0aae83fac54ce76e92df9728ef99b9a5974ca08f500"
+      },
+      "Toronto3D|UGLNetRefiner|37b4c8156a4decf76b93": {
+        "aliases": [
+          "E1|Toronto3D|s42|best"
+        ],
+        "model_state_sha256": "37b4c8156a4decf76b9325ce5abbd77a45fb052f89ae25456809b801a6584e81"
+      },
+      "Toronto3D|UGLNetRefiner|9c62c3d3234a92ebb8a7": {
+        "aliases": [
+          "E1|Toronto3D|s42|initial",
+          "E2|Toronto3D|s42|initial"
+        ],
+        "model_state_sha256": "9c62c3d3234a92ebb8a7cf2fe9f738904fd47237156e3dd8d34eb96a2518a538"
+      },
+      "Toronto3D|UGLNetRefiner|54380ea4d8742f348a7f": {
+        "aliases": [
+          "E1|Toronto3D|s42|last"
+        ],
+        "model_state_sha256": "54380ea4d8742f348a7f534d0acd7096db80d623772112cd3f7528e1fbebfaa5"
+      },
+      "ParisLille3D|UGLNetRefiner|3b9ffeb7f216cda0b66b": {
+        "aliases": [
+          "E2|ParisLille3D|s123|best"
+        ],
+        "model_state_sha256": "3b9ffeb7f216cda0b66b3f4f46f33c6a73a2b0b0d4f682f508378bae8d6a333c"
+      },
+      "ParisLille3D|UGLNetRefiner|7e2f36263e82fd235626": {
+        "aliases": [
+          "E2|ParisLille3D|s123|last"
+        ],
+        "model_state_sha256": "7e2f36263e82fd2356266e852a5a0ab44597e2977a280d3f67359d2f18b2876a"
+      },
+      "ParisLille3D|UGLNetRefiner|325079e7942ae3e2643d": {
+        "aliases": [
+          "E2|ParisLille3D|s2027|best"
+        ],
+        "model_state_sha256": "325079e7942ae3e2643dcf3213382ed928e9e45780133c048771b43fc560c282"
+      },
+      "ParisLille3D|UGLNetRefiner|a7a640d3a171c2e76533": {
+        "aliases": [
+          "E2|ParisLille3D|s2027|last"
+        ],
+        "model_state_sha256": "a7a640d3a171c2e765336b1b609ee20b5363be38fa26d35614cca45bacdb278d"
+      },
+      "ParisLille3D|UGLNetRefiner|d21b24e2bd14013d02b5": {
+        "aliases": [
+          "E2|ParisLille3D|s42|best"
+        ],
+        "model_state_sha256": "d21b24e2bd14013d02b59e829ebf48193b36771889fb56cde75ef39362e651af"
+      },
+      "ParisLille3D|UGLNetRefiner|c27f4c6a77b09277828f": {
+        "aliases": [
+          "E2|ParisLille3D|s42|last"
+        ],
+        "model_state_sha256": "c27f4c6a77b09277828ffc105119ec87a2533f47377e23f9bbe2127b2f9950d7"
+      },
+      "Toronto3D|UGLNetRefiner|e6d47e0878abd91d6bff": {
+        "aliases": [
+          "E2|Toronto3D|s123|best"
+        ],
+        "model_state_sha256": "e6d47e0878abd91d6bff622b21450989a9e6830e98c0d3a0759e631d7884fa33"
+      },
+      "Toronto3D|UGLNetRefiner|251bffb6dcdedccd9edc": {
+        "aliases": [
+          "E2|Toronto3D|s123|last"
+        ],
+        "model_state_sha256": "251bffb6dcdedccd9edc7f198abf1e3a90c4ea6f9b1fddd3b34c9203c13031c6"
+      },
+      "Toronto3D|UGLNetRefiner|626c736366fb70be232a": {
+        "aliases": [
+          "E2|Toronto3D|s2027|best"
+        ],
+        "model_state_sha256": "626c736366fb70be232a7d84f47b1e4fe13de412c4cc1f887f0357d423f56aaf"
+      },
+      "Toronto3D|UGLNetRefiner|da7941b36d95646b4ad9": {
+        "aliases": [
+          "E2|Toronto3D|s2027|last"
+        ],
+        "model_state_sha256": "da7941b36d95646b4ad999a2c51fb92648dfb1b7d27c2daa92ff82983191abf3"
+      },
+      "Toronto3D|UGLNetRefiner|b15fe8b81d8e0197017b": {
+        "aliases": [
+          "E2|Toronto3D|s42|best"
+        ],
+        "model_state_sha256": "b15fe8b81d8e0197017be7d62fc03dcbca6c4d02fd471305cb37bc5f688f2cdd"
+      },
+      "Toronto3D|UGLNetRefiner|e7cc8ccc57c4a211740f": {
+        "aliases": [
+          "E2|Toronto3D|s42|last"
+        ],
+        "model_state_sha256": "e7cc8ccc57c4a211740fdd4a2a2122dce4fe5601bf9774877058f7bf8a8ba9e7"
+      },
+      "ParisLille3D|UGLNetRefiner|b01f1b1289d77d36eed0": {
+        "aliases": [
+          "E2_CrossFit|ParisLille3D|s42|best"
+        ],
+        "model_state_sha256": "b01f1b1289d77d36eed0dec5b8251ab395822c87531f4c8129107204d3eda54c"
+      },
+      "ParisLille3D|UGLNetRefiner|51bdec3d4aaf367e713a": {
+        "aliases": [
+          "E2_CrossFit|ParisLille3D|s42|last",
+          "E2_CrossFit|ParisLille3D|s42|final_budget"
+        ],
+        "model_state_sha256": "51bdec3d4aaf367e713a58ed243a010612ff58eeafa171546547a2b88bec7e6e"
+      },
+      "ParisLille3D|UGLNetRefiner|043b62a6f3fe556b8654": {
+        "aliases": [
+          "E2_CrossFit|ParisLille3D|s42|initial"
+        ],
+        "model_state_sha256": "043b62a6f3fe556b8654fbb1a6bab7f3fe88084ef0dace943435dcd2574b5af6"
+      },
+      "Toronto3D|UGLNetRefiner|44d25f691a24b7ba6602": {
+        "aliases": [
+          "E2_CrossFit|Toronto3D|s42|best"
+        ],
+        "model_state_sha256": "44d25f691a24b7ba660236fb72785b0296022c29e43692b73f83e8d5f19ed5d8"
+      },
+      "Toronto3D|UGLNetRefiner|5a990f74bb2888aafb5a": {
+        "aliases": [
+          "E2_CrossFit|Toronto3D|s42|last",
+          "E2_CrossFit|Toronto3D|s42|final_budget"
+        ],
+        "model_state_sha256": "5a990f74bb2888aafb5aae77526897ea3c6d48dbf6d5639fdd7df9f6123b96b2"
+      },
+      "Toronto3D|UGLNetRefiner|f5cd6dba50de8f27fb78": {
+        "aliases": [
+          "E2_CrossFit|Toronto3D|s42|initial"
+        ],
+        "model_state_sha256": "f5cd6dba50de8f27fb78a8011077f1fcc72b96656bc02fec1434169fc0a54d4d"
+      },
+      "ParisLille3D|CPARRefiner|30b0256ae227d3991d4c": {
+        "aliases": [
+          "E3_CPAR|ParisLille3D|s123|best"
+        ],
+        "model_state_sha256": "30b0256ae227d3991d4cb8e8217e03626c2b27af1ae9aff5c466bc2a2fbb687a"
+      },
+      "ParisLille3D|CPARRefiner|4d705dc245227a1cb5a2": {
+        "aliases": [
+          "E3_CPAR|ParisLille3D|s123|initial"
+        ],
+        "model_state_sha256": "4d705dc245227a1cb5a203bfc4ea14201fecda767038e5ef5728972bc6337738"
+      },
+      "ParisLille3D|CPARRefiner|24dfef849d69eaae3563": {
+        "aliases": [
+          "E3_CPAR|ParisLille3D|s123|last"
+        ],
+        "model_state_sha256": "24dfef849d69eaae356319f046306d3282cfad4385c8c1425cebc3ba9cac892f"
+      },
+      "ParisLille3D|CPARRefiner|09b08ca3a19b295831c6": {
+        "aliases": [
+          "E3_CPAR|ParisLille3D|s2027|best"
+        ],
+        "model_state_sha256": "09b08ca3a19b295831c67c7430200af54bfe21c489d30ffcb36b3c39c6034f8b"
+      },
+      "ParisLille3D|CPARRefiner|072a07c849015337debe": {
+        "aliases": [
+          "E3_CPAR|ParisLille3D|s2027|initial"
+        ],
+        "model_state_sha256": "072a07c849015337debe0af9c7c1bbf9f3a58238c30efb6a59dda5a681999799"
+      },
+      "ParisLille3D|CPARRefiner|c95607f9758f3f205c00": {
+        "aliases": [
+          "E3_CPAR|ParisLille3D|s2027|last"
+        ],
+        "model_state_sha256": "c95607f9758f3f205c00a75bab151fb40a04c0826b63660e0b8d84eb2e8dc88a"
+      },
+      "ParisLille3D|CPARRefiner|b446be943bc243a1faa5": {
+        "aliases": [
+          "E3_CPAR|ParisLille3D|s42|best"
+        ],
+        "model_state_sha256": "b446be943bc243a1faa58b8fe2797e784193e746dbdb4a2bceccfe629447e7ae"
+      },
+      "ParisLille3D|CPARRefiner|58a4ba68f58624193149": {
+        "aliases": [
+          "E3_CPAR|ParisLille3D|s42|initial"
+        ],
+        "model_state_sha256": "58a4ba68f586241931499a2e45a2ca81a4d3df1beda03473816a40137aab28e2"
+      },
+      "ParisLille3D|CPARRefiner|5c8acf302c45b0b78bda": {
+        "aliases": [
+          "E3_CPAR|ParisLille3D|s42|last"
+        ],
+        "model_state_sha256": "5c8acf302c45b0b78bdaec8d7c9c6f82e8a6fba7651229b34fdc0a1529f9f72d"
+      },
+      "Toronto3D|CPARRefiner|ae60a5f7a6fe3e5cfc44": {
+        "aliases": [
+          "E3_CPAR|Toronto3D|s123|best"
+        ],
+        "model_state_sha256": "ae60a5f7a6fe3e5cfc4457878084ea2ee855f59174967001593bf957dbc99ff0"
+      },
+      "Toronto3D|CPARRefiner|547ba3f54b582a964623": {
+        "aliases": [
+          "E3_CPAR|Toronto3D|s123|initial"
+        ],
+        "model_state_sha256": "547ba3f54b582a964623d09faa4da4c031d5dcd8dda4a324a066209824e1f9f8"
+      },
+      "Toronto3D|CPARRefiner|23f5602cc597f2416582": {
+        "aliases": [
+          "E3_CPAR|Toronto3D|s123|last"
+        ],
+        "model_state_sha256": "23f5602cc597f241658273d6622304bf142b6cba9ff69bb39ba42d709c282c27"
+      },
+      "Toronto3D|CPARRefiner|e5ea81e62735db7228fd": {
+        "aliases": [
+          "E3_CPAR|Toronto3D|s2027|best"
+        ],
+        "model_state_sha256": "e5ea81e62735db7228fd32bdad10f52054d030317319da6174b8dd4b1aacd469"
+      },
+      "Toronto3D|CPARRefiner|c228799533694329729b": {
+        "aliases": [
+          "E3_CPAR|Toronto3D|s2027|initial"
+        ],
+        "model_state_sha256": "c228799533694329729b232126e63ef72179b670a525d4444f1331bd632d4e43"
+      },
+      "Toronto3D|CPARRefiner|b6abfe45c0dd96d6bec4": {
+        "aliases": [
+          "E3_CPAR|Toronto3D|s2027|last"
+        ],
+        "model_state_sha256": "b6abfe45c0dd96d6bec433d673a484de77718be02d530fe17edc0e2eef630b26"
+      },
+      "Toronto3D|CPARRefiner|d02918c495ff32962401": {
+        "aliases": [
+          "E3_CPAR|Toronto3D|s42|best"
+        ],
+        "model_state_sha256": "d02918c495ff32962401714c477c4b55e5fedbff0f99fc1307381468d03a7924"
+      },
+      "Toronto3D|CPARRefiner|d0a4d2818be0d6f6e7b9": {
+        "aliases": [
+          "E3_CPAR|Toronto3D|s42|initial"
+        ],
+        "model_state_sha256": "d0a4d2818be0d6f6e7b9a3682dde04b956cbe3751e625d8b21cad4a245bddb96"
+      },
+      "Toronto3D|CPARRefiner|10f09b488b09dd81572e": {
+        "aliases": [
+          "E3_CPAR|Toronto3D|s42|last"
+        ],
+        "model_state_sha256": "10f09b488b09dd81572eac355597eb1381ba89b6c9c1caab6ad7cbd107b98199"
+      },
+      "ParisLille3D|CPARRefiner|86e9b3e9009f0d9fa29c": {
+        "aliases": [
+          "E4_LG_CPAR|ParisLille3D|s123|best"
+        ],
+        "model_state_sha256": "86e9b3e9009f0d9fa29c6a95de01d56037ecf722ec330191f4d64b2c64bff6e9"
+      },
+      "ParisLille3D|CPARRefiner|a3c8e8f5afe73b5880fd": {
+        "aliases": [
+          "E4_LG_CPAR|ParisLille3D|s123|initial"
+        ],
+        "model_state_sha256": "a3c8e8f5afe73b5880fd4df23dd3125d9759db69f36034195d255388f6837284"
+      },
+      "ParisLille3D|CPARRefiner|b1be7efcdb154cae165c": {
+        "aliases": [
+          "E4_LG_CPAR|ParisLille3D|s123|last"
+        ],
+        "model_state_sha256": "b1be7efcdb154cae165c4bed97111aa65056c89d09a865c466ebd6ebe209bb64"
+      },
+      "ParisLille3D|CPARRefiner|db7cb9f77aca73379beb": {
+        "aliases": [
+          "E4_LG_CPAR|ParisLille3D|s2027|best"
+        ],
+        "model_state_sha256": "db7cb9f77aca73379beb70d235574372d2ba622783003e4e397f05eab8dcbf0c"
+      },
+      "ParisLille3D|CPARRefiner|e3cc5b5f0b50d86fef8f": {
+        "aliases": [
+          "E4_LG_CPAR|ParisLille3D|s2027|initial"
+        ],
+        "model_state_sha256": "e3cc5b5f0b50d86fef8fa19d75b789d5c3d7e0b8b58ce47ab682d3535b88b612"
+      },
+      "ParisLille3D|CPARRefiner|eac259bb8e42a651a933": {
+        "aliases": [
+          "E4_LG_CPAR|ParisLille3D|s2027|last"
+        ],
+        "model_state_sha256": "eac259bb8e42a651a93316c6ff9c258e66c798ddcfd70fff28288a135f7ec784"
+      },
+      "ParisLille3D|CPARRefiner|8cd59e28fefebb2ae5e8": {
+        "aliases": [
+          "E4_LG_CPAR|ParisLille3D|s42|best"
+        ],
+        "model_state_sha256": "8cd59e28fefebb2ae5e8262ab7d672d888057af7fc913c9bb5a963909f4835c1"
+      },
+      "ParisLille3D|CPARRefiner|132fb76ae5263fcc71c1": {
+        "aliases": [
+          "E4_LG_CPAR|ParisLille3D|s42|initial"
+        ],
+        "model_state_sha256": "132fb76ae5263fcc71c156c81294e5e5f74845a954b71642afd1887674c59875"
+      },
+      "ParisLille3D|CPARRefiner|9905abfcd0911e4b5829": {
+        "aliases": [
+          "E4_LG_CPAR|ParisLille3D|s42|last"
+        ],
+        "model_state_sha256": "9905abfcd0911e4b58296e5adc97716be95a2ec23420bbe0821423d40660bf34"
+      },
+      "Toronto3D|CPARRefiner|e4025cd51fae12db1d14": {
+        "aliases": [
+          "E4_LG_CPAR|Toronto3D|s123|best"
+        ],
+        "model_state_sha256": "e4025cd51fae12db1d148d3653016d873e4f67fe7432630e6aa5554b6ab4034d"
+      },
+      "Toronto3D|CPARRefiner|30758e53cfe029eb8070": {
+        "aliases": [
+          "E4_LG_CPAR|Toronto3D|s123|initial"
+        ],
+        "model_state_sha256": "30758e53cfe029eb80703c044040ffbc169b0b8a49818705007a8e806cfa26f6"
+      },
+      "Toronto3D|CPARRefiner|52f04d08d56071d2400c": {
+        "aliases": [
+          "E4_LG_CPAR|Toronto3D|s123|last"
+        ],
+        "model_state_sha256": "52f04d08d56071d2400c2b59ca622d40326c0523abc2fabd2a7df2907a3d79f9"
+      },
+      "Toronto3D|CPARRefiner|4d3fd68276618b0473f3": {
+        "aliases": [
+          "E4_LG_CPAR|Toronto3D|s2027|best"
+        ],
+        "model_state_sha256": "4d3fd68276618b0473f337dab3805f1e2fc870384b8941917b1885a776b1f9f2"
+      },
+      "Toronto3D|CPARRefiner|12c4ad6efe30e10f2e6d": {
+        "aliases": [
+          "E4_LG_CPAR|Toronto3D|s2027|initial"
+        ],
+        "model_state_sha256": "12c4ad6efe30e10f2e6dd255955a190654ec838b2108ba679fd0b6f1f590a927"
+      },
+      "Toronto3D|CPARRefiner|8906fbb263510b52aed6": {
+        "aliases": [
+          "E4_LG_CPAR|Toronto3D|s2027|last"
+        ],
+        "model_state_sha256": "8906fbb263510b52aed68cf696ee1d2d1eaa8ffd7b24322e09fe84c2b86ef939"
+      },
+      "Toronto3D|CPARRefiner|f0e8ca4fc9fade660814": {
+        "aliases": [
+          "E4_LG_CPAR|Toronto3D|s42|best"
+        ],
+        "model_state_sha256": "f0e8ca4fc9fade660814b307ed1d548e16bcc99f12b276fd12d963a5c7e228b0"
+      },
+      "Toronto3D|CPARRefiner|f16f203dedd2641b0e70": {
+        "aliases": [
+          "E4_LG_CPAR|Toronto3D|s42|initial"
+        ],
+        "model_state_sha256": "f16f203dedd2641b0e70bb523fc6689a3ffe45336999ab9edf21b69ed3911e74"
+      },
+      "Toronto3D|CPARRefiner|57d22ab69cd3021bf5ca": {
+        "aliases": [
+          "E4_LG_CPAR|Toronto3D|s42|last"
+        ],
+        "model_state_sha256": "57d22ab69cd3021bf5ca411e3604e0ab68b5ad5231565047a20b9b53e8e1c2e8"
+      },
+      "ParisLille3D|CPARRefiner|fad80770d88363a6530b": {
+        "aliases": [
+          "E4_Rule|ParisLille3D|s123|best"
+        ],
+        "model_state_sha256": "fad80770d88363a6530bc690c0c37dd4171488c8e7bd35ff77a2e69396d40ae4"
+      },
+      "ParisLille3D|CPARRefiner|0376bab5d7a74bede84e": {
+        "aliases": [
+          "E4_Rule|ParisLille3D|s123|initial"
+        ],
+        "model_state_sha256": "0376bab5d7a74bede84e6f69850f415d515cab425d587437cdfa8260e602890c"
+      },
+      "ParisLille3D|CPARRefiner|807e61cd376a7709a484": {
+        "aliases": [
+          "E4_Rule|ParisLille3D|s123|last"
+        ],
+        "model_state_sha256": "807e61cd376a7709a484fb7577f983d3676ead29a357d7b1281853f214fcbbd6"
+      },
+      "ParisLille3D|CPARRefiner|96e76688fd905bed484c": {
+        "aliases": [
+          "E4_Rule|ParisLille3D|s2027|best"
+        ],
+        "model_state_sha256": "96e76688fd905bed484c3bb6b81961e57b86c244fc710184acee97a2aff111f6"
+      },
+      "ParisLille3D|CPARRefiner|4c45aaf468ebb4b0165d": {
+        "aliases": [
+          "E4_Rule|ParisLille3D|s2027|initial"
+        ],
+        "model_state_sha256": "4c45aaf468ebb4b0165decf9df4098aa72ce647c54079623d8b7d3587d94fffc"
+      },
+      "ParisLille3D|CPARRefiner|2f602cc7cfee6c8bb95e": {
+        "aliases": [
+          "E4_Rule|ParisLille3D|s2027|last"
+        ],
+        "model_state_sha256": "2f602cc7cfee6c8bb95eaed1854c2a852007332d541391a4a9da0aa603f3f50e"
+      },
+      "ParisLille3D|CPARRefiner|a17dfdfe56e4693c5e43": {
+        "aliases": [
+          "E4_Rule|ParisLille3D|s42|best"
+        ],
+        "model_state_sha256": "a17dfdfe56e4693c5e43bbbc090c3ce3c4a8996a3ceac8ac4b91489c9084c1bc"
+      },
+      "ParisLille3D|CPARRefiner|eb6515cfa0cc23c7ed4e": {
+        "aliases": [
+          "E4_Rule|ParisLille3D|s42|initial"
+        ],
+        "model_state_sha256": "eb6515cfa0cc23c7ed4e863a08aeef5c669c82897ee395a202207fba0a133a6c"
+      },
+      "ParisLille3D|CPARRefiner|9cd068ec019663c71783": {
+        "aliases": [
+          "E4_Rule|ParisLille3D|s42|last"
+        ],
+        "model_state_sha256": "9cd068ec019663c71783c38374b3110b59b83b3b9842bdbc7d645a7351d84798"
+      },
+      "Toronto3D|CPARRefiner|5a0179a772e5411001bd": {
+        "aliases": [
+          "E4_Rule|Toronto3D|s123|best"
+        ],
+        "model_state_sha256": "5a0179a772e5411001bd634cc3a5b177f209fd6af0c5e50429b43463983347d5"
+      },
+      "Toronto3D|CPARRefiner|e3461e9135638bb3dd67": {
+        "aliases": [
+          "E4_Rule|Toronto3D|s123|initial"
+        ],
+        "model_state_sha256": "e3461e9135638bb3dd6786432c7052d1ebf40fb0d8f5fc163ab8bc9bdad53594"
+      },
+      "Toronto3D|CPARRefiner|95acb44d6436c140d4d3": {
+        "aliases": [
+          "E4_Rule|Toronto3D|s123|last"
+        ],
+        "model_state_sha256": "95acb44d6436c140d4d353f9859b0367280e698c8aa9f4532f8cd4665cafc367"
+      },
+      "Toronto3D|CPARRefiner|6ed0d273de69963f8604": {
+        "aliases": [
+          "E4_Rule|Toronto3D|s2027|best"
+        ],
+        "model_state_sha256": "6ed0d273de69963f860428e5ded0b7fd0d45002886deb1489cfb7b40c06201b4"
+      },
+      "Toronto3D|CPARRefiner|cbba682aebfbe41f25c6": {
+        "aliases": [
+          "E4_Rule|Toronto3D|s2027|initial"
+        ],
+        "model_state_sha256": "cbba682aebfbe41f25c67c88122bb6371abe68d2fdc4f19f55eefec324863b14"
+      },
+      "Toronto3D|CPARRefiner|8030551556b571e4893b": {
+        "aliases": [
+          "E4_Rule|Toronto3D|s2027|last"
+        ],
+        "model_state_sha256": "8030551556b571e4893b343e764d418238f43587c652f7231f5fb3fe00d840cf"
+      },
+      "Toronto3D|CPARRefiner|9b8ed4691139d9f954b0": {
+        "aliases": [
+          "E4_Rule|Toronto3D|s42|best"
+        ],
+        "model_state_sha256": "9b8ed4691139d9f954b06a6a40cf37005be792f640d55fe5a4a432e95df06beb"
+      },
+      "Toronto3D|CPARRefiner|d2011f3ff927f7ae21da": {
+        "aliases": [
+          "E4_Rule|Toronto3D|s42|initial"
+        ],
+        "model_state_sha256": "d2011f3ff927f7ae21da5ea0f7cacfc1463e5db1699262616b3a9c6fcc575d75"
+      },
+      "Toronto3D|CPARRefiner|8e0014d3308420a88588": {
+        "aliases": [
+          "E4_Rule|Toronto3D|s42|last"
+        ],
+        "model_state_sha256": "8e0014d3308420a885889a7fd9bbfe046db58870d1b9c5712423482a000ecaab"
+      },
+      "ParisLille3D|DynamicCPARRefiner|9d4ebed137dc3b3e5a37": {
+        "aliases": [
+          "E5_Dynamic|ParisLille3D|s123|best",
+          "E5_Dynamic|ParisLille3D|s123|best_upto_e050",
+          "E5_Dynamic|ParisLille3D|s123|best_upto_e100"
+        ],
+        "model_state_sha256": "9d4ebed137dc3b3e5a3769f05546c74ce40186f374d992b25d8abc694216acc7"
+      },
+      "ParisLille3D|DynamicCPARRefiner|a4368a7df618b7100647": {
+        "aliases": [
+          "E5_Dynamic|ParisLille3D|s123|last",
+          "E5_Dynamic|ParisLille3D|s123|epoch050"
+        ],
+        "model_state_sha256": "a4368a7df618b710064723efcbfe0528afcb9d80699319627908cd5999dad36c"
+      },
+      "ParisLille3D|DynamicCPARRefiner|b0472e26eab9d592b723": {
+        "aliases": [
+          "E5_Dynamic|ParisLille3D|s123|initial"
+        ],
+        "model_state_sha256": "b0472e26eab9d592b72310b5bd9dfa96f7a7551f43e5edddb28ff30032814934"
+      },
+      "ParisLille3D|DynamicCPARRefiner|e0f21969a1c12a198187": {
+        "aliases": [
+          "E5_Dynamic|ParisLille3D|s2027|best",
+          "E5_Dynamic|ParisLille3D|s2027|best_upto_e050",
+          "E5_Dynamic|ParisLille3D|s2027|best_upto_e100"
+        ],
+        "model_state_sha256": "e0f21969a1c12a198187b3084beeb1a84ab870e14f8588b462494d01d832bd41"
+      },
+      "ParisLille3D|DynamicCPARRefiner|980fe4a07be19a544dcd": {
+        "aliases": [
+          "E5_Dynamic|ParisLille3D|s2027|last",
+          "E5_Dynamic|ParisLille3D|s2027|epoch050"
+        ],
+        "model_state_sha256": "980fe4a07be19a544dcd6d2dcc5ee3f7e356774a86d303552049526b2e452102"
+      },
+      "ParisLille3D|DynamicCPARRefiner|7eb84e98fad71db1933c": {
+        "aliases": [
+          "E5_Dynamic|ParisLille3D|s2027|initial"
+        ],
+        "model_state_sha256": "7eb84e98fad71db1933c568434b2cee58e237862100982d5efa19d121540e3ec"
+      },
+      "ParisLille3D|DynamicCPARRefiner|b3d1ed1cd3fd93bee223": {
+        "aliases": [
+          "E5_Dynamic|ParisLille3D|s42|best",
+          "E5_Dynamic|ParisLille3D|s42|best_upto_e050",
+          "E5_Dynamic|ParisLille3D|s42|best_upto_e100"
+        ],
+        "model_state_sha256": "b3d1ed1cd3fd93bee2232767f9c1cc0f0319ad41d5863d5ff28219911b25d01f"
+      },
+      "ParisLille3D|DynamicCPARRefiner|3cf761d993abcd0c702e": {
+        "aliases": [
+          "E5_Dynamic|ParisLille3D|s42|last",
+          "E5_Dynamic|ParisLille3D|s42|epoch050"
+        ],
+        "model_state_sha256": "3cf761d993abcd0c702eee0d942480535c0d49f817af4079d04b45f48601e40a"
+      },
+      "ParisLille3D|DynamicCPARRefiner|425bd53f6255bdfc85b1": {
+        "aliases": [
+          "E5_Dynamic|ParisLille3D|s42|initial"
+        ],
+        "model_state_sha256": "425bd53f6255bdfc85b111646c7af823322fd0f338bb8f7b6ac19d22e19d0e8a"
+      },
+      "Toronto3D|DynamicCPARRefiner|391528919d13a17f6389": {
+        "aliases": [
+          "E5_Dynamic|Toronto3D|s123|best",
+          "E5_Dynamic|Toronto3D|s123|best_upto_e050",
+          "E5_Dynamic|Toronto3D|s123|best_upto_e100"
+        ],
+        "model_state_sha256": "391528919d13a17f638903cc7642d9088dacf0c28a6b74a2e187ca7b0490bd81"
+      },
+      "Toronto3D|DynamicCPARRefiner|2e5a7f0c7b452ca091c3": {
+        "aliases": [
+          "E5_Dynamic|Toronto3D|s123|last",
+          "E5_Dynamic|Toronto3D|s123|epoch050"
+        ],
+        "model_state_sha256": "2e5a7f0c7b452ca091c3dc306411b480cf5416e80f6a2db9b8dea5d38b4ef836"
+      },
+      "Toronto3D|DynamicCPARRefiner|51359570fb5d66990cd9": {
+        "aliases": [
+          "E5_Dynamic|Toronto3D|s123|initial"
+        ],
+        "model_state_sha256": "51359570fb5d66990cd9a3b1173381c40ca527a268f51383e02a56d778c97fca"
+      },
+      "Toronto3D|DynamicCPARRefiner|3625c6a229c1d52e6d82": {
+        "aliases": [
+          "E5_Dynamic|Toronto3D|s2027|best",
+          "E5_Dynamic|Toronto3D|s2027|best_upto_e050",
+          "E5_Dynamic|Toronto3D|s2027|best_upto_e100"
+        ],
+        "model_state_sha256": "3625c6a229c1d52e6d820fa91302e4485c18f8e24d5e2e7f0075e128749bdeee"
+      },
+      "Toronto3D|DynamicCPARRefiner|045056777241ea71cc5f": {
+        "aliases": [
+          "E5_Dynamic|Toronto3D|s2027|last",
+          "E5_Dynamic|Toronto3D|s2027|epoch050"
+        ],
+        "model_state_sha256": "045056777241ea71cc5ffea3184cc6c43ea546e19fe5faeaf2325474eb2a2964"
+      },
+      "Toronto3D|DynamicCPARRefiner|3687e6a95de9ac7efd91": {
+        "aliases": [
+          "E5_Dynamic|Toronto3D|s2027|initial"
+        ],
+        "model_state_sha256": "3687e6a95de9ac7efd91e7343c8c532cc4e5331f1c026d5b3903f90267708800"
+      },
+      "Toronto3D|DynamicCPARRefiner|8bad22f3d80d05704a34": {
+        "aliases": [
+          "E5_Dynamic|Toronto3D|s42|best",
+          "E5_Dynamic|Toronto3D|s42|best_upto_e050",
+          "E5_Dynamic|Toronto3D|s42|best_upto_e100"
+        ],
+        "model_state_sha256": "8bad22f3d80d05704a34e0c390a75a36382ae163d54b58326c1e92d4fd483adb"
+      },
+      "Toronto3D|DynamicCPARRefiner|abab5715e2f00bab27e4": {
+        "aliases": [
+          "E5_Dynamic|Toronto3D|s42|last",
+          "E5_Dynamic|Toronto3D|s42|epoch050"
+        ],
+        "model_state_sha256": "abab5715e2f00bab27e4b00f2cc85b1a6aef3cb5475fb2b59cab2b4ae28f47a7"
+      },
+      "Toronto3D|DynamicCPARRefiner|5721b6d0a37c7ae1533c": {
+        "aliases": [
+          "E5_Dynamic|Toronto3D|s42|initial"
+        ],
+        "model_state_sha256": "5721b6d0a37c7ae1533cb472f5b9bff69da5531d2c81a503b36da1778ce7e58e"
+      },
+      "ParisLille3D|DynamicCPARRefiner|4a040030c9e1775d5ede": {
+        "aliases": [
+          "E6_Dynamic_LG|ParisLille3D|s123|best",
+          "E6_Dynamic_LG|ParisLille3D|s123|best_upto_e050",
+          "E6_Dynamic_LG|ParisLille3D|s123|best_upto_e100"
+        ],
+        "model_state_sha256": "4a040030c9e1775d5edec1aac2be22e71d7c9b38ae6267b8f8eefcc93866e369"
+      },
+      "ParisLille3D|DynamicCPARRefiner|69b7b63fc0ab6664a5b5": {
+        "aliases": [
+          "E6_Dynamic_LG|ParisLille3D|s123|last",
+          "E6_Dynamic_LG|ParisLille3D|s123|epoch050"
+        ],
+        "model_state_sha256": "69b7b63fc0ab6664a5b545f1219970a548b62eee5ab7a6c56746bb92d9b449aa"
+      },
+      "ParisLille3D|DynamicCPARRefiner|a84da7653055fc3d281c": {
+        "aliases": [
+          "E6_Dynamic_LG|ParisLille3D|s123|initial"
+        ],
+        "model_state_sha256": "a84da7653055fc3d281cc4ca7b680e332dc6e8c01f0d4a2490eb35760f1796f3"
+      },
+      "ParisLille3D|DynamicCPARRefiner|981252410c4de329a62a": {
+        "aliases": [
+          "E6_Dynamic_LG|ParisLille3D|s2027|best",
+          "E6_Dynamic_LG|ParisLille3D|s2027|best_upto_e050",
+          "E6_Dynamic_LG|ParisLille3D|s2027|best_upto_e100"
+        ],
+        "model_state_sha256": "981252410c4de329a62a33edb49e4e920d46d09d7d3326e1ecda530db0465941"
+      },
+      "ParisLille3D|DynamicCPARRefiner|8451a9ceb18de381deae": {
+        "aliases": [
+          "E6_Dynamic_LG|ParisLille3D|s2027|last",
+          "E6_Dynamic_LG|ParisLille3D|s2027|epoch050"
+        ],
+        "model_state_sha256": "8451a9ceb18de381deaef9963aa8d0dc4618abfc58de667a427683741c3e0ae1"
+      },
+      "ParisLille3D|DynamicCPARRefiner|a964ba44628ee4b5cd77": {
+        "aliases": [
+          "E6_Dynamic_LG|ParisLille3D|s2027|initial"
+        ],
+        "model_state_sha256": "a964ba44628ee4b5cd774d5b0dbcc579f8e2f7002971dcfba07425bca56c878b"
+      },
+      "ParisLille3D|DynamicCPARRefiner|63fdf78b17c8c457b89a": {
+        "aliases": [
+          "E6_Dynamic_LG|ParisLille3D|s42|best",
+          "E6_Dynamic_LG|ParisLille3D|s42|best_upto_e050",
+          "E6_Dynamic_LG|ParisLille3D|s42|best_upto_e100"
+        ],
+        "model_state_sha256": "63fdf78b17c8c457b89a5dbdef5b9a05fe6ab9a576e6d6e6f40f04f343524b16"
+      },
+      "ParisLille3D|DynamicCPARRefiner|3d9c4eb32d63bbfb1606": {
+        "aliases": [
+          "E6_Dynamic_LG|ParisLille3D|s42|last",
+          "E6_Dynamic_LG|ParisLille3D|s42|epoch050"
+        ],
+        "model_state_sha256": "3d9c4eb32d63bbfb160690d98ea10182b5e128dbc08851876ca1ab47e3c2a54e"
+      },
+      "ParisLille3D|DynamicCPARRefiner|a90d114af5410f8baf1b": {
+        "aliases": [
+          "E6_Dynamic_LG|ParisLille3D|s42|initial"
+        ],
+        "model_state_sha256": "a90d114af5410f8baf1b5aee2300caa871e23a0134e7a3bc3ad81d42c99de318"
+      },
+      "Toronto3D|DynamicCPARRefiner|170c50e1fabc51d4de95": {
+        "aliases": [
+          "E6_Dynamic_LG|Toronto3D|s123|best",
+          "E6_Dynamic_LG|Toronto3D|s123|best_upto_e050",
+          "E6_Dynamic_LG|Toronto3D|s123|best_upto_e100"
+        ],
+        "model_state_sha256": "170c50e1fabc51d4de95d8dfce0a0b82c1f35dee96bcba2659eb6575d8cb9ccc"
+      },
+      "Toronto3D|DynamicCPARRefiner|ba7e16a32048378f5419": {
+        "aliases": [
+          "E6_Dynamic_LG|Toronto3D|s123|last",
+          "E6_Dynamic_LG|Toronto3D|s123|epoch050"
+        ],
+        "model_state_sha256": "ba7e16a32048378f5419c5165a152460b0f9d662bc1275343613c22b91df3fc2"
+      },
+      "Toronto3D|DynamicCPARRefiner|69e7c9efa0c01766c3ff": {
+        "aliases": [
+          "E6_Dynamic_LG|Toronto3D|s123|initial"
+        ],
+        "model_state_sha256": "69e7c9efa0c01766c3ff42c329462c661ea8a562860a4dcb284bed49a901e26b"
+      },
+      "Toronto3D|DynamicCPARRefiner|9969df8941cdb402b5c7": {
+        "aliases": [
+          "E6_Dynamic_LG|Toronto3D|s2027|best",
+          "E6_Dynamic_LG|Toronto3D|s2027|best_upto_e050",
+          "E6_Dynamic_LG|Toronto3D|s2027|best_upto_e100"
+        ],
+        "model_state_sha256": "9969df8941cdb402b5c79841f0341e6f8f94dfd5c23e743a527d5f3c299724e5"
+      },
+      "Toronto3D|DynamicCPARRefiner|87e6dc0a9624877dfc64": {
+        "aliases": [
+          "E6_Dynamic_LG|Toronto3D|s2027|last",
+          "E6_Dynamic_LG|Toronto3D|s2027|epoch050"
+        ],
+        "model_state_sha256": "87e6dc0a9624877dfc6474c7ad965f70ad132d5dd8f946ee6078bec4cf6b79f5"
+      },
+      "Toronto3D|DynamicCPARRefiner|8af8ec90a54c9f792d47": {
+        "aliases": [
+          "E6_Dynamic_LG|Toronto3D|s2027|initial"
+        ],
+        "model_state_sha256": "8af8ec90a54c9f792d47355c91855e50906f3625d5c7057c5b620920339dc91f"
+      },
+      "Toronto3D|DynamicCPARRefiner|2d8821cefd5f64a980d6": {
+        "aliases": [
+          "E6_Dynamic_LG|Toronto3D|s42|best",
+          "E6_Dynamic_LG|Toronto3D|s42|best_upto_e050",
+          "E6_Dynamic_LG|Toronto3D|s42|best_upto_e100"
+        ],
+        "model_state_sha256": "2d8821cefd5f64a980d6567a9d5319012edaf9fa6521454e0b724b7869bd24d4"
+      },
+      "Toronto3D|DynamicCPARRefiner|3ba83bee52fc43074833": {
+        "aliases": [
+          "E6_Dynamic_LG|Toronto3D|s42|last",
+          "E6_Dynamic_LG|Toronto3D|s42|epoch050"
+        ],
+        "model_state_sha256": "3ba83bee52fc43074833b96a3cc08bb9ef28b28ac0177fd28d6b323818b93648"
+      },
+      "Toronto3D|DynamicCPARRefiner|3df0975fa4273a319030": {
+        "aliases": [
+          "E6_Dynamic_LG|Toronto3D|s42|initial"
+        ],
+        "model_state_sha256": "3df0975fa4273a319030c100fb82f8b7cb28d40d334268c53fc4194daec1d3d1"
+      },
+      "ParisLille3D|DynamicCPARRefiner|907250719a8d64b83098": {
+        "aliases": [
+          "E6_Dynamic_Rule|ParisLille3D|s123|best",
+          "E6_Dynamic_Rule|ParisLille3D|s123|best_upto_e050",
+          "E6_Dynamic_Rule|ParisLille3D|s123|best_upto_e100"
+        ],
+        "model_state_sha256": "907250719a8d64b83098ed8c18822d64b6463805ad9024f26d46db202c077395"
+      },
+      "ParisLille3D|DynamicCPARRefiner|605c8f1e649f44331fa8": {
+        "aliases": [
+          "E6_Dynamic_Rule|ParisLille3D|s123|last",
+          "E6_Dynamic_Rule|ParisLille3D|s123|epoch050"
+        ],
+        "model_state_sha256": "605c8f1e649f44331fa8060fb609f461b7e38a030fae38de91a6a0736acd1e47"
+      },
+      "ParisLille3D|DynamicCPARRefiner|6f600206b7f9d819ba4d": {
+        "aliases": [
+          "E6_Dynamic_Rule|ParisLille3D|s123|initial"
+        ],
+        "model_state_sha256": "6f600206b7f9d819ba4dbe595fb825d3b469de8d5bf493ea193ba826e606c133"
+      },
+      "ParisLille3D|DynamicCPARRefiner|4b5f5d62ec6af3a41d80": {
+        "aliases": [
+          "E6_Dynamic_Rule|ParisLille3D|s2027|best",
+          "E6_Dynamic_Rule|ParisLille3D|s2027|epoch050",
+          "E6_Dynamic_Rule|ParisLille3D|s2027|best_upto_e050",
+          "E6_Dynamic_Rule|ParisLille3D|s2027|best_upto_e100"
+        ],
+        "model_state_sha256": "4b5f5d62ec6af3a41d803f7ae553c3602d93face54b3e503fd2210c86c9003a4"
+      },
+      "ParisLille3D|DynamicCPARRefiner|751f15d77b991cb68919": {
+        "aliases": [
+          "E6_Dynamic_Rule|ParisLille3D|s2027|initial"
+        ],
+        "model_state_sha256": "751f15d77b991cb6891913bcb0513f4349c06842cd5328e91040ae1a9deb3f12"
+      },
+      "ParisLille3D|DynamicCPARRefiner|f7bbfa64dae6cc2db6de": {
+        "aliases": [
+          "E6_Dynamic_Rule|ParisLille3D|s2027|last"
+        ],
+        "model_state_sha256": "f7bbfa64dae6cc2db6de7974a97b818b5162b1c31a45f09572b1e99343616c8c"
+      },
+      "ParisLille3D|DynamicCPARRefiner|b54d3e88e94a2e913e9e": {
+        "aliases": [
+          "E6_Dynamic_Rule|ParisLille3D|s42|best",
+          "E6_Dynamic_Rule|ParisLille3D|s42|best_upto_e050",
+          "E6_Dynamic_Rule|ParisLille3D|s42|best_upto_e100"
+        ],
+        "model_state_sha256": "b54d3e88e94a2e913e9ea6539abbdbc1735b7c194757a40970632586a7fb01c8"
+      },
+      "ParisLille3D|DynamicCPARRefiner|4351f47f19ca2f0878f8": {
+        "aliases": [
+          "E6_Dynamic_Rule|ParisLille3D|s42|last",
+          "E6_Dynamic_Rule|ParisLille3D|s42|epoch050"
+        ],
+        "model_state_sha256": "4351f47f19ca2f0878f874b44d9811949df9ae8ebe0d7b3fade96aca35354bfd"
+      },
+      "ParisLille3D|DynamicCPARRefiner|9b91297483b03434cab4": {
+        "aliases": [
+          "E6_Dynamic_Rule|ParisLille3D|s42|initial"
+        ],
+        "model_state_sha256": "9b91297483b03434cab472d0a3429dbc33be960ac4f627c0b5bca8ace60b9e00"
+      },
+      "Toronto3D|DynamicCPARRefiner|1b4aa3b4c522f6ba1703": {
+        "aliases": [
+          "E6_Dynamic_Rule|Toronto3D|s123|best",
+          "E6_Dynamic_Rule|Toronto3D|s123|best_upto_e050",
+          "E6_Dynamic_Rule|Toronto3D|s123|best_upto_e100"
+        ],
+        "model_state_sha256": "1b4aa3b4c522f6ba1703726aab47aa4df66949e4d716583a8a9aa1e96a94debc"
+      },
+      "Toronto3D|DynamicCPARRefiner|613202347648cf5b9ed2": {
+        "aliases": [
+          "E6_Dynamic_Rule|Toronto3D|s123|last",
+          "E6_Dynamic_Rule|Toronto3D|s123|epoch050"
+        ],
+        "model_state_sha256": "613202347648cf5b9ed21cf96f26382d744f279aecf5d2bdb457d86c7883f315"
+      },
+      "Toronto3D|DynamicCPARRefiner|c28da102b73bac75a314": {
+        "aliases": [
+          "E6_Dynamic_Rule|Toronto3D|s123|initial"
+        ],
+        "model_state_sha256": "c28da102b73bac75a314d3cc8400f4a5cfaa050f7176e96e97d624741771df78"
+      },
+      "Toronto3D|DynamicCPARRefiner|2dcadfae89b1c088ef39": {
+        "aliases": [
+          "E6_Dynamic_Rule|Toronto3D|s2027|best",
+          "E6_Dynamic_Rule|Toronto3D|s2027|best_upto_e050",
+          "E6_Dynamic_Rule|Toronto3D|s2027|best_upto_e100"
+        ],
+        "model_state_sha256": "2dcadfae89b1c088ef39e17ac7ab4f8c2da9727adaa4cdf55082f54aac0d0c9b"
+      },
+      "Toronto3D|DynamicCPARRefiner|1f08f6216194b1740413": {
+        "aliases": [
+          "E6_Dynamic_Rule|Toronto3D|s2027|last",
+          "E6_Dynamic_Rule|Toronto3D|s2027|epoch050"
+        ],
+        "model_state_sha256": "1f08f6216194b174041371ddbaf1c47bf039be71268af6bf31b2716d4fffaa69"
+      },
+      "Toronto3D|DynamicCPARRefiner|1b8d4ed6638c60f726ce": {
+        "aliases": [
+          "E6_Dynamic_Rule|Toronto3D|s2027|initial"
+        ],
+        "model_state_sha256": "1b8d4ed6638c60f726cedc37f59f43e5adcb0a60664eb82507409d68b165347d"
+      },
+      "Toronto3D|DynamicCPARRefiner|55672531e411d99b84af": {
+        "aliases": [
+          "E6_Dynamic_Rule|Toronto3D|s42|best",
+          "E6_Dynamic_Rule|Toronto3D|s42|best_upto_e050",
+          "E6_Dynamic_Rule|Toronto3D|s42|best_upto_e100"
+        ],
+        "model_state_sha256": "55672531e411d99b84afdbbab74519915f3147f0e3e5015ad2f2fce8efa23fd8"
+      },
+      "Toronto3D|DynamicCPARRefiner|167e8301bfa9a8371989": {
+        "aliases": [
+          "E6_Dynamic_Rule|Toronto3D|s42|last",
+          "E6_Dynamic_Rule|Toronto3D|s42|epoch050"
+        ],
+        "model_state_sha256": "167e8301bfa9a8371989bac220d4270cee00feff30ff2ef0768d176ff406a56a"
+      },
+      "Toronto3D|DynamicCPARRefiner|3902ef65d12dea784e96": {
+        "aliases": [
+          "E6_Dynamic_Rule|Toronto3D|s42|initial"
+        ],
+        "model_state_sha256": "3902ef65d12dea784e96ea80b7ae02521cbb196806b1f3f0776762b936613b33"
+      }
+    }
+  },
+  "inference": {
+    "baselines": "original Experiment.infer coverage inference (coverage_seed from each run config), raw_to_sub reprojection; checkpoints best.pth and last.pth",
+    "E0": "PointNet++ MSG best.pth, frozen Stage 03 multipass_r2 (R=2 x 4 subsets per block)",
+    "E0_last": "PointNet++ MSG last.pth with the same multipass_r2 protocol (supplementary)",
+    "refinement": "frozen R2 feature cache (best.pth backbone) + split-restricted context cache built from the unchanged historical extractors; training-split normalisation and prior buffers restored from each checkpoint; bf16 autocast head, P(SWITCH) = sigmoid",
+    "backbone_binding": "every refinement checkpoint is evaluated ONLY with the backbone hash recorded in it (best.pth); no other backbone is attached"
+  },
+  "operating_points": {
+    "P": {
+      "budget": 0.05,
+      "threshold": 0.5,
+      "rule": ">",
+      "role": "primary protocol (Stage 05 E2 operating point)"
+    },
+    "S": {
+      "budget": 0.02,
+      "threshold": {
+        "Toronto3D": 0.3,
+        "ParisLille3D": 0.75
+      },
+      "rule": ">=",
+      "role": "historical secondary protocol (Stage 05B calibrated, calibration subset of validation)"
+    },
+    "b02": {
+      "budget": 0.02,
+      "threshold": 0.5,
+      "rule": ">",
+      "role": "supplementary historical budget (Stage 05)"
+    },
+    "b10": {
+      "budget": 0.1,
+      "threshold": 0.5,
+      "rule": ">",
+      "role": "supplementary historical budget (Stage 05)"
+    },
+    "all": {
+      "budget": null,
+      "threshold": 0.5,
+      "rule": ">",
+      "role": "no gate (E1 canonical operating mode; ungated diagnostic for the other heads)"
+    }
+  },
+  "canonical_operating_point": {
+    "E1": "all (unrestricted, threshold 0.5)",
+    "other refinement heads": "P (5 % gate, > 0.5)",
+    "E1 gated diagnostic": "P"
+  },
+  "metrics": "src/stage08/metrics.py docstring (raw-point primary; voxel-level secondary; historical NaN convention; Toronto 7-class excl. Road_marking supplementary only)",
+  "checkpoint_categories": "src/stage08/aggregate.py docstring (validation_best primary; first50_best, final, epoch50; initial snapshots diagnostic only)",
+  "tracks": {
+    "A_preselected": "E2 validation_best checkpoints at P (5 %, 0.5) \u2014 historical pre-held-out selection",
+    "B_exploratory": "every method/seed/checkpoint; best-seed / best-checkpoint tables are post-hoc"
+  },
+  "statistics": {
+    "seeds": "mean, sample SD (ddof=1), median, min, max per predefined category; 3 refinement seeds = refinement-training variability only (one frozen backbone per dataset)",
+    "paired": "matched seeds; single-model references compared per seed",
+    "bootstrap": "25 m xy tiles of the held-out scene, paired tile resampling, B=2000, seed 20261213, 95 % percentile CI of the seed-mean difference (spatial uncertainty within one scene)",
+    "rank_correlation": "Spearman/Kendall over method means (checkpoint-level descriptive only)"
+  },
+  "oracle": "Top-2 voxel-consistent Oracle (switch iff W[t2] > W[t1]) within 5 % / 2 % / 10 % gates and unrestricted; raw-point Oracle diagnostic; ground-truth informed, never fed to any model",
+  "ranking_rules": "Table A = best validation seed; Tables B/C and metric-specific maxima = EXPLORATORY; OA/F1 always from the same checkpoint as the ranked mIoU",
+  "prior_diagnostics": "5 % gate population; effective group weights, gate saturation, within-pair variation; ONE intervention: pair_prior zeroed for Rule/LG variants (diagnostic, never canonical)",
+  "visualisation": "qualitative tiles chosen by a fixed rule (2 tiles with the largest E2-seed42 net benefit and 2 with the largest net harm, 25 m tiles, P operating point); restricted geometry kept private",
+  "code": {
+    "sha256": "b3fafb382bb442cbeee790a0cbd1b9f946000290d3c6ec9c52a8a30623897e19",
+    "files": [
+      "src/stage08/__init__.py",
+      "src/stage08/aggregate.py",
+      "src/stage08/analysis.py",
+      "src/stage08/caches.py",
+      "src/stage08/common.py",
+      "src/stage08/controller.py",
+      "src/stage08/efficiency.py",
+      "src/stage08/evaluate.py",
+      "src/stage08/figures.py",
+      "src/stage08/inventory.py",
+      "src/stage08/metrics.py",
+      "src/stage08/models.py",
+      "src/stage08/notebook.py",
+      "src/stage08/priors.py",
+      "src/stage08/report.py",
+      "src/stage08/smoke_validation.py",
+      "src/stage08/workbook.py",
+      "tests/stage08/__init__.py",
+      "tests/stage08/run_tests.py",
+      "tests/stage08/test_aggregate_inventory.py",
+      "tests/stage08/test_metrics.py",
+      "tests/stage08/test_models_integrity.py"
+    ]
+  }
+}

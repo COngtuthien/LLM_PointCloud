@@ -1,0 +1,3 @@
+dataset,n,ABSTAIN,VALID,valid_rate,answered,coverage,abstention_rate,gt_outside_top2
+Toronto-3D,120,67,53,1.0,53,0.44166666666666665,0.5583333333333333,4
+Paris-Lille-3D,120,15,105,1.0,105,0.875,0.125,0

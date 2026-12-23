@@ -1,0 +1,23 @@
+{
+  "run": "litept_toronto",
+  "scope": "PREFLIGHT PROFILE (timing only, not a result)",
+  "started": "2026-12-13T20:12:37+07:00",
+  "trainable_parameters": 12700016,
+  "batch_size": 4,
+  "accum_steps": 1,
+  "points_per_sample": 32768,
+  "load_seconds": 1.4694993495941162,
+  "train_seconds_per_step_median": 0.13661932945251465,
+  "train_seconds_per_step_mean": 0.13997294753789902,
+  "voxels_per_batch_mean": 117206.25,
+  "train_peak_mem_gb": 8.075324416,
+  "train_peak_reserved_gb": 15.174991872,
+  "coverage_build_seconds": 0.6333966255187988,
+  "validation_patches": 154,
+  "validation_infer_seconds": 2.629995107650757,
+  "val_peak_mem_gb": 1.746331136,
+  "estimated_epoch_seconds": 72.61646887660027,
+  "estimated_hours_100_epochs": 2.0171241354611187,
+  "passed": true,
+  "finished": "2026-12-13T20:12:50+07:00"
+}
