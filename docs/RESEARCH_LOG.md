@@ -68,3 +68,62 @@ All classes are present in validation on both datasets.
 ## 2026-12-12 — Public baseline release
 
 - Code, configurations, notebooks and lightweight verified results were published. This version is tagged `v0.1.0-baselines`.
+
+## 2026-12-23 — Stage 11F: single-pass inference, Selective Context equivalence, controlled efficiency benchmark (local branch, not published)
+
+- **Execution.**
+  - Controller in tmux `lidar_Stage11F`, started 16:00 (+07). Queue of 152 jobs: 34 accuracy/verification, 2 reports, 116 controlled-timing units.
+  - The accuracy phase (SPX 6, ACC 12, EQUIV 12, EQUIVPIPE 4) and REPORT_INTERIM were COMPLETED by 17:23, with 0 failures.
+  - Timing units run only when `nvidia-smi pmon` shows no foreign SM activity. At 17:23 two foreign processes were active, so timing is deferred; it is never measured under contention. The wait is at most 168 h, after which units become BLOCKED.
+- **Constraints.** No training, no API calls, no checkpoint changes, no held-out tuning. The heads were trained on multipass_r2 features, so applying them to single-pass features is an inference-only transfer.
+- **Single-pass correctness.** The recomputed single-pass caches reproduce the stored BASE top-1 exactly: agreement 1.0 and 0 mismatches for 3 seeds × 2 datasets × 2 splits.
+- **Multipass correctness.** The multipass recomputation reproduces all 64 historical Stage 08 / Stage 11 HEVAL mIoUs exactly (|diff| = 0).
+- **Single-pass vs multipass** (held-out, independent backbones 42/123/2027, mean ± SD).
+
+  | Method | Toronto Δ mIoU (single-pass − multipass) | Paris Δ mIoU (single-pass − multipass) |
+  |---|---|---|
+  | E0 | −0.89 ± 0.28 pp | −2.18 ± 0.80 pp |
+  | LG-CPAR | −1.31 ± 0.26 pp | −1.98 ± 0.50 pp |
+
+- **LG-CPAR vs the matched single-pass E0** (held-out). The gain is kept in 3/3 seeds on both datasets, but it is smaller than under multipass on Toronto.
+
+  | Dataset | Single-pass Δ mIoU | Multipass Δ mIoU |
+  |---|---|---|
+  | Toronto | +0.58 ± 0.25 pp | +1.00 ± 0.21 pp |
+  | Paris | +2.44 ± 1.17 pp | +2.25 ± 0.85 pp |
+
+- **Selective vs Full Context: EQUIVALENT**, exact at every level, under both single-pass and multipass, in 40 LG checks.
+  - Neighbour lists, geometry/semantic descriptors, normalisation, group weights, logits, P(SWITCH), KEEP/SWITCH decisions, voxel labels and raw labels are all identical; |ΔmIoU| = 0.
+  - Confirmed again in the production in-memory pipeline, where the context rows drop from 4.26 M to 0.21 M on Toronto held-out.
+- **Q5, accuracy only** (seed 42, held-out). LG-CPAR Selective single-pass reaches 67.83 % on Toronto (DGCNN, RandLA-Net, PTv3 and LitePT score higher) and 79.82 % on Paris (PTv3 and LitePT score higher).
+- **Runtime:** pending the controlled timing.
+- **Artifacts.**
+  - `results/stage11f/`: tables F00–F15, figures FigF01–F07, STAGE11F_FINAL_REPORT{,_EN}.md / .html, Stage11F_Evaluation.xlsx, PointCloud_Complete_Research_Report_Stage00_11F.html.
+  - `research_logs/stage11f/`.
+  - Notebooks 03/04 gained Stage 11F sections; the previous versions are in `notebooks/archive/*_pre_stage11f.ipynb`.
+  - The final report is regenerated automatically when timing finishes.
+
+## 2026-12-24 — Stage 11F completed: controlled timing and final consolidation
+
+- **Status: `STAGE11F_COMPLETED`.** 152/152 jobs and 116/116 timing units are complete, with 0 failed or blocked. The controller finished at 10:12 (+07).
+  - 442 accepted timing sub-measurements, none with foreign GPU activity.
+  - 8 contended sub-measurements were discarded (table F05c) and all were repeated validly.
+  - `src/stage11f/verify_final.py` recomputes the checks from the raw outputs: 16/16 PASS (`results/stage11f/audits/`).
+- **Runtime** (warm full held-out scene, seed-42 checkpoint, mean ± SD of 5 runs).
+
+  | Method | Toronto | Paris |
+  |---|---|---|
+  | E0 = PointNet++ single-pass | 5.91 ± 0.02 s | 8.00 ± 0.02 s |
+  | E1 single-pass | 46.59 ± 0.38 s | 64.63 ± 0.33 s |
+  | LG-CPAR Full Context single-pass | 43.88 ± 0.04 s | 58.36 ± 0.38 s |
+  | LG-CPAR Selective Context single-pass | 9.34 ± 0.05 s | 12.23 ± 0.06 s |
+  | LG-CPAR Selective Context multipass | 29.92 ± 0.25 s | 40.48 ± 0.06 s |
+  | LitePT | 8.15 ± 0.02 s | 9.21 ± 0.03 s |
+
+- **Selective Context** is 4.70x / 4.77x faster than Full Context under single-pass, with identical predictions (40/40 LG-CPAR checks). The speed-up comes from computing context for gated voxels only, not from the LLM prior.
+- **Trade-off.** In warm runs LitePT is faster and more accurate than LG-CPAR Selective single-pass on both datasets. LG-CPAR Selective single-pass is Pareto-efficient only within the PointNet++ family.
+- **Corrections to the 2026-12-23 entry.**
+  - The single-pass caches differ from the stored BASE top-1 in 2 voxels in total, in one of the 12 caches (not 0).
+  - The multipass reproduction check has 76 rows, all exact (not 64).
+- **Reporting changes after the measurements.** Added tables F16–F19, the key answers and the audit. Earlier Stage 11F reports called the Stage 11A timings "shared-GPU"; Stage 11A had recorded zero foreign compute processes, so the wording was corrected. No measurement was changed.
+- **Artifacts.** `results/stage11f/`, notebooks 03/04 (Stage 11F sections re-executed). Published on the public branch `research/stage11-results`.

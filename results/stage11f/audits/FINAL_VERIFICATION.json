@@ -1,0 +1,165 @@
+{
+ "generated": "2026-12-24T10:56:34+07:00",
+ "all_pass": true,
+ "checks": [
+  {
+   "check": "152 jobs completed",
+   "status": "PASS",
+   "detail": {
+    "COMPLETED": 152
+   }
+  },
+  {
+   "check": "116 timing units present",
+   "status": "PASS",
+   "detail": {
+    "HEAD": 2,
+    "COLD": 34,
+    "FIX": 34,
+    "FWD": 12,
+    "WARM": 34
+   }
+  },
+  {
+   "check": "every unit has all sub-measurements",
+   "status": "PASS",
+   "detail": 442
+  },
+  {
+   "check": "no foreign GPU activity in any accepted measurement",
+   "status": "PASS",
+   "detail": "0 contended"
+  },
+  {
+   "check": "no contention-monitor errors",
+   "status": "PASS",
+   "detail": 0
+  },
+  {
+   "check": "every invalid measurement was repeated validly",
+   "status": "PASS",
+   "detail": "8 discarded, 0 not repeated"
+  },
+  {
+   "check": "repeated timed runs agree in mIoU (<= 0.01 pp)",
+   "status": "PASS",
+   "detail": {
+    "methods with identical predictions in all 8 runs": 34,
+    "methods": 34,
+    "max mIoU spread (pp)": 0.0,
+    "not bit-identical": []
+   }
+  },
+  {
+   "check": "Full and Selective timed runs give identical voxel predictions",
+   "status": "PASS",
+   "detail": "4/4 dataset x protocol"
+  },
+  {
+   "check": "timed-run mIoU equals an accuracy-job mIoU exactly (PointNet++ family)",
+   "status": "PASS",
+   "detail": "24 methods"
+  },
+  {
+   "check": "40/40 LG-CPAR equivalence checks exact",
+   "status": "PASS",
+   "detail": "40/40"
+  },
+  {
+   "check": "all gated-head equivalence checks exact",
+   "status": "PASS",
+   "detail": "104/104"
+  },
+  {
+   "check": "descriptors and neighbours bit-identical",
+   "status": "PASS",
+   "detail": "24 scene x seed x protocol cases"
+  },
+  {
+   "check": "multipass mIoU reproduces the historical values exactly",
+   "status": "PASS",
+   "detail": "76 rows"
+  },
+  {
+   "check": "single-pass caches vs stored BASE top-1 (<= 5 voxels)",
+   "status": "PASS",
+   "detail": "2 mismatching voxels in total over 12 caches"
+  },
+  {
+   "check": "F05b equals the raw measurements",
+   "status": "PASS",
+   "detail": "442 rows"
+  },
+  {
+   "check": "F16 runtime/latency recomputed from raw",
+   "status": "PASS",
+   "detail": "68 cells, 0 different"
+  }
+ ],
+ "discarded_measurements": [
+  {
+   "part": "COLD",
+   "dataset": "Toronto3D",
+   "method": "SP:LG_SEL",
+   "key": "0",
+   "foreign_max_sm_percent": 7.0,
+   "repeated_at": "2026-12-24T10:10:51+07:00"
+  },
+  {
+   "part": "COLD",
+   "dataset": "ParisLille3D",
+   "method": "MP:LG_FULL",
+   "key": "0",
+   "foreign_max_sm_percent": 6.0,
+   "repeated_at": "2026-12-24T10:12:31+07:00"
+  },
+  {
+   "part": "FIX",
+   "dataset": "Toronto3D",
+   "method": "SP:LG_FULL",
+   "key": "16384",
+   "foreign_max_sm_percent": 3.0,
+   "repeated_at": "2026-12-24T09:59:26+07:00"
+  },
+  {
+   "part": "FIX",
+   "dataset": "ParisLille3D",
+   "method": "MP:LG_SEL",
+   "key": "65536",
+   "foreign_max_sm_percent": 80.0,
+   "repeated_at": "2026-12-24T10:10:24+07:00"
+  },
+  {
+   "part": "FIX",
+   "dataset": "ParisLille3D",
+   "method": "KPConv",
+   "key": "65536",
+   "foreign_max_sm_percent": 2.0,
+   "repeated_at": "2026-12-24T10:03:47+07:00"
+  },
+  {
+   "part": "FIX",
+   "dataset": "ParisLille3D",
+   "method": "MP:E1",
+   "key": "65536",
+   "foreign_max_sm_percent": 24.0,
+   "repeated_at": "2026-12-24T10:08:16+07:00"
+  },
+  {
+   "part": "WARM",
+   "dataset": "Toronto3D",
+   "method": "SP:E1",
+   "key": "2",
+   "foreign_max_sm_percent": 7.0,
+   "repeated_at": "2026-12-24T09:54:18+07:00"
+  },
+  {
+   "part": "WARM",
+   "dataset": "ParisLille3D",
+   "method": "MP:E3_CPAR",
+   "key": "1",
+   "foreign_max_sm_percent": 7.0,
+   "repeated_at": "2026-12-24T09:57:19+07:00"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "STAGE11F_COMPLETED",
+  "accuracy_and_verification_jobs_complete": true,
+  "timing_units_total": 116,
+  "timing_units_completed": 116,
+  "timing_units_blocked_or_failed": 0,
+  "job_counts": {
+    "COMPLETED": 152
+  },
+  "generated": "2026-12-24T10:56:23+07:00",
+  "final": true,
+  "stage11_status_unchanged": "STAGE11_PARTIAL_COMPLETE (16 explained verification FAILs) - not modified"
+}

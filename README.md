@@ -2,10 +2,44 @@
 
 **Urban LiDAR Point Cloud Semantic Segmentation: Baseline Reimplementation and Uncertainty Analysis**
 
-> **Research branch `research/stage11-results` — current status: `STAGE11_PARTIAL_COMPLETE` (2026-12-23).**
-> This branch adds the research implementation and results of Stages 05–11 on top of the published baselines (`main`, tag `v0.1.0-baselines`). It is not merged into `main`.
+> **Research branch `research/stage11-results` — current status: Stage 11 `STAGE11_PARTIAL_COMPLETE` (2026-12-23), Stage 11F `STAGE11F_COMPLETED` (2026-12-24).**
+> This branch adds the research implementation and results of Stages 05–11F on top of the published baselines (`main`, tag `v0.1.0-baselines`). It is not merged into `main`.
 
-## 0. Current research status (Stage 11)
+## 0. Current research status (Stages 11 and 11F)
+
+### Stage 11F: single-pass inference, Selective Context equivalence, controlled benchmark
+
+**Status: `STAGE11F_COMPLETED`.** 152/152 jobs and 116/116 controlled timing units; [16/16 final checks pass](results/stage11f/audits/FINAL_VERIFICATION.md). Nothing was trained and no LLM was called.
+
+Runtime is the warm full held-out scene (RTX 3090, uncontended, seed-42 checkpoint, mean of 5 runs). mIoU is held-out, mean ± SD over 3 backbone seeds (E1: one seed).
+
+| Method | Toronto-3D runtime | Toronto-3D mIoU | Paris-Lille-3D runtime | Paris-Lille-3D mIoU |
+|---|---|---|---|---|
+| PointNet++ MSG (E0, single-pass) | 5.91 s | 67.47 ± 0.90 | 8.00 s | 78.08 ± 1.21 |
+| DGCNN | 6.69 s | 69.28 ± 0.23 | 9.09 s | 72.01 ± 0.56 |
+| RandLA-Net | 10.28 s | 67.94 ± 0.44 | 13.36 s | 74.31 ± 1.79 |
+| KPConv | 16.41 s | 67.95 ± 1.10 | 17.02 s | 70.26 ± 3.94 |
+| Point Transformer V3 | 10.07 s | 72.55 ± 1.23 | 11.75 s | 80.88 ± 2.34 |
+| LitePT | 8.15 s | 73.60 ± 1.23 | 9.21 s | 86.49 ± 0.06 |
+| E1, single-pass | 46.59 s | 67.18 (n=1) | 64.63 s | 79.84 (n=1) |
+| LG-CPAR Full Context, single-pass | 43.88 s | 68.05 ± 0.91 | 58.36 s | 80.52 ± 0.77 |
+| **LG-CPAR Selective Context, single-pass** | **9.34 s** | 68.05 ± 0.91 | **12.23 s** | 80.52 ± 0.77 |
+| LG-CPAR Selective Context, multipass | 29.92 s | 69.36 ± 0.66 | 40.48 s | 82.50 ± 0.86 |
+
+- **Selective and Full Context give identical predictions** (40/40 checks). Selective is 4.70x / 4.77x faster under single-pass. The gain comes from computing context only for gated voxels, not from the LLM prior.
+- **LitePT is faster (warm) and more accurate** than LG-CPAR Selective single-pass on both datasets. LG-CPAR Selective is the balanced choice only within the PointNet++ family.
+- The refinement heads were trained on multipass features, so single-pass refinement is an inference-only transfer.
+
+| Stage 11F report | Link |
+|---|---|
+| Final report, English / Vietnamese | [`STAGE11F_FINAL_REPORT_EN.md`](results/stage11f/STAGE11F_FINAL_REPORT_EN.md) / [`STAGE11F_FINAL_REPORT.md`](results/stage11f/STAGE11F_FINAL_REPORT.md) |
+| Final comparison table (latency, runtime, throughput, VRAM, accuracy) | [`F16_final_comparison.md`](results/stage11f/tables/F16_final_comparison.md) |
+| All tables / figures | [`tables/`](results/stage11f/tables/) / [`figures/`](results/stage11f/figures/) |
+| HTML report (download and open locally) | [`STAGE11F_FINAL_REPORT.html`](results/stage11f/STAGE11F_FINAL_REPORT.html) |
+| Complete Stage 00–11F HTML report (download and open locally) | [`PointCloud_Complete_Research_Report_Stage00_11F.html`](results/stage11f/PointCloud_Complete_Research_Report_Stage00_11F.html) |
+| Excel workbook | [`Stage11F_Evaluation.xlsx`](results/stage11f/Stage11F_Evaluation.xlsx) |
+
+### Stage 11: extended evaluation
 
 Stage 11 is an extended evaluation of LG-CPAR, a post-hoc refinement head for frozen backbones. It covers:
 
@@ -39,7 +73,7 @@ Stage 11 is an extended evaluation of LG-CPAR, a post-hoc refinement head for fr
   - E0: 26.3 s (Toronto-3D) / 34.4 s (Paris-Lille-3D).
   - LG-CPAR Full Context: 61.5 s / 80.4 s.
   - LG-CPAR Selective Context: 29.3 s / 37.9 s.
-  - **The accuracy and output equivalence of Selective Context were not measured (UNVERIFIED).**
+  - **The accuracy and output equivalence of Selective Context were not measured in Stage 11 (UNVERIFIED); Stage 11F later verified them.**
 - No state-of-the-art claim is made: PTv3 and LitePT alone are stronger than PointNet++ + LG-CPAR.
 
 **Latest reports.**
@@ -56,7 +90,7 @@ Stage 11 is an extended evaluation of LG-CPAR, a post-hoc refinement head for fr
 | Result tables (CSV / Markdown / LaTeX) | [`results/stage11/tables/`](results/stage11/tables/) |
 | Figures (PNG / PDF / SVG, with plotted data) | [`results/stage11/figures/`](results/stage11/figures/) |
 | Audits: verification, GPU-scheduling amendment, code changes after freeze | [`results/stage11/audits/`](results/stage11/audits/) |
-| Research log, Stages 00–11 | [`docs/RESEARCH_LOG.md`](docs/RESEARCH_LOG.md) |
+| Research log | [`docs/RESEARCH_LOG.md`](docs/RESEARCH_LOG.md) |
 | What this public branch omits and why | [`docs/PUBLICATION_NOTES_STAGE11.md`](docs/PUBLICATION_NOTES_STAGE11.md) |
 
 Earlier stages: `results/ugl_net_stage05*`, `results/ugl_net_stage06*`, `results/ugl_net_stage07*`, `results/stage08` (held-out evaluation), `results/stage09` and `results/stage10` (PTv3 / LitePT baselines). Notebooks `03`–`06` read these artifacts.
@@ -71,7 +105,7 @@ This repository is the experimental foundation for research on uncertainty-aware
 - an analysis of prediction ambiguity, uncertainty, calibration and *theoretical* selective-correction upper bounds;
 - an investigation of deterministic multi-pass coverage inference for PointNet++ MSG.
 
-On `main`, the proposed method is not included and no large-language-model call is made. On this research branch, the UGL-Net / LG-CPAR implementation of Stages 05–11 is included (`src/ugl_net`, `src/stage08`–`src/stage11`).
+On `main`, the proposed method is not included and no large-language-model call is made. On this research branch, the UGL-Net / LG-CPAR implementation of Stages 05–11F is included (`src/ugl_net`, `src/stage08`–`src/stage11f`).
 
 Paid LLM requests were made only in Stages 06–07, offline. Their cost is documented in each stage's `API_COST_REPORT.md`. The code refuses paid requests unless they are explicitly authorised. LG-CPAR uses a frozen, pre-generated prior bank, so inference makes no LLM call. The Stage 00–04 statements below describe the baseline release.
 
@@ -360,5 +394,6 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/02_Previous_Work_R
 | Proposed method (UGL-Net E1/E2, LG-CPAR), Stages 05–08 | Completed on this branch; LLM-teacher direction rejected (Stage 06D) |
 | Modern baselines PTv3 / LitePT, Stages 09–10 | Completed |
 | Extended evaluation, Stage 11 | `STAGE11_PARTIAL_COMPLETE`: 264/264 jobs; 16 documented verification discrepancies |
+| Single-pass, equivalence and controlled benchmark, Stage 11F | `STAGE11F_COMPLETED`: 152/152 jobs, 116/116 timing units |
 
 The tagged version `v0.1.0-baselines` freezes this state. No licence has yet been chosen for the project's own code; see `THIRD_PARTY_NOTICES.md`.

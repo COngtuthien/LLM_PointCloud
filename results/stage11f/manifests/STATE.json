@@ -1,0 +1,3182 @@
+{
+  "stage": "stage11f",
+  "controller_pid": 2337476,
+  "started": "2026-12-23T16:00:29+07:00",
+  "restarted": "2026-12-23T16:00:29+07:00",
+  "jobs": {
+    "SPX|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:00:59+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:00:59+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 74.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3891,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.8,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/SPX__Toronto3D__42.log",
+      "seconds": 109.76638197898865,
+      "finished": "2026-12-23T16:02:49+07:00"
+    },
+    "SPX|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:03:20+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:03:20+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3891,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.8,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/SPX__Toronto3D__123.log",
+      "seconds": 101.12290358543396,
+      "finished": "2026-12-23T16:05:01+07:00"
+    },
+    "SPX|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:05:32+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:05:32+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1860.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3891,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.8,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/SPX__Toronto3D__2027.log",
+      "seconds": 95.59757947921753,
+      "finished": "2026-12-23T16:07:08+07:00"
+    },
+    "SPX|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:07:39+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:07:39+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3891,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.8,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/SPX__ParisLille3D__42.log",
+      "seconds": 210.05476188659668,
+      "finished": "2026-12-23T16:11:10+07:00"
+    },
+    "SPX|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:11:40+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:11:40+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3891,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.8,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/SPX__ParisLille3D__123.log",
+      "seconds": 199.21639204025269,
+      "finished": "2026-12-23T16:14:59+07:00"
+    },
+    "SPX|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:15:29+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:15:29+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3891,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.8,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/SPX__ParisLille3D__2027.log",
+      "seconds": 207.5707437992096,
+      "finished": "2026-12-23T16:18:57+07:00"
+    },
+    "ACC|Toronto3D|42|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:19:29+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:19:29+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__Toronto3D__42__MP.log",
+      "seconds": 60.3326997756958,
+      "finished": "2026-12-23T16:20:29+07:00"
+    },
+    "ACC|Toronto3D|42|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:20:59+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:20:59+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__Toronto3D__42__SP.log",
+      "seconds": 56.87963008880615,
+      "finished": "2026-12-23T16:21:56+07:00"
+    },
+    "ACC|Toronto3D|123|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:22:26+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:22:26+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__Toronto3D__123__MP.log",
+      "seconds": 42.41212725639343,
+      "finished": "2026-12-23T16:23:09+07:00"
+    },
+    "ACC|Toronto3D|123|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:23:39+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:23:39+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__Toronto3D__123__SP.log",
+      "seconds": 64.6136794090271,
+      "finished": "2026-12-23T16:24:44+07:00"
+    },
+    "ACC|Toronto3D|2027|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:25:14+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:25:14+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1860.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__Toronto3D__2027__MP.log",
+      "seconds": 53.77358913421631,
+      "finished": "2026-12-23T16:26:08+07:00"
+    },
+    "ACC|Toronto3D|2027|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:26:38+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:26:38+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1860.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__Toronto3D__2027__SP.log",
+      "seconds": 53.5019965171814,
+      "finished": "2026-12-23T16:27:32+07:00"
+    },
+    "ACC|ParisLille3D|42|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:28:02+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:28:02+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__ParisLille3D__42__MP.log",
+      "seconds": 118.5290641784668,
+      "finished": "2026-12-23T16:30:01+07:00"
+    },
+    "ACC|ParisLille3D|42|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:30:31+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:30:31+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__ParisLille3D__42__SP.log",
+      "seconds": 109.08142638206482,
+      "finished": "2026-12-23T16:32:21+07:00"
+    },
+    "ACC|ParisLille3D|123|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:32:51+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:32:51+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__ParisLille3D__123__MP.log",
+      "seconds": 75.10605788230896,
+      "finished": "2026-12-23T16:34:06+07:00"
+    },
+    "ACC|ParisLille3D|123|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:34:37+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:34:37+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__ParisLille3D__123__SP.log",
+      "seconds": 93.11155366897583,
+      "finished": "2026-12-23T16:36:10+07:00"
+    },
+    "ACC|ParisLille3D|2027|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:36:41+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:36:41+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1860.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__ParisLille3D__2027__MP.log",
+      "seconds": 84.86147570610046,
+      "finished": "2026-12-23T16:38:06+07:00"
+    },
+    "ACC|ParisLille3D|2027|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:38:36+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:38:36+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 6144,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 3.0,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/ACC__ParisLille3D__2027__SP.log",
+      "seconds": 108.56458258628845,
+      "finished": "2026-12-23T16:40:25+07:00"
+    },
+    "EQUIV|Toronto3D|42|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:40:55+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:40:55+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__Toronto3D__42__SP.log",
+      "seconds": 106.1736843585968,
+      "finished": "2026-12-23T16:42:41+07:00"
+    },
+    "EQUIV|Toronto3D|42|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:43:12+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:43:12+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__Toronto3D__42__MP.log",
+      "seconds": 68.61052918434143,
+      "finished": "2026-12-23T16:44:20+07:00"
+    },
+    "EQUIV|Toronto3D|123|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:44:51+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:44:51+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1890.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__Toronto3D__123__SP.log",
+      "seconds": 71.88094782829285,
+      "finished": "2026-12-23T16:46:03+07:00"
+    },
+    "EQUIV|Toronto3D|123|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:46:33+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:46:33+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__Toronto3D__123__MP.log",
+      "seconds": 56.30413508415222,
+      "finished": "2026-12-23T16:47:29+07:00"
+    },
+    "EQUIV|Toronto3D|2027|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:48:00+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:48:00+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1890.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__Toronto3D__2027__SP.log",
+      "seconds": 62.284579038619995,
+      "finished": "2026-12-23T16:49:02+07:00"
+    },
+    "EQUIV|Toronto3D|2027|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:49:33+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:49:33+07:00",
+        "util_percent": 98.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1845.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__Toronto3D__2027__MP.log",
+      "seconds": 60.28220248222351,
+      "finished": "2026-12-23T16:50:34+07:00"
+    },
+    "EQUIVPIPE|Toronto3D|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:51:05+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:51:05+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 7680,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 4.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIVPIPE__Toronto3D__SP.log",
+      "seconds": 133.87421441078186,
+      "finished": "2026-12-23T16:53:19+07:00"
+    },
+    "EQUIVPIPE|Toronto3D|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:53:49+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:53:49+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1860.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 7680,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 4.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIVPIPE__Toronto3D__MP.log",
+      "seconds": 192.5265655517578,
+      "finished": "2026-12-23T16:57:02+07:00"
+    },
+    "EQUIV|ParisLille3D|42|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T16:57:32+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T16:57:32+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 74.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__ParisLille3D__42__SP.log",
+      "seconds": 183.41071844100952,
+      "finished": "2026-12-23T17:00:35+07:00"
+    },
+    "EQUIV|ParisLille3D|42|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T17:01:06+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T17:01:06+07:00",
+        "util_percent": 99.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__ParisLille3D__42__MP.log",
+      "seconds": 122.91101884841919,
+      "finished": "2026-12-23T17:03:09+07:00"
+    },
+    "EQUIV|ParisLille3D|123|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T17:03:39+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T17:03:39+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__ParisLille3D__123__SP.log",
+      "seconds": 104.68734431266785,
+      "finished": "2026-12-23T17:05:24+07:00"
+    },
+    "EQUIV|ParisLille3D|123|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T17:05:54+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T17:05:54+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__ParisLille3D__123__MP.log",
+      "seconds": 103.87299704551697,
+      "finished": "2026-12-23T17:07:38+07:00"
+    },
+    "EQUIV|ParisLille3D|2027|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T17:08:09+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T17:08:09+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__ParisLille3D__2027__SP.log",
+      "seconds": 124.55192995071411,
+      "finished": "2026-12-23T17:10:13+07:00"
+    },
+    "EQUIV|ParisLille3D|2027|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T17:10:43+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T17:10:43+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 3584,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 0.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIV__ParisLille3D__2027__MP.log",
+      "seconds": 93.5042974948883,
+      "finished": "2026-12-23T17:12:17+07:00"
+    },
+    "EQUIVPIPE|ParisLille3D|SP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T17:12:47+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T17:12:47+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1860.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 7680,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 4.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIVPIPE__ParisLille3D__SP.log",
+      "seconds": 252.0829107761383,
+      "finished": "2026-12-23T17:17:00+07:00"
+    },
+    "EQUIVPIPE|ParisLille3D|MP": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T17:17:30+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-23T17:17:30+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 3169.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 2291391,
+            "used_mib": 1464.0
+          },
+          {
+            "pid": 2330983,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3118.0,
+        "admission": {
+          "policy": "memory_aware",
+          "required_free_mib": 7680,
+          "free_mib": [
+            21407.0,
+            21407.0
+          ],
+          "estimated_peak_GiB": 4.5,
+          "overhead_GiB": 1.0,
+          "margin_GiB": 2.0
+        }
+      },
+      "log": "research_logs/stage11f/jobs/EQUIVPIPE__ParisLille3D__MP.log",
+      "seconds": 318.636367559433,
+      "finished": "2026-12-23T17:22:49+07:00"
+    },
+    "REPORT_INTERIM": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T17:22:49+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/REPORT_INTERIM.log",
+      "seconds": 12.296515941619873,
+      "finished": "2026-12-23T17:23:02+07:00"
+    },
+    "HEAD|Toronto3D": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:20:04+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/HEAD__Toronto3D.log",
+      "seconds": 98.64352035522461,
+      "finished": "2026-12-23T22:21:43+07:00"
+    },
+    "HEAD|ParisLille3D": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:21:52+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/HEAD__ParisLille3D.log",
+      "seconds": 114.9507064819336,
+      "finished": "2026-12-23T22:23:47+07:00"
+    },
+    "FWD|Toronto3D|PointNet2_MSG": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:23:57+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__Toronto3D__PointNet2_MSG.log",
+      "seconds": 26.135267734527588,
+      "finished": "2026-12-23T22:24:23+07:00"
+    },
+    "FWD|Toronto3D|DGCNN": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:24:33+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__Toronto3D__DGCNN.log",
+      "seconds": 22.53717017173767,
+      "finished": "2026-12-23T22:24:56+07:00"
+    },
+    "FWD|Toronto3D|RandLANet": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:25:05+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__Toronto3D__RandLANet.log",
+      "seconds": 21.391920566558838,
+      "finished": "2026-12-23T22:25:27+07:00"
+    },
+    "FWD|Toronto3D|KPConv": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:25:36+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__Toronto3D__KPConv.log",
+      "seconds": 21.86139488220215,
+      "finished": "2026-12-23T22:25:58+07:00"
+    },
+    "FWD|Toronto3D|PTv3": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:26:07+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__Toronto3D__PTv3.log",
+      "seconds": 37.64593744277954,
+      "finished": "2026-12-23T22:26:45+07:00"
+    },
+    "FWD|Toronto3D|LitePT": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:26:54+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__Toronto3D__LitePT.log",
+      "seconds": 24.845531940460205,
+      "finished": "2026-12-23T22:27:19+07:00"
+    },
+    "FWD|ParisLille3D|PointNet2_MSG": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:27:28+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__ParisLille3D__PointNet2_MSG.log",
+      "seconds": 23.625275373458862,
+      "finished": "2026-12-23T22:27:52+07:00"
+    },
+    "FWD|ParisLille3D|DGCNN": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:28:01+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__ParisLille3D__DGCNN.log",
+      "seconds": 23.42325496673584,
+      "finished": "2026-12-23T22:28:25+07:00"
+    },
+    "FWD|ParisLille3D|RandLANet": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:28:34+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__ParisLille3D__RandLANet.log",
+      "seconds": 20.615220069885254,
+      "finished": "2026-12-23T22:28:55+07:00"
+    },
+    "FWD|ParisLille3D|KPConv": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:29:04+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__ParisLille3D__KPConv.log",
+      "seconds": 22.0704984664917,
+      "finished": "2026-12-23T22:29:26+07:00"
+    },
+    "FWD|ParisLille3D|PTv3": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:29:35+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__ParisLille3D__PTv3.log",
+      "seconds": 32.59549617767334,
+      "finished": "2026-12-23T22:30:08+07:00"
+    },
+    "FWD|ParisLille3D|LitePT": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:30:17+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FWD__ParisLille3D__LitePT.log",
+      "seconds": 25.075109720230103,
+      "finished": "2026-12-23T22:30:42+07:00"
+    },
+    "WARM|Toronto3D|DGCNN": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:30:52+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__DGCNN.log",
+      "seconds": 66.62348246574402,
+      "finished": "2026-12-23T22:31:58+07:00"
+    },
+    "WARM|Toronto3D|RandLANet": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-23T22:32:08+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__RandLANet.log",
+      "seconds": 198.5606973171234,
+      "finished": "2026-12-23T22:35:27+07:00"
+    },
+    "WARM|Toronto3D|KPConv": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        20,
+        0
+      ],
+      "deferrals": 1,
+      "started": "2026-12-24T09:51:05+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__KPConv.log",
+      "seconds": 265.8805284500122,
+      "finished": "2026-12-24T09:52:29+07:00",
+      "last_deferral": "2026-12-23T22:40:42+07:00"
+    },
+    "WARM|Toronto3D|PTv3": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T02:37:43+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__PTv3.log",
+      "seconds": 90.35557055473328,
+      "finished": "2026-12-24T02:39:14+07:00"
+    },
+    "WARM|Toronto3D|LitePT": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T02:39:23+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__LitePT.log",
+      "seconds": 77.13233494758606,
+      "finished": "2026-12-24T02:40:41+07:00"
+    },
+    "WARM|Toronto3D|SP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T02:40:50+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__SP_E0.log",
+      "seconds": 61.03306841850281,
+      "finished": "2026-12-24T02:41:51+07:00"
+    },
+    "WARM|Toronto3D|SP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        20,
+        0
+      ],
+      "deferrals": 1,
+      "started": "2026-12-24T09:52:38+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__SP_E1.log",
+      "seconds": 406.89875411987305,
+      "finished": "2026-12-24T09:54:20+07:00",
+      "last_deferral": "2026-12-24T02:47:06+07:00"
+    },
+    "WARM|Toronto3D|SP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T02:47:15+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__SP_E2.log",
+      "seconds": 289.0984835624695,
+      "finished": "2026-12-24T02:52:04+07:00"
+    },
+    "WARM|Toronto3D|SP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T02:52:14+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__SP_E3_CPAR.log",
+      "seconds": 289.0165321826935,
+      "finished": "2026-12-24T02:57:04+07:00"
+    },
+    "WARM|Toronto3D|SP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T02:57:13+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__SP_LG_FULL.log",
+      "seconds": 287.9687476158142,
+      "finished": "2026-12-24T03:02:01+07:00"
+    },
+    "WARM|Toronto3D|SP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:02:10+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__SP_LG_SEL.log",
+      "seconds": 81.45292544364929,
+      "finished": "2026-12-24T03:03:32+07:00"
+    },
+    "WARM|Toronto3D|MP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:03:41+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__MP_E0.log",
+      "seconds": 189.44883012771606,
+      "finished": "2026-12-24T03:06:51+07:00"
+    },
+    "WARM|Toronto3D|MP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:07:00+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__MP_E1.log",
+      "seconds": 431.8562903404236,
+      "finished": "2026-12-24T03:14:12+07:00"
+    },
+    "WARM|Toronto3D|MP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:14:21+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__MP_E2.log",
+      "seconds": 408.59005999565125,
+      "finished": "2026-12-24T03:21:10+07:00"
+    },
+    "WARM|Toronto3D|MP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:21:19+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__MP_E3_CPAR.log",
+      "seconds": 424.9432837963104,
+      "finished": "2026-12-24T03:28:24+07:00"
+    },
+    "WARM|Toronto3D|MP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:28:34+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__MP_LG_FULL.log",
+      "seconds": 411.48796916007996,
+      "finished": "2026-12-24T03:35:25+07:00"
+    },
+    "WARM|Toronto3D|MP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:35:34+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__Toronto3D__MP_LG_SEL.log",
+      "seconds": 204.7171812057495,
+      "finished": "2026-12-24T03:38:59+07:00"
+    },
+    "WARM|ParisLille3D|DGCNN": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:39:09+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__DGCNN.log",
+      "seconds": 80.5795750617981,
+      "finished": "2026-12-24T03:40:30+07:00"
+    },
+    "WARM|ParisLille3D|RandLANet": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:40:39+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__RandLANet.log",
+      "seconds": 106.88554334640503,
+      "finished": "2026-12-24T03:42:26+07:00"
+    },
+    "WARM|ParisLille3D|KPConv": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:42:35+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__KPConv.log",
+      "seconds": 129.0333468914032,
+      "finished": "2026-12-24T03:44:44+07:00"
+    },
+    "WARM|ParisLille3D|PTv3": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:44:53+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__PTv3.log",
+      "seconds": 100.31910300254822,
+      "finished": "2026-12-24T03:46:34+07:00"
+    },
+    "WARM|ParisLille3D|LitePT": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:46:43+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__LitePT.log",
+      "seconds": 84.72601103782654,
+      "finished": "2026-12-24T03:48:08+07:00"
+    },
+    "WARM|ParisLille3D|SP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:48:17+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__SP_E0.log",
+      "seconds": 73.71786880493164,
+      "finished": "2026-12-24T03:49:31+07:00"
+    },
+    "WARM|ParisLille3D|SP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:49:40+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__SP_E1.log",
+      "seconds": 412.75026631355286,
+      "finished": "2026-12-24T03:56:33+07:00"
+    },
+    "WARM|ParisLille3D|SP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T03:56:42+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__SP_E2.log",
+      "seconds": 392.3315143585205,
+      "finished": "2026-12-24T04:03:15+07:00"
+    },
+    "WARM|ParisLille3D|SP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T04:03:24+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__SP_E3_CPAR.log",
+      "seconds": 393.96285700798035,
+      "finished": "2026-12-24T04:09:58+07:00"
+    },
+    "WARM|ParisLille3D|SP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T04:10:07+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__SP_LG_FULL.log",
+      "seconds": 375.1427676677704,
+      "finished": "2026-12-24T04:16:23+07:00"
+    },
+    "WARM|ParisLille3D|SP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T04:16:32+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__SP_LG_SEL.log",
+      "seconds": 99.36118912696838,
+      "finished": "2026-12-24T04:18:11+07:00"
+    },
+    "WARM|ParisLille3D|MP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T04:18:21+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__MP_E0.log",
+      "seconds": 241.77556848526,
+      "finished": "2026-12-24T04:22:22+07:00"
+    },
+    "WARM|ParisLille3D|MP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T04:22:32+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__MP_E1.log",
+      "seconds": 612.1598362922668,
+      "finished": "2026-12-24T04:32:44+07:00"
+    },
+    "WARM|ParisLille3D|MP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T04:32:53+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__MP_E2.log",
+      "seconds": 546.1954030990601,
+      "finished": "2026-12-24T04:41:59+07:00"
+    },
+    "WARM|ParisLille3D|MP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        20,
+        0
+      ],
+      "deferrals": 1,
+      "started": "2026-12-24T09:54:29+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__MP_E3_CPAR.log",
+      "seconds": 711.4311938285828,
+      "finished": "2026-12-24T09:57:21+07:00",
+      "last_deferral": "2026-12-24T04:51:09+07:00"
+    },
+    "WARM|ParisLille3D|MP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T04:51:18+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__MP_LG_FULL.log",
+      "seconds": 542.5022950172424,
+      "finished": "2026-12-24T05:00:20+07:00"
+    },
+    "WARM|ParisLille3D|MP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:00:30+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/WARM__ParisLille3D__MP_LG_SEL.log",
+      "seconds": 268.11838817596436,
+      "finished": "2026-12-24T05:04:58+07:00"
+    },
+    "FIX|Toronto3D|DGCNN": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:05:07+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__DGCNN.log",
+      "seconds": 89.58475732803345,
+      "finished": "2026-12-24T05:06:37+07:00"
+    },
+    "FIX|Toronto3D|RandLANet": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:06:46+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__RandLANet.log",
+      "seconds": 306.88006019592285,
+      "finished": "2026-12-24T05:11:53+07:00"
+    },
+    "FIX|Toronto3D|KPConv": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:12:02+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__KPConv.log",
+      "seconds": 425.04894971847534,
+      "finished": "2026-12-24T05:19:07+07:00"
+    },
+    "FIX|Toronto3D|PTv3": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:19:17+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__PTv3.log",
+      "seconds": 99.08815002441406,
+      "finished": "2026-12-24T05:20:56+07:00"
+    },
+    "FIX|Toronto3D|LitePT": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:21:05+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__LitePT.log",
+      "seconds": 84.84031319618225,
+      "finished": "2026-12-24T05:22:30+07:00"
+    },
+    "FIX|Toronto3D|SP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:22:39+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__SP_E0.log",
+      "seconds": 88.487717628479,
+      "finished": "2026-12-24T05:24:08+07:00"
+    },
+    "FIX|Toronto3D|SP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:24:17+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__SP_E1.log",
+      "seconds": 369.1483657360077,
+      "finished": "2026-12-24T05:30:27+07:00"
+    },
+    "FIX|Toronto3D|SP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:30:36+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__SP_E2.log",
+      "seconds": 346.22342467308044,
+      "finished": "2026-12-24T05:36:22+07:00"
+    },
+    "FIX|Toronto3D|SP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:36:31+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__SP_E3_CPAR.log",
+      "seconds": 346.9177579879761,
+      "finished": "2026-12-24T05:42:18+07:00"
+    },
+    "FIX|Toronto3D|SP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        20,
+        0
+      ],
+      "deferrals": 1,
+      "started": "2026-12-24T09:57:30+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__SP_LG_FULL.log",
+      "seconds": 462.5008292198181,
+      "finished": "2026-12-24T09:59:26+07:00",
+      "last_deferral": "2026-12-24T05:48:14+07:00"
+    },
+    "FIX|Toronto3D|SP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:48:23+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__SP_LG_SEL.log",
+      "seconds": 112.88753890991211,
+      "finished": "2026-12-24T05:50:16+07:00"
+    },
+    "FIX|Toronto3D|MP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:50:25+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__MP_E0.log",
+      "seconds": 202.93927431106567,
+      "finished": "2026-12-24T05:53:48+07:00"
+    },
+    "FIX|Toronto3D|MP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T05:53:58+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__MP_E1.log",
+      "seconds": 479.2037498950958,
+      "finished": "2026-12-24T06:01:57+07:00"
+    },
+    "FIX|Toronto3D|MP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T06:02:06+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__MP_E2.log",
+      "seconds": 456.33223032951355,
+      "finished": "2026-12-24T06:09:43+07:00"
+    },
+    "FIX|Toronto3D|MP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T06:09:52+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__MP_E3_CPAR.log",
+      "seconds": 457.4275257587433,
+      "finished": "2026-12-24T06:17:29+07:00"
+    },
+    "FIX|Toronto3D|MP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T06:17:39+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__MP_LG_FULL.log",
+      "seconds": 457.8294062614441,
+      "finished": "2026-12-24T06:25:17+07:00"
+    },
+    "FIX|Toronto3D|MP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T06:25:26+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__Toronto3D__MP_LG_SEL.log",
+      "seconds": 223.92773747444153,
+      "finished": "2026-12-24T06:29:10+07:00"
+    },
+    "FIX|ParisLille3D|DGCNN": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T06:29:19+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__DGCNN.log",
+      "seconds": 123.95909333229065,
+      "finished": "2026-12-24T06:31:23+07:00"
+    },
+    "FIX|ParisLille3D|RandLANet": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T06:31:32+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__RandLANet.log",
+      "seconds": 423.0468623638153,
+      "finished": "2026-12-24T06:38:36+07:00"
+    },
+    "FIX|ParisLille3D|KPConv": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        20,
+        0
+      ],
+      "deferrals": 1,
+      "started": "2026-12-24T09:59:35+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__KPConv.log",
+      "seconds": 869.2006752490997,
+      "finished": "2026-12-24T10:03:48+07:00",
+      "last_deferral": "2026-12-24T06:49:02+07:00"
+    },
+    "FIX|ParisLille3D|PTv3": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T06:49:11+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__PTv3.log",
+      "seconds": 122.82694578170776,
+      "finished": "2026-12-24T06:51:14+07:00"
+    },
+    "FIX|ParisLille3D|LitePT": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T06:51:23+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__LitePT.log",
+      "seconds": 106.12846970558167,
+      "finished": "2026-12-24T06:53:09+07:00"
+    },
+    "FIX|ParisLille3D|SP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T06:53:19+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__SP_E0.log",
+      "seconds": 117.74824833869934,
+      "finished": "2026-12-24T06:55:16+07:00"
+    },
+    "FIX|ParisLille3D|SP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T06:55:26+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__SP_E1.log",
+      "seconds": 510.3279321193695,
+      "finished": "2026-12-24T07:03:56+07:00"
+    },
+    "FIX|ParisLille3D|SP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T07:04:05+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__SP_E2.log",
+      "seconds": 466.6282956600189,
+      "finished": "2026-12-24T07:11:52+07:00"
+    },
+    "FIX|ParisLille3D|SP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T07:12:01+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__SP_E3_CPAR.log",
+      "seconds": 471.6412949562073,
+      "finished": "2026-12-24T07:19:53+07:00"
+    },
+    "FIX|ParisLille3D|SP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T07:20:02+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__SP_LG_FULL.log",
+      "seconds": 492.3718457221985,
+      "finished": "2026-12-24T07:28:15+07:00"
+    },
+    "FIX|ParisLille3D|SP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T07:28:24+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__SP_LG_SEL.log",
+      "seconds": 149.38660764694214,
+      "finished": "2026-12-24T07:30:53+07:00"
+    },
+    "FIX|ParisLille3D|MP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T07:31:03+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__MP_E0.log",
+      "seconds": 287.1592047214508,
+      "finished": "2026-12-24T07:35:50+07:00"
+    },
+    "FIX|ParisLille3D|MP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        20,
+        0
+      ],
+      "deferrals": 1,
+      "started": "2026-12-24T10:03:57+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__MP_E1.log",
+      "seconds": 963.0560693740845,
+      "finished": "2026-12-24T10:08:17+07:00",
+      "last_deferral": "2026-12-24T07:47:43+07:00"
+    },
+    "FIX|ParisLille3D|MP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T07:47:52+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__MP_E2.log",
+      "seconds": 636.9723062515259,
+      "finished": "2026-12-24T07:58:29+07:00"
+    },
+    "FIX|ParisLille3D|MP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T07:58:39+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__MP_E3_CPAR.log",
+      "seconds": 631.399968624115,
+      "finished": "2026-12-24T08:09:10+07:00"
+    },
+    "FIX|ParisLille3D|MP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:09:19+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__MP_LG_FULL.log",
+      "seconds": 638.5001196861267,
+      "finished": "2026-12-24T08:19:58+07:00"
+    },
+    "FIX|ParisLille3D|MP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        20,
+        0
+      ],
+      "deferrals": 1,
+      "started": "2026-12-24T10:08:26+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/FIX__ParisLille3D__MP_LG_SEL.log",
+      "seconds": 439.77676367759705,
+      "finished": "2026-12-24T10:10:25+07:00",
+      "last_deferral": "2026-12-24T08:25:28+07:00"
+    },
+    "COLD|Toronto3D|DGCNN": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:25:39+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__DGCNN.log",
+      "seconds": 41.52218842506409,
+      "finished": "2026-12-24T08:26:20+07:00"
+    },
+    "COLD|Toronto3D|RandLANet": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:26:29+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__RandLANet.log",
+      "seconds": 53.111907720565796,
+      "finished": "2026-12-24T08:27:23+07:00"
+    },
+    "COLD|Toronto3D|KPConv": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:27:32+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__KPConv.log",
+      "seconds": 73.9657051563263,
+      "finished": "2026-12-24T08:28:46+07:00"
+    },
+    "COLD|Toronto3D|PTv3": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:28:56+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__PTv3.log",
+      "seconds": 64.16293907165527,
+      "finished": "2026-12-24T08:30:00+07:00"
+    },
+    "COLD|Toronto3D|LitePT": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:32:10+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__LitePT.log",
+      "seconds": 54.978747844696045,
+      "finished": "2026-12-24T08:33:05+07:00"
+    },
+    "COLD|Toronto3D|SP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:33:14+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__SP_E0.log",
+      "seconds": 39.02815246582031,
+      "finished": "2026-12-24T08:33:53+07:00"
+    },
+    "COLD|Toronto3D|SP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:34:02+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__SP_E1.log",
+      "seconds": 163.82774019241333,
+      "finished": "2026-12-24T08:36:46+07:00"
+    },
+    "COLD|Toronto3D|SP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:36:56+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__SP_E2.log",
+      "seconds": 153.4130413532257,
+      "finished": "2026-12-24T08:39:29+07:00"
+    },
+    "COLD|Toronto3D|SP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:39:38+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__SP_E3_CPAR.log",
+      "seconds": 156.03929209709167,
+      "finished": "2026-12-24T08:42:15+07:00"
+    },
+    "COLD|Toronto3D|SP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:42:24+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__SP_LG_FULL.log",
+      "seconds": 155.29459857940674,
+      "finished": "2026-12-24T08:44:59+07:00"
+    },
+    "COLD|Toronto3D|SP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        20,
+        0
+      ],
+      "deferrals": 1,
+      "started": "2026-12-24T10:10:34+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__SP_LG_SEL.log",
+      "seconds": 67.80869722366333,
+      "finished": "2026-12-24T10:10:51+07:00",
+      "last_deferral": "2026-12-24T08:45:59+07:00"
+    },
+    "COLD|Toronto3D|MP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:46:08+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__MP_E0.log",
+      "seconds": 102.47916412353516,
+      "finished": "2026-12-24T08:47:51+07:00"
+    },
+    "COLD|Toronto3D|MP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:48:00+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__MP_E1.log",
+      "seconds": 230.53746366500854,
+      "finished": "2026-12-24T08:51:51+07:00"
+    },
+    "COLD|Toronto3D|MP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:52:00+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__MP_E2.log",
+      "seconds": 219.97433423995972,
+      "finished": "2026-12-24T08:55:40+07:00"
+    },
+    "COLD|Toronto3D|MP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:55:49+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__MP_E3_CPAR.log",
+      "seconds": 215.1106915473938,
+      "finished": "2026-12-24T08:59:25+07:00"
+    },
+    "COLD|Toronto3D|MP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T08:59:34+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__MP_LG_FULL.log",
+      "seconds": 215.77329897880554,
+      "finished": "2026-12-24T09:03:10+07:00"
+    },
+    "COLD|Toronto3D|MP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:03:19+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__Toronto3D__MP_LG_SEL.log",
+      "seconds": 110.14571905136108,
+      "finished": "2026-12-24T09:05:09+07:00"
+    },
+    "COLD|ParisLille3D|DGCNN": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:05:19+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__DGCNN.log",
+      "seconds": 48.66390609741211,
+      "finished": "2026-12-24T09:06:07+07:00"
+    },
+    "COLD|ParisLille3D|RandLANet": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:06:17+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__RandLANet.log",
+      "seconds": 61.97988438606262,
+      "finished": "2026-12-24T09:07:19+07:00"
+    },
+    "COLD|ParisLille3D|KPConv": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:07:28+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__KPConv.log",
+      "seconds": 75.7924599647522,
+      "finished": "2026-12-24T09:08:44+07:00"
+    },
+    "COLD|ParisLille3D|PTv3": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:08:53+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__PTv3.log",
+      "seconds": 67.70856785774231,
+      "finished": "2026-12-24T09:10:01+07:00"
+    },
+    "COLD|ParisLille3D|LitePT": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:10:10+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__LitePT.log",
+      "seconds": 57.972673177719116,
+      "finished": "2026-12-24T09:11:08+07:00"
+    },
+    "COLD|ParisLille3D|SP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:11:17+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__SP_E0.log",
+      "seconds": 45.94722056388855,
+      "finished": "2026-12-24T09:12:03+07:00"
+    },
+    "COLD|ParisLille3D|SP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:12:13+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__SP_E1.log",
+      "seconds": 218.97805094718933,
+      "finished": "2026-12-24T09:15:52+07:00"
+    },
+    "COLD|ParisLille3D|SP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:16:01+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__SP_E2.log",
+      "seconds": 195.96856427192688,
+      "finished": "2026-12-24T09:19:17+07:00"
+    },
+    "COLD|ParisLille3D|SP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:19:26+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__SP_E3_CPAR.log",
+      "seconds": 191.99002742767334,
+      "finished": "2026-12-24T09:22:38+07:00"
+    },
+    "COLD|ParisLille3D|SP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:22:48+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__SP_LG_FULL.log",
+      "seconds": 190.7361102104187,
+      "finished": "2026-12-24T09:25:58+07:00"
+    },
+    "COLD|ParisLille3D|SP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:26:08+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__SP_LG_SEL.log",
+      "seconds": 60.554927825927734,
+      "finished": "2026-12-24T09:27:09+07:00"
+    },
+    "COLD|ParisLille3D|MP:E0": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:27:18+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__MP_E0.log",
+      "seconds": 128.10765099525452,
+      "finished": "2026-12-24T09:29:27+07:00"
+    },
+    "COLD|ParisLille3D|MP:E1": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:29:36+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__MP_E1.log",
+      "seconds": 291.73861861228943,
+      "finished": "2026-12-24T09:34:28+07:00"
+    },
+    "COLD|ParisLille3D|MP:E2": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:34:37+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__MP_E2.log",
+      "seconds": 270.2632541656494,
+      "finished": "2026-12-24T09:39:07+07:00"
+    },
+    "COLD|ParisLille3D|MP:E3_CPAR": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:39:16+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__MP_E3_CPAR.log",
+      "seconds": 271.31983494758606,
+      "finished": "2026-12-24T09:43:48+07:00"
+    },
+    "COLD|ParisLille3D|MP:LG_FULL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        20,
+        0
+      ],
+      "deferrals": 1,
+      "started": "2026-12-24T10:11:00+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__MP_LG_FULL.log",
+      "seconds": 361.70249676704407,
+      "finished": "2026-12-24T10:12:32+07:00",
+      "last_deferral": "2026-12-24T09:48:28+07:00"
+    },
+    "COLD|ParisLille3D|MP:LG_SEL": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T09:48:37+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/COLD__ParisLille3D__MP_LG_SEL.log",
+      "seconds": 138.86411571502686,
+      "finished": "2026-12-24T09:50:56+07:00"
+    },
+    "REPORT": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "deferrals": 0,
+      "started": "2026-12-24T10:12:32+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage11f/jobs/REPORT.log",
+      "seconds": 16.03745412826538,
+      "finished": "2026-12-24T10:12:48+07:00"
+    }
+  },
+  "order": [
+    "SPX|Toronto3D|42",
+    "SPX|Toronto3D|123",
+    "SPX|Toronto3D|2027",
+    "SPX|ParisLille3D|42",
+    "SPX|ParisLille3D|123",
+    "SPX|ParisLille3D|2027",
+    "ACC|Toronto3D|42|MP",
+    "ACC|Toronto3D|42|SP",
+    "ACC|Toronto3D|123|MP",
+    "ACC|Toronto3D|123|SP",
+    "ACC|Toronto3D|2027|MP",
+    "ACC|Toronto3D|2027|SP",
+    "ACC|ParisLille3D|42|MP",
+    "ACC|ParisLille3D|42|SP",
+    "ACC|ParisLille3D|123|MP",
+    "ACC|ParisLille3D|123|SP",
+    "ACC|ParisLille3D|2027|MP",
+    "ACC|ParisLille3D|2027|SP",
+    "EQUIV|Toronto3D|42|SP",
+    "EQUIV|Toronto3D|42|MP",
+    "EQUIV|Toronto3D|123|SP",
+    "EQUIV|Toronto3D|123|MP",
+    "EQUIV|Toronto3D|2027|SP",
+    "EQUIV|Toronto3D|2027|MP",
+    "EQUIVPIPE|Toronto3D|SP",
+    "EQUIVPIPE|Toronto3D|MP",
+    "EQUIV|ParisLille3D|42|SP",
+    "EQUIV|ParisLille3D|42|MP",
+    "EQUIV|ParisLille3D|123|SP",
+    "EQUIV|ParisLille3D|123|MP",
+    "EQUIV|ParisLille3D|2027|SP",
+    "EQUIV|ParisLille3D|2027|MP",
+    "EQUIVPIPE|ParisLille3D|SP",
+    "EQUIVPIPE|ParisLille3D|MP",
+    "REPORT_INTERIM",
+    "HEAD|Toronto3D",
+    "HEAD|ParisLille3D",
+    "FWD|Toronto3D|PointNet2_MSG",
+    "FWD|Toronto3D|DGCNN",
+    "FWD|Toronto3D|RandLANet",
+    "FWD|Toronto3D|KPConv",
+    "FWD|Toronto3D|PTv3",
+    "FWD|Toronto3D|LitePT",
+    "FWD|ParisLille3D|PointNet2_MSG",
+    "FWD|ParisLille3D|DGCNN",
+    "FWD|ParisLille3D|RandLANet",
+    "FWD|ParisLille3D|KPConv",
+    "FWD|ParisLille3D|PTv3",
+    "FWD|ParisLille3D|LitePT",
+    "WARM|Toronto3D|DGCNN",
+    "WARM|Toronto3D|RandLANet",
+    "WARM|Toronto3D|KPConv",
+    "WARM|Toronto3D|PTv3",
+    "WARM|Toronto3D|LitePT",
+    "WARM|Toronto3D|SP:E0",
+    "WARM|Toronto3D|SP:E1",
+    "WARM|Toronto3D|SP:E2",
+    "WARM|Toronto3D|SP:E3_CPAR",
+    "WARM|Toronto3D|SP:LG_FULL",
+    "WARM|Toronto3D|SP:LG_SEL",
+    "WARM|Toronto3D|MP:E0",
+    "WARM|Toronto3D|MP:E1",
+    "WARM|Toronto3D|MP:E2",
+    "WARM|Toronto3D|MP:E3_CPAR",
+    "WARM|Toronto3D|MP:LG_FULL",
+    "WARM|Toronto3D|MP:LG_SEL",
+    "WARM|ParisLille3D|DGCNN",
+    "WARM|ParisLille3D|RandLANet",
+    "WARM|ParisLille3D|KPConv",
+    "WARM|ParisLille3D|PTv3",
+    "WARM|ParisLille3D|LitePT",
+    "WARM|ParisLille3D|SP:E0",
+    "WARM|ParisLille3D|SP:E1",
+    "WARM|ParisLille3D|SP:E2",
+    "WARM|ParisLille3D|SP:E3_CPAR",
+    "WARM|ParisLille3D|SP:LG_FULL",
+    "WARM|ParisLille3D|SP:LG_SEL",
+    "WARM|ParisLille3D|MP:E0",
+    "WARM|ParisLille3D|MP:E1",
+    "WARM|ParisLille3D|MP:E2",
+    "WARM|ParisLille3D|MP:E3_CPAR",
+    "WARM|ParisLille3D|MP:LG_FULL",
+    "WARM|ParisLille3D|MP:LG_SEL",
+    "FIX|Toronto3D|DGCNN",
+    "FIX|Toronto3D|RandLANet",
+    "FIX|Toronto3D|KPConv",
+    "FIX|Toronto3D|PTv3",
+    "FIX|Toronto3D|LitePT",
+    "FIX|Toronto3D|SP:E0",
+    "FIX|Toronto3D|SP:E1",
+    "FIX|Toronto3D|SP:E2",
+    "FIX|Toronto3D|SP:E3_CPAR",
+    "FIX|Toronto3D|SP:LG_FULL",
+    "FIX|Toronto3D|SP:LG_SEL",
+    "FIX|Toronto3D|MP:E0",
+    "FIX|Toronto3D|MP:E1",
+    "FIX|Toronto3D|MP:E2",
+    "FIX|Toronto3D|MP:E3_CPAR",
+    "FIX|Toronto3D|MP:LG_FULL",
+    "FIX|Toronto3D|MP:LG_SEL",
+    "FIX|ParisLille3D|DGCNN",
+    "FIX|ParisLille3D|RandLANet",
+    "FIX|ParisLille3D|KPConv",
+    "FIX|ParisLille3D|PTv3",
+    "FIX|ParisLille3D|LitePT",
+    "FIX|ParisLille3D|SP:E0",
+    "FIX|ParisLille3D|SP:E1",
+    "FIX|ParisLille3D|SP:E2",
+    "FIX|ParisLille3D|SP:E3_CPAR",
+    "FIX|ParisLille3D|SP:LG_FULL",
+    "FIX|ParisLille3D|SP:LG_SEL",
+    "FIX|ParisLille3D|MP:E0",
+    "FIX|ParisLille3D|MP:E1",
+    "FIX|ParisLille3D|MP:E2",
+    "FIX|ParisLille3D|MP:E3_CPAR",
+    "FIX|ParisLille3D|MP:LG_FULL",
+    "FIX|ParisLille3D|MP:LG_SEL",
+    "COLD|Toronto3D|DGCNN",
+    "COLD|Toronto3D|RandLANet",
+    "COLD|Toronto3D|KPConv",
+    "COLD|Toronto3D|PTv3",
+    "COLD|Toronto3D|LitePT",
+    "COLD|Toronto3D|SP:E0",
+    "COLD|Toronto3D|SP:E1",
+    "COLD|Toronto3D|SP:E2",
+    "COLD|Toronto3D|SP:E3_CPAR",
+    "COLD|Toronto3D|SP:LG_FULL",
+    "COLD|Toronto3D|SP:LG_SEL",
+    "COLD|Toronto3D|MP:E0",
+    "COLD|Toronto3D|MP:E1",
+    "COLD|Toronto3D|MP:E2",
+    "COLD|Toronto3D|MP:E3_CPAR",
+    "COLD|Toronto3D|MP:LG_FULL",
+    "COLD|Toronto3D|MP:LG_SEL",
+    "COLD|ParisLille3D|DGCNN",
+    "COLD|ParisLille3D|RandLANet",
+    "COLD|ParisLille3D|KPConv",
+    "COLD|ParisLille3D|PTv3",
+    "COLD|ParisLille3D|LitePT",
+    "COLD|ParisLille3D|SP:E0",
+    "COLD|ParisLille3D|SP:E1",
+    "COLD|ParisLille3D|SP:E2",
+    "COLD|ParisLille3D|SP:E3_CPAR",
+    "COLD|ParisLille3D|SP:LG_FULL",
+    "COLD|ParisLille3D|SP:LG_SEL",
+    "COLD|ParisLille3D|MP:E0",
+    "COLD|ParisLille3D|MP:E1",
+    "COLD|ParisLille3D|MP:E2",
+    "COLD|ParisLille3D|MP:E3_CPAR",
+    "COLD|ParisLille3D|MP:LG_FULL",
+    "COLD|ParisLille3D|MP:LG_SEL",
+    "REPORT"
+  ],
+  "phase": "finished",
+  "timing_wait_started": 1798081952.0647001,
+  "updated": "2026-12-24T10:12:48+07:00",
+  "counts": {
+    "COMPLETED": 152
+  }
+}

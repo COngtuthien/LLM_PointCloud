@@ -144,3 +144,11 @@ These files are kept in the private working copy and listed in `.gitignore`. Als
 - Paris-Lille-3D: CC BY-NC-ND 3.0 FR.
 
 No point coordinates, ground-truth manifests or point-geometry renders of either dataset are published here; only aggregate metrics and charts. See `THIRD_PARTY_NOTICES.md`.
+
+## Stage 11F addition (2026-12-24)
+
+Added: `src/stage11f/`, three Stage 11F scripts, `results/stage11f/`, the Stage 11F sections of notebooks 03/04 and the Stage 11F research-log entries. Stage 00–11 result files are unchanged. The Stage 11 statement that Selective Context accuracy was never measured describes Stage 11 only; Stage 11F measured it.
+
+- Not published: `results/stage11f/manifests/CONTROLLER.log`, raw per-job outputs, caches and predictions. The Stage 09–11 entries of the private research log are also not included.
+- The same placeholders are used (the tmux session name is shortened to `lidar_Stage11F`). Hashes in audits refer to unsanitised files.
+- Files with replacements in this addition: `src/stage11f/common.py` (1), `src/stage11f/controller.py` (1), `scripts/run_stage11f.sh` (1), `scripts/update_notebooks_stage11f.py` (1), `notebooks/03_UGLNet_Training.ipynb` (2), `notebooks/04_UGLNet_Results.ipynb` (1), `docs/RESEARCH_LOG.md` (1). Unchanged Stage 00–11 text inside the combined HTML reuses the sanitised text of the published Stage 00–11 report.

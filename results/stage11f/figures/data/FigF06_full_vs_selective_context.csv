@@ -1,0 +1,13 @@
+dataset,protocol,checks,voxel_mismatches_total,raw_point_mismatches_total,raw_points_compared,max_abs_mIoU_diff_pp,method,warm_total_s
+Toronto3D,SP,10,0,0,72753210,0.0,,
+Toronto3D,MP,10,0,0,72753210,0.0,,
+ParisLille3D,SP,10,0,0,177450240,0.0,,
+ParisLille3D,MP,10,0,0,177450240,0.0,,
+Toronto3D,SP,,,,,,SP:LG_FULL,43.88076491800602
+Toronto3D,SP,,,,,,SP:LG_SEL,9.336243370431475
+Toronto3D,MP,,,,,,MP:LG_FULL,64.58693803939968
+Toronto3D,MP,,,,,,MP:LG_SEL,29.92153754562605
+ParisLille3D,SP,,,,,,SP:LG_FULL,58.356413436424916
+ParisLille3D,SP,,,,,,SP:LG_SEL,12.22634819301311
+ParisLille3D,MP,,,,,,MP:LG_FULL,86.60505021340214
+ParisLille3D,MP,,,,,,MP:LG_SEL,40.48257929305546
