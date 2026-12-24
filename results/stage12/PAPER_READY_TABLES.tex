@@ -1,0 +1,180 @@
+% Generated from results/stage12 tables. Mean +- sample SD of three seeds (42, 123, 2027); needs booktabs and graphicx.
+\begin{table}[t]
+\centering
+\caption{Component ablation on the held-out scene of Toronto-3D (\%, mean $\pm$ SD of three seeds).}
+\label{tab:abl-toronto}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Variant & mIoU & OA & mAcc & Macro-F1 & $\Delta$mIoU vs Full \\
+\midrule
+E0 - Backbone & 68.35 $\pm$ 0.62 & 94.83 $\pm$ 0.46 & 76.22 $\pm$ 1.55 & 74.89 $\pm$ 0.72 & -1.00 $\pm$ 0.21 \\
+LG-CPAR Full & 69.36 $\pm$ 0.66 & 94.54 $\pm$ 0.68 & 76.76 $\pm$ 1.46 & 76.18 $\pm$ 0.89 & - \\
+w/o LLM Prior & 69.39 $\pm$ 0.72 & 94.54 $\pm$ 0.66 & 76.78 $\pm$ 1.40 & 76.22 $\pm$ 0.93 & 0.04 $\pm$ 0.08 \\
+w/o Adaptive Modulation & 69.32 $\pm$ 0.74 & 94.51 $\pm$ 0.84 & 76.71 $\pm$ 1.56 & 76.11 $\pm$ 0.99 & -0.04 $\pm$ 0.09 \\
+w/o Re-weighting & 69.39 $\pm$ 0.64 & 94.56 $\pm$ 0.75 & 76.78 $\pm$ 1.39 & 76.24 $\pm$ 0.80 & 0.03 $\pm$ 0.13 \\
+w/o Context Branch & 68.93 $\pm$ 0.69 & 94.39 $\pm$ 0.72 & 76.55 $\pm$ 1.34 & 75.84 $\pm$ 0.86 & -0.43 $\pm$ 0.03 \\
+w/o Selective Refinement & 67.26 $\pm$ 1.85 & 90.77 $\pm$ 0.76 & 76.54 $\pm$ 1.90 & 75.62 $\pm$ 1.62 & -2.09 $\pm$ 1.20 \\
+w/o Geometric Context & 69.17 $\pm$ 0.60 & 94.35 $\pm$ 0.85 & 76.89 $\pm$ 1.54 & 76.07 $\pm$ 0.86 & -0.18 $\pm$ 0.08 \\
+w/o Neighborhood Semantic Context & 69.33 $\pm$ 0.72 & 94.46 $\pm$ 0.83 & 76.74 $\pm$ 1.76 & 76.13 $\pm$ 1.11 & -0.03 $\pm$ 0.06 \\
+Shuffled Prior & 69.26 $\pm$ 0.54 & 94.48 $\pm$ 0.80 & 76.70 $\pm$ 1.44 & 76.06 $\pm$ 0.80 & -0.09 $\pm$ 0.13 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Top-2 refinement on the held-out scene of Toronto-3D. Counts are raw points per seed.}
+\label{tab:ref-toronto}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Variant & Top-2 Coverage & Correction Rate & Regression Rate & corrected & introduced & net corrected \\
+\midrule
+LG-CPAR Full & 99.39 $\pm$ 0.13 & 10.20 $\pm$ 3.04 & 0.86 $\pm$ 0.46 & 53634 & 81763 & -28130 \\
+w/o LLM Prior & 99.39 $\pm$ 0.13 & 10.35 $\pm$ 3.24 & 0.88 $\pm$ 0.46 & 54490 & 83497 & -29007 \\
+w/o Adaptive Modulation & 99.39 $\pm$ 0.13 & 10.40 $\pm$ 3.77 & 0.92 $\pm$ 0.68 & 54875 & 86553 & -31678 \\
+w/o Re-weighting & 99.39 $\pm$ 0.13 & 10.46 $\pm$ 3.44 & 0.86 $\pm$ 0.56 & 55118 & 81731 & -26613 \\
+w/o Context Branch & 99.39 $\pm$ 0.13 & 9.24 $\pm$ 3.10 & 0.98 $\pm$ 0.50 & 48721 & 92552 & -43831 \\
+w/o Selective Refinement & 99.39 $\pm$ 0.13 & 27.31 $\pm$ 4.56 & 5.77 $\pm$ 1.11 & 141541 & 547044 & -405504 \\
+w/o Geometric Context & 99.39 $\pm$ 0.13 & 9.60 $\pm$ 2.63 & 1.03 $\pm$ 0.61 & 50396 & 97556 & -47160 \\
+w/o Neighborhood Semantic Context & 99.39 $\pm$ 0.13 & 9.77 $\pm$ 3.46 & 0.94 $\pm$ 0.65 & 51552 & 88458 & -36906 \\
+Shuffled Prior & 99.39 $\pm$ 0.13 & 10.66 $\pm$ 3.76 & 0.96 $\pm$ 0.63 & 56212 & 91073 & -34861 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Component ablation on the held-out scene of Paris-Lille-3D (\%, mean $\pm$ SD of three seeds).}
+\label{tab:abl-paris-l}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Variant & mIoU & OA & mAcc & Macro-F1 & $\Delta$mIoU vs Full \\
+\midrule
+E0 - Backbone & 80.25 $\pm$ 0.59 & 98.44 $\pm$ 0.08 & 92.36 $\pm$ 0.17 & 87.51 $\pm$ 0.37 & -2.25 $\pm$ 0.85 \\
+LG-CPAR Full & 82.50 $\pm$ 0.86 & 98.53 $\pm$ 0.11 & 91.36 $\pm$ 0.66 & 88.86 $\pm$ 0.59 & - \\
+w/o LLM Prior & 82.53 $\pm$ 1.12 & 98.54 $\pm$ 0.11 & 91.30 $\pm$ 0.16 & 88.90 $\pm$ 0.78 & 0.03 $\pm$ 0.36 \\
+w/o Adaptive Modulation & 82.80 $\pm$ 1.10 & 98.57 $\pm$ 0.10 & 91.44 $\pm$ 0.37 & 89.13 $\pm$ 0.76 & 0.30 $\pm$ 0.28 \\
+w/o Re-weighting & 82.34 $\pm$ 1.04 & 98.54 $\pm$ 0.10 & 91.22 $\pm$ 0.75 & 88.80 $\pm$ 0.69 & -0.16 $\pm$ 0.36 \\
+w/o Context Branch & 80.46 $\pm$ 1.03 & 98.41 $\pm$ 0.10 & 91.70 $\pm$ 0.81 & 87.57 $\pm$ 0.68 & -2.04 $\pm$ 0.61 \\
+w/o Selective Refinement & 82.38 $\pm$ 0.99 & 98.52 $\pm$ 0.12 & 91.15 $\pm$ 0.80 & 88.77 $\pm$ 0.67 & -0.12 $\pm$ 0.13 \\
+w/o Geometric Context & 82.10 $\pm$ 0.59 & 98.49 $\pm$ 0.07 & 91.27 $\pm$ 0.20 & 88.71 $\pm$ 0.35 & -0.40 $\pm$ 0.27 \\
+w/o Neighborhood Semantic Context & 82.15 $\pm$ 0.99 & 98.52 $\pm$ 0.10 & 91.00 $\pm$ 0.08 & 88.66 $\pm$ 0.70 & -0.35 $\pm$ 0.28 \\
+Shuffled Prior & 82.46 $\pm$ 0.57 & 98.55 $\pm$ 0.08 & 91.47 $\pm$ 0.52 & 88.87 $\pm$ 0.37 & -0.04 $\pm$ 0.32 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Top-2 refinement on the held-out scene of Paris-Lille-3D. Counts are raw points per seed.}
+\label{tab:ref-paris-l}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Variant & Top-2 Coverage & Correction Rate & Regression Rate & corrected & introduced & net corrected \\
+\midrule
+LG-CPAR Full & 99.61 $\pm$ 0.02 & 20.89 $\pm$ 2.61 & 0.24 $\pm$ 0.04 & 68859 & 50266 & 18593 \\
+w/o LLM Prior & 99.61 $\pm$ 0.02 & 19.76 $\pm$ 2.73 & 0.21 $\pm$ 0.01 & 65032 & 43484 & 21547 \\
+w/o Adaptive Modulation & 99.61 $\pm$ 0.02 & 20.79 $\pm$ 3.43 & 0.20 $\pm$ 0.03 & 68369 & 42085 & 26284 \\
+w/o Re-weighting & 99.61 $\pm$ 0.02 & 21.30 $\pm$ 1.12 & 0.23 $\pm$ 0.05 & 70340 & 48780 & 21560 \\
+w/o Context Branch & 99.61 $\pm$ 0.02 & 11.71 $\pm$ 4.41 & 0.22 $\pm$ 0.09 & 38486 & 45126 & -6640 \\
+w/o Selective Refinement & 99.61 $\pm$ 0.02 & 21.37 $\pm$ 2.61 & 0.26 $\pm$ 0.05 & 70427 & 54457 & 15970 \\
+w/o Geometric Context & 99.61 $\pm$ 0.02 & 19.20 $\pm$ 2.76 & 0.25 $\pm$ 0.05 & 63227 & 52282 & 10945 \\
+w/o Neighborhood Semantic Context & 99.61 $\pm$ 0.02 & 17.79 $\pm$ 2.72 & 0.20 $\pm$ 0.00 & 58558 & 41972 & 16586 \\
+Shuffled Prior & 99.61 $\pm$ 0.02 & 19.86 $\pm$ 2.05 & 0.21 $\pm$ 0.01 & 65456 & 43078 & 22378 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Sensitivity to alpha on validation (\%, mean $\pm$ SD).}
+\label{tab:sens-alpha}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Dataset & alpha & mIoU & OA & Correction Rate & Regression Rate \\
+\midrule
+Toronto-3D & 0.000 & 76.75 $\pm$ 1.36 & 94.14 $\pm$ 0.85 & 11.641 $\pm$ 5.840 & 1.062 $\pm$ 0.661 \\
+Toronto-3D & 0.150 & 76.70 $\pm$ 1.32 & 94.17 $\pm$ 0.72 & 11.558 $\pm$ 5.006 & 1.018 $\pm$ 0.466 \\
+Toronto-3D & 0.350 & 76.71 $\pm$ 1.40 & 94.15 $\pm$ 0.77 & 10.740 $\pm$ 4.890 & 0.992 $\pm$ 0.505 \\
+Toronto-3D & 0.550 & 76.73 $\pm$ 1.35 & 94.13 $\pm$ 0.82 & 11.135 $\pm$ 5.570 & 1.041 $\pm$ 0.610 \\
+Toronto-3D & 0.750 & 76.70 $\pm$ 1.39 & 94.16 $\pm$ 0.82 & 11.614 $\pm$ 5.403 & 1.029 $\pm$ 0.599 \\
+Paris-Lille-3D & 0.000 & 91.57 $\pm$ 0.44 & 98.90 $\pm$ 0.07 & 21.765 $\pm$ 3.694 & 0.208 $\pm$ 0.039 \\
+Paris-Lille-3D & 0.150 & 91.59 $\pm$ 0.33 & 98.90 $\pm$ 0.07 & 22.839 $\pm$ 1.570 & 0.220 $\pm$ 0.029 \\
+Paris-Lille-3D & 0.350 & 91.62 $\pm$ 0.39 & 98.90 $\pm$ 0.07 & 23.678 $\pm$ 2.661 & 0.226 $\pm$ 0.013 \\
+Paris-Lille-3D & 0.550 & 91.66 $\pm$ 0.40 & 98.93 $\pm$ 0.08 & 21.695 $\pm$ 2.798 & 0.179 $\pm$ 0.029 \\
+Paris-Lille-3D & 0.750 & 91.64 $\pm$ 0.47 & 98.91 $\pm$ 0.07 & 22.565 $\pm$ 3.600 & 0.207 $\pm$ 0.033 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Sensitivity to gamma on validation (\%, mean $\pm$ SD).}
+\label{tab:sens-gamma}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Dataset & gamma & mIoU & OA & Correction Rate & Regression Rate \\
+\midrule
+Toronto-3D & 0.000 & 76.69 $\pm$ 1.36 & 94.14 $\pm$ 0.71 & 10.965 $\pm$ 5.345 & 1.014 $\pm$ 0.474 \\
+Toronto-3D & 0.150 & 76.69 $\pm$ 1.39 & 94.13 $\pm$ 0.74 & 10.982 $\pm$ 5.367 & 1.032 $\pm$ 0.511 \\
+Toronto-3D & 0.300 & 76.71 $\pm$ 1.40 & 94.15 $\pm$ 0.77 & 10.740 $\pm$ 4.890 & 0.992 $\pm$ 0.505 \\
+Toronto-3D & 0.450 & 76.71 $\pm$ 1.34 & 94.12 $\pm$ 0.84 & 11.179 $\pm$ 5.541 & 1.051 $\pm$ 0.634 \\
+Toronto-3D & 0.600 & 76.72 $\pm$ 1.39 & 94.10 $\pm$ 0.80 & 11.018 $\pm$ 5.795 & 1.064 $\pm$ 0.575 \\
+Paris-Lille-3D & 0.000 & 91.65 $\pm$ 0.42 & 98.91 $\pm$ 0.07 & 21.962 $\pm$ 3.523 & 0.203 $\pm$ 0.039 \\
+Paris-Lille-3D & 0.150 & 91.63 $\pm$ 0.40 & 98.91 $\pm$ 0.07 & 22.560 $\pm$ 1.255 & 0.209 $\pm$ 0.045 \\
+Paris-Lille-3D & 0.300 & 91.62 $\pm$ 0.39 & 98.90 $\pm$ 0.07 & 23.678 $\pm$ 2.661 & 0.226 $\pm$ 0.013 \\
+Paris-Lille-3D & 0.450 & 91.62 $\pm$ 0.36 & 98.91 $\pm$ 0.07 & 22.891 $\pm$ 3.484 & 0.212 $\pm$ 0.024 \\
+Paris-Lille-3D & 0.600 & 91.59 $\pm$ 0.41 & 98.90 $\pm$ 0.05 & 22.347 $\pm$ 3.092 & 0.215 $\pm$ 0.021 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Sensitivity to beta on validation (\%, mean $\pm$ SD).}
+\label{tab:sens-beta}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Dataset & beta & mIoU & OA & Correction Rate & Regression Rate \\
+\midrule
+Toronto-3D & 0.000 & 76.09 $\pm$ 1.03 & 94.47 $\pm$ 0.63 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 \\
+Toronto-3D & 0.010 & 76.28 $\pm$ 1.15 & 94.48 $\pm$ 0.67 & 2.860 $\pm$ 0.636 & 0.155 $\pm$ 0.082 \\
+Toronto-3D & 0.030 & 76.55 $\pm$ 1.31 & 94.38 $\pm$ 0.72 & 7.284 $\pm$ 2.573 & 0.537 $\pm$ 0.274 \\
+Toronto-3D & 0.050 & 76.71 $\pm$ 1.40 & 94.15 $\pm$ 0.77 & 10.740 $\pm$ 4.890 & 0.992 $\pm$ 0.505 \\
+Toronto-3D & 0.100 & 77.07 $\pm$ 1.29 & 93.36 $\pm$ 0.86 & 18.625 $\pm$ 8.903 & 2.307 $\pm$ 0.903 \\
+Toronto-3D & 0.150 & 77.21 $\pm$ 1.16 & 92.49 $\pm$ 0.62 & 24.721 $\pm$ 8.637 & 3.583 $\pm$ 0.663 \\
+Toronto-3D & 0.200 & 77.15 $\pm$ 0.99 & 91.75 $\pm$ 0.22 & 28.163 $\pm$ 6.886 & 4.553 $\pm$ 0.340 \\
+Paris-Lille-3D & 0.000 & 90.52 $\pm$ 0.07 & 98.86 $\pm$ 0.03 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 \\
+Paris-Lille-3D & 0.010 & 91.23 $\pm$ 0.20 & 98.90 $\pm$ 0.05 & 11.536 $\pm$ 1.169 & 0.086 $\pm$ 0.009 \\
+Paris-Lille-3D & 0.030 & 91.66 $\pm$ 0.40 & 98.92 $\pm$ 0.07 & 21.263 $\pm$ 2.380 & 0.186 $\pm$ 0.016 \\
+Paris-Lille-3D & 0.050 & 91.62 $\pm$ 0.39 & 98.90 $\pm$ 0.07 & 23.678 $\pm$ 2.661 & 0.226 $\pm$ 0.013 \\
+Paris-Lille-3D & 0.100 & 91.56 $\pm$ 0.38 & 98.89 $\pm$ 0.06 & 24.272 $\pm$ 2.739 & 0.243 $\pm$ 0.007 \\
+Paris-Lille-3D & 0.150 & 91.55 $\pm$ 0.38 & 98.89 $\pm$ 0.06 & 24.290 $\pm$ 2.747 & 0.244 $\pm$ 0.007 \\
+Paris-Lille-3D & 0.200 & 91.55 $\pm$ 0.38 & 98.89 $\pm$ 0.06 & 24.290 $\pm$ 2.747 & 0.244 $\pm$ 0.007 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Top-2 oracle on held-out. The oracle uses ground truth.}
+\label{tab:oracle}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Dataset & Scope & E0 mIoU & LG-CPAR mIoU & Voxel oracle mIoU & Raw-point oracle mIoU (not attainable) & Headroom left (pp) & Voxel oracle OA & Errors outside Top-2 / E0 errors (\%) \\
+\midrule
+Toronto-3D & gate 5 \% & 68.35 $\pm$ 0.62 & 69.36 $\pm$ 0.66 & 73.29 $\pm$ 0.35 & 73.39 $\pm$ 0.29 & 3.93 $\pm$ 0.60 & 95.86 $\pm$ 0.04 & 3.5 \\
+Toronto-3D & all voxels & 68.35 $\pm$ 0.62 & 69.36 $\pm$ 0.66 & 90.78 $\pm$ 1.12 & 92.11 $\pm$ 1.14 & 21.43 $\pm$ 1.11 & 99.09 $\pm$ 0.13 & 11.7 \\
+Paris-Lille-3D & gate 5 \% & 80.25 $\pm$ 0.59 & 82.50 $\pm$ 0.86 & 89.09 $\pm$ 0.65 & 89.96 $\pm$ 0.69 & 6.59 $\pm$ 0.77 & 99.24 $\pm$ 0.05 & 15.4 \\
+Paris-Lille-3D & all voxels & 80.25 $\pm$ 0.59 & 82.50 $\pm$ 0.86 & 91.68 $\pm$ 0.54 & 92.76 $\pm$ 0.55 & 9.18 $\pm$ 1.05 & 99.52 $\pm$ 0.02 & 24.9 \\
+\bottomrule
+\end{tabular}}
+\end{table}

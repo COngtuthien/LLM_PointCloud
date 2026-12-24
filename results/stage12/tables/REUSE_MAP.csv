@@ -1,0 +1,17 @@
+config,description,alpha,gamma,context,prior bank,Toronto s42,Toronto s123,Toronto s2027,ParisLi s42,ParisLi s123,ParisLi s2027
+A0,LG-CPAR Full,0.35,0.3,full,llm,reuse,reuse,reuse,reuse,reuse,reuse
+A1,w/o LLM Prior,0.35,0.0,full,neutral,reuse,reuse,reuse,reuse,train,reuse
+A2,w/o Adaptive Modulation,0.0,0.3,full,llm,train,train,train,train,train,train
+A3,w/o Re-weighting,0.0,0.0,full,llm,reuse,train,train,reuse,train,train
+A4,w/o Context Branch,0.0,0.0,none,llm,train,train,train,train,train,train
+A5,w/o Selective Refinement,0.35,0.3,full,llm,reuse,reuse,reuse,reuse,reuse,reuse
+A6,w/o Geometric Context,0.35,0.3,no_geometry,llm,train,train,train,train,train,train
+A7,w/o Neighborhood Semantic Context,0.35,0.3,no_semantic,llm,train,train,train,train,train,train
+A8,Shuffled Prior,0.35,0.3,full,llm_shuffled,train,train,train,train,train,train
+AL015,alpha = 0.15,0.15,0.3,full,llm,train,train,train,train,train,train
+AL055,alpha = 0.55,0.55,0.3,full,llm,train,train,train,train,train,train
+AL075,alpha = 0.75,0.75,0.3,full,llm,train,train,train,train,train,train
+GA015,gamma = 0.15,0.35,0.15,full,llm,train,train,train,train,train,train
+GA045,gamma = 0.45,0.35,0.45,full,llm,train,train,train,train,train,train
+GA060,gamma = 0.60,0.35,0.6,full,llm,train,train,train,train,train,train
+R0,Reproduction of A0 (verification only),0.35,0.3,full,llm,train,-,-,train,-,-

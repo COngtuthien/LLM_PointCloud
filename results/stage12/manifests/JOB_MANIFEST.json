@@ -1,0 +1,3327 @@
+{
+  "stage": "stage12",
+  "frozen": "2026-12-24T11:44:20+07:00",
+  "protocol": "multipass_r2 caches, backbone seed = head seed",
+  "seeds": [
+    42,
+    123,
+    2027
+  ],
+  "configs": {
+    "A0": {
+      "label": "LG-CPAR Full",
+      "alpha": 0.35,
+      "gamma": 0.3,
+      "context": "full",
+      "bank": "llm",
+      "kind": "reuse",
+      "phase": 1
+    },
+    "A1": {
+      "label": "w/o LLM Prior",
+      "alpha": 0.35,
+      "gamma": 0.0,
+      "context": "full",
+      "bank": "neutral",
+      "kind": "reuse",
+      "phase": 1
+    },
+    "A2": {
+      "label": "w/o Adaptive Modulation",
+      "alpha": 0.0,
+      "gamma": 0.3,
+      "context": "full",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 2
+    },
+    "A3": {
+      "label": "w/o Re-weighting",
+      "alpha": 0.0,
+      "gamma": 0.0,
+      "context": "full",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 2
+    },
+    "A4": {
+      "label": "w/o Context Branch",
+      "alpha": 0.0,
+      "gamma": 0.0,
+      "context": "none",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 2
+    },
+    "A5": {
+      "label": "w/o Selective Refinement",
+      "alpha": 0.35,
+      "gamma": 0.3,
+      "context": "full",
+      "bank": "llm",
+      "kind": "inference",
+      "phase": 1
+    },
+    "A6": {
+      "label": "w/o Geometric Context",
+      "alpha": 0.35,
+      "gamma": 0.3,
+      "context": "no_geometry",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 3
+    },
+    "A7": {
+      "label": "w/o Neighborhood Semantic Context",
+      "alpha": 0.35,
+      "gamma": 0.3,
+      "context": "no_semantic",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 3
+    },
+    "A8": {
+      "label": "Shuffled Prior",
+      "alpha": 0.35,
+      "gamma": 0.3,
+      "context": "full",
+      "bank": "llm_shuffled",
+      "kind": "train",
+      "phase": 3
+    },
+    "AL015": {
+      "label": "alpha = 0.15",
+      "alpha": 0.15,
+      "gamma": 0.3,
+      "context": "full",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 3
+    },
+    "AL055": {
+      "label": "alpha = 0.55",
+      "alpha": 0.55,
+      "gamma": 0.3,
+      "context": "full",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 3
+    },
+    "AL075": {
+      "label": "alpha = 0.75",
+      "alpha": 0.75,
+      "gamma": 0.3,
+      "context": "full",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 3
+    },
+    "GA015": {
+      "label": "gamma = 0.15",
+      "alpha": 0.35,
+      "gamma": 0.15,
+      "context": "full",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 3
+    },
+    "GA045": {
+      "label": "gamma = 0.45",
+      "alpha": 0.35,
+      "gamma": 0.45,
+      "context": "full",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 3
+    },
+    "GA060": {
+      "label": "gamma = 0.60",
+      "alpha": 0.35,
+      "gamma": 0.6,
+      "context": "full",
+      "bank": "llm",
+      "kind": "train",
+      "phase": 3
+    },
+    "R0": {
+      "label": "Reproduction of A0 (verification only)",
+      "alpha": 0.35,
+      "gamma": 0.3,
+      "context": "full",
+      "bank": "llm",
+      "kind": "verify",
+      "phase": 2
+    }
+  },
+  "alpha_grid": [
+    0.0,
+    0.15,
+    0.35,
+    0.55,
+    0.75
+  ],
+  "gamma_grid": [
+    0.0,
+    0.15,
+    0.3,
+    0.45,
+    0.6
+  ],
+  "beta_grid": [
+    0.0,
+    0.01,
+    0.03,
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "beta": 0.05,
+  "threshold": 0.5,
+  "shuffle_seed": 20261213,
+  "decision_rules": {
+    "primary_metric": "raw-point mIoU; paired difference on the same backbone checkpoint and head seed; three seeds",
+    "intervals": "95 % t interval over the 3 paired seed differences (df = 2); in addition a spatial cluster bootstrap over 25 m tiles (2,000 resamples, same tiles for all seeds) that is conditional on the three trained models",
+    "smallest_effect_of_interest_pp": 0.1,
+    "SUPPORTED": "mean paired difference > 0, all three seeds > 0, and the t interval excludes 0",
+    "UNSUPPORTED": "mean paired difference <= 0, or the upper t limit is below 0.10 pp",
+    "INCONCLUSIVE": "everything else",
+    "H1": "context refinement improves the backbone: A3 - E0",
+    "H2": "class-pair modulation adds to context refinement: A1 - A3",
+    "H3": "LLM prior adds to the same architecture without it: A0 - A1",
+    "H4": "correct prior beats a shuffled prior: A0 - A8",
+    "H5": "gating reduces harmful transitions: A5 - A0 in introduced raw-point errors (percent of evaluated raw points)",
+    "H6": "robustness: SUPPORTED if the range of the 3-seed mean mIoU over the alpha grid and over the gamma grid is <= 0.50 pp, UNSUPPORTED if either range exceeds 1.00 pp, else INCONCLUSIVE (validation; held-out reported)",
+    "endpoints": "each dataset is judged separately on held-out; validation is reported next to it (checkpoints were selected there)",
+    "multiplicity": "no correction; all comparisons are listed",
+    "selection": "no configuration is selected from these results"
+  },
+  "units": {
+    "reused": 13,
+    "newly_trained": 71,
+    "inference_only": 42
+  },
+  "job_kinds": {
+    "AUDIT": 1,
+    "EVAL": 18,
+    "DESC": 6,
+    "CACHE": 6,
+    "TRAIN": 73,
+    "REPORT_INTERIM": 1,
+    "QUAL": 2,
+    "REPORT": 1,
+    "VERIFY": 1
+  },
+  "code_sha256": {
+    "src/stage12/common.py": "daa1f68be640b77ec5818f08b5b28bc53d237ab0a549df6a78f63070d1614440",
+    "src/stage12/model.py": "ff5f20246fea7fd4936bafbbed016162f3785621abb3558a72cd6e13d7f838d5",
+    "src/stage12/train.py": "be47205a41e791fd613c7b8c3a8370dc29a3755e336bba702e28e241ad2d7f6f",
+    "src/stage12/cache.py": "f6988037b6e90cc33a8acb16e611ab10003ad1125cdc7a909dece145eb63fb62",
+    "src/stage12/evaluate.py": "7ea3d1fbdcb3f41750f9b8a2feb3beb1fc9051dbfdd2cc344360d8e35dc2ee10",
+    "src/stage12/jobs.py": "7c701ce0149ac5a0f0297d92e3d021b1353bf1626ca9c269870737a86feb6357",
+    "src/stage12/controller.py": "002547c280e4768bc50bffc47a4418a95eb5f6f517825863611980efdde14b82"
+  },
+  "jobs": [
+    {
+      "id": "AUDIT",
+      "phase": "P1",
+      "deps": [],
+      "est_vram_GiB": 0.0,
+      "est_minutes": 2,
+      "protocol": "multipass_r2",
+      "output_dir": "results/stage12",
+      "expected_artifacts": [],
+      "validation": "exit code 0"
+    },
+    {
+      "id": "EVAL|Toronto3D|42|REUSED",
+      "phase": "P1",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 6,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed42",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|Toronto3D|123|REUSED",
+      "phase": "P1",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 6,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed123",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|Toronto3D|2027|REUSED",
+      "phase": "P1",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 6,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed2027",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|ParisLille3D|42|REUSED",
+      "phase": "P1",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 6,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed42",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|ParisLille3D|123|REUSED",
+      "phase": "P1",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 6,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed123",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|ParisLille3D|2027|REUSED",
+      "phase": "P1",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 6,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed2027",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "DESC|Toronto3D|42",
+      "phase": "P1",
+      "deps": [
+        "EVAL|Toronto3D|42|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 2,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed42",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "DESC|Toronto3D|123",
+      "phase": "P1",
+      "deps": [
+        "EVAL|Toronto3D|123|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 2,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed123",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "DESC|Toronto3D|2027",
+      "phase": "P1",
+      "deps": [
+        "EVAL|Toronto3D|2027|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 2,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed2027",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "DESC|ParisLille3D|42",
+      "phase": "P1",
+      "deps": [
+        "EVAL|ParisLille3D|42|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 2,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed42",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "DESC|ParisLille3D|123",
+      "phase": "P1",
+      "deps": [
+        "EVAL|ParisLille3D|123|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 2,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed123",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "DESC|ParisLille3D|2027",
+      "phase": "P1",
+      "deps": [
+        "EVAL|ParisLille3D|2027|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 2,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed2027",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "CACHE|Toronto3D|42",
+      "phase": "P2",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 3.0,
+      "est_minutes": 3,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "output_dir": "outputs/stage12/caches/PointNet2_MSG/Toronto3D/seed42",
+      "expected_artifacts": [
+        "CACHE_REPORT.json"
+      ],
+      "validation": "equals the original training cache"
+    },
+    {
+      "id": "CACHE|Toronto3D|123",
+      "phase": "P2",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 3.0,
+      "est_minutes": 3,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "output_dir": "outputs/stage12/caches/PointNet2_MSG/Toronto3D/seed123",
+      "expected_artifacts": [
+        "CACHE_REPORT.json"
+      ],
+      "validation": "equals the original training cache"
+    },
+    {
+      "id": "CACHE|Toronto3D|2027",
+      "phase": "P2",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 3.0,
+      "est_minutes": 3,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "output_dir": "outputs/stage12/caches/PointNet2_MSG/Toronto3D/seed2027",
+      "expected_artifacts": [
+        "CACHE_REPORT.json"
+      ],
+      "validation": "equals the original training cache"
+    },
+    {
+      "id": "CACHE|ParisLille3D|42",
+      "phase": "P2",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 3.0,
+      "est_minutes": 8,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "output_dir": "outputs/stage12/caches/PointNet2_MSG/ParisLille3D/seed42",
+      "expected_artifacts": [
+        "CACHE_REPORT.json"
+      ],
+      "validation": "equals the original training cache"
+    },
+    {
+      "id": "CACHE|ParisLille3D|123",
+      "phase": "P2",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 3.0,
+      "est_minutes": 8,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "output_dir": "outputs/stage12/caches/PointNet2_MSG/ParisLille3D/seed123",
+      "expected_artifacts": [
+        "CACHE_REPORT.json"
+      ],
+      "validation": "equals the original training cache"
+    },
+    {
+      "id": "CACHE|ParisLille3D|2027",
+      "phase": "P2",
+      "deps": [
+        "AUDIT"
+      ],
+      "est_vram_GiB": 3.0,
+      "est_minutes": 8,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "output_dir": "outputs/stage12/caches/PointNet2_MSG/ParisLille3D/seed2027",
+      "expected_artifacts": [
+        "CACHE_REPORT.json"
+      ],
+      "validation": "equals the original training cache"
+    },
+    {
+      "id": "TRAIN|A1|ParisLille3D|123",
+      "phase": "P2",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A1",
+        "label": "w/o LLM Prior",
+        "alpha": 0.35,
+        "gamma": 0.0,
+        "context": "full",
+        "bank": "neutral",
+        "kind": "reuse",
+        "phase": 1
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/A1",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A2|Toronto3D|42",
+      "phase": "P2",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "A2",
+        "label": "w/o Adaptive Modulation",
+        "alpha": 0.0,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/A2",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A2|Toronto3D|123",
+      "phase": "P2",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A2",
+        "label": "w/o Adaptive Modulation",
+        "alpha": 0.0,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/A2",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A2|Toronto3D|2027",
+      "phase": "P2",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A2",
+        "label": "w/o Adaptive Modulation",
+        "alpha": 0.0,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/A2",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A2|ParisLille3D|42",
+      "phase": "P2",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "A2",
+        "label": "w/o Adaptive Modulation",
+        "alpha": 0.0,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/A2",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A2|ParisLille3D|123",
+      "phase": "P2",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A2",
+        "label": "w/o Adaptive Modulation",
+        "alpha": 0.0,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/A2",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A2|ParisLille3D|2027",
+      "phase": "P2",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A2",
+        "label": "w/o Adaptive Modulation",
+        "alpha": 0.0,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/A2",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A3|Toronto3D|123",
+      "phase": "P2",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A3",
+        "label": "w/o Re-weighting",
+        "alpha": 0.0,
+        "gamma": 0.0,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/A3",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A3|Toronto3D|2027",
+      "phase": "P2",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A3",
+        "label": "w/o Re-weighting",
+        "alpha": 0.0,
+        "gamma": 0.0,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/A3",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A3|ParisLille3D|123",
+      "phase": "P2",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A3",
+        "label": "w/o Re-weighting",
+        "alpha": 0.0,
+        "gamma": 0.0,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/A3",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A3|ParisLille3D|2027",
+      "phase": "P2",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A3",
+        "label": "w/o Re-weighting",
+        "alpha": 0.0,
+        "gamma": 0.0,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/A3",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A4|Toronto3D|42",
+      "phase": "P2",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "A4",
+        "label": "w/o Context Branch",
+        "alpha": 0.0,
+        "gamma": 0.0,
+        "context": "none",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/A4",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A4|Toronto3D|123",
+      "phase": "P2",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A4",
+        "label": "w/o Context Branch",
+        "alpha": 0.0,
+        "gamma": 0.0,
+        "context": "none",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/A4",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A4|Toronto3D|2027",
+      "phase": "P2",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A4",
+        "label": "w/o Context Branch",
+        "alpha": 0.0,
+        "gamma": 0.0,
+        "context": "none",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/A4",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A4|ParisLille3D|42",
+      "phase": "P2",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "A4",
+        "label": "w/o Context Branch",
+        "alpha": 0.0,
+        "gamma": 0.0,
+        "context": "none",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/A4",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A4|ParisLille3D|123",
+      "phase": "P2",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A4",
+        "label": "w/o Context Branch",
+        "alpha": 0.0,
+        "gamma": 0.0,
+        "context": "none",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/A4",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A4|ParisLille3D|2027",
+      "phase": "P2",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A4",
+        "label": "w/o Context Branch",
+        "alpha": 0.0,
+        "gamma": 0.0,
+        "context": "none",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/A4",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|R0|Toronto3D|42",
+      "phase": "P2",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "R0",
+        "label": "Reproduction of A0 (verification only)",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "verify",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/R0",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|R0|ParisLille3D|42",
+      "phase": "P2",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "R0",
+        "label": "Reproduction of A0 (verification only)",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "verify",
+        "phase": 2
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/R0",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "EVAL|Toronto3D|42|CORE",
+      "phase": "P2",
+      "deps": [
+        "TRAIN|A2|Toronto3D|42",
+        "TRAIN|A4|Toronto3D|42",
+        "TRAIN|R0|Toronto3D|42",
+        "EVAL|Toronto3D|42|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed42",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|Toronto3D|123|CORE",
+      "phase": "P2",
+      "deps": [
+        "TRAIN|A2|Toronto3D|123",
+        "TRAIN|A3|Toronto3D|123",
+        "TRAIN|A4|Toronto3D|123",
+        "EVAL|Toronto3D|123|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed123",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|Toronto3D|2027|CORE",
+      "phase": "P2",
+      "deps": [
+        "TRAIN|A2|Toronto3D|2027",
+        "TRAIN|A3|Toronto3D|2027",
+        "TRAIN|A4|Toronto3D|2027",
+        "EVAL|Toronto3D|2027|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed2027",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|ParisLille3D|42|CORE",
+      "phase": "P2",
+      "deps": [
+        "TRAIN|A2|ParisLille3D|42",
+        "TRAIN|A4|ParisLille3D|42",
+        "TRAIN|R0|ParisLille3D|42",
+        "EVAL|ParisLille3D|42|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed42",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|ParisLille3D|123|CORE",
+      "phase": "P2",
+      "deps": [
+        "TRAIN|A1|ParisLille3D|123",
+        "TRAIN|A2|ParisLille3D|123",
+        "TRAIN|A3|ParisLille3D|123",
+        "TRAIN|A4|ParisLille3D|123",
+        "EVAL|ParisLille3D|123|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed123",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|ParisLille3D|2027|CORE",
+      "phase": "P2",
+      "deps": [
+        "TRAIN|A2|ParisLille3D|2027",
+        "TRAIN|A3|ParisLille3D|2027",
+        "TRAIN|A4|ParisLille3D|2027",
+        "EVAL|ParisLille3D|2027|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed2027",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "REPORT_INTERIM",
+      "phase": "P2",
+      "deps": [
+        "EVAL|Toronto3D|42|CORE",
+        "EVAL|Toronto3D|123|CORE",
+        "EVAL|Toronto3D|2027|CORE",
+        "EVAL|ParisLille3D|42|CORE",
+        "EVAL|ParisLille3D|123|CORE",
+        "EVAL|ParisLille3D|2027|CORE"
+      ],
+      "est_vram_GiB": 0.0,
+      "est_minutes": 3,
+      "protocol": "multipass_r2",
+      "output_dir": "results/stage12",
+      "expected_artifacts": [],
+      "validation": "exit code 0"
+    },
+    {
+      "id": "TRAIN|A8|Toronto3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "A8",
+        "label": "Shuffled Prior",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm_shuffled",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/A8",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A8|Toronto3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A8",
+        "label": "Shuffled Prior",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm_shuffled",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/A8",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A8|Toronto3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A8",
+        "label": "Shuffled Prior",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm_shuffled",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/A8",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A8|ParisLille3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "A8",
+        "label": "Shuffled Prior",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm_shuffled",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/A8",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A8|ParisLille3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A8",
+        "label": "Shuffled Prior",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm_shuffled",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/A8",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A8|ParisLille3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A8",
+        "label": "Shuffled Prior",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm_shuffled",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/A8",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A6|Toronto3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "A6",
+        "label": "w/o Geometric Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_geometry",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/A6",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A6|Toronto3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A6",
+        "label": "w/o Geometric Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_geometry",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/A6",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A6|Toronto3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A6",
+        "label": "w/o Geometric Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_geometry",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/A6",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A6|ParisLille3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "A6",
+        "label": "w/o Geometric Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_geometry",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/A6",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A6|ParisLille3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A6",
+        "label": "w/o Geometric Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_geometry",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/A6",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A6|ParisLille3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A6",
+        "label": "w/o Geometric Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_geometry",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/A6",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A7|Toronto3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "A7",
+        "label": "w/o Neighborhood Semantic Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_semantic",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/A7",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A7|Toronto3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A7",
+        "label": "w/o Neighborhood Semantic Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_semantic",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/A7",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A7|Toronto3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A7",
+        "label": "w/o Neighborhood Semantic Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_semantic",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/A7",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A7|ParisLille3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "A7",
+        "label": "w/o Neighborhood Semantic Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_semantic",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/A7",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A7|ParisLille3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "A7",
+        "label": "w/o Neighborhood Semantic Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_semantic",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/A7",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|A7|ParisLille3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "A7",
+        "label": "w/o Neighborhood Semantic Context",
+        "alpha": 0.35,
+        "gamma": 0.3,
+        "context": "no_semantic",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/A7",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL015|Toronto3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "AL015",
+        "label": "alpha = 0.15",
+        "alpha": 0.15,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/AL015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL015|Toronto3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "AL015",
+        "label": "alpha = 0.15",
+        "alpha": 0.15,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/AL015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL015|Toronto3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "AL015",
+        "label": "alpha = 0.15",
+        "alpha": 0.15,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/AL015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL015|ParisLille3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "AL015",
+        "label": "alpha = 0.15",
+        "alpha": 0.15,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/AL015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL015|ParisLille3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "AL015",
+        "label": "alpha = 0.15",
+        "alpha": 0.15,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/AL015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL015|ParisLille3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "AL015",
+        "label": "alpha = 0.15",
+        "alpha": 0.15,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/AL015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL055|Toronto3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "AL055",
+        "label": "alpha = 0.55",
+        "alpha": 0.55,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/AL055",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL055|Toronto3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "AL055",
+        "label": "alpha = 0.55",
+        "alpha": 0.55,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/AL055",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL055|Toronto3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "AL055",
+        "label": "alpha = 0.55",
+        "alpha": 0.55,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/AL055",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL055|ParisLille3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "AL055",
+        "label": "alpha = 0.55",
+        "alpha": 0.55,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/AL055",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL055|ParisLille3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "AL055",
+        "label": "alpha = 0.55",
+        "alpha": 0.55,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/AL055",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL055|ParisLille3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "AL055",
+        "label": "alpha = 0.55",
+        "alpha": 0.55,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/AL055",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL075|Toronto3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "AL075",
+        "label": "alpha = 0.75",
+        "alpha": 0.75,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/AL075",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL075|Toronto3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "AL075",
+        "label": "alpha = 0.75",
+        "alpha": 0.75,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/AL075",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL075|Toronto3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "AL075",
+        "label": "alpha = 0.75",
+        "alpha": 0.75,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/AL075",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL075|ParisLille3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "AL075",
+        "label": "alpha = 0.75",
+        "alpha": 0.75,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/AL075",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL075|ParisLille3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "AL075",
+        "label": "alpha = 0.75",
+        "alpha": 0.75,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/AL075",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|AL075|ParisLille3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "AL075",
+        "label": "alpha = 0.75",
+        "alpha": 0.75,
+        "gamma": 0.3,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/AL075",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA015|Toronto3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "GA015",
+        "label": "gamma = 0.15",
+        "alpha": 0.35,
+        "gamma": 0.15,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/GA015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA015|Toronto3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "GA015",
+        "label": "gamma = 0.15",
+        "alpha": 0.35,
+        "gamma": 0.15,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/GA015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA015|Toronto3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "GA015",
+        "label": "gamma = 0.15",
+        "alpha": 0.35,
+        "gamma": 0.15,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/GA015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA015|ParisLille3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "GA015",
+        "label": "gamma = 0.15",
+        "alpha": 0.35,
+        "gamma": 0.15,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/GA015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA015|ParisLille3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "GA015",
+        "label": "gamma = 0.15",
+        "alpha": 0.35,
+        "gamma": 0.15,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/GA015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA015|ParisLille3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "GA015",
+        "label": "gamma = 0.15",
+        "alpha": 0.35,
+        "gamma": 0.15,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/GA015",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA045|Toronto3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "GA045",
+        "label": "gamma = 0.45",
+        "alpha": 0.35,
+        "gamma": 0.45,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/GA045",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA045|Toronto3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "GA045",
+        "label": "gamma = 0.45",
+        "alpha": 0.35,
+        "gamma": 0.45,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/GA045",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA045|Toronto3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "GA045",
+        "label": "gamma = 0.45",
+        "alpha": 0.35,
+        "gamma": 0.45,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/GA045",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA045|ParisLille3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "GA045",
+        "label": "gamma = 0.45",
+        "alpha": 0.35,
+        "gamma": 0.45,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/GA045",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA045|ParisLille3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "GA045",
+        "label": "gamma = 0.45",
+        "alpha": 0.35,
+        "gamma": 0.45,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/GA045",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA045|ParisLille3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "GA045",
+        "label": "gamma = 0.45",
+        "alpha": 0.35,
+        "gamma": 0.45,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/GA045",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA060|Toronto3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|42"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "GA060",
+        "label": "gamma = 0.60",
+        "alpha": 0.35,
+        "gamma": 0.6,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed42/GA060",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA060|Toronto3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|123"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "GA060",
+        "label": "gamma = 0.60",
+        "alpha": 0.35,
+        "gamma": 0.6,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed123/GA060",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA060|Toronto3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|Toronto3D|2027"
+      ],
+      "est_vram_GiB": 6.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "GA060",
+        "label": "gamma = 0.60",
+        "alpha": 0.35,
+        "gamma": 0.6,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/Toronto3D/seed2027/GA060",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA060|ParisLille3D|42",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|42"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "refinement_seed": 42,
+      "configuration": {
+        "id": "GA060",
+        "label": "gamma = 0.60",
+        "alpha": 0.35,
+        "gamma": 0.6,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed42/GA060",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA060|ParisLille3D|123",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|123"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "refinement_seed": 123,
+      "configuration": {
+        "id": "GA060",
+        "label": "gamma = 0.60",
+        "alpha": 0.35,
+        "gamma": 0.6,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed123/GA060",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "TRAIN|GA060|ParisLille3D|2027",
+      "phase": "P3",
+      "deps": [
+        "CACHE|ParisLille3D|2027"
+      ],
+      "est_vram_GiB": 8.5,
+      "est_minutes": 5.5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "refinement_seed": 2027,
+      "configuration": {
+        "id": "GA060",
+        "label": "gamma = 0.60",
+        "alpha": 0.35,
+        "gamma": 0.6,
+        "context": "full",
+        "bank": "llm",
+        "kind": "train",
+        "phase": 3
+      },
+      "output_dir": "outputs/stage12/heads/ParisLille3D/seed2027/GA060",
+      "expected_artifacts": [
+        "checkpoints/best.pth",
+        "checkpoints/last.pth",
+        "metrics.json",
+        "training_history.csv",
+        "stage12_manifest.json"
+      ],
+      "validation": "status COMPLETED; stop reason EARLY_STOPPED / COMPLETED_AT_100 / COMPLETED_AT_200; strict reload in EVAL"
+    },
+    {
+      "id": "EVAL|Toronto3D|42|SENS",
+      "phase": "P3",
+      "deps": [
+        "TRAIN|A8|Toronto3D|42",
+        "TRAIN|A6|Toronto3D|42",
+        "TRAIN|A7|Toronto3D|42",
+        "TRAIN|AL015|Toronto3D|42",
+        "TRAIN|AL055|Toronto3D|42",
+        "TRAIN|AL075|Toronto3D|42",
+        "TRAIN|GA015|Toronto3D|42",
+        "TRAIN|GA045|Toronto3D|42",
+        "TRAIN|GA060|Toronto3D|42",
+        "EVAL|Toronto3D|42|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed42",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|Toronto3D|123|SENS",
+      "phase": "P3",
+      "deps": [
+        "TRAIN|A8|Toronto3D|123",
+        "TRAIN|A6|Toronto3D|123",
+        "TRAIN|A7|Toronto3D|123",
+        "TRAIN|AL015|Toronto3D|123",
+        "TRAIN|AL055|Toronto3D|123",
+        "TRAIN|AL075|Toronto3D|123",
+        "TRAIN|GA015|Toronto3D|123",
+        "TRAIN|GA045|Toronto3D|123",
+        "TRAIN|GA060|Toronto3D|123",
+        "EVAL|Toronto3D|123|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed123",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|Toronto3D|2027|SENS",
+      "phase": "P3",
+      "deps": [
+        "TRAIN|A8|Toronto3D|2027",
+        "TRAIN|A6|Toronto3D|2027",
+        "TRAIN|A7|Toronto3D|2027",
+        "TRAIN|AL015|Toronto3D|2027",
+        "TRAIN|AL055|Toronto3D|2027",
+        "TRAIN|AL075|Toronto3D|2027",
+        "TRAIN|GA015|Toronto3D|2027",
+        "TRAIN|GA045|Toronto3D|2027",
+        "TRAIN|GA060|Toronto3D|2027",
+        "EVAL|Toronto3D|2027|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "Toronto3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "output_dir": "outputs/stage12/eval/Toronto3D/seed2027",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|ParisLille3D|42|SENS",
+      "phase": "P3",
+      "deps": [
+        "TRAIN|A8|ParisLille3D|42",
+        "TRAIN|A6|ParisLille3D|42",
+        "TRAIN|A7|ParisLille3D|42",
+        "TRAIN|AL015|ParisLille3D|42",
+        "TRAIN|AL055|ParisLille3D|42",
+        "TRAIN|AL075|ParisLille3D|42",
+        "TRAIN|GA015|ParisLille3D|42",
+        "TRAIN|GA045|ParisLille3D|42",
+        "TRAIN|GA060|ParisLille3D|42",
+        "EVAL|ParisLille3D|42|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 42,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed42",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|ParisLille3D|123|SENS",
+      "phase": "P3",
+      "deps": [
+        "TRAIN|A8|ParisLille3D|123",
+        "TRAIN|A6|ParisLille3D|123",
+        "TRAIN|A7|ParisLille3D|123",
+        "TRAIN|AL015|ParisLille3D|123",
+        "TRAIN|AL055|ParisLille3D|123",
+        "TRAIN|AL075|ParisLille3D|123",
+        "TRAIN|GA015|ParisLille3D|123",
+        "TRAIN|GA045|ParisLille3D|123",
+        "TRAIN|GA060|ParisLille3D|123",
+        "EVAL|ParisLille3D|123|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 123,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed123",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "EVAL|ParisLille3D|2027|SENS",
+      "phase": "P3",
+      "deps": [
+        "TRAIN|A8|ParisLille3D|2027",
+        "TRAIN|A6|ParisLille3D|2027",
+        "TRAIN|A7|ParisLille3D|2027",
+        "TRAIN|AL015|ParisLille3D|2027",
+        "TRAIN|AL055|ParisLille3D|2027",
+        "TRAIN|AL075|ParisLille3D|2027",
+        "TRAIN|GA015|ParisLille3D|2027",
+        "TRAIN|GA045|ParisLille3D|2027",
+        "TRAIN|GA060|ParisLille3D|2027",
+        "EVAL|ParisLille3D|2027|REUSED"
+      ],
+      "est_vram_GiB": 9.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "dataset": "ParisLille3D",
+      "backbone": "PointNet2_MSG",
+      "backbone_seed": 2027,
+      "output_dir": "outputs/stage12/eval/ParisLille3D/seed2027",
+      "expected_artifacts": [
+        "one JSON per head"
+      ],
+      "validation": "delta OA equals net / total for every operating point"
+    },
+    {
+      "id": "QUAL|Toronto3D",
+      "phase": "P4",
+      "deps": [
+        "EVAL|Toronto3D|42|REUSED"
+      ],
+      "est_vram_GiB": 0.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "output_dir": "results/stage12",
+      "expected_artifacts": [],
+      "validation": "exit code 0"
+    },
+    {
+      "id": "QUAL|ParisLille3D",
+      "phase": "P4",
+      "deps": [
+        "EVAL|ParisLille3D|42|REUSED"
+      ],
+      "est_vram_GiB": 0.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "output_dir": "results/stage12",
+      "expected_artifacts": [],
+      "validation": "exit code 0"
+    },
+    {
+      "id": "REPORT",
+      "phase": "P4",
+      "deps": [],
+      "est_vram_GiB": 0.0,
+      "est_minutes": 6,
+      "protocol": "multipass_r2",
+      "output_dir": "results/stage12",
+      "expected_artifacts": [],
+      "validation": "exit code 0"
+    },
+    {
+      "id": "VERIFY",
+      "phase": "P4",
+      "deps": [
+        "REPORT"
+      ],
+      "est_vram_GiB": 0.0,
+      "est_minutes": 5,
+      "protocol": "multipass_r2",
+      "output_dir": "results/stage12",
+      "expected_artifacts": [],
+      "validation": "exit code 0"
+    }
+  ]
+}

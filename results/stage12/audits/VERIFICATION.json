@@ -1,0 +1,104 @@
+{
+  "created": "2026-12-24T23:10:52+07:00",
+  "passed": true,
+  "n_pass": 19,
+  "n_fail": 0,
+  "failed": [],
+  "checks": [
+    {
+      "check": "all manifest jobs completed",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "frozen protocol unchanged",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "training / evaluation code equals the frozen code",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "228 historical input files unchanged",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "every configuration evaluated on both splits",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "checkpoint hashes of 116 evaluated heads",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "one backbone checkpoint per comparison group",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "stopping rule satisfied by all new heads",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "metrics recomputed from predictions (268 operating points)",
+      "result": "PASS",
+      "detail": "max difference 0.0e+00"
+    },
+    {
+      "check": "\u0394OA equals net / total",
+      "result": "PASS",
+      "detail": "max difference 1.0e-16"
+    },
+    {
+      "check": "transitions add up and metrics are finite",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "reused heads reproduce the Stage 11 numbers",
+      "result": "PASS",
+      "detail": "max difference 0.0e+00"
+    },
+    {
+      "check": "per-seed table complete without duplicates",
+      "result": "PASS",
+      "detail": "120"
+    },
+    {
+      "check": "mean and sample SD recomputed from the per-seed table",
+      "result": "PASS",
+      "detail": "max difference 0.0e+00"
+    },
+    {
+      "check": "figure data equals the tables",
+      "result": "PASS",
+      "detail": "max difference 0.0e+00, 96 points"
+    },
+    {
+      "check": "sensitivity grids complete, no NaN",
+      "result": "PASS",
+      "detail": "{'alpha': 60, 'gamma': 60, 'beta': 84}"
+    },
+    {
+      "check": "class order follows the dataset definition",
+      "result": "PASS",
+      "detail": "['Road', 'Road_marking', 'Natural', 'Building', 'Utility_line', 'Pole', 'Car', 'Fence']"
+    },
+    {
+      "check": "mandatory output files present",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "combined HTML: anchors resolve, ids unique, all earlier sections kept",
+      "result": "PASS",
+      "detail": "([], [], [])"
+    }
+  ]
+}

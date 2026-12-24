@@ -1,0 +1,244 @@
+panel,true,predicted,value
+Full − E0,Ground,Ground,0.04212356734429079
+Full − E0,Ground,Building,0.023140614414361507
+Full − E0,Ground,Pole,-0.0010815677254268838
+Full − E0,Ground,Bollard,-0.008640204528980545
+Full − E0,Ground,Trash can,-0.013196771220132589
+Full − E0,Ground,Barrier,-0.03777262189371076
+Full − E0,Ground,Pedestrian,-0.00593422900300758
+Full − E0,Ground,Car,-0.0036970699055466497
+Full − E0,Ground,Natural,0.005058282518156147
+Full − E0,Building,Ground,-0.13861320927002035
+Full − E0,Building,Building,0.3147669290419941
+Full − E0,Building,Pole,-0.022063441648320532
+Full − E0,Building,Bollard,0.0
+Full − E0,Building,Trash can,-0.011095225796009875
+Full − E0,Building,Barrier,-0.11540667812840687
+Full − E0,Building,Pedestrian,0.0
+Full − E0,Building,Car,0.0
+Full − E0,Building,Natural,-0.02758837419923632
+Full − E0,Pole,Ground,-0.0324035106437629
+Full − E0,Pole,Building,0.5196416645920516
+Full − E0,Pole,Pole,-0.637005599484695
+Full − E0,Pole,Bollard,-0.004346812403431611
+Full − E0,Pole,Trash can,-0.2007437000857507
+Full − E0,Pole,Barrier,0.016992084849778114
+Full − E0,Pole,Pedestrian,-0.0023709885836899697
+Full − E0,Pole,Car,0.0
+Full − E0,Pole,Natural,0.3402368617595107
+Full − E0,Bollard,Ground,0.24835738313056055
+Full − E0,Bollard,Building,0.0
+Full − E0,Bollard,Pole,1.2732245590870503
+Full − E0,Bollard,Bollard,-2.404979722719986
+Full − E0,Bollard,Trash can,-1.3298123172686975
+Full − E0,Bollard,Barrier,0.8613914300983989
+Full − E0,Bollard,Pedestrian,-0.16033198151466566
+Full − E0,Bollard,Car,0.0
+Full − E0,Bollard,Natural,1.5121506491873373
+Full − E0,Trash can,Ground,0.28791387619703324
+Full − E0,Trash can,Building,0.5810435834845924
+Full − E0,Trash can,Pole,0.34633118441092403
+Full − E0,Trash can,Bollard,0.0
+Full − E0,Trash can,Trash can,-2.5526277357034104
+Full − E0,Trash can,Barrier,0.1762950908597776
+Full − E0,Trash can,Pedestrian,0.0
+Full − E0,Trash can,Car,0.0
+Full − E0,Trash can,Natural,1.1610440007510796
+Full − E0,Barrier,Ground,-0.1724449989795015
+Full − E0,Barrier,Building,2.647827878479804
+Full − E0,Barrier,Pole,0.0011552813687773656
+Full − E0,Barrier,Bollard,-0.0103205135610778
+Full − E0,Barrier,Trash can,-0.05707089961760187
+Full − E0,Barrier,Barrier,-2.1470519144937725
+Full − E0,Barrier,Pedestrian,-0.007701875791849105
+Full − E0,Barrier,Car,0.0003850937895924552
+Full − E0,Barrier,Natural,-0.25477805119436825
+Full − E0,Pedestrian,Ground,-0.021011934778954355
+Full − E0,Pedestrian,Building,0.18700621953269492
+Full − E0,Pedestrian,Pole,0.09560430324424272
+Full − E0,Pedestrian,Bollard,0.0
+Full − E0,Pedestrian,Trash can,-0.018910741301059002
+Full − E0,Pedestrian,Barrier,-0.11031265758951081
+Full − E0,Pedestrian,Pedestrian,-0.30467305429485236
+Full − E0,Pedestrian,Car,0.0
+Full − E0,Pedestrian,Natural,0.1722978651874263
+Full − E0,Car,Ground,-0.09192474559640823
+Full − E0,Car,Building,-0.006276981729853574
+Full − E0,Car,Pole,0.0
+Full − E0,Car,Bollard,-0.0011562861081309212
+Full − E0,Car,Trash can,0.0
+Full − E0,Car,Barrier,-0.025438294378880268
+Full − E0,Car,Pedestrian,-0.012719147189440137
+Full − E0,Car,Car,0.12083189829968433
+Full − E0,Car,Natural,0.016683556703031864
+Full − E0,Natural,Ground,-0.03484187366562197
+Full − E0,Natural,Building,0.0741956446404613
+Full − E0,Natural,Pole,-0.04298835491837538
+Full − E0,Natural,Bollard,0.0
+Full − E0,Natural,Trash can,-0.01851757853991243
+Full − E0,Natural,Barrier,0.07428964250106995
+Full − E0,Natural,Pedestrian,0.0
+Full − E0,Natural,Car,-0.010339764666956179
+Full − E0,Natural,Natural,-0.04179771535066834
+Full − E1,Ground,Ground,-0.007788932592987408
+Full − E1,Ground,Building,0.009343429171748588
+Full − E1,Ground,Pole,-0.00045647915407750605
+Full − E1,Ground,Bollard,-0.001287188966002337
+Full − E1,Ground,Trash can,-0.0005469524999307056
+Full − E1,Ground,Barrier,-0.001147366522411028
+Full − E1,Ground,Pedestrian,-0.001147366522411029
+Full − E1,Ground,Car,-0.00011514789472225366
+Full − E1,Ground,Natural,0.0031460049808044316
+Full − E1,Building,Ground,-0.020720765100643135
+Full − E1,Building,Building,0.022344677952233383
+Full − E1,Building,Pole,-0.0034111242022074467
+Full − E1,Building,Bollard,0.0
+Full − E1,Building,Trash can,-0.001542263602061879
+Full − E1,Building,Barrier,-0.007883688648186907
+Full − E1,Building,Pedestrian,0.0
+Full − E1,Building,Car,0.0
+Full − E1,Building,Natural,0.011213163600873433
+Full − E1,Pole,Ground,0.047419771673799405
+Full − E1,Pole,Building,0.08535558901283902
+Full − E1,Pole,Pole,-0.18612260381965484
+Full − E1,Pole,Bollard,-0.0011854942918449849
+Full − E1,Pole,Trash can,0.041887464978522804
+Full − E1,Pole,Barrier,-0.0015806590557933195
+Full − E1,Pole,Pedestrian,-0.0011854942918449844
+Full − E1,Pole,Car,0.0
+Full − E1,Pole,Natural,0.015411425793984801
+Full − E1,Bollard,Ground,0.11946304505014282
+Full − E1,Bollard,Building,0.0
+Full − E1,Bollard,Pole,0.5627338174730419
+Full − E1,Bollard,Bollard,-0.8896853091892325
+Full − E1,Bollard,Trash can,-0.006287528686849619
+Full − E1,Bollard,Barrier,-0.12575057373699394
+Full − E1,Bollard,Pedestrian,-0.0188625860605489
+Full − E1,Bollard,Car,0.0
+Full − E1,Bollard,Natural,0.35838913515042936
+Full − E1,Trash can,Ground,0.09701445828378297
+Full − E1,Trash can,Building,-0.014604327053472699
+Full − E1,Trash can,Pole,-0.11579145020967646
+Full − E1,Trash can,Bollard,0.0
+Full − E1,Trash can,Trash can,0.13352527591746366
+Full − E1,Trash can,Barrier,0.03338131897936619
+Full − E1,Trash can,Pedestrian,0.0
+Full − E1,Trash can,Car,0.0
+Full − E1,Trash can,Natural,-0.13352527591746477
+Full − E1,Barrier,Ground,0.045749142203583615
+Full − E1,Barrier,Building,-0.028882034219433805
+Full − E1,Barrier,Pole,0.0021565252217177495
+Full − E1,Barrier,Bollard,-0.0020024877058807673
+Full − E1,Barrier,Trash can,-0.004929200506783422
+Full − E1,Barrier,Barrier,-0.19647485145006272
+Full − E1,Barrier,Pedestrian,-0.0030807503167396425
+Full − E1,Barrier,Car,-0.0003850937895924552
+Full − E1,Barrier,Natural,0.18784875056319972
+Full − E1,Pedestrian,Ground,0.1870062195326947
+Full − E1,Pedestrian,Building,0.01260716086737279
+Full − E1,Pedestrian,Pole,0.09665489998319045
+Full − E1,Pedestrian,Bollard,0.0
+Full − E1,Pedestrian,Trash can,0.0
+Full − E1,Pedestrian,Barrier,-0.25004202386955776
+Full − E1,Pedestrian,Pedestrian,-0.5767776096823098
+Full − E1,Pedestrian,Car,0.0
+Full − E1,Pedestrian,Natural,0.5305513531685997
+Full − E1,Car,Ground,0.01486653567596899
+Full − E1,Car,Building,0.001404061702730405
+Full − E1,Car,Pole,0.0
+Full − E1,Car,Bollard,-0.00024777559459948303
+Full − E1,Car,Trash can,0.0
+Full − E1,Car,Barrier,-0.0018170210270628765
+Full − E1,Car,Pedestrian,-0.004212185108191206
+Full − E1,Car,Car,-0.013297290243500015
+Full − E1,Car,Natural,0.0033036745946597723
+Full − E1,Natural,Ground,0.04198571107188265
+Full − E1,Natural,Building,0.0024752769960288967
+Full − E1,Natural,Pole,-0.007895820291130173
+Full − E1,Natural,Bollard,0.0
+Full − E1,Natural,Trash can,0.0002819935818260777
+Full − E1,Natural,Barrier,-0.21397046336558723
+Full − E1,Natural,Pedestrian,0.0
+Full − E1,Natural,Car,-6.266524040579591e-05
+Full − E1,Natural,Natural,0.17718596724738234
+Full − w/o LLM Prior,Ground,Ground,-0.01377251069374097
+Full − w/o LLM Prior,Ground,Building,0.011543576445905944
+Full − w/o LLM Prior,Ground,Pole,-0.00020562124057545324
+Full − w/o LLM Prior,Ground,Bollard,-0.0007196743420140863
+Full − w/o LLM Prior,Ground,Trash can,-0.001307751090059882
+Full − w/o LLM Prior,Ground,Barrier,0.002796448871826167
+Full − w/o LLM Prior,Ground,Pedestrian,-0.00030431943605167084
+Full − w/o LLM Prior,Ground,Car,-0.0001891715413294172
+Full − w/o LLM Prior,Ground,Natural,0.0021590230260422547
+Full − w/o LLM Prior,Building,Ground,-0.026418068289436436
+Full − w/o LLM Prior,Building,Building,0.052210158999216105
+Full − w/o LLM Prior,Building,Pole,-0.0033929799245361325
+Full − w/o LLM Prior,Building,Bollard,0.0
+Full − w/o LLM Prior,Building,Trash can,-0.0025129824574772978
+Full − w/o LLM Prior,Building,Barrier,-0.020149220353996675
+Full − w/o LLM Prior,Building,Pedestrian,0.0
+Full − w/o LLM Prior,Building,Car,0.0
+Full − w/o LLM Prior,Building,Natural,0.0002630920262340908
+Full − w/o LLM Prior,Pole,Ground,0.03714548781114285
+Full − w/o LLM Prior,Pole,Building,0.1707111780256778
+Full − w/o LLM Prior,Pole,Pole,-0.3042768682402084
+Full − w/o LLM Prior,Pole,Bollard,0.00039516476394832825
+Full − w/o LLM Prior,Pole,Trash can,0.0035564828755350053
+Full − w/o LLM Prior,Pole,Barrier,0.013040437210294829
+Full − w/o LLM Prior,Pole,Pedestrian,0.0
+Full − w/o LLM Prior,Pole,Car,0.0
+Full − w/o LLM Prior,Pole,Natural,0.07942811755361401
+Full − w/o LLM Prior,Bollard,Ground,0.20120091797918827
+Full − w/o LLM Prior,Bollard,Building,0.0
+Full − w/o LLM Prior,Bollard,Pole,-0.35838913515042936
+Full − w/o LLM Prior,Bollard,Bollard,-0.3112326699990575
+Full − w/o LLM Prior,Bollard,Trash can,0.018862586060548914
+Full − w/o LLM Prior,Bollard,Barrier,0.10374422333301858
+Full − w/o LLM Prior,Bollard,Pedestrian,0.009431293030274457
+Full − w/o LLM Prior,Bollard,Car,0.0
+Full − w/o LLM Prior,Bollard,Natural,0.3363827847464558
+Full − w/o LLM Prior,Trash can,Ground,0.1387411070079907
+Full − w/o LLM Prior,Trash can,Building,0.08866912853894138
+Full − w/o LLM Prior,Trash can,Pole,0.056330975777680425
+Full − w/o LLM Prior,Trash can,Bollard,0.0
+Full − w/o LLM Prior,Trash can,Trash can,-0.3525901817195489
+Full − w/o LLM Prior,Trash can,Barrier,0.011474828399157144
+Full − w/o LLM Prior,Trash can,Pedestrian,-0.0020863324362103857
+Full − w/o LLM Prior,Trash can,Car,0.0
+Full − w/o LLM Prior,Trash can,Natural,0.05946047443199598
+Full − w/o LLM Prior,Barrier,Ground,0.026032340176449953
+Full − w/o LLM Prior,Barrier,Building,0.3526688925087704
+Full − w/o LLM Prior,Barrier,Pole,-0.00015403751583698173
+Full − w/o LLM Prior,Barrier,Bollard,-0.0006931688212664193
+Full − w/o LLM Prior,Barrier,Trash can,-0.01209194499320309
+Full − w/o LLM Prior,Barrier,Barrier,-0.4134366925064512
+Full − w/o LLM Prior,Barrier,Pedestrian,-0.0029267128009026607
+Full − w/o LLM Prior,Barrier,Car,-0.0006161500633479278
+Full − w/o LLM Prior,Barrier,Natural,0.05121747401579668
+Full − w/o LLM Prior,Pedestrian,Ground,0.058833417381072506
+Full − w/o LLM Prior,Pedestrian,Building,0.06618759455370649
+Full − w/o LLM Prior,Pedestrian,Pole,0.05252983694738611
+Full − w/o LLM Prior,Pedestrian,Bollard,0.0
+Full − w/o LLM Prior,Pedestrian,Trash can,0.0
+Full − w/o LLM Prior,Pedestrian,Barrier,-0.01996133804000655
+Full − w/o LLM Prior,Pedestrian,Pedestrian,-0.1502353336695279
+Full − w/o LLM Prior,Pedestrian,Car,0.0
+Full − w/o LLM Prior,Pedestrian,Natural,-0.007354177172634202
+Full − w/o LLM Prior,Car,Ground,-8.259186486647696e-05
+Full − w/o LLM Prior,Car,Building,0.005368471216322134
+Full − w/o LLM Prior,Car,Pole,0.0
+Full − w/o LLM Prior,Car,Bollard,8.259186486649442e-05
+Full − w/o LLM Prior,Car,Trash can,0.0
+Full − w/o LLM Prior,Car,Barrier,-0.0023125722162618424
+Full − w/o LLM Prior,Car,Pedestrian,-0.025355702514013777
+Full − w/o LLM Prior,Car,Car,0.018748353324696154
+Full − w/o LLM Prior,Car,Natural,0.0035514501892592587
+Full − w/o LLM Prior,Natural,Ground,0.026319400970433948
+Full − w/o LLM Prior,Natural,Building,0.0018172919717680536
+Full − w/o LLM Prior,Natural,Pole,-0.01225105449933292
+Full − w/o LLM Prior,Natural,Bollard,0.0
+Full − w/o LLM Prior,Natural,Trash can,-0.0004699893030434626
+Full − w/o LLM Prior,Natural,Barrier,0.02904533892808603
+Full − w/o LLM Prior,Natural,Pedestrian,0.0
+Full − w/o LLM Prior,Natural,Car,-0.0007206502646666391
+Full − w/o LLM Prior,Natural,Natural,-0.043740337803257034

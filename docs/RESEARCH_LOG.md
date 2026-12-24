@@ -127,3 +127,24 @@ All classes are present in validation on both datasets.
   - The multipass reproduction check has 76 rows, all exact (not 64).
 - **Reporting changes after the measurements.** Added tables F16–F19, the key answers and the audit. Earlier Stage 11F reports called the Stage 11A timings "shared-GPU"; Stage 11A had recorded zero foreign compute processes, so the wording was corrected. No measurement was changed.
 - **Artifacts.** `results/stage11f/`, notebooks 03/04 (Stage 11F sections re-executed). Published on the public branch `research/stage11-results`.
+
+## 2026-12-24 — Stage 12 completed: ablation, sensitivity and refinement error analysis
+
+- **Status: `STAGE12_COMPLETED`.** 109/109 jobs (11:44 to 23:07, +07); 19/19 verification checks PASS (`results/stage12/audits/VERIFICATION.md`). No LLM call; historical files unchanged (228 hashes).
+- **Design.** Frozen PointNet++ backbones (seeds 42 / 123 / 2027) and multipass caches. Component variants and the alpha / gamma grids are trained again; "w/o Selective Refinement" and the beta grid are inference-only. Decision rules were fixed before training (`EXPERIMENT_PLAN.md`).
+- **Held-out mIoU / OA** (mean ± sample SD, 3 seeds).
+
+  | Variant | Toronto mIoU | Toronto OA | Paris mIoU | Paris OA |
+  |---|---|---|---|---|
+  | E0 backbone | 68.35 ± 0.62 | 94.83 ± 0.46 | 80.25 ± 0.59 | 98.44 ± 0.08 |
+  | LG-CPAR Full | 69.36 ± 0.66 | 94.54 ± 0.68 | 82.50 ± 0.86 | 98.53 ± 0.11 |
+  | w/o LLM Prior | 69.39 ± 0.72 | 94.54 ± 0.66 | 82.53 ± 1.12 | 98.54 ± 0.11 |
+  | w/o Context Branch | 68.93 ± 0.69 | 94.39 ± 0.72 | 80.46 ± 1.03 | 98.41 ± 0.10 |
+  | Shuffled Prior | 69.26 ± 0.54 | 94.48 ± 0.80 | 82.46 ± 0.57 | 98.55 ± 0.08 |
+
+- **Supported on both datasets:** context refinement over the backbone (H1); mIoU stable over the tested alpha / gamma grids (H6). The context branch is the only component whose removal gives a 95 % t interval below zero on both datasets.
+- **Not demonstrated:** an independent contribution of the LLM prior. Full minus w/o LLM Prior is −0.039 pp (Toronto) and −0.026 pp (Paris); correct minus shuffled prior is inconclusive. Retraining Full with the same seed alone changed held-out mIoU by up to 0.25 pp.
+- **Gating** reduces newly introduced errors on Toronto only (H5).
+- **Toronto net corrections are negative:** 53,634 corrected and 81,763 introduced points per seed (OA −0.28 pp); Paris +18,593. Main failure pair: Road→Road_marking.
+- **Incident.** TRAIN A1 / Paris / seed 123 failed at 12:32: the Stage 11 checkpoint it extends has no `ctx_keep` buffer. The buffer was added to the Stage 12 copy only (weights identical, `audits/A1_EXTENSION_REPAIR.json`); the job and its dependants were run again after the campaign and completed.
+- **Report correction after the first verification.** The Stage 12 section of the combined HTML reused the id of the old section 12, so that link went to the wrong place. Renamed, and a unique-id check added. No measurement changed.

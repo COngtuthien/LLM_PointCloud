@@ -1,0 +1,193 @@
+panel,true,predicted,value
+Full − E0,Road,Road,-1.7552662931598633
+Full − E0,Road,Road marking,1.7436573121857457
+Full − E0,Road,Natural,-0.00326172188571508
+Full − E0,Road,Building,0.006597453668350767
+Full − E0,Road,Utility line,-0.0019665486896045534
+Full − E0,Road,Pole,0.003991248012503865
+Full − E0,Road,Car,0.017291883773377648
+Full − E0,Road,Fence,-0.011043333904795465
+Full − E0,Road marking,Road,-10.896985659935623
+Full − E0,Road marking,Road marking,10.897661016186037
+Full − E0,Road marking,Natural,-0.0010130343756331464
+Full − E0,Road marking,Building,-0.013844803133653001
+Full − E0,Road marking,Utility line,0.0
+Full − E0,Road marking,Pole,0.0
+Full − E0,Road marking,Car,0.014182481258864052
+Full − E0,Road marking,Fence,0.0
+Full − E0,Natural,Road,0.0017346177136733365
+Full − E0,Natural,Road marking,0.0
+Full − E0,Natural,Natural,0.2601406185195714
+Full − E0,Natural,Building,-0.1801747419192401
+Full − E0,Natural,Utility line,-0.08484015237575843
+Full − E0,Natural,Pole,0.043209327247600515
+Full − E0,Natural,Car,0.01932364133031994
+Full − E0,Natural,Fence,-0.05939331051617193
+Full − E0,Building,Road,-0.013805371421070634
+Full − E0,Building,Road marking,0.0
+Full − E0,Building,Natural,-0.12711503193718032
+Full − E0,Building,Building,1.0397783294897067
+Full − E0,Building,Utility line,-0.04051084400609248
+Full − E0,Building,Pole,-0.028327415129027422
+Full − E0,Building,Car,-0.014484324113910152
+Full − E0,Building,Fence,-0.8155353428824259
+Full − E0,Utility line,Road,-0.003919677959258849
+Full − E0,Utility line,Road marking,0.0
+Full − E0,Utility line,Natural,-0.08897668967517625
+Full − E0,Utility line,Building,-0.0019598389796294247
+Full − E0,Utility line,Utility line,-0.08936865747109835
+Full − E0,Utility line,Pole,0.18775257424849912
+Full − E0,Utility line,Car,0.00235180677555532
+Full − E0,Utility line,Fence,-0.005879516938888302
+Full − E0,Pole,Road,-0.06396708288491537
+Full − E0,Pole,Road marking,0.0
+Full − E0,Pole,Natural,-0.6301622084203151
+Full − E0,Pole,Building,-0.265593056978247
+Full − E0,Pole,Utility line,-0.15624392204660076
+Full − E0,Pole,Pole,1.2296375054566653
+Full − E0,Pole,Car,-0.03047080637423337
+Full − E0,Pole,Fence,-0.08320042875233932
+Full − E0,Car,Road,0.023013202147761258
+Full − E0,Car,Road marking,0.00020639643181848672
+Full − E0,Car,Natural,-0.03126905942050073
+Full − E0,Car,Building,0.13539605927292728
+Full − E0,Car,Utility line,0.00020639643181848672
+Full − E0,Car,Pole,0.007843064409102499
+Full − E0,Car,Car,0.06160933489780973
+Full − E0,Car,Fence,-0.19700539417074553
+Full − E0,Fence,Road,0.37791652974038836
+Full − E0,Fence,Road marking,0.0
+Full − E0,Fence,Natural,0.553182166721438
+Full − E0,Fence,Building,6.1142147734326535
+Full − E0,Fence,Utility line,0.020082520904078582
+Full − E0,Fence,Pole,0.13692627889144493
+Full − E0,Fence,Car,-0.29210939496841615
+Full − E0,Fence,Fence,-6.91021287472158
+Full − E1,Road,Road,5.190662974841544
+Full − E1,Road,Road marking,-5.0294271279788125
+Full − E1,Road,Natural,-0.02359329785404604
+Full − E1,Road,Building,-0.05066506086336034
+Full − E1,Road,Utility line,-0.0006132248601992693
+Full − E1,Road,Pole,-0.015066300444551022
+Full − E1,Road,Car,-0.07548480843780492
+Full − E1,Road,Fence,0.004186845597222599
+Full − E1,Road marking,Road,21.647419013529635
+Full − E1,Road marking,Road marking,-21.590238850993902
+Full − E1,Road marking,Natural,-0.00011255937507034959
+Full − E1,Road marking,Building,-0.008441953130276222
+Full − E1,Road marking,Utility line,0.0
+Full − E1,Road marking,Pole,0.0
+Full − E1,Road marking,Car,-0.04862565003039103
+Full − E1,Road marking,Fence,0.0
+Full − E1,Natural,Road,-0.020399104312797345
+Full − E1,Natural,Road marking,0.0
+Full − E1,Natural,Natural,0.19448533805703505
+Full − E1,Natural,Building,0.01967056487305463
+Full − E1,Natural,Utility line,0.016877830354040668
+Full − E1,Natural,Pole,-0.19406902980576268
+Full − E1,Natural,Car,-0.030095617332230762
+Full − E1,Natural,Fence,0.013530018166651316
+Full − E1,Building,Road,0.11568599494104792
+Full − E1,Building,Road marking,0.0
+Full − E1,Building,Natural,0.20323317272330188
+Full − E1,Building,Building,-1.5024091504717632
+Full − E1,Building,Utility line,0.04846967834993372
+Full − E1,Building,Pole,-0.055372364060469054
+Full − E1,Building,Car,0.04134067507511857
+Full − E1,Building,Fence,1.1490519934428258
+Full − E1,Utility line,Road,-0.004703613551110625
+Full − E1,Utility line,Road marking,-0.0007839355918517735
+Full − E1,Utility line,Natural,0.23243690298405095
+Full − E1,Utility line,Building,-0.04625219991925461
+Full − E1,Utility line,Utility line,0.544443268541059
+Full − E1,Utility line,Pole,-0.725140422462891
+Full − E1,Utility line,Car,0.0
+Full − E1,Utility line,Fence,0.0
+Full − E1,Pole,Road,0.16013381222203493
+Full − E1,Pole,Road marking,0.0
+Full − E1,Pole,Natural,2.60276873738487
+Full − E1,Pole,Building,0.17418063785554683
+Full − E1,Pole,Utility line,-0.06331876785567636
+Full − E1,Pole,Pole,-2.9859229196651143
+Full − E1,Pole,Car,0.03976332179332581
+Full − E1,Pole,Fence,0.07239517826502255
+Full − E1,Car,Road,0.07946262625011746
+Full − E1,Car,Road marking,-0.002270360750003354
+Full − E1,Car,Natural,0.05366307227280659
+Full − E1,Car,Building,-0.20103012459120606
+Full − E1,Car,Utility line,0.00020639643181848672
+Full − E1,Car,Pole,-0.037254555943236844
+Full − E1,Car,Car,-0.14138155579567524
+Full − E1,Car,Fence,0.24860450212536725
+Full − E1,Fence,Road,-0.6554204549603817
+Full − E1,Fence,Road marking,0.0
+Full − E1,Fence,Natural,-0.6043013108409099
+Full − E1,Fence,Building,-12.852813378610286
+Full − E1,Fence,Utility line,0.00730273487421039
+Full − E1,Fence,Pole,-0.5349253295359109
+Full − E1,Fence,Car,0.28298097637565256
+Full − E1,Fence,Fence,14.357176762697634
+Full − w/o LLM Prior,Road,Road,0.021484015791799038
+Full − w/o LLM Prior,Road,Road marking,-0.016451342801207858
+Full − w/o LLM Prior,Road,Natural,-6.343705450337356e-05
+Full − w/o LLM Prior,Road,Building,0.00015859263625844777
+Full − w/o LLM Prior,Road,Utility line,-0.0003541902209771644
+Full − w/o LLM Prior,Road,Pole,0.0015013436232464844
+Full − w/o LLM Prior,Road,Car,-0.006571021562307711
+Full − w/o LLM Prior,Road,Fence,0.0002960395876824059
+Full − w/o LLM Prior,Road marking,Road,0.09387451880867559
+Full − w/o LLM Prior,Road marking,Road marking,-0.09274892505796828
+Full − w/o LLM Prior,Road marking,Natural,0.0
+Full − w/o LLM Prior,Road marking,Building,0.0014632718759145444
+Full − w/o LLM Prior,Road marking,Utility line,0.0
+Full − w/o LLM Prior,Road marking,Pole,0.0
+Full − w/o LLM Prior,Road marking,Car,-0.002588865626618038
+Full − w/o LLM Prior,Road marking,Fence,0.0
+Full − w/o LLM Prior,Natural,Road,-0.0031570042388853192
+Full − w/o LLM Prior,Natural,Road marking,0.0
+Full − w/o LLM Prior,Natural,Natural,0.010442398636300254
+Full − w/o LLM Prior,Natural,Building,-0.004249813398499391
+Full − w/o LLM Prior,Natural,Utility line,-0.001422386525212066
+Full − w/o LLM Prior,Natural,Pole,0.010494437167723136
+Full − w/o LLM Prior,Natural,Car,-0.012610670778404498
+Full − w/o LLM Prior,Natural,Fence,0.0005030391369652415
+Full − w/o LLM Prior,Building,Road,-0.004035996562990585
+Full − w/o LLM Prior,Building,Road marking,0.0
+Full − w/o LLM Prior,Building,Natural,-0.04409420544052334
+Full − w/o LLM Prior,Building,Building,0.04269858046079378
+Full − w/o LLM Prior,Building,Utility line,-0.00045263512855969745
+Full − w/o LLM Prior,Building,Pole,-0.0032816046820577927
+Full − w/o LLM Prior,Building,Car,0.0038851181868040374
+Full − w/o LLM Prior,Building,Fence,0.005280743166529822
+Full − w/o LLM Prior,Utility line,Road,-0.014110840653331902
+Full − w/o LLM Prior,Utility line,Road marking,0.0
+Full − w/o LLM Prior,Utility line,Natural,0.013326905061480154
+Full − w/o LLM Prior,Utility line,Building,0.001175903387777677
+Full − w/o LLM Prior,Utility line,Utility line,-0.04899597449073667
+Full − w/o LLM Prior,Utility line,Pole,0.04899597449073578
+Full − w/o LLM Prior,Utility line,Car,-0.0011759033877776605
+Full − w/o LLM Prior,Utility line,Fence,0.0007839355918517734
+Full − w/o LLM Prior,Pole,Road,-0.011669670526302078
+Full − w/o LLM Prior,Pole,Road marking,0.0
+Full − w/o LLM Prior,Pole,Natural,0.005186520233912084
+Full − w/o LLM Prior,Pole,Building,-0.04689478711495454
+Full − w/o LLM Prior,Pole,Utility line,-0.03263185647169675
+Full − w/o LLM Prior,Pole,Pole,0.0648315029239086
+Full − w/o LLM Prior,Pole,Car,-0.006267045282643741
+Full − w/o LLM Prior,Pole,Fence,0.027445336237784668
+Full − w/o LLM Prior,Car,Road,0.005469505443189915
+Full − w/o LLM Prior,Car,Road marking,0.00010319821590924336
+Full − w/o LLM Prior,Car,Natural,0.0024767571818218315
+Full − w/o LLM Prior,Car,Building,0.0010319821590923928
+Full − w/o LLM Prior,Car,Utility line,0.00020639643181848672
+Full − w/o LLM Prior,Car,Pole,-0.00041279286363697654
+Full − w/o LLM Prior,Car,Car,-0.004334325068199973
+Full − w/o LLM Prior,Car,Fence,-0.004540721500006728
+Full − w/o LLM Prior,Fence,Road,-0.10406397195749761
+Full − w/o LLM Prior,Fence,Road marking,0.0
+Full − w/o LLM Prior,Fence,Natural,-0.06207324643078849
+Full − w/o LLM Prior,Fence,Building,0.2190820462263119
+Full − w/o LLM Prior,Fence,Utility line,-0.005477051155657789
+Full − w/o LLM Prior,Fence,Pole,0.04016504180815739
+Full − w/o LLM Prior,Fence,Car,-0.17891700441815495
+Full − w/o LLM Prior,Fence,Fence,0.09128418592762699

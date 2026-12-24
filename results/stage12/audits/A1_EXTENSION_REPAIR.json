@@ -1,0 +1,21 @@
+{
+  "created": "2026-12-24T20:02:11+07:00",
+  "reason": "One-off repair of the A1 / Paris-Lille-3D / seed 123 continuation (failed with exit 5 before its first new epoch).\n\nThe historical checkpoint has no `ctx_keep`, the constant list of kept context columns that the Stage 12 model stores as a\nbuffer. For A1 all columns are kept, so the buffer is 0..67. It is added to the Stage 12 COPIES of last.pth and best.pth.\nWeights, optimizer, scheduler position, controller, RNG and the frozen code are not changed; Stage 11 files are only read.",
+  "files": {
+    "last.pth": {
+      "epoch": 50,
+      "sha256_before": "0c92f762c5b5ff6a919d59c6a364c1ac58a1eee7f95036a314ed0cb1eca40f58",
+      "sha256_after": "3e4d96494d60bfbbe24fdb390e0c8103049b38a76f16f71088151e7bbd253cb5",
+      "source_sha256": "58f82db6a5acfa0900e8251f1286f51df98e3bb47132ae0d4d89fbd783521877",
+      "weights_equal_to_source": true
+    },
+    "best.pth": {
+      "epoch": 33,
+      "sha256_before": "8ca358892aa575cab00f7a0847f2588f58f6bbf5fc60e993a8cc4a5c1d044a26",
+      "sha256_after": "1ad554c3195a85bb67676d320561fe56e62e7631597df76abef9e2990cdaf009",
+      "source_sha256": "7cfe306663e1edb8e11fd9d37e0746287ee65d85658592f33df57fdd89604d85",
+      "weights_equal_to_source": true
+    }
+  },
+  "same_state": true
+}

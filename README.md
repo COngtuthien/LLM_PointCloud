@@ -2,10 +2,46 @@
 
 **Urban LiDAR Point Cloud Semantic Segmentation: Baseline Reimplementation and Uncertainty Analysis**
 
-> **Research branch `research/stage11-results` — current status: Stage 11 `STAGE11_PARTIAL_COMPLETE` (2026-12-23), Stage 11F `STAGE11F_COMPLETED` (2026-12-24).**
-> This branch adds the research implementation and results of Stages 05–11F on top of the published baselines (`main`, tag `v0.1.0-baselines`). It is not merged into `main`.
+> **Research branch `research/stage11-results` — current status: Stage 11 `STAGE11_PARTIAL_COMPLETE` (2026-12-23), Stage 11F `STAGE11F_COMPLETED` (2026-12-24), Stage 12 `STAGE12_COMPLETED` (2026-12-24).**
+> This branch adds the research implementation and results of Stages 05–12 on top of the published baselines (`main`, tag `v0.1.0-baselines`). It is not merged into `main`.
 
-## 0. Current research status (Stages 11 and 11F)
+## 0. Current research status (Stages 11, 11F and 12)
+
+### Stage 12: component ablation, hyperparameter sensitivity and refinement error analysis
+
+**Status: `STAGE12_COMPLETED`.** 109/109 jobs; [19/19 verification checks pass](results/stage12/FINAL_VERIFICATION.md). No LLM was called. Decision rules were [fixed before training](results/stage12/EXPERIMENT_PLAN.md).
+
+Held-out, PointNet++ backbone (multipass), mean ± sample SD over 3 seeds. ΔmIoU is relative to LG-CPAR Full.
+
+| Variant | Toronto-3D mIoU | OA | ΔmIoU | Paris-Lille-3D mIoU | OA | ΔmIoU |
+|---|---|---|---|---|---|---|
+| E0, backbone | 68.35 ± 0.62 | 94.83 ± 0.46 | −1.00 | 80.25 ± 0.59 | 98.44 ± 0.08 | −2.25 |
+| **LG-CPAR Full** | 69.36 ± 0.66 | 94.54 ± 0.68 | - | 82.50 ± 0.86 | 98.53 ± 0.11 | - |
+| w/o LLM Prior | 69.39 ± 0.72 | 94.54 ± 0.66 | +0.04 | 82.53 ± 1.12 | 98.54 ± 0.11 | +0.03 |
+| w/o Adaptive Modulation | 69.32 ± 0.74 | 94.51 ± 0.84 | −0.04 | 82.80 ± 1.10 | 98.57 ± 0.10 | +0.30 |
+| w/o Re-weighting | 69.39 ± 0.64 | 94.56 ± 0.75 | +0.03 | 82.34 ± 1.04 | 98.54 ± 0.10 | −0.16 |
+| w/o Context Branch | 68.93 ± 0.69 | 94.39 ± 0.72 | −0.43 | 80.46 ± 1.03 | 98.41 ± 0.10 | −2.04 |
+| w/o Selective Refinement | 67.26 ± 1.85 | 90.77 ± 0.76 | −2.09 | 82.38 ± 0.99 | 98.52 ± 0.12 | −0.12 |
+| w/o Geometric Context | 69.17 ± 0.60 | 94.35 ± 0.85 | −0.18 | 82.10 ± 0.59 | 98.49 ± 0.07 | −0.40 |
+| w/o Neighborhood Semantic Context | 69.33 ± 0.72 | 94.46 ± 0.83 | −0.03 | 82.15 ± 0.99 | 98.52 ± 0.10 | −0.35 |
+| Shuffled Prior | 69.26 ± 0.54 | 94.48 ± 0.80 | −0.09 | 82.46 ± 0.57 | 98.55 ± 0.08 | −0.04 |
+
+"w/o Selective Refinement" is inference-only; every other variant is trained again.
+
+- **Supported on both datasets:** context refinement improves the backbone, and mIoU is stable over the tested alpha and gamma grids. The context branch is the only component whose removal clearly lowers mIoU on both datasets.
+- **Independent contribution of the LLM prior: not demonstrated.** Full minus "w/o LLM Prior" is −0.039 pp (Toronto-3D) and −0.026 pp (Paris-Lille-3D). The comparison with a shuffled prior is inconclusive.
+- **Trade-off on Toronto-3D:** OA falls by 0.28 pp. Per seed, 53,634 points are corrected and 81,763 new errors are introduced, mainly Road→Road_marking. On Paris-Lille-3D the net is +18,593 points.
+- **Limits:** three seeds, one backbone family, and one held-out scene per dataset that earlier stages had already examined.
+
+| Stage 12 report | Link |
+|---|---|
+| Final report, English / Vietnamese | [`STAGE12_FINAL_REPORT_EN.md`](results/stage12/STAGE12_FINAL_REPORT_EN.md) / [`STAGE12_FINAL_REPORT.md`](results/stage12/STAGE12_FINAL_REPORT.md) |
+| Response to supervisor feedback (Vietnamese) | [`SUPERVISOR_FEEDBACK_RESPONSE.md`](results/stage12/SUPERVISOR_FEEDBACK_RESPONSE.md) |
+| Paper revision recommendations (Vietnamese) | [`PAPER_REVISION_RECOMMENDATIONS.md`](results/stage12/PAPER_REVISION_RECOMMENDATIONS.md) |
+| LLM contribution / limitations and failure cases | [`LLM_CONTRIBUTION_ANALYSIS.md`](results/stage12/LLM_CONTRIBUTION_ANALYSIS.md) / [`LIMITATIONS_AND_FAILURE_CASES.md`](results/stage12/LIMITATIONS_AND_FAILURE_CASES.md) |
+| All tables / figures / LaTeX tables | [`tables/`](results/stage12/tables/) / [`figures/`](results/stage12/figures/) / [`PAPER_READY_TABLES.tex`](results/stage12/PAPER_READY_TABLES.tex) |
+| Excel workbook | [`Stage12_Complete_Evaluation.xlsx`](results/stage12/Stage12_Complete_Evaluation.xlsx) |
+| HTML reports (download and open locally) | [`Stage 12`](results/stage12/STAGE12_FINAL_REPORT.html) / [`Stages 00–12`](results/stage12/PointCloud_Complete_Research_Report_Stage00_12.html) |
 
 ### Stage 11F: single-pass inference, Selective Context equivalence, controlled benchmark
 
@@ -105,7 +141,7 @@ This repository is the experimental foundation for research on uncertainty-aware
 - an analysis of prediction ambiguity, uncertainty, calibration and *theoretical* selective-correction upper bounds;
 - an investigation of deterministic multi-pass coverage inference for PointNet++ MSG.
 
-On `main`, the proposed method is not included and no large-language-model call is made. On this research branch, the UGL-Net / LG-CPAR implementation of Stages 05–11F is included (`src/ugl_net`, `src/stage08`–`src/stage11f`).
+On `main`, the proposed method is not included and no large-language-model call is made. On this research branch, the UGL-Net / LG-CPAR implementation of Stages 05–12 is included (`src/ugl_net`, `src/stage08`–`src/stage12`).
 
 Paid LLM requests were made only in Stages 06–07, offline. Their cost is documented in each stage's `API_COST_REPORT.md`. The code refuses paid requests unless they are explicitly authorised. LG-CPAR uses a frozen, pre-generated prior bank, so inference makes no LLM call. The Stage 00–04 statements below describe the baseline release.
 

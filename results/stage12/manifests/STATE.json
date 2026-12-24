@@ -1,0 +1,3160 @@
+{
+  "stage": "stage12",
+  "controller_pid": 1384284,
+  "started": "2026-12-24T11:44:20+07:00",
+  "restarted": "2026-12-24T22:57:13+07:00",
+  "order": [
+    "AUDIT",
+    "EVAL|Toronto3D|42|REUSED",
+    "EVAL|Toronto3D|123|REUSED",
+    "EVAL|Toronto3D|2027|REUSED",
+    "EVAL|ParisLille3D|42|REUSED",
+    "EVAL|ParisLille3D|123|REUSED",
+    "EVAL|ParisLille3D|2027|REUSED",
+    "DESC|Toronto3D|42",
+    "DESC|Toronto3D|123",
+    "DESC|Toronto3D|2027",
+    "DESC|ParisLille3D|42",
+    "DESC|ParisLille3D|123",
+    "DESC|ParisLille3D|2027",
+    "CACHE|Toronto3D|42",
+    "CACHE|Toronto3D|123",
+    "CACHE|Toronto3D|2027",
+    "CACHE|ParisLille3D|42",
+    "CACHE|ParisLille3D|123",
+    "CACHE|ParisLille3D|2027",
+    "TRAIN|A1|ParisLille3D|123",
+    "TRAIN|A2|Toronto3D|42",
+    "TRAIN|A2|Toronto3D|123",
+    "TRAIN|A2|Toronto3D|2027",
+    "TRAIN|A2|ParisLille3D|42",
+    "TRAIN|A2|ParisLille3D|123",
+    "TRAIN|A2|ParisLille3D|2027",
+    "TRAIN|A3|Toronto3D|123",
+    "TRAIN|A3|Toronto3D|2027",
+    "TRAIN|A3|ParisLille3D|123",
+    "TRAIN|A3|ParisLille3D|2027",
+    "TRAIN|A4|Toronto3D|42",
+    "TRAIN|A4|Toronto3D|123",
+    "TRAIN|A4|Toronto3D|2027",
+    "TRAIN|A4|ParisLille3D|42",
+    "TRAIN|A4|ParisLille3D|123",
+    "TRAIN|A4|ParisLille3D|2027",
+    "TRAIN|R0|Toronto3D|42",
+    "TRAIN|R0|ParisLille3D|42",
+    "EVAL|Toronto3D|42|CORE",
+    "EVAL|Toronto3D|123|CORE",
+    "EVAL|Toronto3D|2027|CORE",
+    "EVAL|ParisLille3D|42|CORE",
+    "EVAL|ParisLille3D|123|CORE",
+    "EVAL|ParisLille3D|2027|CORE",
+    "REPORT_INTERIM",
+    "TRAIN|A8|Toronto3D|42",
+    "TRAIN|A8|Toronto3D|123",
+    "TRAIN|A8|Toronto3D|2027",
+    "TRAIN|A8|ParisLille3D|42",
+    "TRAIN|A8|ParisLille3D|123",
+    "TRAIN|A8|ParisLille3D|2027",
+    "TRAIN|A6|Toronto3D|42",
+    "TRAIN|A6|Toronto3D|123",
+    "TRAIN|A6|Toronto3D|2027",
+    "TRAIN|A6|ParisLille3D|42",
+    "TRAIN|A6|ParisLille3D|123",
+    "TRAIN|A6|ParisLille3D|2027",
+    "TRAIN|A7|Toronto3D|42",
+    "TRAIN|A7|Toronto3D|123",
+    "TRAIN|A7|Toronto3D|2027",
+    "TRAIN|A7|ParisLille3D|42",
+    "TRAIN|A7|ParisLille3D|123",
+    "TRAIN|A7|ParisLille3D|2027",
+    "TRAIN|AL015|Toronto3D|42",
+    "TRAIN|AL015|Toronto3D|123",
+    "TRAIN|AL015|Toronto3D|2027",
+    "TRAIN|AL015|ParisLille3D|42",
+    "TRAIN|AL015|ParisLille3D|123",
+    "TRAIN|AL015|ParisLille3D|2027",
+    "TRAIN|AL055|Toronto3D|42",
+    "TRAIN|AL055|Toronto3D|123",
+    "TRAIN|AL055|Toronto3D|2027",
+    "TRAIN|AL055|ParisLille3D|42",
+    "TRAIN|AL055|ParisLille3D|123",
+    "TRAIN|AL055|ParisLille3D|2027",
+    "TRAIN|AL075|Toronto3D|42",
+    "TRAIN|AL075|Toronto3D|123",
+    "TRAIN|AL075|Toronto3D|2027",
+    "TRAIN|AL075|ParisLille3D|42",
+    "TRAIN|AL075|ParisLille3D|123",
+    "TRAIN|AL075|ParisLille3D|2027",
+    "TRAIN|GA015|Toronto3D|42",
+    "TRAIN|GA015|Toronto3D|123",
+    "TRAIN|GA015|Toronto3D|2027",
+    "TRAIN|GA015|ParisLille3D|42",
+    "TRAIN|GA015|ParisLille3D|123",
+    "TRAIN|GA015|ParisLille3D|2027",
+    "TRAIN|GA045|Toronto3D|42",
+    "TRAIN|GA045|Toronto3D|123",
+    "TRAIN|GA045|Toronto3D|2027",
+    "TRAIN|GA045|ParisLille3D|42",
+    "TRAIN|GA045|ParisLille3D|123",
+    "TRAIN|GA045|ParisLille3D|2027",
+    "TRAIN|GA060|Toronto3D|42",
+    "TRAIN|GA060|Toronto3D|123",
+    "TRAIN|GA060|Toronto3D|2027",
+    "TRAIN|GA060|ParisLille3D|42",
+    "TRAIN|GA060|ParisLille3D|123",
+    "TRAIN|GA060|ParisLille3D|2027",
+    "EVAL|Toronto3D|42|SENS",
+    "EVAL|Toronto3D|123|SENS",
+    "EVAL|Toronto3D|2027|SENS",
+    "EVAL|ParisLille3D|42|SENS",
+    "EVAL|ParisLille3D|123|SENS",
+    "EVAL|ParisLille3D|2027|SENS",
+    "QUAL|Toronto3D",
+    "QUAL|ParisLille3D",
+    "REPORT",
+    "VERIFY"
+  ],
+  "jobs": {
+    "AUDIT": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:44:20+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage12/jobs/AUDIT.log",
+      "seconds": 6.676279306411743,
+      "finished": "2026-12-24T11:44:27+07:00"
+    },
+    "EVAL|Toronto3D|42|REUSED": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:44:27+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:44:27+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 40.0,
+        "sm_clock_mhz": 210.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__Toronto3D__42__REUSED.log",
+      "seconds": 118.15823173522949,
+      "finished": "2026-12-24T11:46:25+07:00"
+    },
+    "EVAL|Toronto3D|123|REUSED": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:46:25+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:46:25+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 48.0,
+        "sm_clock_mhz": 1920.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__Toronto3D__123__REUSED.log",
+      "seconds": 57.13746976852417,
+      "finished": "2026-12-24T11:47:23+07:00"
+    },
+    "EVAL|Toronto3D|2027|REUSED": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:47:23+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:47:23+07:00",
+        "util_percent": 11.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 48.0,
+        "sm_clock_mhz": 1920.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__Toronto3D__2027__REUSED.log",
+      "seconds": 67.84286737442017,
+      "finished": "2026-12-24T11:48:31+07:00"
+    },
+    "EVAL|ParisLille3D|42|REUSED": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:48:31+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:48:31+07:00",
+        "util_percent": 11.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 48.0,
+        "sm_clock_mhz": 1920.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__ParisLille3D__42__REUSED.log",
+      "seconds": 216.03200769424438,
+      "finished": "2026-12-24T11:52:07+07:00"
+    },
+    "EVAL|ParisLille3D|123|REUSED": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:52:07+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:52:07+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 49.0,
+        "sm_clock_mhz": 1935.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__ParisLille3D__123__REUSED.log",
+      "seconds": 100.84744215011597,
+      "finished": "2026-12-24T11:53:48+07:00"
+    },
+    "EVAL|ParisLille3D|2027|REUSED": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:53:48+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:53:48+07:00",
+        "util_percent": 37.0,
+        "mem_used_mib": 40.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 48.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24536.0,
+          24536.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__ParisLille3D__2027__REUSED.log",
+      "seconds": 110.61656522750854,
+      "finished": "2026-12-24T11:55:39+07:00"
+    },
+    "DESC|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:55:39+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:55:39+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 48.0,
+        "sm_clock_mhz": 1920.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/DESC__Toronto3D__42.log",
+      "seconds": 13.937440872192383,
+      "finished": "2026-12-24T11:55:53+07:00"
+    },
+    "DESC|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:55:53+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:55:53+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 48.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/DESC__Toronto3D__123.log",
+      "seconds": 14.40312647819519,
+      "finished": "2026-12-24T11:56:07+07:00"
+    },
+    "DESC|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:56:07+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:56:07+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 48.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/DESC__Toronto3D__2027.log",
+      "seconds": 15.364223718643188,
+      "finished": "2026-12-24T11:56:23+07:00"
+    },
+    "DESC|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:56:23+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:56:23+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 48.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/DESC__ParisLille3D__42.log",
+      "seconds": 23.388669967651367,
+      "finished": "2026-12-24T11:56:47+07:00"
+    },
+    "DESC|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:56:47+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:56:47+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 48.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/DESC__ParisLille3D__123.log",
+      "seconds": 20.748111963272095,
+      "finished": "2026-12-24T11:57:08+07:00"
+    },
+    "DESC|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:57:08+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:57:08+07:00",
+        "util_percent": 8.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 49.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/DESC__ParisLille3D__2027.log",
+      "seconds": 17.953765869140625,
+      "finished": "2026-12-24T11:57:26+07:00"
+    },
+    "CACHE|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T11:57:26+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T11:57:26+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 50.0,
+        "sm_clock_mhz": 1920.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 6144.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/CACHE__Toronto3D__42.log",
+      "seconds": 160.1127257347107,
+      "finished": "2026-12-24T12:00:06+07:00"
+    },
+    "CACHE|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T12:00:06+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T12:00:06+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 39.0,
+        "sm_clock_mhz": 210.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 6144.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/CACHE__Toronto3D__123.log",
+      "seconds": 66.28641653060913,
+      "finished": "2026-12-24T12:01:13+07:00"
+    },
+    "CACHE|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T12:01:13+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T12:01:13+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 39.0,
+        "sm_clock_mhz": 210.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 6144.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/CACHE__Toronto3D__2027.log",
+      "seconds": 167.4450945854187,
+      "finished": "2026-12-24T12:04:00+07:00"
+    },
+    "CACHE|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T12:04:01+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T12:04:01+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 38.0,
+        "sm_clock_mhz": 210.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 6144.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/CACHE__ParisLille3D__42.log",
+      "seconds": 734.4707999229431,
+      "finished": "2026-12-24T12:16:16+07:00"
+    },
+    "CACHE|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T12:16:16+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T12:16:16+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 39.0,
+        "sm_clock_mhz": 210.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 6144.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/CACHE__ParisLille3D__123.log",
+      "seconds": 437.70653319358826,
+      "finished": "2026-12-24T12:23:34+07:00"
+    },
+    "CACHE|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T12:23:34+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T12:23:34+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 39.0,
+        "sm_clock_mhz": 210.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 6144.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/CACHE__ParisLille3D__2027.log",
+      "seconds": 330.36570954322815,
+      "finished": "2026-12-24T12:29:05+07:00"
+    },
+    "TRAIN|A1|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        5,
+        5,
+        0
+      ],
+      "started": "2026-12-24T22:57:43+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T22:57:43+07:00",
+        "util_percent": 92.0,
+        "mem_used_mib": 1892.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 1361458,
+            "used_mib": 1846.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1846.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          22684.0,
+          22684.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A1__ParisLille3D__123.log",
+      "seconds": 491.6609606742859,
+      "finished": "2026-12-24T23:02:32+07:00",
+      "notes": [
+        "2026-12-24T12:32:17+07:00 exit 5 -> retry"
+      ]
+    },
+    "TRAIN|A2|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T12:32:35+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T12:32:35+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 47.0,
+        "sm_clock_mhz": 1920.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A2__Toronto3D__42.log",
+      "seconds": 346.30602526664734,
+      "finished": "2026-12-24T12:38:21+07:00"
+    },
+    "TRAIN|A2|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T12:38:21+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T12:38:21+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A2__Toronto3D__123.log",
+      "seconds": 324.4028356075287,
+      "finished": "2026-12-24T12:43:46+07:00"
+    },
+    "TRAIN|A2|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T12:43:46+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T12:43:46+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A2__Toronto3D__2027.log",
+      "seconds": 341.4219696521759,
+      "finished": "2026-12-24T12:49:27+07:00"
+    },
+    "TRAIN|A2|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T12:49:27+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T12:49:27+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A2__ParisLille3D__42.log",
+      "seconds": 473.64011240005493,
+      "finished": "2026-12-24T12:57:21+07:00"
+    },
+    "TRAIN|A2|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T12:57:22+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T12:57:22+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1905.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A2__ParisLille3D__123.log",
+      "seconds": 451.1791887283325,
+      "finished": "2026-12-24T13:04:53+07:00"
+    },
+    "TRAIN|A2|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T13:04:53+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T13:04:53+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A2__ParisLille3D__2027.log",
+      "seconds": 430.91956758499146,
+      "finished": "2026-12-24T13:12:04+07:00"
+    },
+    "TRAIN|A3|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T13:12:04+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T13:12:04+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A3__Toronto3D__123.log",
+      "seconds": 339.7408413887024,
+      "finished": "2026-12-24T13:17:44+07:00"
+    },
+    "TRAIN|A3|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T13:17:44+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T13:17:44+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A3__Toronto3D__2027.log",
+      "seconds": 339.63708233833313,
+      "finished": "2026-12-24T13:23:24+07:00"
+    },
+    "TRAIN|A3|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T13:23:24+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T13:23:24+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A3__ParisLille3D__123.log",
+      "seconds": 477.5865647792816,
+      "finished": "2026-12-24T13:31:22+07:00"
+    },
+    "TRAIN|A3|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T13:31:22+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T13:31:22+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A3__ParisLille3D__2027.log",
+      "seconds": 442.717622756958,
+      "finished": "2026-12-24T13:38:44+07:00"
+    },
+    "TRAIN|A4|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T13:38:45+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T13:38:45+07:00",
+        "util_percent": 22.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 60.0,
+        "sm_clock_mhz": 360.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A4__Toronto3D__42.log",
+      "seconds": 275.0791311264038,
+      "finished": "2026-12-24T13:43:20+07:00"
+    },
+    "TRAIN|A4|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T13:43:20+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T13:43:20+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A4__Toronto3D__123.log",
+      "seconds": 292.69405817985535,
+      "finished": "2026-12-24T13:48:13+07:00"
+    },
+    "TRAIN|A4|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T13:48:13+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T13:48:13+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 66.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A4__Toronto3D__2027.log",
+      "seconds": 255.22431135177612,
+      "finished": "2026-12-24T13:52:28+07:00"
+    },
+    "TRAIN|A4|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T13:52:28+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T13:52:28+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A4__ParisLille3D__42.log",
+      "seconds": 392.1115779876709,
+      "finished": "2026-12-24T13:59:00+07:00"
+    },
+    "TRAIN|A4|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T13:59:00+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T13:59:00+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 62.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A4__ParisLille3D__123.log",
+      "seconds": 379.6922731399536,
+      "finished": "2026-12-24T14:05:20+07:00"
+    },
+    "TRAIN|A4|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:05:20+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:05:20+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A4__ParisLille3D__2027.log",
+      "seconds": 358.367445230484,
+      "finished": "2026-12-24T14:11:19+07:00"
+    },
+    "TRAIN|R0|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:11:19+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:11:19+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 62.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__R0__Toronto3D__42.log",
+      "seconds": 373.3980870246887,
+      "finished": "2026-12-24T14:17:32+07:00"
+    },
+    "TRAIN|R0|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:17:32+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:17:32+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__R0__ParisLille3D__42.log",
+      "seconds": 481.1165361404419,
+      "finished": "2026-12-24T14:25:33+07:00"
+    },
+    "EVAL|Toronto3D|42|CORE": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:25:34+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:25:34+07:00",
+        "util_percent": 26.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__Toronto3D__42__CORE.log",
+      "seconds": 48.35321521759033,
+      "finished": "2026-12-24T14:26:22+07:00"
+    },
+    "EVAL|Toronto3D|123|CORE": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:26:22+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:26:22+07:00",
+        "util_percent": 100.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 57.0,
+        "sm_clock_mhz": 1920.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__Toronto3D__123__CORE.log",
+      "seconds": 63.82828712463379,
+      "finished": "2026-12-24T14:27:26+07:00"
+    },
+    "EVAL|Toronto3D|2027|CORE": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:27:26+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:27:26+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 53.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__Toronto3D__2027__CORE.log",
+      "seconds": 63.32320833206177,
+      "finished": "2026-12-24T14:28:29+07:00"
+    },
+    "EVAL|ParisLille3D|42|CORE": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:28:30+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:28:30+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 51.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__ParisLille3D__42__CORE.log",
+      "seconds": 105.85838651657104,
+      "finished": "2026-12-24T14:30:15+07:00"
+    },
+    "EVAL|ParisLille3D|123|CORE": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "blocked_by": [
+        "TRAIN|A1|ParisLille3D|123"
+      ],
+      "started": "2026-12-24T23:03:02+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T23:03:02+07:00",
+        "util_percent": 93.0,
+        "mem_used_mib": 1892.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 74.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 1361458,
+            "used_mib": 1846.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1846.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          22684.0,
+          22684.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__ParisLille3D__123__CORE.log",
+      "seconds": 101.72151565551758,
+      "finished": "2026-12-24T23:04:45+07:00"
+    },
+    "EVAL|ParisLille3D|2027|CORE": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:30:16+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:30:16+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 51.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__ParisLille3D__2027__CORE.log",
+      "seconds": 109.10566186904907,
+      "finished": "2026-12-24T14:32:05+07:00"
+    },
+    "REPORT_INTERIM": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "blocked_by": [
+        "EVAL|ParisLille3D|123|CORE"
+      ],
+      "started": "2026-12-24T23:04:45+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage12/jobs/REPORT_INTERIM.log",
+      "seconds": 28.088391065597534,
+      "finished": "2026-12-24T23:05:13+07:00"
+    },
+    "TRAIN|A8|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:32:05+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:32:05+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 51.0,
+        "sm_clock_mhz": 1935.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A8__Toronto3D__42.log",
+      "seconds": 358.527321100235,
+      "finished": "2026-12-24T14:38:03+07:00"
+    },
+    "TRAIN|A8|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:38:04+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:38:04+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A8__Toronto3D__123.log",
+      "seconds": 337.656756401062,
+      "finished": "2026-12-24T14:43:41+07:00"
+    },
+    "TRAIN|A8|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:43:41+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:43:41+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A8__Toronto3D__2027.log",
+      "seconds": 351.99864888191223,
+      "finished": "2026-12-24T14:49:33+07:00"
+    },
+    "TRAIN|A8|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:49:33+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:49:33+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A8__ParisLille3D__42.log",
+      "seconds": 492.9377534389496,
+      "finished": "2026-12-24T14:57:46+07:00"
+    },
+    "TRAIN|A8|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T14:57:47+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T14:57:47+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A8__ParisLille3D__123.log",
+      "seconds": 791.100106716156,
+      "finished": "2026-12-24T15:10:58+07:00"
+    },
+    "TRAIN|A8|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T15:11:28+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T15:11:28+07:00",
+        "util_percent": 97.0,
+        "mem_used_mib": 5428.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 71.0,
+        "sm_clock_mhz": 1665.0,
+        "compute_apps": [
+          {
+            "pid": 1133333,
+            "used_mib": 5382.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 5382.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          20396.0,
+          19148.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A8__ParisLille3D__2027.log",
+      "seconds": 599.0264892578125,
+      "finished": "2026-12-24T15:21:27+07:00"
+    },
+    "TRAIN|A6|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T15:21:57+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T15:21:57+07:00",
+        "util_percent": 72.0,
+        "mem_used_mib": 1104.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 66.0,
+        "sm_clock_mhz": 1905.0,
+        "compute_apps": [
+          {
+            "pid": 1139418,
+            "used_mib": 1058.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1058.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          23078.0,
+          23472.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A6__Toronto3D__42.log",
+      "seconds": 550.9880495071411,
+      "finished": "2026-12-24T15:31:08+07:00"
+    },
+    "TRAIN|A6|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T15:31:39+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T15:31:39+07:00",
+        "util_percent": 97.0,
+        "mem_used_mib": 6196.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 1144365,
+            "used_mib": 6150.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 6150.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          18380.0,
+          18380.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A6__Toronto3D__123.log",
+      "seconds": 511.13964653015137,
+      "finished": "2026-12-24T15:40:10+07:00"
+    },
+    "TRAIN|A6|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T15:40:41+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T15:40:41+07:00",
+        "util_percent": 75.0,
+        "mem_used_mib": 1368.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 68.0,
+        "sm_clock_mhz": 1890.0,
+        "compute_apps": [
+          {
+            "pid": 1149258,
+            "used_mib": 1322.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1322.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          23354.0,
+          23208.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A6__Toronto3D__2027.log",
+      "seconds": 458.1273546218872,
+      "finished": "2026-12-24T15:48:19+07:00"
+    },
+    "TRAIN|A6|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T15:48:49+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T15:48:49+07:00",
+        "util_percent": 97.0,
+        "mem_used_mib": 5094.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 71.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 1153711,
+            "used_mib": 5048.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 5048.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          23430.0,
+          19482.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A6__ParisLille3D__42.log",
+      "seconds": 732.2697651386261,
+      "finished": "2026-12-24T16:01:02+07:00"
+    },
+    "TRAIN|A6|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T16:01:32+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T16:01:32+07:00",
+        "util_percent": 68.0,
+        "mem_used_mib": 1376.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 67.0,
+        "sm_clock_mhz": 1905.0,
+        "compute_apps": [
+          {
+            "pid": 1160723,
+            "used_mib": 1330.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1330.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          23200.0,
+          23200.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A6__ParisLille3D__123.log",
+      "seconds": 807.6826467514038,
+      "finished": "2026-12-24T16:15:00+07:00"
+    },
+    "TRAIN|A6|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T16:15:30+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T16:15:30+07:00",
+        "util_percent": 97.0,
+        "mem_used_mib": 5168.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1770.0,
+        "compute_apps": [
+          {
+            "pid": 1167663,
+            "used_mib": 5122.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 5122.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          19408.0,
+          19408.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A6__ParisLille3D__2027.log",
+      "seconds": 714.394460439682,
+      "finished": "2026-12-24T16:27:25+07:00"
+    },
+    "TRAIN|A7|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T16:27:55+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T16:27:55+07:00",
+        "util_percent": 72.0,
+        "mem_used_mib": 1464.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 70.0,
+        "sm_clock_mhz": 1815.0,
+        "compute_apps": [
+          {
+            "pid": 1174467,
+            "used_mib": 1418.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1418.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          23028.0,
+          23112.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A7__Toronto3D__42.log",
+      "seconds": 555.246675491333,
+      "finished": "2026-12-24T16:37:11+07:00"
+    },
+    "TRAIN|A7|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T16:37:41+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T16:37:41+07:00",
+        "util_percent": 97.0,
+        "mem_used_mib": 3922.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 71.0,
+        "sm_clock_mhz": 1665.0,
+        "compute_apps": [
+          {
+            "pid": 1179432,
+            "used_mib": 3876.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 3876.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          19410.0,
+          20654.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A7__Toronto3D__123.log",
+      "seconds": 475.21814799308777,
+      "finished": "2026-12-24T16:45:37+07:00"
+    },
+    "TRAIN|A7|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T16:46:07+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T16:46:07+07:00",
+        "util_percent": 71.0,
+        "mem_used_mib": 1072.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 69.0,
+        "sm_clock_mhz": 1815.0,
+        "compute_apps": [
+          {
+            "pid": 1183848,
+            "used_mib": 1072.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1072.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          23406.0,
+          23504.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A7__Toronto3D__2027.log",
+      "seconds": 591.0180153846741,
+      "finished": "2026-12-24T16:55:58+07:00"
+    },
+    "TRAIN|A7|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T16:56:29+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T16:56:29+07:00",
+        "util_percent": 97.0,
+        "mem_used_mib": 5452.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 72.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 1188928,
+            "used_mib": 5406.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 5406.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          19124.0,
+          19124.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A7__ParisLille3D__42.log",
+      "seconds": 631.4370341300964,
+      "finished": "2026-12-24T17:07:00+07:00"
+    },
+    "TRAIN|A7|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T17:07:30+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T17:07:30+07:00",
+        "util_percent": 82.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1905.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          23518.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A7__ParisLille3D__123.log",
+      "seconds": 1597.9459173679352,
+      "finished": "2026-12-24T17:34:09+07:00"
+    },
+    "TRAIN|A7|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T17:34:39+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T17:34:39+07:00",
+        "util_percent": 99.0,
+        "mem_used_mib": 5805.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 72.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 1211208,
+            "used_mib": 1348.0
+          },
+          {
+            "pid": 1212706,
+            "used_mib": 4406.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 5754.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          18153.0,
+          18771.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__A7__ParisLille3D__2027.log",
+      "seconds": 674.702070236206,
+      "finished": "2026-12-24T17:45:54+07:00"
+    },
+    "TRAIN|AL015|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T17:46:25+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T17:46:25+07:00",
+        "util_percent": 98.0,
+        "mem_used_mib": 3389.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 71.0,
+        "sm_clock_mhz": 1890.0,
+        "compute_apps": [
+          {
+            "pid": 1211208,
+            "used_mib": 2108.0
+          },
+          {
+            "pid": 1218591,
+            "used_mib": 1230.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 3338.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          21333.0,
+          21187.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL015__Toronto3D__42.log",
+      "seconds": 595.9342033863068,
+      "finished": "2026-12-24T17:56:21+07:00"
+    },
+    "TRAIN|AL015|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T17:56:51+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T17:56:51+07:00",
+        "util_percent": 98.0,
+        "mem_used_mib": 5721.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 1223538,
+            "used_mib": 1348.0
+          },
+          {
+            "pid": 1223658,
+            "used_mib": 4322.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 5670.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          18855.0,
+          18855.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL015__Toronto3D__123.log",
+      "seconds": 546.7323758602142,
+      "finished": "2026-12-24T18:05:58+07:00"
+    },
+    "TRAIN|AL015|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T18:06:28+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T18:06:28+07:00",
+        "util_percent": 70.0,
+        "mem_used_mib": 1494.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 67.0,
+        "sm_clock_mhz": 1890.0,
+        "compute_apps": [
+          {
+            "pid": 1229291,
+            "used_mib": 1448.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1448.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          23228.0,
+          23082.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL015__Toronto3D__2027.log",
+      "seconds": 548.1301050186157,
+      "finished": "2026-12-24T18:15:36+07:00"
+    },
+    "TRAIN|AL015|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T18:16:07+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T18:16:07+07:00",
+        "util_percent": 96.0,
+        "mem_used_mib": 3338.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 72.0,
+        "sm_clock_mhz": 1860.0,
+        "compute_apps": [
+          {
+            "pid": 1239188,
+            "used_mib": 3292.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 3292.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          18751.0,
+          21238.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL015__ParisLille3D__42.log",
+      "seconds": 657.4003732204437,
+      "finished": "2026-12-24T18:27:04+07:00"
+    },
+    "TRAIN|AL015|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T18:27:34+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T18:27:34+07:00",
+        "util_percent": 71.0,
+        "mem_used_mib": 888.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 67.0,
+        "sm_clock_mhz": 1890.0,
+        "compute_apps": [
+          {
+            "pid": 1244736,
+            "used_mib": 842.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 842.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          23690.0,
+          23688.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL015__ParisLille3D__123.log",
+      "seconds": 485.8556580543518,
+      "finished": "2026-12-24T18:35:40+07:00"
+    },
+    "TRAIN|AL015|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T18:35:40+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T18:35:40+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL015__ParisLille3D__2027.log",
+      "seconds": 488.42784309387207,
+      "finished": "2026-12-24T18:43:49+07:00"
+    },
+    "TRAIN|AL055|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T18:43:49+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T18:43:49+07:00",
+        "util_percent": 1.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL055__Toronto3D__42.log",
+      "seconds": 421.5558726787567,
+      "finished": "2026-12-24T18:50:51+07:00"
+    },
+    "TRAIN|AL055|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T18:51:21+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T18:51:21+07:00",
+        "util_percent": 93.0,
+        "mem_used_mib": 2882.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 69.0,
+        "sm_clock_mhz": 1785.0,
+        "compute_apps": [
+          {
+            "pid": 1257365,
+            "used_mib": 2836.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 2836.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          21694.0,
+          21694.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL055__Toronto3D__123.log",
+      "seconds": 442.1736159324646,
+      "finished": "2026-12-24T18:58:43+07:00"
+    },
+    "TRAIN|AL055|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T18:59:13+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T18:59:13+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 2882.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 62.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [
+          {
+            "pid": 1257365,
+            "used_mib": 2836.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 2836.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          21694.0,
+          21694.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL055__Toronto3D__2027.log",
+      "seconds": 379.3386561870575,
+      "finished": "2026-12-24T19:05:33+07:00"
+    },
+    "TRAIN|AL055|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T19:05:33+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T19:05:33+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 66.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL055__ParisLille3D__42.log",
+      "seconds": 500.49390292167664,
+      "finished": "2026-12-24T19:13:53+07:00"
+    },
+    "TRAIN|AL055|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T19:13:53+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T19:13:53+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 62.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL055__ParisLille3D__123.log",
+      "seconds": 504.69749188423157,
+      "finished": "2026-12-24T19:22:18+07:00"
+    },
+    "TRAIN|AL055|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T19:22:18+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T19:22:18+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL055__ParisLille3D__2027.log",
+      "seconds": 473.7387571334839,
+      "finished": "2026-12-24T19:30:12+07:00"
+    },
+    "TRAIN|AL075|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T19:30:12+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T19:30:12+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL075__Toronto3D__42.log",
+      "seconds": 371.7112147808075,
+      "finished": "2026-12-24T19:36:24+07:00"
+    },
+    "TRAIN|AL075|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T19:36:24+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T19:36:24+07:00",
+        "util_percent": 29.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL075__Toronto3D__123.log",
+      "seconds": 348.9036614894867,
+      "finished": "2026-12-24T19:42:13+07:00"
+    },
+    "TRAIN|AL075|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T19:42:13+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T19:42:13+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL075__Toronto3D__2027.log",
+      "seconds": 350.7299916744232,
+      "finished": "2026-12-24T19:48:04+07:00"
+    },
+    "TRAIN|AL075|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T19:48:04+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T19:48:04+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL075__ParisLille3D__42.log",
+      "seconds": 480.9880881309509,
+      "finished": "2026-12-24T19:56:05+07:00"
+    },
+    "TRAIN|AL075|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T19:56:05+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T19:56:05+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL075__ParisLille3D__123.log",
+      "seconds": 548.6345148086548,
+      "finished": "2026-12-24T20:05:14+07:00"
+    },
+    "TRAIN|AL075|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T20:05:14+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T20:05:14+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__AL075__ParisLille3D__2027.log",
+      "seconds": 478.5108230113983,
+      "finished": "2026-12-24T20:13:13+07:00"
+    },
+    "TRAIN|GA015|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T20:13:13+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T20:13:13+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA015__Toronto3D__42.log",
+      "seconds": 371.4471974372864,
+      "finished": "2026-12-24T20:19:25+07:00"
+    },
+    "TRAIN|GA015|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T20:19:25+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T20:19:25+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA015__Toronto3D__123.log",
+      "seconds": 348.40603470802307,
+      "finished": "2026-12-24T20:25:13+07:00"
+    },
+    "TRAIN|GA015|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T20:25:13+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T20:25:13+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA015__Toronto3D__2027.log",
+      "seconds": 354.046017408371,
+      "finished": "2026-12-24T20:31:07+07:00"
+    },
+    "TRAIN|GA015|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T20:31:07+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T20:31:07+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA015__ParisLille3D__42.log",
+      "seconds": 484.41712164878845,
+      "finished": "2026-12-24T20:39:12+07:00"
+    },
+    "TRAIN|GA015|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T20:39:12+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T20:39:12+07:00",
+        "util_percent": 7.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA015__ParisLille3D__123.log",
+      "seconds": 489.7547359466553,
+      "finished": "2026-12-24T20:47:22+07:00"
+    },
+    "TRAIN|GA015|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T20:47:22+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T20:47:22+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA015__ParisLille3D__2027.log",
+      "seconds": 493.43402123451233,
+      "finished": "2026-12-24T20:55:35+07:00"
+    },
+    "TRAIN|GA045|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T20:55:35+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T20:55:35+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 62.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA045__Toronto3D__42.log",
+      "seconds": 379.56387066841125,
+      "finished": "2026-12-24T21:01:55+07:00"
+    },
+    "TRAIN|GA045|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T21:01:55+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T21:01:55+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA045__Toronto3D__123.log",
+      "seconds": 357.0044205188751,
+      "finished": "2026-12-24T21:07:52+07:00"
+    },
+    "TRAIN|GA045|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T21:07:52+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T21:07:52+07:00",
+        "util_percent": 85.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 66.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA045__Toronto3D__2027.log",
+      "seconds": 367.8693423271179,
+      "finished": "2026-12-24T21:14:01+07:00"
+    },
+    "TRAIN|GA045|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T21:14:01+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T21:14:01+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA045__ParisLille3D__42.log",
+      "seconds": 503.4637372493744,
+      "finished": "2026-12-24T21:22:24+07:00"
+    },
+    "TRAIN|GA045|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T21:22:25+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T21:22:25+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA045__ParisLille3D__123.log",
+      "seconds": 486.6266219615936,
+      "finished": "2026-12-24T21:30:31+07:00"
+    },
+    "TRAIN|GA045|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T21:30:31+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T21:30:31+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 63.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA045__ParisLille3D__2027.log",
+      "seconds": 476.9384036064148,
+      "finished": "2026-12-24T21:38:28+07:00"
+    },
+    "TRAIN|GA060|Toronto3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T21:38:29+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T21:38:29+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 62.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA060__Toronto3D__42.log",
+      "seconds": 370.99463725090027,
+      "finished": "2026-12-24T21:44:40+07:00"
+    },
+    "TRAIN|GA060|Toronto3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T21:44:40+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T21:44:40+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 64.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA060__Toronto3D__123.log",
+      "seconds": 346.72653126716614,
+      "finished": "2026-12-24T21:50:26+07:00"
+    },
+    "TRAIN|GA060|Toronto3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T21:50:27+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T21:50:27+07:00",
+        "util_percent": 0.0,
+        "mem_used_mib": 38.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 65.0,
+        "sm_clock_mhz": 1740.0,
+        "compute_apps": [],
+        "foreign_compute_apps": 0,
+        "foreign_mem_mib": 0.0,
+        "required_free_mib": 9728.0,
+        "free_mib": [
+          24538.0,
+          24538.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA060__Toronto3D__2027.log",
+      "seconds": 445.7539448738098,
+      "finished": "2026-12-24T21:57:52+07:00"
+    },
+    "TRAIN|GA060|ParisLille3D|42": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T21:58:23+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T21:58:23+07:00",
+        "util_percent": 94.0,
+        "mem_used_mib": 2882.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 71.0,
+        "sm_clock_mhz": 1785.0,
+        "compute_apps": [
+          {
+            "pid": 1350131,
+            "used_mib": 2836.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 2836.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          21694.0,
+          21694.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA060__ParisLille3D__42.log",
+      "seconds": 703.7447154521942,
+      "finished": "2026-12-24T22:10:07+07:00"
+    },
+    "TRAIN|GA060|ParisLille3D|123": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T22:10:37+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T22:10:37+07:00",
+        "util_percent": 93.0,
+        "mem_used_mib": 2882.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 69.0,
+        "sm_clock_mhz": 1635.0,
+        "compute_apps": [
+          {
+            "pid": 1350131,
+            "used_mib": 2836.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 2836.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          21694.0,
+          21694.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA060__ParisLille3D__123.log",
+      "seconds": 703.7468786239624,
+      "finished": "2026-12-24T22:22:22+07:00"
+    },
+    "TRAIN|GA060|ParisLille3D|2027": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T22:22:52+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T22:22:52+07:00",
+        "util_percent": 91.0,
+        "mem_used_mib": 1700.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1890.0,
+        "compute_apps": [
+          {
+            "pid": 1361458,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1654.0,
+        "required_free_mib": 11776.0,
+        "free_mib": [
+          22876.0,
+          22876.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/TRAIN__GA060__ParisLille3D__2027.log",
+      "seconds": 741.7974624633789,
+      "finished": "2026-12-24T22:35:14+07:00"
+    },
+    "EVAL|Toronto3D|42|SENS": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T22:35:45+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T22:35:45+07:00",
+        "util_percent": 92.0,
+        "mem_used_mib": 1700.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 1361458,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1654.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          22876.0,
+          22876.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__Toronto3D__42__SENS.log",
+      "seconds": 107.24465703964233,
+      "finished": "2026-12-24T22:37:32+07:00"
+    },
+    "EVAL|Toronto3D|123|SENS": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T22:38:03+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T22:38:03+07:00",
+        "util_percent": 42.0,
+        "mem_used_mib": 1700.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 71.0,
+        "sm_clock_mhz": 1890.0,
+        "compute_apps": [
+          {
+            "pid": 1361458,
+            "used_mib": 1654.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1654.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          22876.0,
+          22876.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__Toronto3D__123__SENS.log",
+      "seconds": 95.15199255943298,
+      "finished": "2026-12-24T22:39:39+07:00"
+    },
+    "EVAL|Toronto3D|2027|SENS": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T22:40:09+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T22:40:09+07:00",
+        "util_percent": 92.0,
+        "mem_used_mib": 1892.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1860.0,
+        "compute_apps": [
+          {
+            "pid": 1361458,
+            "used_mib": 1846.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1846.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          22684.0,
+          22684.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__Toronto3D__2027__SENS.log",
+      "seconds": 101.70121359825134,
+      "finished": "2026-12-24T22:41:52+07:00"
+    },
+    "EVAL|ParisLille3D|42|SENS": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T22:42:23+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T22:42:23+07:00",
+        "util_percent": 92.0,
+        "mem_used_mib": 1892.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 1361458,
+            "used_mib": 1846.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1846.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          22684.0,
+          22684.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__ParisLille3D__42__SENS.log",
+      "seconds": 160.54424929618835,
+      "finished": "2026-12-24T22:45:03+07:00"
+    },
+    "EVAL|ParisLille3D|123|SENS": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T22:45:34+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T22:45:34+07:00",
+        "util_percent": 92.0,
+        "mem_used_mib": 2155.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 73.0,
+        "sm_clock_mhz": 1875.0,
+        "compute_apps": [
+          {
+            "pid": 1361458,
+            "used_mib": 1846.0
+          },
+          {
+            "pid": 1378117,
+            "used_mib": 258.0
+          }
+        ],
+        "foreign_compute_apps": 2,
+        "foreign_mem_mib": 2104.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          22684.0,
+          22421.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__ParisLille3D__123__SENS.log",
+      "seconds": 153.6834852695465,
+      "finished": "2026-12-24T22:48:08+07:00"
+    },
+    "EVAL|ParisLille3D|2027|SENS": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T22:48:38+07:00",
+      "gpu_at_start": {
+        "time": "2026-12-24T22:48:38+07:00",
+        "util_percent": 91.0,
+        "mem_used_mib": 1892.0,
+        "mem_total_mib": 24576.0,
+        "temperature_c": 74.0,
+        "sm_clock_mhz": 1890.0,
+        "compute_apps": [
+          {
+            "pid": 1361458,
+            "used_mib": 1846.0
+          }
+        ],
+        "foreign_compute_apps": 1,
+        "foreign_mem_mib": 1846.0,
+        "required_free_mib": 12288.0,
+        "free_mib": [
+          22684.0,
+          22684.0
+        ]
+      },
+      "log": "research_logs/stage12/jobs/EVAL__ParisLille3D__2027__SENS.log",
+      "seconds": 168.23898911476135,
+      "finished": "2026-12-24T22:51:27+07:00"
+    },
+    "QUAL|Toronto3D": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T22:51:27+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage12/jobs/QUAL__Toronto3D.log",
+      "seconds": 31.792053937911987,
+      "finished": "2026-12-24T22:51:59+07:00"
+    },
+    "QUAL|ParisLille3D": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "started": "2026-12-24T22:51:59+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage12/jobs/QUAL__ParisLille3D.log",
+      "seconds": 52.786614656448364,
+      "finished": "2026-12-24T22:52:52+07:00"
+    },
+    "REPORT": {
+      "status": "COMPLETED",
+      "attempts": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "started": "2026-12-24T23:05:14+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage12/jobs/REPORT.log",
+      "seconds": 72.3624324798584,
+      "finished": "2026-12-24T23:05:46+07:00"
+    },
+    "VERIFY": {
+      "status": "COMPLETED",
+      "attempts": 1,
+      "exit_codes": [
+        1,
+        1,
+        0
+      ],
+      "started": "2026-12-24T23:05:47+07:00",
+      "gpu_at_start": null,
+      "log": "research_logs/stage12/jobs/VERIFY.log",
+      "seconds": 239.63790225982666,
+      "finished": "2026-12-24T23:07:02+07:00",
+      "notes": [
+        "2026-12-24T22:55:06+07:00 exit 1 -> retry"
+      ]
+    }
+  },
+  "phase": "finished",
+  "updated": "2026-12-24T23:07:02+07:00",
+  "counts": {
+    "COMPLETED": 109
+  }
+}

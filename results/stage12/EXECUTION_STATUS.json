@@ -1,0 +1,16 @@
+{
+  "stage": "stage12",
+  "status": "STAGE12_COMPLETED",
+  "counts": {
+    "COMPLETED": 106
+  },
+  "not_completed": [],
+  "generated": "2026-12-24T23:11:17+07:00",
+  "protocol_sha256": "ae4f3e27556822095f35461e883bab64d714998c722bd8d6abe2d23c5c7ced47",
+  "verification": {
+    "passed": true,
+    "n_pass": 19,
+    "n_fail": 0,
+    "failed": []
+  }
+}

@@ -1,0 +1,625 @@
+dataset,split,config,family,method,backbone seed,head seed,level,scope,evaluated,voxels selected,voxels switched,units in switched voxels,C→C,C→I,I→C,I→I,corrected,introduced,net,ΔOA (pp),100·net/total
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,42,42,raw point,scene,3986395.0,93879,39859,101182.0,3679753.0,58301.0,40650.0,207691.0,40650.0,58301.0,-17651.0,-0.44278100890654537,-0.44278100890654337
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,42,42,raw point,gate,221305.0,93879,39859,101182.0,79575.0,58301.0,40650.0,42779.0,40650.0,58301.0,-17651.0,N/A,N/A
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,42,42,voxel,scene,1684978.0,93879,39859,33762.0,1567083.0,14809.0,16886.0,86200.0,16886.0,14809.0,2077.0,N/A,N/A
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,42,42,voxel,gate,76913.0,93879,39859,33762.0,29181.0,14809.0,16886.0,16037.0,16886.0,14809.0,2077.0,N/A,N/A
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,123,123,raw point,scene,3986395.0,93879,31959,41182.0,3764760.0,22409.0,16546.0,182680.0,16546.0,22409.0,-5863.0,-0.14707523965888925,-0.1470752396588898
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,123,123,raw point,gate,125440.0,93879,31959,41182.0,67294.0,22409.0,16546.0,19191.0,16546.0,22409.0,-5863.0,N/A,N/A
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,123,123,voxel,scene,1684978.0,93879,31959,22342.0,1586009.0,10140.0,10243.0,78586.0,10243.0,10140.0,103.0,N/A,N/A
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,123,123,voxel,gate,69516.0,93879,31959,22342.0,34545.0,10140.0,10243.0,14588.0,10243.0,10140.0,103.0,N/A,N/A
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,2027,2027,raw point,scene,3986395.0,93879,34714,49545.0,3741530.0,31067.0,16131.0,197667.0,16131.0,31067.0,-14936.0,-0.37467436117092356,-0.3746743611709326
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,2027,2027,raw point,gate,145959.0,93879,34714,49545.0,71099.0,31067.0,16131.0,27662.0,16131.0,31067.0,-14936.0,N/A,N/A
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,2027,2027,voxel,scene,1684978.0,93879,34714,27035.0,1572780.0,14727.0,10275.0,87196.0,10275.0,14727.0,-4452.0,N/A,N/A
+Toronto-3D,validation,A0,independent backbones,LG-CPAR Full,2027,2027,voxel,gate,75173.0,93879,34714,27035.0,33130.0,14727.0,10275.0,17041.0,10275.0,14727.0,-4452.0,N/A,N/A
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,42,42,raw point,scene,3986395.0,93879,40245,102756.0,3680094.0,57960.0,42511.0,205830.0,42511.0,57960.0,-15449.0,-0.3875431310745747,-0.3875431310745674
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,42,42,raw point,gate,221305.0,93879,40245,102756.0,79916.0,57960.0,42511.0,40918.0,42511.0,57960.0,-15449.0,N/A,N/A
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,42,42,voxel,scene,1684978.0,93879,40245,34179.0,1566966.0,14926.0,17134.0,85952.0,17134.0,14926.0,2208.0,N/A,N/A
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,42,42,voxel,gate,76913.0,93879,40245,34179.0,29064.0,14926.0,17134.0,15789.0,17134.0,14926.0,2208.0,N/A,N/A
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,123,123,raw point,scene,3986395.0,93879,34195,43339.0,3762528.0,24641.0,16548.0,182678.0,16548.0,24641.0,-8093.0,-0.20301550649145517,-0.20301550649145406
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,123,123,raw point,gate,125440.0,93879,34195,43339.0,65062.0,24641.0,16548.0,19189.0,16548.0,24641.0,-8093.0,N/A,N/A
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,123,123,voxel,scene,1684978.0,93879,34195,23561.0,1585058.0,11091.0,10553.0,78276.0,10553.0,11091.0,-538.0,N/A,N/A
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,123,123,voxel,gate,69516.0,93879,34195,23561.0,33594.0,11091.0,10553.0,14278.0,10553.0,11091.0,-538.0,N/A,N/A
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,2027,2027,raw point,scene,3986395.0,93879,34930,49822.0,3740825.0,31772.0,15975.0,197823.0,15975.0,31772.0,-15797.0,-0.39627282293901445,-0.39627282293902133
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,2027,2027,raw point,gate,145959.0,93879,34930,49822.0,70394.0,31772.0,15975.0,27818.0,15975.0,31772.0,-15797.0,N/A,N/A
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,2027,2027,voxel,scene,1684978.0,93879,34930,27346.0,1572423.0,15084.0,10476.0,86995.0,10476.0,15084.0,-4608.0,N/A,N/A
+Toronto-3D,validation,A1,independent backbones,w/o LLM Prior,2027,2027,voxel,gate,75173.0,93879,34930,27346.0,32773.0,15084.0,10476.0,16840.0,10476.0,15084.0,-4608.0,N/A,N/A
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,42,42,raw point,scene,3986395.0,93879,43724,115816.0,3670105.0,67949.0,45601.0,202740.0,45601.0,67949.0,-22348.0,-0.5606067637552226,-0.5606067637552224
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,42,42,raw point,gate,221305.0,93879,43724,115816.0,69927.0,67949.0,45601.0,37828.0,45601.0,67949.0,-22348.0,N/A,N/A
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,42,42,voxel,scene,1684978.0,93879,43724,36838.0,1565011.0,16881.0,17883.0,85203.0,17883.0,16881.0,1002.0,N/A,N/A
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,42,42,voxel,gate,76913.0,93879,43724,36838.0,27109.0,16881.0,17883.0,15040.0,17883.0,16881.0,1002.0,N/A,N/A
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,123,123,raw point,scene,3986395.0,93879,33478,42177.0,3764865.0,22304.0,17451.0,181775.0,17451.0,22304.0,-4853.0,-0.12173906499480802,-0.12173906499481361
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,123,123,raw point,gate,125440.0,93879,33478,42177.0,67399.0,22304.0,17451.0,18286.0,17451.0,22304.0,-4853.0,N/A,N/A
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,123,123,voxel,scene,1684978.0,93879,33478,23549.0,1585506.0,10643.0,10772.0,78057.0,10772.0,10643.0,129.0,N/A,N/A
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,123,123,voxel,gate,69516.0,93879,33478,23549.0,34042.0,10643.0,10772.0,14059.0,10772.0,10643.0,129.0,N/A,N/A
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,2027,2027,raw point,scene,3986395.0,93879,34634,48247.0,3743209.0,29388.0,16682.0,197116.0,16682.0,29388.0,-12706.0,-0.31873409433836875,-0.31873409433836836
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,2027,2027,raw point,gate,145959.0,93879,34634,48247.0,72778.0,29388.0,16682.0,27111.0,16682.0,29388.0,-12706.0,N/A,N/A
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,2027,2027,voxel,scene,1684978.0,93879,34634,26719.0,1573629.0,13878.0,10959.0,86512.0,10959.0,13878.0,-2919.0,N/A,N/A
+Toronto-3D,validation,A2,independent backbones,w/o Adaptive Modulation,2027,2027,voxel,gate,75173.0,93879,34634,26719.0,33979.0,13878.0,10959.0,16357.0,10959.0,13878.0,-2919.0,N/A,N/A
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,42,42,raw point,scene,3986395.0,93879,43649,106572.0,3676236.0,61818.0,42406.0,205935.0,42406.0,61818.0,-19412.0,-0.4869562599792543,-0.48695625997925446
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,42,42,raw point,gate,221305.0,93879,43649,106572.0,76058.0,61818.0,42406.0,41023.0,42406.0,61818.0,-19412.0,N/A,N/A
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,42,42,voxel,scene,1684978.0,93879,43649,35368.0,1565996.0,15896.0,17310.0,85776.0,17310.0,15896.0,1414.0,N/A,N/A
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,42,42,voxel,gate,76913.0,93879,43649,35368.0,28094.0,15896.0,17310.0,15613.0,17310.0,15896.0,1414.0,N/A,N/A
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,123,123,raw point,scene,3986395.0,93879,33815,43332.0,3762506.0,24663.0,16347.0,182879.0,16347.0,24663.0,-8316.0,-0.20860953317470843,-0.20860953317471048
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,123,123,raw point,gate,125440.0,93879,33815,43332.0,65040.0,24663.0,16347.0,19390.0,16347.0,24663.0,-8316.0,N/A,N/A
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,123,123,voxel,scene,1684978.0,93879,33815,23191.0,1585211.0,10938.0,10184.0,78645.0,10184.0,10938.0,-754.0,N/A,N/A
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,123,123,voxel,gate,69516.0,93879,33815,23191.0,33747.0,10938.0,10184.0,14647.0,10184.0,10938.0,-754.0,N/A,N/A
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,2027,2027,raw point,scene,3986395.0,93879,33378,45916.0,3744834.0,27763.0,15963.0,197835.0,15963.0,27763.0,-11800.0,-0.2960067931050414,-0.29600679310504857
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,2027,2027,raw point,gate,145959.0,93879,33378,45916.0,74403.0,27763.0,15963.0,27830.0,15963.0,27763.0,-11800.0,N/A,N/A
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,2027,2027,voxel,scene,1684978.0,93879,33378,25873.0,1573915.0,13592.0,10388.0,87083.0,10388.0,13592.0,-3204.0,N/A,N/A
+Toronto-3D,validation,A3,independent backbones,w/o Re-weighting,2027,2027,voxel,gate,75173.0,93879,33378,25873.0,34265.0,13592.0,10388.0,16928.0,10388.0,13592.0,-3204.0,N/A,N/A
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,42,42,raw point,scene,3986395.0,93879,39229,100112.0,3676482.0,61572.0,36510.0,211831.0,36510.0,61572.0,-25062.0,-0.628688326169391,-0.6286883261693836
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,42,42,raw point,gate,221305.0,93879,39229,100112.0,76304.0,61572.0,36510.0,46919.0,36510.0,61572.0,-25062.0,N/A,N/A
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,42,42,voxel,scene,1684978.0,93879,39229,32629.0,1566004.0,15888.0,14869.0,88217.0,14869.0,15888.0,-1019.0,N/A,N/A
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,42,42,voxel,gate,76913.0,93879,39229,32629.0,28102.0,15888.0,14869.0,18054.0,14869.0,15888.0,-1019.0,N/A,N/A
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,123,123,raw point,scene,3986395.0,93879,31422,40227.0,3760660.0,26509.0,11643.0,187583.0,11643.0,26509.0,-14866.0,-0.37291838866945204,-0.37291838866946203
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,123,123,raw point,gate,125440.0,93879,31422,40227.0,63194.0,26509.0,11643.0,24094.0,11643.0,26509.0,-14866.0,N/A,N/A
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,123,123,voxel,scene,1684978.0,93879,31422,21879.0,1583829.0,12320.0,7727.0,81102.0,7727.0,12320.0,-4593.0,N/A,N/A
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,123,123,voxel,gate,69516.0,93879,31422,21879.0,32365.0,12320.0,7727.0,17104.0,7727.0,12320.0,-4593.0,N/A,N/A
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,2027,2027,raw point,scene,3986395.0,93879,33686,51918.0,3735455.0,37142.0,12828.0,200970.0,12828.0,37142.0,-24314.0,-0.6099245057250902,-0.6099245057250975
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,2027,2027,raw point,gate,145959.0,93879,33686,51918.0,65024.0,37142.0,12828.0,30965.0,12828.0,37142.0,-24314.0,N/A,N/A
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,2027,2027,voxel,scene,1684978.0,93879,33686,27489.0,1569725.0,17782.0,8027.0,89444.0,8027.0,17782.0,-9755.0,N/A,N/A
+Toronto-3D,validation,A4,independent backbones,w/o Context Branch,2027,2027,voxel,gate,75173.0,93879,33686,27489.0,30075.0,17782.0,8027.0,19289.0,8027.0,17782.0,-9755.0,N/A,N/A
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,42,42,raw point,scene,3986395.0,1877530,121393,337680.0,3497778.0,240276.0,92377.0,155964.0,92377.0,240276.0,-147899.0,-3.710093957071492,-3.7100939570714893
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,42,42,raw point,gate,3986395.0,1877530,121393,337680.0,3497778.0,240276.0,92377.0,155964.0,92377.0,240276.0,-147899.0,N/A,N/A
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,42,42,voxel,scene,1684978.0,1877530,121393,107739.0,1513249.0,68643.0,34668.0,68418.0,34668.0,68643.0,-33975.0,N/A,N/A
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,42,42,voxel,gate,1684978.0,1877530,121393,107739.0,1513249.0,68643.0,34668.0,68418.0,34668.0,68643.0,-33975.0,N/A,N/A
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,123,123,raw point,scene,3986395.0,1877530,112126,339399.0,3512547.0,274622.0,61590.0,137636.0,61590.0,274622.0,-213032.0,-5.343976199047007,-5.343976199047009
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,123,123,raw point,gate,3986395.0,1877530,112126,339399.0,3512547.0,274622.0,61590.0,137636.0,61590.0,274622.0,-213032.0,N/A,N/A
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,123,123,voxel,scene,1684978.0,1877530,112126,93596.0,1527684.0,68465.0,22368.0,66461.0,22368.0,68465.0,-46097.0,N/A,N/A
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,123,123,voxel,gate,1684978.0,1877530,112126,93596.0,1527684.0,68465.0,22368.0,66461.0,22368.0,68465.0,-46097.0,N/A,N/A
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,2027,2027,raw point,scene,3986395.0,1877530,142022,305151.0,3528101.0,244496.0,57303.0,156495.0,57303.0,244496.0,-187193.0,-4.6957965781113,-4.695796578111301
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,2027,2027,raw point,gate,3986395.0,1877530,142022,305151.0,3528101.0,244496.0,57303.0,156495.0,57303.0,244496.0,-187193.0,N/A,N/A
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,2027,2027,voxel,scene,1684978.0,1877530,142022,124652.0,1490379.0,97128.0,24719.0,72752.0,24719.0,97128.0,-72409.0,N/A,N/A
+Toronto-3D,validation,A5,independent backbones,w/o Selective Refinement,2027,2027,voxel,gate,1684978.0,1877530,142022,124652.0,1490379.0,97128.0,24719.0,72752.0,24719.0,97128.0,-72409.0,N/A,N/A
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,42,42,raw point,scene,3986395.0,93879,35287,98622.0,3676258.0,61796.0,34988.0,213353.0,34988.0,61796.0,-26808.0,-0.6724872974203544,-0.672487297420351
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,42,42,raw point,gate,221305.0,93879,35287,98622.0,76080.0,61796.0,34988.0,48441.0,34988.0,61796.0,-26808.0,N/A,N/A
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,42,42,voxel,scene,1684978.0,93879,35287,30529.0,1567431.0,14461.0,14378.0,88708.0,14378.0,14461.0,-83.0,N/A,N/A
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,42,42,voxel,gate,76913.0,93879,35287,30529.0,29529.0,14461.0,14378.0,18545.0,14378.0,14461.0,-83.0,N/A,N/A
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,123,123,raw point,scene,3986395.0,93879,34645,45017.0,3759789.0,27380.0,15376.0,183850.0,15376.0,27380.0,-12004.0,-0.3011241986807578,-0.30112419868076296
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,123,123,raw point,gate,125440.0,93879,34645,45017.0,62323.0,27380.0,15376.0,20361.0,15376.0,27380.0,-12004.0,N/A,N/A
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,123,123,voxel,scene,1684978.0,93879,34645,23850.0,1583996.0,12153.0,9720.0,79109.0,9720.0,12153.0,-2433.0,N/A,N/A
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,123,123,voxel,gate,69516.0,93879,34645,23850.0,32532.0,12153.0,9720.0,15111.0,9720.0,12153.0,-2433.0,N/A,N/A
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,2027,2027,raw point,scene,3986395.0,93879,35594,53382.0,3735869.0,36728.0,14486.0,199312.0,14486.0,36728.0,-22242.0,-0.5579477196815619,-0.557947719681567
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,2027,2027,raw point,gate,145959.0,93879,35594,53382.0,65438.0,36728.0,14486.0,29307.0,14486.0,36728.0,-22242.0,N/A,N/A
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,2027,2027,voxel,scene,1684978.0,93879,35594,28095.0,1570217.0,17290.0,8931.0,88540.0,8931.0,17290.0,-8359.0,N/A,N/A
+Toronto-3D,validation,A6,independent backbones,w/o Geometric Context,2027,2027,voxel,gate,75173.0,93879,35594,28095.0,30567.0,17290.0,8931.0,18385.0,8931.0,17290.0,-8359.0,N/A,N/A
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,raw point,scene,3986395.0,93879,44833,112281.0,3670595.0,67459.0,42455.0,205886.0,42455.0,67459.0,-25004.0,-0.6272333775253158,-0.627233377525308
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,raw point,gate,221305.0,93879,44833,112281.0,70417.0,67459.0,42455.0,40974.0,42455.0,67459.0,-25004.0,N/A,N/A
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,voxel,scene,1684978.0,93879,44833,36276.0,1564921.0,16971.0,17109.0,85977.0,17109.0,16971.0,138.0,N/A,N/A
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,voxel,gate,76913.0,93879,44833,36276.0,27019.0,16971.0,17109.0,15814.0,17109.0,16971.0,138.0,N/A,N/A
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,raw point,scene,3986395.0,93879,31273,42752.0,3760303.0,26866.0,13531.0,185695.0,13531.0,26866.0,-13335.0,-0.334512761530148,-0.3345127615301544
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,raw point,gate,125440.0,93879,31273,42752.0,62837.0,26866.0,13531.0,22206.0,13531.0,26866.0,-13335.0,N/A,N/A
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,voxel,scene,1684978.0,93879,31273,22272.0,1584729.0,11420.0,8736.0,80093.0,8736.0,11420.0,-2684.0,N/A,N/A
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,voxel,gate,69516.0,93879,31273,22272.0,33265.0,11420.0,8736.0,16095.0,8736.0,11420.0,-2684.0,N/A,N/A
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,raw point,scene,3986395.0,93879,33338,47188.0,3743509.0,29088.0,16170.0,197628.0,16170.0,29088.0,-12918.0,-0.324052182485679,-0.3240521824856794
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,raw point,gate,145959.0,93879,33338,47188.0,73078.0,29088.0,16170.0,27623.0,16170.0,29088.0,-12918.0,N/A,N/A
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,voxel,scene,1684978.0,93879,33338,26146.0,1573428.0,14079.0,10383.0,87088.0,10383.0,14079.0,-3696.0,N/A,N/A
+Toronto-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,voxel,gate,75173.0,93879,33338,26146.0,33778.0,14079.0,10383.0,16933.0,10383.0,14079.0,-3696.0,N/A,N/A
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,42,42,raw point,scene,3986395.0,93879,44448,113754.0,3671249.0,66805.0,44679.0,203662.0,44679.0,66805.0,-22126.0,-0.5550378223934227,-0.5550378223934156
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,42,42,raw point,gate,221305.0,93879,44448,113754.0,71071.0,66805.0,44679.0,38750.0,44679.0,66805.0,-22126.0,N/A,N/A
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,42,42,voxel,scene,1684978.0,93879,44448,36526.0,1565202.0,16690.0,17732.0,85354.0,17732.0,16690.0,1042.0,N/A,N/A
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,42,42,voxel,gate,76913.0,93879,44448,36526.0,27300.0,16690.0,17732.0,15191.0,17732.0,16690.0,1042.0,N/A,N/A
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,123,123,raw point,scene,3986395.0,93879,34004,43353.0,3763600.0,23569.0,17364.0,181862.0,17364.0,23569.0,-6205.0,-0.15565441959464188,-0.1556544195946463
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,123,123,raw point,gate,125440.0,93879,34004,43353.0,66134.0,23569.0,17364.0,18373.0,17364.0,23569.0,-6205.0,N/A,N/A
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,123,123,voxel,scene,1684978.0,93879,34004,23867.0,1585149.0,11000.0,10736.0,78093.0,10736.0,11000.0,-264.0,N/A,N/A
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,123,123,voxel,gate,69516.0,93879,34004,23867.0,33685.0,11000.0,10736.0,14095.0,10736.0,11000.0,-264.0,N/A,N/A
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,2027,2027,raw point,scene,3986395.0,93879,35644,48743.0,3743602.0,28995.0,17462.0,196336.0,17462.0,28995.0,-11533.0,-0.2893090122780051,-0.2893090122780106
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,2027,2027,raw point,gate,145959.0,93879,35644,48743.0,73171.0,28995.0,17462.0,26331.0,17462.0,28995.0,-11533.0,N/A,N/A
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,2027,2027,voxel,scene,1684978.0,93879,35644,27910.0,1573083.0,14424.0,11473.0,85998.0,11473.0,14424.0,-2951.0,N/A,N/A
+Toronto-3D,validation,A8,independent backbones,Shuffled Prior,2027,2027,voxel,gate,75173.0,93879,35644,27910.0,33433.0,14424.0,11473.0,15843.0,11473.0,14424.0,-2951.0,N/A,N/A
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,raw point,scene,3986395.0,1877530,80765,248911.0,3564953.0,173101.0,71861.0,176480.0,71861.0,173101.0,-101240.0,-2.539637943555517,-2.539637943555518
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,raw point,gate,3986395.0,1877530,80765,248911.0,3564953.0,173101.0,71861.0,176480.0,71861.0,173101.0,-101240.0,N/A,N/A
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,voxel,scene,1684978.0,1877530,80765,71540.0,1541730.0,40162.0,27860.0,75226.0,27860.0,40162.0,-12302.0,N/A,N/A
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,voxel,gate,1684978.0,1877530,80765,71540.0,1541730.0,40162.0,27860.0,75226.0,27860.0,40162.0,-12302.0,N/A,N/A
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,raw point,scene,3986395.0,1877530,110943,332004.0,3505088.0,232966.0,94640.0,153701.0,94640.0,232966.0,-138326.0,-3.4699521748346562,-3.4699521748346562
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,raw point,gate,3986395.0,1877530,110943,332004.0,3505088.0,232966.0,94640.0,153701.0,94640.0,232966.0,-138326.0,N/A,N/A
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,voxel,scene,1684978.0,1877530,110943,96030.0,1524533.0,57359.0,34735.0,68351.0,34735.0,57359.0,-22624.0,N/A,N/A
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,voxel,gate,1684978.0,1877530,110943,96030.0,1524533.0,57359.0,34735.0,68351.0,34735.0,57359.0,-22624.0,N/A,N/A
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,raw point,scene,3986395.0,1877530,116387,347051.0,3488970.0,249084.0,93612.0,154729.0,93612.0,249084.0,-155472.0,-3.9000650964091665,-3.9000650964091617
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,raw point,gate,3986395.0,1877530,116387,347051.0,3488970.0,249084.0,93612.0,154729.0,93612.0,249084.0,-155472.0,N/A,N/A
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,voxel,scene,1684978.0,1877530,116387,96436.0,1523224.0,58668.0,34011.0,69075.0,34011.0,58668.0,-24657.0,N/A,N/A
+Toronto-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,voxel,gate,1684978.0,1877530,116387,96436.0,1523224.0,58668.0,34011.0,69075.0,34011.0,58668.0,-24657.0,N/A,N/A
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,raw point,scene,3986395.0,93879,43649,106572.0,3676236.0,61818.0,42406.0,205935.0,42406.0,61818.0,-19412.0,-0.4869562599792543,-0.48695625997925446
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,raw point,gate,221305.0,93879,43649,106572.0,76058.0,61818.0,42406.0,41023.0,42406.0,61818.0,-19412.0,N/A,N/A
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,voxel,scene,1684978.0,93879,43649,35368.0,1565996.0,15896.0,17310.0,85776.0,17310.0,15896.0,1414.0,N/A,N/A
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,voxel,gate,76913.0,93879,43649,35368.0,28094.0,15896.0,17310.0,15613.0,17310.0,15896.0,1414.0,N/A,N/A
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,raw point,scene,3986395.0,93879,42061,109687.0,3674165.0,63889.0,43599.0,204742.0,43599.0,63889.0,-20290.0,-0.5089811722119864,-0.508981172211986
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,raw point,gate,221305.0,93879,42061,109687.0,73987.0,63889.0,43599.0,39830.0,43599.0,63889.0,-20290.0,N/A,N/A
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,voxel,scene,1684978.0,93879,42061,35055.0,1566052.0,15840.0,17225.0,85861.0,17225.0,15840.0,1385.0,N/A,N/A
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,voxel,gate,76913.0,93879,42061,35055.0,28150.0,15840.0,17225.0,15698.0,17225.0,15840.0,1385.0,N/A,N/A
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,raw point,scene,3986395.0,93879,42729,106525.0,3678264.0,59790.0,44532.0,203809.0,44532.0,59790.0,-15258.0,-0.382751834677697,-0.3827518346776975
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,raw point,gate,221305.0,93879,42729,106525.0,78086.0,59790.0,44532.0,38897.0,44532.0,59790.0,-15258.0,N/A,N/A
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,voxel,scene,1684978.0,93879,42729,35174.0,1566473.0,15419.0,17718.0,85368.0,17718.0,15419.0,2299.0,N/A,N/A
+Toronto-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,voxel,gate,76913.0,93879,42729,35174.0,28571.0,15419.0,17718.0,15205.0,17718.0,15419.0,2299.0,N/A,N/A
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,raw point,scene,3986395.0,93879,40245,102756.0,3680094.0,57960.0,42511.0,205830.0,42511.0,57960.0,-15449.0,-0.3875431310745747,-0.3875431310745674
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,raw point,gate,221305.0,93879,40245,102756.0,79916.0,57960.0,42511.0,40918.0,42511.0,57960.0,-15449.0,N/A,N/A
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,voxel,scene,1684978.0,93879,40245,34179.0,1566966.0,14926.0,17134.0,85952.0,17134.0,14926.0,2208.0,N/A,N/A
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,voxel,gate,76913.0,93879,40245,34179.0,29064.0,14926.0,17134.0,15789.0,17134.0,14926.0,2208.0,N/A,N/A
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,raw point,scene,3986395.0,93879,40211,110467.0,3668872.0,69182.0,39038.0,209303.0,39038.0,69182.0,-30144.0,-0.7561719297761504,-0.7561719297761511
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,raw point,gate,221305.0,93879,40211,110467.0,68694.0,69182.0,39038.0,44391.0,39038.0,69182.0,-30144.0,N/A,N/A
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,voxel,scene,1684978.0,93879,40211,34516.0,1565517.0,16375.0,16085.0,87001.0,16085.0,16375.0,-290.0,N/A,N/A
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,voxel,gate,76913.0,93879,40211,34516.0,27615.0,16375.0,16085.0,16838.0,16085.0,16375.0,-290.0,N/A,N/A
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,raw point,scene,3986395.0,93879,42168,103731.0,3678369.0,59685.0,41725.0,206616.0,41725.0,59685.0,-17960.0,-0.45053237323446904,-0.4505323732344637
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,raw point,gate,221305.0,93879,42168,103731.0,78191.0,59685.0,41725.0,41704.0,41725.0,59685.0,-17960.0,N/A,N/A
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,voxel,scene,1684978.0,93879,42168,34376.0,1566579.0,15313.0,16927.0,86159.0,16927.0,15313.0,1614.0,N/A,N/A
+Toronto-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,voxel,gate,76913.0,93879,42168,34376.0,28677.0,15313.0,16927.0,15996.0,16927.0,15313.0,1614.0,N/A,N/A
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,raw point,scene,3986395.0,93879,39859,101182.0,3679753.0,58301.0,40650.0,207691.0,40650.0,58301.0,-17651.0,-0.44278100890654537,-0.44278100890654337
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,raw point,gate,221305.0,93879,39859,101182.0,79575.0,58301.0,40650.0,42779.0,40650.0,58301.0,-17651.0,N/A,N/A
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,voxel,scene,1684978.0,93879,39859,33762.0,1567083.0,14809.0,16886.0,86200.0,16886.0,14809.0,2077.0,N/A,N/A
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,voxel,gate,76913.0,93879,39859,33762.0,29181.0,14809.0,16886.0,16037.0,16886.0,14809.0,2077.0,N/A,N/A
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,raw point,scene,3986395.0,93879,42231,113915.0,3667974.0,70080.0,41532.0,206809.0,41532.0,70080.0,-28548.0,-0.7161357567426196,-0.7161357567426209
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,raw point,gate,221305.0,93879,42231,113915.0,67796.0,70080.0,41532.0,41897.0,41532.0,70080.0,-28548.0,N/A,N/A
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,voxel,scene,1684978.0,93879,42231,35657.0,1565045.0,16847.0,16698.0,86388.0,16698.0,16847.0,-149.0,N/A,N/A
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,voxel,gate,76913.0,93879,42231,35657.0,27143.0,16847.0,16698.0,16225.0,16698.0,16847.0,-149.0,N/A,N/A
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,raw point,scene,3986395.0,93879,40723,101039.0,3681152.0,56902.0,41986.0,206355.0,41986.0,56902.0,-14916.0,-0.3741726547419444,-0.374172654741941
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,raw point,gate,221305.0,93879,40723,101039.0,80974.0,56902.0,41986.0,41443.0,41986.0,56902.0,-14916.0,N/A,N/A
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,voxel,scene,1684978.0,93879,40723,33558.0,1567141.0,14751.0,16831.0,86255.0,16831.0,14751.0,2080.0,N/A,N/A
+Toronto-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,voxel,gate,76913.0,93879,40723,33558.0,29239.0,14751.0,16831.0,16092.0,16831.0,14751.0,2080.0,N/A,N/A
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,42,42,raw point,scene,9987518.0,212753,87337,217921.0,9286396.0,131658.0,78040.0,491424.0,78040.0,131658.0,-53618.0,-0.5368500962901868,-0.5368500962901894
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,42,42,raw point,gate,490011.0,212753,87337,217921.0,180390.0,131658.0,78040.0,99923.0,78040.0,131658.0,-53618.0,N/A,N/A
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,42,42,voxel,scene,4073525.0,212753,87337,75540.0,3811117.0,32599.0,35879.0,193930.0,35879.0,32599.0,3280.0,N/A,N/A
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,42,42,voxel,gate,185176.0,212753,87337,75540.0,77298.0,32599.0,35879.0,39400.0,35879.0,32599.0,3280.0,N/A,N/A
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,123,123,raw point,scene,9987518.0,212753,65834,99498.0,9447254.0,53352.0,40234.0,446678.0,40234.0,53352.0,-13118.0,-0.131343943510287,-0.13134394351028955
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,123,123,raw point,gate,278254.0,212753,65834,99498.0,132558.0,53352.0,40234.0,52110.0,40234.0,53352.0,-13118.0,N/A,N/A
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,123,123,voxel,scene,4073525.0,212753,65834,53338.0,3858440.0,24244.0,24486.0,166355.0,24486.0,24244.0,242.0,N/A,N/A
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,123,123,voxel,gate,172137.0,212753,65834,53338.0,85583.0,24244.0,24486.0,37824.0,24486.0,24244.0,242.0,N/A,N/A
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,2027,2027,raw point,scene,9987518.0,212753,73311,109788.0,9433209.0,60280.0,42627.0,451402.0,42627.0,60280.0,-17653.0,-0.1767506201240332,-0.17675062012403883
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,2027,2027,raw point,gate,313421.0,212753,73311,109788.0,147816.0,60280.0,42627.0,62698.0,42627.0,60280.0,-17653.0,N/A,N/A
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,2027,2027,voxel,scene,4073525.0,212753,73311,58832.0,3852696.0,27422.0,25789.0,167618.0,25789.0,27422.0,-1633.0,N/A,N/A
+Toronto-3D,held-out,A0,independent backbones,LG-CPAR Full,2027,2027,voxel,gate,172033.0,212753,73311,58832.0,80355.0,27422.0,25789.0,38467.0,25789.0,27422.0,-1633.0,N/A,N/A
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,42,42,raw point,scene,9987518.0,212753,88433,221259.0,9285390.0,132664.0,80259.0,489205.0,80259.0,132664.0,-52405.0,-0.5247049367019918,-0.5247049367019915
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,42,42,raw point,gate,490011.0,212753,88433,221259.0,179384.0,132664.0,80259.0,97704.0,80259.0,132664.0,-52405.0,N/A,N/A
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,42,42,voxel,scene,4073525.0,212753,88433,77238.0,3809975.0,33741.0,36432.0,193377.0,36432.0,33741.0,2691.0,N/A,N/A
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,42,42,voxel,gate,185176.0,212753,88433,77238.0,76156.0,33741.0,36432.0,38847.0,36432.0,33741.0,2691.0,N/A,N/A
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,123,123,raw point,scene,9987518.0,212753,70203,106483.0,9441858.0,58748.0,41749.0,445163.0,41749.0,58748.0,-16999.0,-0.17020244669396778,-0.1702024466939634
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,123,123,raw point,gate,278254.0,212753,70203,106483.0,127162.0,58748.0,41749.0,50595.0,41749.0,58748.0,-16999.0,N/A,N/A
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,123,123,voxel,scene,4073525.0,212753,70203,56149.0,3857046.0,25638.0,25832.0,165009.0,25832.0,25638.0,194.0,N/A,N/A
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,123,123,voxel,gate,172137.0,212753,70203,56149.0,84189.0,25638.0,25832.0,36478.0,25832.0,25638.0,194.0,N/A,N/A
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,2027,2027,raw point,scene,9987518.0,212753,74338,107322.0,9434409.0,59080.0,41462.0,452567.0,41462.0,59080.0,-17618.0,-0.17640018270804747,-0.17640018270805619
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,2027,2027,raw point,gate,313421.0,212753,74338,107322.0,149016.0,59080.0,41462.0,63863.0,41462.0,59080.0,-17618.0,N/A,N/A
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,2027,2027,voxel,scene,4073525.0,212753,74338,60190.0,3851355.0,28763.0,25870.0,167537.0,25870.0,28763.0,-2893.0,N/A,N/A
+Toronto-3D,held-out,A1,independent backbones,w/o LLM Prior,2027,2027,voxel,gate,172033.0,212753,74338,60190.0,79014.0,28763.0,25870.0,38386.0,25870.0,28763.0,-2893.0,N/A,N/A
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,42,42,raw point,scene,9987518.0,212753,97419,252410.0,9257792.0,160262.0,83893.0,485571.0,83893.0,160262.0,-76369.0,-0.7646444291764976,-0.7646444291764981
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,42,42,raw point,gate,490011.0,212753,97419,252410.0,151786.0,160262.0,83893.0,94070.0,83893.0,160262.0,-76369.0,N/A,N/A
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,42,42,voxel,scene,4073525.0,212753,97419,85393.0,3803182.0,40534.0,37869.0,191940.0,37869.0,40534.0,-2665.0,N/A,N/A
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,42,42,voxel,gate,185176.0,212753,97419,85393.0,69363.0,40534.0,37869.0,37410.0,37869.0,40534.0,-2665.0,N/A,N/A
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,123,123,raw point,scene,9987518.0,212753,70099,100002.0,9448671.0,51935.0,41744.0,445168.0,41744.0,51935.0,-10191.0,-0.10203736303654454,-0.1020373630365422
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,123,123,raw point,gate,278254.0,212753,70099,100002.0,133975.0,51935.0,41744.0,50600.0,41744.0,51935.0,-10191.0,N/A,N/A
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,123,123,voxel,scene,4073525.0,212753,70099,55478.0,3858133.0,24551.0,25879.0,164962.0,25879.0,24551.0,1328.0,N/A,N/A
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,123,123,voxel,gate,172137.0,212753,70099,55478.0,85276.0,24551.0,25879.0,36431.0,25879.0,24551.0,1328.0,N/A,N/A
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,2027,2027,raw point,scene,9987518.0,212753,69275,92992.0,9446026.0,47463.0,38989.0,455040.0,38989.0,47463.0,-8474.0,-0.08484590465819286,-0.08484590465819436
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,2027,2027,raw point,gate,313421.0,212753,69275,92992.0,160633.0,47463.0,38989.0,66336.0,38989.0,47463.0,-8474.0,N/A,N/A
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,2027,2027,voxel,scene,4073525.0,212753,69275,55835.0,3854566.0,25552.0,24899.0,168508.0,24899.0,25552.0,-653.0,N/A,N/A
+Toronto-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,2027,2027,voxel,gate,172033.0,212753,69275,55835.0,82225.0,25552.0,24899.0,39357.0,24899.0,25552.0,-653.0,N/A,N/A
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,42,42,raw point,scene,9987518.0,212753,95081,233112.0,9275728.0,142326.0,82165.0,487299.0,82165.0,142326.0,-60161.0,-0.602361868083745,-0.6023618680837421
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,42,42,raw point,gate,490011.0,212753,95081,233112.0,169722.0,142326.0,82165.0,95798.0,82165.0,142326.0,-60161.0,N/A,N/A
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,42,42,voxel,scene,4073525.0,212753,95081,82890.0,3805325.0,38391.0,37361.0,192448.0,37361.0,38391.0,-1030.0,N/A,N/A
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,42,42,voxel,gate,185176.0,212753,95081,82890.0,71506.0,38391.0,37361.0,37918.0,37361.0,38391.0,-1030.0,N/A,N/A
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,123,123,raw point,scene,9987518.0,212753,69294,104816.0,9443949.0,56657.0,41984.0,444928.0,41984.0,56657.0,-14673.0,-0.1469133772775244,-0.1469133772775178
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,123,123,raw point,gate,278254.0,212753,69294,104816.0,129253.0,56657.0,41984.0,50360.0,41984.0,56657.0,-14673.0,N/A,N/A
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,123,123,voxel,scene,4073525.0,212753,69294,56349.0,3856824.0,25860.0,25522.0,165319.0,25522.0,25860.0,-338.0,N/A,N/A
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,123,123,voxel,gate,172137.0,212753,69294,56349.0,83967.0,25860.0,25522.0,36788.0,25522.0,25860.0,-338.0,N/A,N/A
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,2027,2027,raw point,scene,9987518.0,212753,67624,93890.0,9447279.0,46210.0,41206.0,452823.0,41206.0,46210.0,-5004.0,-0.05010253798790609,-0.050102537987916515
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,2027,2027,raw point,gate,313421.0,212753,67624,93890.0,161886.0,46210.0,41206.0,64119.0,41206.0,46210.0,-5004.0,N/A,N/A
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,2027,2027,voxel,scene,4073525.0,212753,67624,55153.0,3855038.0,25080.0,24714.0,168693.0,24714.0,25080.0,-366.0,N/A,N/A
+Toronto-3D,held-out,A3,independent backbones,w/o Re-weighting,2027,2027,voxel,gate,172033.0,212753,67624,55153.0,82697.0,25080.0,24714.0,39542.0,24714.0,25080.0,-366.0,N/A,N/A
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,42,42,raw point,scene,9987518.0,212753,87175,226281.0,9272686.0,145368.0,73033.0,496431.0,73033.0,145368.0,-72335.0,-0.7242540138601039,-0.7242540138601001
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,42,42,raw point,gate,490011.0,212753,87175,226281.0,166680.0,145368.0,73033.0,104930.0,73033.0,145368.0,-72335.0,N/A,N/A
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,42,42,voxel,scene,4073525.0,212753,87175,76297.0,3806641.0,37075.0,32338.0,197471.0,32338.0,37075.0,-4737.0,N/A,N/A
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,42,42,voxel,gate,185176.0,212753,87175,76297.0,72822.0,37075.0,32338.0,42941.0,32338.0,37075.0,-4737.0,N/A,N/A
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,123,123,raw point,scene,9987518.0,212753,66459,96846.0,9446033.0,54573.0,35992.0,450920.0,35992.0,54573.0,-18581.0,-0.1860422178963761,-0.18604221789637826
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,123,123,raw point,gate,278254.0,212753,66459,96846.0,131337.0,54573.0,35992.0,56352.0,35992.0,54573.0,-18581.0,N/A,N/A
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,123,123,voxel,scene,4073525.0,212753,66459,53599.0,3855052.0,27632.0,21108.0,169733.0,21108.0,27632.0,-6524.0,N/A,N/A
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,123,123,voxel,gate,172137.0,212753,66459,53599.0,82195.0,27632.0,21108.0,41202.0,21108.0,27632.0,-6524.0,N/A,N/A
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,2027,2027,raw point,scene,9987518.0,212753,71145,121188.0,9415775.0,77714.0,37137.0,456892.0,37137.0,77714.0,-40577.0,-0.40627711509505504,-0.40627711509506165
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,2027,2027,raw point,gate,313421.0,212753,71145,121188.0,130382.0,77714.0,37137.0,68188.0,37137.0,77714.0,-40577.0,N/A,N/A
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,2027,2027,voxel,scene,4073525.0,212753,71145,58817.0,3846931.0,33187.0,20406.0,173001.0,20406.0,33187.0,-12781.0,N/A,N/A
+Toronto-3D,held-out,A4,independent backbones,w/o Context Branch,2027,2027,voxel,gate,172033.0,212753,71145,58817.0,74590.0,33187.0,20406.0,43850.0,20406.0,33187.0,-12781.0,N/A,N/A
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,42,42,raw point,scene,9987518.0,4255054,250763,673318.0,8925665.0,492389.0,166346.0,403118.0,166346.0,492389.0,-326043.0,-3.264504754834985,-3.264504754834985
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,42,42,raw point,gate,9987518.0,4255054,250763,673318.0,8925665.0,492389.0,166346.0,403118.0,166346.0,492389.0,-326043.0,N/A,N/A
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,42,42,voxel,scene,4073525.0,4255054,250763,227638.0,3700794.0,142922.0,72879.0,156930.0,72879.0,142922.0,-70043.0,N/A,N/A
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,42,42,voxel,gate,4073525.0,4255054,250763,227638.0,3700794.0,142922.0,72879.0,156930.0,72879.0,142922.0,-70043.0,N/A,N/A
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,123,123,raw point,scene,9987518.0,4255054,225514,828021.0,8830306.0,670300.0,149035.0,337877.0,149035.0,670300.0,-521265.0,-5.219164561205303,-5.219164561205297
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,123,123,raw point,gate,9987518.0,4255054,225514,828021.0,8830306.0,670300.0,149035.0,337877.0,149035.0,670300.0,-521265.0,N/A,N/A
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,123,123,voxel,scene,4073525.0,4255054,225514,206648.0,3729361.0,153323.0,46829.0,144012.0,46829.0,153323.0,-106494.0,N/A,N/A
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,123,123,voxel,gate,4073525.0,4255054,225514,206648.0,3729361.0,153323.0,46829.0,144012.0,46829.0,153323.0,-106494.0,N/A,N/A
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,2027,2027,raw point,scene,9987518.0,4255054,289174,597692.0,9015045.0,478444.0,109241.0,384788.0,109241.0,478444.0,-369203.0,-3.6966441512295556,-3.696644151229565
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,2027,2027,raw point,gate,9987518.0,4255054,289174,597692.0,9015045.0,478444.0,109241.0,384788.0,109241.0,478444.0,-369203.0,N/A,N/A
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,2027,2027,voxel,scene,4073525.0,4255054,289174,261649.0,3673058.0,207060.0,46778.0,146629.0,46778.0,207060.0,-160282.0,N/A,N/A
+Toronto-3D,held-out,A5,independent backbones,w/o Selective Refinement,2027,2027,voxel,gate,4073525.0,4255054,289174,261649.0,3673058.0,207060.0,46778.0,146629.0,46778.0,207060.0,-160282.0,N/A,N/A
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,42,42,raw point,scene,9987518.0,212753,82632,241666.0,9255469.0,162585.0,71809.0,497655.0,71809.0,162585.0,-90776.0,-0.9088944820925482,-0.908894482092548
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,42,42,raw point,gate,490011.0,212753,82632,241666.0,149463.0,162585.0,71809.0,106154.0,71809.0,162585.0,-90776.0,N/A,N/A
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,42,42,voxel,scene,4073525.0,212753,82632,73412.0,3806847.0,36869.0,30362.0,199447.0,30362.0,36869.0,-6507.0,N/A,N/A
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,42,42,voxel,gate,185176.0,212753,82632,73412.0,73028.0,36869.0,30362.0,44917.0,30362.0,36869.0,-6507.0,N/A,N/A
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,123,123,raw point,scene,9987518.0,212753,67707,96860.0,9447710.0,52896.0,37734.0,449178.0,37734.0,52896.0,-15162.0,-0.15180948860368249,-0.1518094886036751
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,123,123,raw point,gate,278254.0,212753,67707,96860.0,133014.0,52896.0,37734.0,54610.0,37734.0,52896.0,-15162.0,N/A,N/A
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,123,123,voxel,scene,4073525.0,212753,67707,54247.0,3856588.0,26096.0,23235.0,167606.0,23235.0,26096.0,-2861.0,N/A,N/A
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,123,123,voxel,gate,172137.0,212753,67707,54247.0,83731.0,26096.0,23235.0,39075.0,23235.0,26096.0,-2861.0,N/A,N/A
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,2027,2027,raw point,scene,9987518.0,212753,78312,125865.0,9416301.0,77188.0,41645.0,452384.0,41645.0,77188.0,-35543.0,-0.35587420217915167,-0.35587420217916005
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,2027,2027,raw point,gate,313421.0,212753,78312,125865.0,130908.0,77188.0,41645.0,63680.0,41645.0,77188.0,-35543.0,N/A,N/A
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,2027,2027,voxel,scene,4073525.0,212753,78312,62411.0,3848208.0,31910.0,24743.0,168664.0,24743.0,31910.0,-7167.0,N/A,N/A
+Toronto-3D,held-out,A6,independent backbones,w/o Geometric Context,2027,2027,voxel,gate,172033.0,212753,78312,62411.0,75867.0,31910.0,24743.0,39513.0,24743.0,31910.0,-7167.0,N/A,N/A
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,raw point,scene,9987518.0,212753,95695,245716.0,9259719.0,158335.0,78323.0,491141.0,78323.0,158335.0,-80012.0,-0.8011199579314843,-0.80111995793149
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,raw point,gate,490011.0,212753,95695,245716.0,153713.0,158335.0,78323.0,99640.0,78323.0,158335.0,-80012.0,N/A,N/A
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,voxel,scene,4073525.0,212753,95695,83649.0,3803548.0,40168.0,35751.0,194058.0,35751.0,40168.0,-4417.0,N/A,N/A
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,voxel,gate,185176.0,212753,95695,83649.0,69729.0,40168.0,35751.0,39528.0,35751.0,40168.0,-4417.0,N/A,N/A
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,raw point,scene,9987518.0,212753,68168,104346.0,9442221.0,58385.0,39473.0,447439.0,39473.0,58385.0,-18912.0,-0.18935635460181066,-0.189356354601814
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,raw point,gate,278254.0,212753,68168,104346.0,127525.0,58385.0,39473.0,52871.0,39473.0,58385.0,-18912.0,N/A,N/A
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,voxel,scene,4073525.0,212753,68168,54056.0,3857157.0,25527.0,23535.0,167306.0,23535.0,25527.0,-1992.0,N/A,N/A
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,voxel,gate,172137.0,212753,68168,54056.0,84300.0,25527.0,23535.0,38775.0,23535.0,25527.0,-1992.0,N/A,N/A
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,raw point,scene,9987518.0,212753,70204,91984.0,9444834.0,48655.0,36861.0,457168.0,36861.0,48655.0,-11794.0,-0.11808739668853763,-0.11808739668854665
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,raw point,gate,313421.0,212753,70204,91984.0,159441.0,48655.0,36861.0,68464.0,36861.0,48655.0,-11794.0,N/A,N/A
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,voxel,scene,4073525.0,212753,70204,56135.0,3853723.0,26395.0,24476.0,168931.0,24476.0,26395.0,-1919.0,N/A,N/A
+Toronto-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,voxel,gate,172033.0,212753,70204,56135.0,81382.0,26395.0,24476.0,39780.0,24476.0,26395.0,-1919.0,N/A,N/A
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,42,42,raw point,scene,9987518.0,212753,98239,253689.0,9258860.0,159194.0,85396.0,484068.0,85396.0,159194.0,-73798.0,-0.7389022978481763,-0.7389022978481741
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,42,42,raw point,gate,490011.0,212753,98239,253689.0,152854.0,159194.0,85396.0,92567.0,85396.0,159194.0,-73798.0,N/A,N/A
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,42,42,voxel,scene,4073525.0,212753,98239,86277.0,3803450.0,40266.0,38315.0,191494.0,38315.0,40266.0,-1951.0,N/A,N/A
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,42,42,voxel,gate,185176.0,212753,98239,86277.0,69631.0,40266.0,38315.0,36964.0,38315.0,40266.0,-1951.0,N/A,N/A
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,123,123,raw point,scene,9987518.0,212753,71762,111282.0,9435988.0,64618.0,40733.0,446179.0,40733.0,64618.0,-23885.0,-0.239148505164144,-0.23914850516414587
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,123,123,raw point,gate,278254.0,212753,71762,111282.0,121292.0,64618.0,40733.0,51611.0,40733.0,64618.0,-23885.0,N/A,N/A
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,123,123,voxel,scene,4073525.0,212753,71762,57513.0,3854975.0,27709.0,24964.0,165877.0,24964.0,27709.0,-2745.0,N/A,N/A
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,123,123,voxel,gate,172137.0,212753,71762,57513.0,82118.0,27709.0,24964.0,37346.0,24964.0,27709.0,-2745.0,N/A,N/A
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,2027,2027,raw point,scene,9987518.0,212753,75964,98932.0,9444082.0,49407.0,42508.0,451521.0,42508.0,49407.0,-6899.0,-0.06907622093896837,-0.06907622093897603
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,2027,2027,raw point,gate,313421.0,212753,75964,98932.0,158689.0,49407.0,42508.0,62817.0,42508.0,49407.0,-6899.0,N/A,N/A
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,2027,2027,voxel,scene,4073525.0,212753,75964,60236.0,3852567.0,27551.0,26929.0,166478.0,26929.0,27551.0,-622.0,N/A,N/A
+Toronto-3D,held-out,A8,independent backbones,Shuffled Prior,2027,2027,voxel,gate,172033.0,212753,75964,60236.0,80226.0,27551.0,26929.0,37327.0,26929.0,27551.0,-622.0,N/A,N/A
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,raw point,scene,9987518.0,4255054,194663,626447.0,8956709.0,461345.0,151228.0,418236.0,151228.0,461345.0,-310117.0,-3.1050457180652913,-3.105045718065289
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,raw point,gate,9987518.0,4255054,194663,626447.0,8956709.0,461345.0,151228.0,418236.0,151228.0,461345.0,-310117.0,N/A,N/A
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,voxel,scene,4073525.0,4255054,194663,178626.0,3738979.0,104737.0,62155.0,167654.0,62155.0,104737.0,-42582.0,N/A,N/A
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,voxel,gate,4073525.0,4255054,194663,178626.0,3738979.0,104737.0,62155.0,167654.0,62155.0,104737.0,-42582.0,N/A,N/A
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,raw point,scene,9987518.0,4255054,226814,685690.0,8925516.0,492538.0,178075.0,391389.0,178075.0,492538.0,-314463.0,-3.14856003263273,-3.1485600326327323
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,raw point,gate,9987518.0,4255054,226814,685690.0,8925516.0,492538.0,178075.0,391389.0,178075.0,492538.0,-314463.0,N/A,N/A
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,voxel,scene,4073525.0,4255054,226814,205429.0,3719992.0,123724.0,69417.0,160392.0,69417.0,123724.0,-54307.0,N/A,N/A
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,voxel,gate,4073525.0,4255054,226814,205429.0,3719992.0,123724.0,69417.0,160392.0,69417.0,123724.0,-54307.0,N/A,N/A
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,raw point,scene,9987518.0,4255054,214199,682224.0,8922708.0,495346.0,174026.0,395438.0,174026.0,495346.0,-321320.0,-3.217215728672529,-3.217215728672529
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,raw point,gate,9987518.0,4255054,214199,682224.0,8922708.0,495346.0,174026.0,395438.0,174026.0,495346.0,-321320.0,N/A,N/A
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,voxel,scene,4073525.0,4255054,214199,192625.0,3728725.0,114991.0,66970.0,162839.0,66970.0,114991.0,-48021.0,N/A,N/A
+Toronto-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,voxel,gate,4073525.0,4255054,214199,192625.0,3728725.0,114991.0,66970.0,162839.0,66970.0,114991.0,-48021.0,N/A,N/A
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,raw point,scene,9987518.0,212753,95081,233112.0,9275728.0,142326.0,82165.0,487299.0,82165.0,142326.0,-60161.0,-0.602361868083745,-0.6023618680837421
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,raw point,gate,490011.0,212753,95081,233112.0,169722.0,142326.0,82165.0,95798.0,82165.0,142326.0,-60161.0,N/A,N/A
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,voxel,scene,4073525.0,212753,95081,82890.0,3805325.0,38391.0,37361.0,192448.0,37361.0,38391.0,-1030.0,N/A,N/A
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,voxel,gate,185176.0,212753,95081,82890.0,71506.0,38391.0,37361.0,37918.0,37361.0,38391.0,-1030.0,N/A,N/A
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,raw point,scene,9987518.0,212753,91992,243725.0,9265233.0,152821.0,82996.0,486468.0,82996.0,152821.0,-69825.0,-0.6991226448853416,-0.6991226448853459
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,raw point,gate,490011.0,212753,91992,243725.0,159227.0,152821.0,82996.0,94967.0,82996.0,152821.0,-69825.0,N/A,N/A
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,voxel,scene,4073525.0,212753,91992,80345.0,3806191.0,37525.0,36145.0,193664.0,36145.0,37525.0,-1380.0,N/A,N/A
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,voxel,gate,185176.0,212753,91992,80345.0,72372.0,37525.0,36145.0,39134.0,36145.0,37525.0,-1380.0,N/A,N/A
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,raw point,scene,9987518.0,212753,93507,227677.0,9281040.0,137014.0,81362.0,488102.0,81362.0,137014.0,-55652.0,-0.5572155164075832,-0.5572155164075799
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,raw point,gate,490011.0,212753,93507,227677.0,175034.0,137014.0,81362.0,96601.0,81362.0,137014.0,-55652.0,N/A,N/A
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,voxel,scene,4073525.0,212753,93507,81221.0,3807697.0,36019.0,37461.0,192348.0,37461.0,36019.0,1442.0,N/A,N/A
+Toronto-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,voxel,gate,185176.0,212753,93507,81221.0,73878.0,36019.0,37461.0,37818.0,37461.0,36019.0,1442.0,N/A,N/A
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,raw point,scene,9987518.0,212753,88433,221259.0,9285390.0,132664.0,80259.0,489205.0,80259.0,132664.0,-52405.0,-0.5247049367019918,-0.5247049367019915
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,raw point,gate,490011.0,212753,88433,221259.0,179384.0,132664.0,80259.0,97704.0,80259.0,132664.0,-52405.0,N/A,N/A
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,voxel,scene,4073525.0,212753,88433,77238.0,3809975.0,33741.0,36432.0,193377.0,36432.0,33741.0,2691.0,N/A,N/A
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,voxel,gate,185176.0,212753,88433,77238.0,76156.0,33741.0,36432.0,38847.0,36432.0,33741.0,2691.0,N/A,N/A
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,raw point,scene,9987518.0,212753,88154,240902.0,9262150.0,155904.0,76477.0,492987.0,76477.0,155904.0,-79427.0,-0.7952626468357815,-0.7952626468357804
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,raw point,gate,490011.0,212753,88154,240902.0,156144.0,155904.0,76477.0,101486.0,76477.0,155904.0,-79427.0,N/A,N/A
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,voxel,scene,4073525.0,212753,88154,77756.0,3806815.0,36901.0,33667.0,196142.0,33667.0,36901.0,-3234.0,N/A,N/A
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,voxel,gate,185176.0,212753,88154,77756.0,72996.0,36901.0,33667.0,41612.0,33667.0,36901.0,-3234.0,N/A,N/A
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,raw point,scene,9987518.0,212753,90854,230010.0,9275254.0,142800.0,79096.0,490368.0,79096.0,142800.0,-63704.0,-0.6378361470787852,-0.6378361470787838
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,raw point,gate,490011.0,212753,90854,230010.0,169248.0,142800.0,79096.0,98867.0,79096.0,142800.0,-63704.0,N/A,N/A
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,voxel,scene,4073525.0,212753,90854,79300.0,3807593.0,36123.0,36430.0,193379.0,36430.0,36123.0,307.0,N/A,N/A
+Toronto-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,voxel,gate,185176.0,212753,90854,79300.0,73774.0,36123.0,36430.0,38849.0,36430.0,36123.0,307.0,N/A,N/A
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,raw point,scene,9987518.0,212753,87337,217921.0,9286396.0,131658.0,78040.0,491424.0,78040.0,131658.0,-53618.0,-0.5368500962901868,-0.5368500962901894
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,raw point,gate,490011.0,212753,87337,217921.0,180390.0,131658.0,78040.0,99923.0,78040.0,131658.0,-53618.0,N/A,N/A
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,voxel,scene,4073525.0,212753,87337,75540.0,3811117.0,32599.0,35879.0,193930.0,35879.0,32599.0,3280.0,N/A,N/A
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,voxel,gate,185176.0,212753,87337,75540.0,77298.0,32599.0,35879.0,39400.0,35879.0,32599.0,3280.0,N/A,N/A
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,raw point,scene,9987518.0,212753,93127,250408.0,9256193.0,161861.0,80135.0,489329.0,80135.0,161861.0,-81726.0,-0.8182813788170429,-0.8182813788170394
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,raw point,gate,490011.0,212753,93127,250408.0,150187.0,161861.0,80135.0,97828.0,80135.0,161861.0,-81726.0,N/A,N/A
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,voxel,scene,4073525.0,212753,93127,81494.0,3804572.0,39144.0,35338.0,194471.0,35338.0,39144.0,-3806.0,N/A,N/A
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,voxel,gate,185176.0,212753,93127,81494.0,70753.0,39144.0,35338.0,39941.0,35338.0,39144.0,-3806.0,N/A,N/A
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,raw point,scene,9987518.0,212753,89791,224739.0,9282220.0,135834.0,80799.0,488665.0,80799.0,135834.0,-55035.0,-0.5510378053886877,-0.5510378053886862
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,raw point,gate,490011.0,212753,89791,224739.0,176214.0,135834.0,80799.0,97164.0,80799.0,135834.0,-55035.0,N/A,N/A
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,voxel,scene,4073525.0,212753,89791,77868.0,3809697.0,34019.0,37025.0,192784.0,37025.0,34019.0,3006.0,N/A,N/A
+Toronto-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,voxel,gate,185176.0,212753,89791,77868.0,75878.0,34019.0,37025.0,38254.0,37025.0,34019.0,3006.0,N/A,N/A
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,42,42,raw point,scene,13838649.0,228817,46006,70823.0,13644794.0,32310.0,35248.0,126297.0,35248.0,32310.0,2938.0,0.021230396117422057,0.021230396117424468
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,42,42,raw point,gate,393467.0,228817,46006,70823.0,252373.0,32310.0,35248.0,73536.0,35248.0,32310.0,2938.0,N/A,N/A
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,42,42,voxel,scene,4503503.0,228817,46006,35779.0,4407847.0,15909.0,18183.0,61564.0,18183.0,15909.0,2274.0,N/A,N/A
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,42,42,voxel,gate,191224.0,228817,46006,35779.0,120698.0,15909.0,18183.0,36434.0,18183.0,15909.0,2274.0,N/A,N/A
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,123,123,raw point,scene,13838649.0,228817,48846,72408.0,13656583.0,28992.0,40912.0,112162.0,40912.0,28992.0,11920.0,0.08613557580656739,0.08613557580656898
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,123,123,raw point,gate,387437.0,228817,48846,72408.0,254997.0,28992.0,40912.0,62536.0,40912.0,28992.0,11920.0,N/A,N/A
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,123,123,voxel,scene,4503503.0,228817,48846,37415.0,4410063.0,14657.0,21264.0,57519.0,21264.0,14657.0,6607.0,N/A,N/A
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,123,123,voxel,gate,193221.0,228817,48846,37415.0,124768.0,14657.0,21264.0,32532.0,21264.0,14657.0,6607.0,N/A,N/A
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,2027,2027,raw point,scene,13838649.0,228817,42767,69927.0,13647313.0,31370.0,35973.0,123993.0,35973.0,31370.0,4603.0,0.03326191740249396,0.033261917402486324
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,2027,2027,raw point,gate,396469.0,228817,42767,69927.0,260270.0,31370.0,35973.0,68856.0,35973.0,31370.0,4603.0,N/A,N/A
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,2027,2027,voxel,scene,4503503.0,228817,42767,34841.0,4409087.0,15032.0,18511.0,60873.0,18511.0,15032.0,3479.0,N/A,N/A
+Paris-Lille-3D,validation,A0,independent backbones,LG-CPAR Full,2027,2027,voxel,gate,193531.0,228817,42767,34841.0,125717.0,15032.0,18511.0,34271.0,18511.0,15032.0,3479.0,N/A,N/A
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,42,42,raw point,scene,13838649.0,228817,35282,55532.0,13653976.0,23128.0,29911.0,131634.0,29911.0,23128.0,6783.0,0.04901490022617416,0.04901490022617092
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,42,42,raw point,gate,393467.0,228817,35282,55532.0,261555.0,23128.0,29911.0,78873.0,29911.0,23128.0,6783.0,N/A,N/A
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,42,42,voxel,scene,4503503.0,228817,35282,27002.0,4413136.0,10620.0,15133.0,64614.0,15133.0,10620.0,4513.0,N/A,N/A
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,42,42,voxel,gate,191224.0,228817,35282,27002.0,125987.0,10620.0,15133.0,39484.0,15133.0,10620.0,4513.0,N/A,N/A
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,123,123,raw point,scene,13838649.0,228817,45183,67935.0,13659071.0,26504.0,39122.0,113952.0,39122.0,26504.0,12618.0,0.09117942076570795,0.09117942076571203
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,123,123,raw point,gate,387437.0,228817,45183,67935.0,257485.0,26504.0,39122.0,64326.0,39122.0,26504.0,12618.0,N/A,N/A
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,123,123,voxel,scene,4503503.0,228817,45183,34703.0,4411627.0,13093.0,20228.0,58555.0,20228.0,13093.0,7135.0,N/A,N/A
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,123,123,voxel,gate,193221.0,228817,45183,34703.0,126332.0,13093.0,20228.0,33568.0,20228.0,13093.0,7135.0,N/A,N/A
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,2027,2027,raw point,scene,13838649.0,228817,43451,71233.0,13645155.0,33528.0,34893.0,125073.0,34893.0,33528.0,1365.0,0.00986367961207657,0.00986367961207774
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,2027,2027,raw point,gate,396469.0,228817,43451,71233.0,258112.0,33528.0,34893.0,69936.0,34893.0,33528.0,1365.0,N/A,N/A
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,2027,2027,voxel,scene,4503503.0,228817,43451,35401.0,4408121.0,15998.0,17999.0,61385.0,17999.0,15998.0,2001.0,N/A,N/A
+Paris-Lille-3D,validation,A1,independent backbones,w/o LLM Prior,2027,2027,voxel,gate,193531.0,228817,43451,35401.0,124751.0,15998.0,17999.0,34783.0,17999.0,15998.0,2001.0,N/A,N/A
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,42,42,raw point,scene,13838649.0,228817,35140,55655.0,13653029.0,24075.0,29179.0,132366.0,29179.0,24075.0,5104.0,0.036882212996369734,0.036882212996369804
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,42,42,raw point,gate,393467.0,228817,35140,55655.0,260608.0,24075.0,29179.0,79605.0,29179.0,24075.0,5104.0,N/A,N/A
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,42,42,voxel,scene,4503503.0,228817,35140,26972.0,4412773.0,10983.0,14796.0,64951.0,14796.0,10983.0,3813.0,N/A,N/A
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,42,42,voxel,gate,191224.0,228817,35140,26972.0,125624.0,10983.0,14796.0,39821.0,14796.0,10983.0,3813.0,N/A,N/A
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,123,123,raw point,scene,13838649.0,228817,46369,68448.0,13658691.0,26884.0,38957.0,114117.0,38957.0,26884.0,12073.0,0.08724117505979345,0.08724117505979088
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,123,123,raw point,gate,387437.0,228817,46369,68448.0,257105.0,26884.0,38957.0,64491.0,38957.0,26884.0,12073.0,N/A,N/A
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,123,123,voxel,scene,4503503.0,228817,46369,35359.0,4411118.0,13602.0,20225.0,58558.0,20225.0,13602.0,6623.0,N/A,N/A
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,123,123,voxel,gate,193221.0,228817,46369,35359.0,125823.0,13602.0,20225.0,33571.0,20225.0,13602.0,6623.0,N/A,N/A
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,2027,2027,raw point,scene,13838649.0,228817,44068,72019.0,13644261.0,34422.0,34846.0,125120.0,34846.0,34422.0,424.0,0.0030638828978246657,0.0030638828978175542
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,2027,2027,raw point,gate,396469.0,228817,44068,72019.0,257218.0,34422.0,34846.0,69983.0,34846.0,34422.0,424.0,N/A,N/A
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,2027,2027,voxel,scene,4503503.0,228817,44068,36237.0,4407689.0,16430.0,18409.0,60975.0,18409.0,16430.0,1979.0,N/A,N/A
+Paris-Lille-3D,validation,A2,independent backbones,w/o Adaptive Modulation,2027,2027,voxel,gate,193531.0,228817,44068,36237.0,124319.0,16430.0,18409.0,34373.0,18409.0,16430.0,1979.0,N/A,N/A
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,42,42,raw point,scene,13838649.0,228817,46125,69959.0,13645630.0,31474.0,35467.0,126078.0,35467.0,31474.0,3993.0,0.028853972667419736,0.02885397266741862
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,42,42,raw point,gate,393467.0,228817,46125,69959.0,253209.0,31474.0,35467.0,73317.0,35467.0,31474.0,3993.0,N/A,N/A
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,42,42,voxel,scene,4503503.0,228817,46125,35376.0,4408168.0,15588.0,18239.0,61508.0,18239.0,15588.0,2651.0,N/A,N/A
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,42,42,voxel,gate,191224.0,228817,46125,35376.0,121019.0,15588.0,18239.0,36378.0,18239.0,15588.0,2651.0,N/A,N/A
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,123,123,raw point,scene,13838649.0,228817,44831,67257.0,13659104.0,26471.0,38302.0,114772.0,38302.0,26471.0,11831.0,0.08549244944358048,0.0854924494435837
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,123,123,raw point,gate,387437.0,228817,44831,67257.0,257518.0,26471.0,38302.0,65146.0,38302.0,26471.0,11831.0,N/A,N/A
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,123,123,voxel,scene,4503503.0,228817,44831,34430.0,4411681.0,13039.0,19950.0,58833.0,19950.0,13039.0,6911.0,N/A,N/A
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,123,123,voxel,gate,193221.0,228817,44831,34430.0,126386.0,13039.0,19950.0,33846.0,19950.0,13039.0,6911.0,N/A,N/A
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,2027,2027,raw point,scene,13838649.0,228817,41314,68530.0,13648173.0,30510.0,35169.0,124797.0,35169.0,30510.0,4659.0,0.033666581181446276,0.03366658118144336
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,2027,2027,raw point,gate,396469.0,228817,41314,68530.0,261130.0,30510.0,35169.0,69660.0,35169.0,30510.0,4659.0,N/A,N/A
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,2027,2027,voxel,scene,4503503.0,228817,41314,34055.0,4409712.0,14407.0,18236.0,61148.0,18236.0,14407.0,3829.0,N/A,N/A
+Paris-Lille-3D,validation,A3,independent backbones,w/o Re-weighting,2027,2027,voxel,gate,193531.0,228817,41314,34055.0,126342.0,14407.0,18236.0,34546.0,18236.0,14407.0,3829.0,N/A,N/A
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,42,42,raw point,scene,13838649.0,228817,38004,56888.0,13645944.0,31160.0,23111.0,138434.0,23111.0,31160.0,-8049.0,-0.05816319208616916,-0.058163192086163905
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,42,42,raw point,gate,393467.0,228817,38004,56888.0,253523.0,31160.0,23111.0,85673.0,23111.0,31160.0,-8049.0,N/A,N/A
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,42,42,voxel,scene,4503503.0,228817,38004,28447.0,4409118.0,14638.0,12545.0,67202.0,12545.0,14638.0,-2093.0,N/A,N/A
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,42,42,voxel,gate,191224.0,228817,38004,28447.0,121969.0,14638.0,12545.0,42072.0,12545.0,14638.0,-2093.0,N/A,N/A
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,123,123,raw point,scene,13838649.0,228817,34314,54376.0,13661306.0,24269.0,28086.0,124988.0,28086.0,24269.0,3817.0,0.027582172219264844,0.027582172219267936
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,123,123,raw point,gate,387437.0,228817,34314,54376.0,259720.0,24269.0,28086.0,75362.0,28086.0,24269.0,3817.0,N/A,N/A
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,123,123,voxel,scene,4503503.0,228817,34314,27365.0,4412943.0,11777.0,14457.0,64326.0,14457.0,11777.0,2680.0,N/A,N/A
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,123,123,voxel,gate,193221.0,228817,34314,27365.0,127648.0,11777.0,14457.0,39339.0,14457.0,11777.0,2680.0,N/A,N/A
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,2027,2027,raw point,scene,13838649.0,228817,23620,38845.0,13654995.0,23688.0,13425.0,146541.0,13425.0,23688.0,-10263.0,-0.07416186363278232,-0.07416186363278669
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,2027,2027,raw point,gate,396469.0,228817,23620,38845.0,267952.0,23688.0,13425.0,91404.0,13425.0,23688.0,-10263.0,N/A,N/A
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,2027,2027,voxel,scene,4503503.0,228817,23620,18981.0,4413542.0,10577.0,7511.0,71873.0,7511.0,10577.0,-3066.0,N/A,N/A
+Paris-Lille-3D,validation,A4,independent backbones,w/o Context Branch,2027,2027,voxel,gate,193531.0,228817,23620,18981.0,130172.0,10577.0,7511.0,45271.0,7511.0,10577.0,-3066.0,N/A,N/A
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,42,42,raw point,scene,13838649.0,4576297,48543,74107.0,13642777.0,34327.0,36413.0,125132.0,36413.0,34327.0,2086.0,0.015073725766145962,0.015073725766149572
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,42,42,raw point,gate,13838649.0,4576297,48543,74107.0,13642777.0,34327.0,36413.0,125132.0,36413.0,34327.0,2086.0,N/A,N/A
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,42,42,voxel,scene,4503503.0,4576297,48543,37717.0,4406696.0,17060.0,18910.0,60837.0,18910.0,17060.0,1850.0,N/A,N/A
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,42,42,voxel,gate,4503503.0,4576297,48543,37717.0,4406696.0,17060.0,18910.0,60837.0,18910.0,17060.0,1850.0,N/A,N/A
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,123,123,raw point,scene,13838649.0,4576297,52941,78774.0,13651556.0,34019.0,42031.0,111043.0,42031.0,34019.0,8012.0,0.0578958249464967,0.05789582494649586
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,123,123,raw point,gate,13838649.0,4576297,52941,78774.0,13651556.0,34019.0,42031.0,111043.0,42031.0,34019.0,8012.0,N/A,N/A
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,123,123,voxel,scene,4503503.0,4576297,52941,40208.0,4408048.0,16672.0,21905.0,56878.0,21905.0,16672.0,5233.0,N/A,N/A
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,123,123,voxel,gate,4503503.0,4576297,52941,40208.0,4408048.0,16672.0,21905.0,56878.0,21905.0,16672.0,5233.0,N/A,N/A
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,2027,2027,raw point,scene,13838649.0,4576297,44638,72455.0,13645510.0,33173.0,36594.0,123372.0,36594.0,33173.0,3421.0,0.024720621210938543,0.024720621210928898
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,2027,2027,raw point,gate,13838649.0,4576297,44638,72455.0,13645510.0,33173.0,36594.0,123372.0,36594.0,33173.0,3421.0,N/A,N/A
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,2027,2027,voxel,scene,4503503.0,4576297,44638,36188.0,4408195.0,15924.0,18897.0,60487.0,18897.0,15924.0,2973.0,N/A,N/A
+Paris-Lille-3D,validation,A5,independent backbones,w/o Selective Refinement,2027,2027,voxel,gate,4503503.0,4576297,44638,36188.0,4408195.0,15924.0,18897.0,60487.0,18897.0,15924.0,2973.0,N/A,N/A
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,42,42,raw point,scene,13838649.0,228817,42651,64340.0,13644853.0,32251.0,29294.0,132251.0,29294.0,32251.0,-2957.0,-0.02136769275671302,-0.021367692756713463
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,42,42,raw point,gate,393467.0,228817,42651,64340.0,252432.0,32251.0,29294.0,79490.0,29294.0,32251.0,-2957.0,N/A,N/A
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,42,42,voxel,scene,4503503.0,228817,42651,32429.0,4408427.0,15329.0,15666.0,64081.0,15666.0,15329.0,337.0,N/A,N/A
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,42,42,voxel,gate,191224.0,228817,42651,32429.0,121278.0,15329.0,15666.0,38951.0,15666.0,15329.0,337.0,N/A,N/A
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,123,123,raw point,scene,13838649.0,228817,43904,66772.0,13657824.0,27751.0,36515.0,116559.0,36515.0,27751.0,8764.0,0.06332988140677065,0.06332988140677605
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,123,123,raw point,gate,387437.0,228817,43904,66772.0,256238.0,27751.0,36515.0,66933.0,36515.0,27751.0,8764.0,N/A,N/A
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,123,123,voxel,scene,4503503.0,228817,43904,33909.0,4411006.0,13714.0,18756.0,60027.0,18756.0,13714.0,5042.0,N/A,N/A
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,123,123,voxel,gate,193221.0,228817,43904,33909.0,125711.0,13714.0,18756.0,35040.0,18756.0,13714.0,5042.0,N/A,N/A
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,2027,2027,raw point,scene,13838649.0,228817,38689,62807.0,13646221.0,32462.0,27941.0,132025.0,27941.0,32462.0,-4521.0,-0.03266937401186221,-0.032669374011870665
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,2027,2027,raw point,gate,396469.0,228817,38689,62807.0,259178.0,32462.0,27941.0,76888.0,27941.0,32462.0,-4521.0,N/A,N/A
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,2027,2027,voxel,scene,4503503.0,228817,38689,31656.0,4408903.0,15216.0,15168.0,64216.0,15168.0,15216.0,-48.0,N/A,N/A
+Paris-Lille-3D,validation,A6,independent backbones,w/o Geometric Context,2027,2027,voxel,gate,193531.0,228817,38689,31656.0,125533.0,15216.0,15168.0,37614.0,15168.0,15216.0,-48.0,N/A,N/A
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,raw point,scene,13838649.0,228817,39861,60362.0,13649593.0,27511.0,29880.0,131665.0,29880.0,27511.0,2369.0,0.017118723077669262,0.01711872307766459
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,raw point,gate,393467.0,228817,39861,60362.0,257172.0,27511.0,29880.0,78904.0,29880.0,27511.0,2369.0,N/A,N/A
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,voxel,scene,4503503.0,228817,39861,30272.0,4410141.0,13615.0,15167.0,64580.0,15167.0,13615.0,1552.0,N/A,N/A
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,voxel,gate,191224.0,228817,39861,30272.0,122992.0,13615.0,15167.0,39450.0,15167.0,13615.0,1552.0,N/A,N/A
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,raw point,scene,13838649.0,228817,42597,64517.0,13657381.0,28194.0,34102.0,118972.0,34102.0,28194.0,5908.0,0.04269202867996924,0.04269202867996724
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,raw point,gate,387437.0,228817,42597,64517.0,255795.0,28194.0,34102.0,69346.0,34102.0,28194.0,5908.0,N/A,N/A
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,voxel,scene,4503503.0,228817,42597,32585.0,4411132.0,13588.0,17794.0,60989.0,17794.0,13588.0,4206.0,N/A,N/A
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,voxel,gate,193221.0,228817,42597,32585.0,125837.0,13588.0,17794.0,36002.0,17794.0,13588.0,4206.0,N/A,N/A
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,raw point,scene,13838649.0,228817,42607,69424.0,13642048.0,36635.0,30364.0,129602.0,30364.0,36635.0,-6271.0,-0.04531511710427205,-0.045315117104278026
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,raw point,gate,396469.0,228817,42607,69424.0,255005.0,36635.0,30364.0,74465.0,30364.0,36635.0,-6271.0,N/A,N/A
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,voxel,scene,4503503.0,228817,42607,34620.0,4406620.0,17499.0,15864.0,63520.0,15864.0,17499.0,-1635.0,N/A,N/A
+Paris-Lille-3D,validation,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,voxel,gate,193531.0,228817,42607,34620.0,123250.0,17499.0,15864.0,36918.0,15864.0,17499.0,-1635.0,N/A,N/A
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,42,42,raw point,scene,13838649.0,228817,37790,60287.0,13650687.0,26417.0,30862.0,130683.0,30862.0,26417.0,4445.0,0.03212018745470946,0.03212018745471469
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,42,42,raw point,gate,393467.0,228817,37790,60287.0,258266.0,26417.0,30862.0,77922.0,30862.0,26417.0,4445.0,N/A,N/A
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,42,42,voxel,scene,4503503.0,228817,37790,29417.0,4411559.0,12197.0,15721.0,64026.0,15721.0,12197.0,3524.0,N/A,N/A
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,42,42,voxel,gate,191224.0,228817,37790,29417.0,124410.0,12197.0,15721.0,38896.0,15721.0,12197.0,3524.0,N/A,N/A
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,123,123,raw point,scene,13838649.0,228817,44298,66068.0,13659043.0,26532.0,37226.0,115848.0,37226.0,26532.0,10694.0,0.07727632950297325,0.07727632950297388
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,123,123,raw point,gate,387437.0,228817,44298,66068.0,257457.0,26532.0,37226.0,66222.0,37226.0,26532.0,10694.0,N/A,N/A
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,123,123,voxel,scene,4503503.0,228817,44298,33820.0,4411446.0,13274.0,19214.0,59569.0,19214.0,13274.0,5940.0,N/A,N/A
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,123,123,voxel,gate,193221.0,228817,44298,33820.0,126151.0,13274.0,19214.0,34582.0,19214.0,13274.0,5940.0,N/A,N/A
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,2027,2027,raw point,scene,13838649.0,228817,44099,71527.0,13645925.0,32758.0,35911.0,124055.0,35911.0,32758.0,3153.0,0.02278401598306834,0.022784015983063087
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,2027,2027,raw point,gate,396469.0,228817,44099,71527.0,258882.0,32758.0,35911.0,68918.0,35911.0,32758.0,3153.0,N/A,N/A
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,2027,2027,voxel,scene,4503503.0,228817,44099,36137.0,4408146.0,15973.0,18723.0,60661.0,18723.0,15973.0,2750.0,N/A,N/A
+Paris-Lille-3D,validation,A8,independent backbones,Shuffled Prior,2027,2027,voxel,gate,193531.0,228817,44099,36137.0,124776.0,15973.0,18723.0,34059.0,18723.0,15973.0,2750.0,N/A,N/A
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,raw point,scene,13838649.0,4576297,47746,71011.0,13644895.0,32209.0,35925.0,125620.0,35925.0,32209.0,3716.0,0.026852332189364336,0.02685233218936328
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,raw point,gate,13838649.0,4576297,47746,71011.0,13644895.0,32209.0,35925.0,125620.0,35925.0,32209.0,3716.0,N/A,N/A
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,voxel,scene,4503503.0,4576297,47746,35779.0,4407950.0,15806.0,18484.0,61263.0,18484.0,15806.0,2678.0,N/A,N/A
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,voxel,gate,4503503.0,4576297,47746,35779.0,4407950.0,15806.0,18484.0,61263.0,18484.0,15806.0,2678.0,N/A,N/A
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,raw point,scene,13838649.0,4576297,42535,65298.0,13648136.0,28968.0,33143.0,128402.0,33143.0,28968.0,4175.0,0.030169129949031426,0.030169129949028983
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,raw point,gate,13838649.0,4576297,42535,65298.0,13648136.0,28968.0,33143.0,128402.0,33143.0,28968.0,4175.0,N/A,N/A
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,voxel,scene,4503503.0,4576297,42535,32375.0,4409673.0,14083.0,16646.0,63101.0,16646.0,14083.0,2563.0,N/A,N/A
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,voxel,gate,4503503.0,4576297,42535,32375.0,4409673.0,14083.0,16646.0,63101.0,16646.0,14083.0,2563.0,N/A,N/A
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,raw point,scene,13838649.0,4576297,39624,63488.0,13647401.0,29703.0,31552.0,129993.0,31552.0,29703.0,1849.0,0.01336113084449142,0.013361130844492117
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,raw point,gate,13838649.0,4576297,39624,63488.0,13647401.0,29703.0,31552.0,129993.0,31552.0,29703.0,1849.0,N/A,N/A
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,voxel,scene,4503503.0,4576297,39624,30367.0,4410340.0,13416.0,15871.0,63876.0,15871.0,13416.0,2455.0,N/A,N/A
+Paris-Lille-3D,validation,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,voxel,gate,4503503.0,4576297,39624,30367.0,4410340.0,13416.0,15871.0,63876.0,15871.0,13416.0,2455.0,N/A,N/A
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,raw point,scene,13838649.0,228817,46125,69959.0,13645630.0,31474.0,35467.0,126078.0,35467.0,31474.0,3993.0,0.028853972667419736,0.02885397266741862
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,raw point,gate,393467.0,228817,46125,69959.0,253209.0,31474.0,35467.0,73317.0,35467.0,31474.0,3993.0,N/A,N/A
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,voxel,scene,4503503.0,228817,46125,35376.0,4408168.0,15588.0,18239.0,61508.0,18239.0,15588.0,2651.0,N/A,N/A
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,voxel,gate,191224.0,228817,46125,35376.0,121019.0,15588.0,18239.0,36378.0,18239.0,15588.0,2651.0,N/A,N/A
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,raw point,scene,13838649.0,228817,41332,63729.0,13648979.0,28125.0,32555.0,128990.0,32555.0,28125.0,4430.0,0.032011795371067464,0.032011795371065487
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,raw point,gate,393467.0,228817,41332,63729.0,256558.0,28125.0,32555.0,76229.0,32555.0,28125.0,4430.0,N/A,N/A
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,voxel,scene,4503503.0,228817,41332,31563.0,4410188.0,13568.0,16447.0,63300.0,16447.0,13568.0,2879.0,N/A,N/A
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,voxel,gate,191224.0,228817,41332,31563.0,123039.0,13568.0,16447.0,38170.0,16447.0,13568.0,2879.0,N/A,N/A
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,raw point,scene,13838649.0,228817,44773,69212.0,13646422.0,30682.0,35178.0,126367.0,35178.0,30682.0,4496.0,0.03248872053912555,0.03248872053912199
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,raw point,gate,393467.0,228817,44773,69212.0,254001.0,30682.0,35178.0,73606.0,35178.0,30682.0,4496.0,N/A,N/A
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,voxel,scene,4503503.0,228817,44773,34989.0,4408556.0,15200.0,18083.0,61664.0,18083.0,15200.0,2883.0,N/A,N/A
+Paris-Lille-3D,validation,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,voxel,gate,191224.0,228817,44773,34989.0,121407.0,15200.0,18083.0,36534.0,18083.0,15200.0,2883.0,N/A,N/A
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,raw point,scene,13838649.0,228817,35282,55532.0,13653976.0,23128.0,29911.0,131634.0,29911.0,23128.0,6783.0,0.04901490022617416,0.04901490022617092
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,raw point,gate,393467.0,228817,35282,55532.0,261555.0,23128.0,29911.0,78873.0,29911.0,23128.0,6783.0,N/A,N/A
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,voxel,scene,4503503.0,228817,35282,27002.0,4413136.0,10620.0,15133.0,64614.0,15133.0,10620.0,4513.0,N/A,N/A
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,voxel,gate,191224.0,228817,35282,27002.0,125987.0,10620.0,15133.0,39484.0,15133.0,10620.0,4513.0,N/A,N/A
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,raw point,scene,13838649.0,228817,41516,64648.0,13649161.0,27943.0,33707.0,127838.0,33707.0,27943.0,5764.0,0.041651464676939476,0.04165146467693487
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,raw point,gate,393467.0,228817,41516,64648.0,256740.0,27943.0,33707.0,75077.0,33707.0,27943.0,5764.0,N/A,N/A
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,voxel,scene,4503503.0,228817,41516,31976.0,4410223.0,13533.0,16930.0,62817.0,16930.0,13533.0,3397.0,N/A,N/A
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,voxel,gate,191224.0,228817,41516,31976.0,123074.0,13533.0,16930.0,37687.0,16930.0,13533.0,3397.0,N/A,N/A
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,raw point,scene,13838649.0,228817,36967,58009.0,13651970.0,25134.0,30145.0,131400.0,30145.0,25134.0,5011.0,0.03621018207774496,0.03621018207774473
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,raw point,gate,393467.0,228817,36967,58009.0,259549.0,25134.0,30145.0,78639.0,30145.0,25134.0,5011.0,N/A,N/A
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,voxel,scene,4503503.0,228817,36967,27313.0,4412557.0,11199.0,14844.0,64903.0,14844.0,11199.0,3645.0,N/A,N/A
+Paris-Lille-3D,validation,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,voxel,gate,191224.0,228817,36967,27313.0,125408.0,11199.0,14844.0,39773.0,14844.0,11199.0,3645.0,N/A,N/A
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,raw point,scene,13838649.0,228817,46006,70823.0,13644794.0,32310.0,35248.0,126297.0,35248.0,32310.0,2938.0,0.021230396117422057,0.021230396117424468
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,raw point,gate,393467.0,228817,46006,70823.0,252373.0,32310.0,35248.0,73536.0,35248.0,32310.0,2938.0,N/A,N/A
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,voxel,scene,4503503.0,228817,46006,35779.0,4407847.0,15909.0,18183.0,61564.0,18183.0,15909.0,2274.0,N/A,N/A
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,voxel,gate,191224.0,228817,46006,35779.0,120698.0,15909.0,18183.0,36434.0,18183.0,15909.0,2274.0,N/A,N/A
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,raw point,scene,13838649.0,228817,45968,70352.0,13646597.0,30507.0,36276.0,125269.0,36276.0,30507.0,5769.0,0.04168759537148681,0.0416875953714846
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,raw point,gate,393467.0,228817,45968,70352.0,254176.0,30507.0,36276.0,72508.0,36276.0,30507.0,5769.0,N/A,N/A
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,voxel,scene,4503503.0,228817,45968,35167.0,4408942.0,14814.0,18521.0,61226.0,18521.0,14814.0,3707.0,N/A,N/A
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,voxel,gate,191224.0,228817,45968,35167.0,121793.0,14814.0,18521.0,36096.0,18521.0,14814.0,3707.0,N/A,N/A
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,raw point,scene,13838649.0,228817,45590,72168.0,13644334.0,32770.0,36140.0,125405.0,36140.0,32770.0,3370.0,0.024352088126522453,0.0243520881265216
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,raw point,gate,393467.0,228817,45590,72168.0,251913.0,32770.0,36140.0,72644.0,36140.0,32770.0,3370.0,N/A,N/A
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,voxel,scene,4503503.0,228817,45590,35709.0,4408176.0,15580.0,18512.0,61235.0,18512.0,15580.0,2932.0,N/A,N/A
+Paris-Lille-3D,validation,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,voxel,gate,191224.0,228817,45590,35709.0,121027.0,15580.0,18512.0,36105.0,18512.0,15580.0,2932.0,N/A,N/A
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,42,42,raw point,scene,21222580.0,277941,56691,136687.0,20815749.0,57587.0,67357.0,281887.0,67357.0,57587.0,9770.0,0.046035873112504344,0.04603587311250564
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,42,42,raw point,gate,669995.0,277941,56691,136687.0,377873.0,57587.0,67357.0,167178.0,67357.0,57587.0,9770.0,N/A,N/A
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,42,42,voxel,scene,5500872.0,277941,56691,51083.0,5358950.0,20755.0,25041.0,96126.0,25041.0,20755.0,4286.0,N/A,N/A
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,42,42,voxel,gate,253434.0,277941,56691,51083.0,143951.0,20755.0,25041.0,63687.0,25041.0,20755.0,4286.0,N/A,N/A
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,123,123,raw point,scene,21222580.0,277941,61798,139438.0,20854123.0,52969.0,75434.0,240054.0,75434.0,52969.0,22465.0,0.1058542363840842,0.10585423638407772
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,123,123,raw point,gate,680499.0,277941,61798,139438.0,398152.0,52969.0,75434.0,153944.0,75434.0,52969.0,22465.0,N/A,N/A
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,123,123,voxel,scene,5500872.0,277941,61798,54951.0,5366121.0,20208.0,29006.0,85537.0,29006.0,20208.0,8798.0,N/A,N/A
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,123,123,voxel,gate,254363.0,277941,61798,54951.0,146944.0,20208.0,29006.0,58205.0,29006.0,20208.0,8798.0,N/A,N/A
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,2027,2027,raw point,scene,21222580.0,277941,50383,113701.0,20854985.0,40242.0,63785.0,263568.0,63785.0,40242.0,23543.0,0.11093373190252942,0.11093373190253022
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,2027,2027,raw point,gate,686133.0,277941,50383,113701.0,405325.0,40242.0,63785.0,176781.0,63785.0,40242.0,23543.0,N/A,N/A
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,2027,2027,voxel,scene,5500872.0,277941,50383,44797.0,5367356.0,16097.0,24575.0,92844.0,24575.0,16097.0,8478.0,N/A,N/A
+Paris-Lille-3D,held-out,A0,independent backbones,LG-CPAR Full,2027,2027,voxel,gate,254549.0,277941,50383,44797.0,148387.0,16097.0,24575.0,65490.0,24575.0,16097.0,8478.0,N/A,N/A
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,42,42,raw point,scene,21222580.0,277941,46510,111463.0,20829095.0,44241.0,58060.0,291184.0,58060.0,44241.0,13819.0,0.0651146090626109,0.06511460906261161
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,42,42,raw point,gate,669995.0,277941,46510,111463.0,391219.0,44241.0,58060.0,176475.0,58060.0,44241.0,13819.0,N/A,N/A
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,42,42,voxel,scene,5500872.0,277941,46510,41430.0,5364177.0,15528.0,22128.0,99039.0,22128.0,15528.0,6600.0,N/A,N/A
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,42,42,voxel,gate,253434.0,277941,46510,41430.0,149178.0,15528.0,22128.0,66600.0,22128.0,15528.0,6600.0,N/A,N/A
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,123,123,raw point,scene,21222580.0,277941,54663,123344.0,20862032.0,45060.0,68296.0,247192.0,68296.0,45060.0,23236.0,0.10948715943114307,0.1094871594311342
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,123,123,raw point,gate,680499.0,277941,54663,123344.0,406061.0,45060.0,68296.0,161082.0,68296.0,45060.0,23236.0,N/A,N/A
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,123,123,voxel,scene,5500872.0,277941,54663,48686.0,5369081.0,17248.0,26286.0,88257.0,26286.0,17248.0,9038.0,N/A,N/A
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,123,123,voxel,gate,254363.0,277941,54663,48686.0,149904.0,17248.0,26286.0,60925.0,26286.0,17248.0,9038.0,N/A,N/A
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,2027,2027,raw point,scene,21222580.0,277941,52101,120371.0,20854075.0,41152.0,68739.0,258614.0,68739.0,41152.0,27587.0,0.12998890804040153,0.12998890804039848
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,2027,2027,raw point,gate,686133.0,277941,52101,120371.0,404415.0,41152.0,68739.0,171827.0,68739.0,41152.0,27587.0,N/A,N/A
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,2027,2027,voxel,scene,5500872.0,277941,52101,47463.0,5367326.0,16127.0,26853.0,90566.0,26853.0,16127.0,10726.0,N/A,N/A
+Paris-Lille-3D,held-out,A1,independent backbones,w/o LLM Prior,2027,2027,voxel,gate,254549.0,277941,52101,47463.0,148357.0,16127.0,26853.0,63212.0,26853.0,16127.0,10726.0,N/A,N/A
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,42,42,raw point,scene,21222580.0,277941,45040,109239.0,20832633.0,40703.0,60462.0,288782.0,60462.0,40703.0,19759.0,0.09310366600102649,0.09310366600102343
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,42,42,raw point,gate,669995.0,277941,45040,109239.0,394757.0,40703.0,60462.0,174073.0,60462.0,40703.0,19759.0,N/A,N/A
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,42,42,voxel,scene,5500872.0,277941,45040,40302.0,5365954.0,13751.0,22917.0,98250.0,22917.0,13751.0,9166.0,N/A,N/A
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,42,42,voxel,gate,253434.0,277941,45040,40302.0,150955.0,13751.0,22917.0,65811.0,22917.0,13751.0,9166.0,N/A,N/A
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,123,123,raw point,scene,21222580.0,277941,61568,138208.0,20857258.0,49834.0,76223.0,239265.0,76223.0,49834.0,26389.0,0.12434397702824063,0.12434397702824068
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,123,123,raw point,gate,680499.0,277941,61568,138208.0,401287.0,49834.0,76223.0,153155.0,76223.0,49834.0,26389.0,N/A,N/A
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,123,123,voxel,scene,5500872.0,277941,61568,54905.0,5366720.0,19609.0,29231.0,85312.0,29231.0,19609.0,9622.0,N/A,N/A
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,123,123,voxel,gate,254363.0,277941,61568,54905.0,147543.0,19609.0,29231.0,57980.0,29231.0,19609.0,9622.0,N/A,N/A
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,2027,2027,raw point,scene,21222580.0,277941,50758,115115.0,20859509.0,35718.0,68423.0,258930.0,68423.0,35718.0,32705.0,0.15410473184692686,0.15410473184692908
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,2027,2027,raw point,gate,686133.0,277941,50758,115115.0,409849.0,35718.0,68423.0,172143.0,68423.0,35718.0,32705.0,N/A,N/A
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,2027,2027,voxel,scene,5500872.0,277941,50758,46213.0,5368777.0,14676.0,27002.0,90417.0,27002.0,14676.0,12326.0,N/A,N/A
+Paris-Lille-3D,held-out,A2,independent backbones,w/o Adaptive Modulation,2027,2027,voxel,gate,254549.0,277941,50758,46213.0,149808.0,14676.0,27002.0,63063.0,27002.0,14676.0,12326.0,N/A,N/A
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,42,42,raw point,scene,21222580.0,277941,58815,139751.0,20816473.0,56863.0,71395.0,277849.0,71395.0,56863.0,14532.0,0.06847423828770793,0.06847423828771054
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,42,42,raw point,gate,669995.0,277941,58815,139751.0,378597.0,56863.0,71395.0,163140.0,71395.0,56863.0,14532.0,N/A,N/A
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,42,42,voxel,scene,5500872.0,277941,58815,53304.0,5358987.0,20718.0,27339.0,93828.0,27339.0,20718.0,6621.0,N/A,N/A
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,42,42,voxel,gate,253434.0,277941,58815,53304.0,143988.0,20718.0,27339.0,61389.0,27339.0,20718.0,6621.0,N/A,N/A
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,123,123,raw point,scene,21222580.0,277941,57676,132426.0,20854820.0,52272.0,71189.0,244299.0,71189.0,52272.0,18917.0,0.08913619362019842,0.08913619362019133
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,123,123,raw point,gate,680499.0,277941,57676,132426.0,398849.0,52272.0,71189.0,158189.0,71189.0,52272.0,18917.0,N/A,N/A
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,123,123,voxel,scene,5500872.0,277941,57676,51854.0,5366675.0,19654.0,27499.0,87044.0,27499.0,19654.0,7845.0,N/A,N/A
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,123,123,voxel,gate,254363.0,277941,57676,51854.0,147498.0,19654.0,27499.0,59712.0,27499.0,19654.0,7845.0,N/A,N/A
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,2027,2027,raw point,scene,21222580.0,277941,50741,116302.0,20858022.0,37205.0,68435.0,258918.0,68435.0,37205.0,31230.0,0.14715458723679742,0.14715458723680155
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,2027,2027,raw point,gate,686133.0,277941,50741,116302.0,408362.0,37205.0,68435.0,172131.0,68435.0,37205.0,31230.0,N/A,N/A
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,2027,2027,voxel,scene,5500872.0,277941,50741,45618.0,5368695.0,14758.0,26455.0,90964.0,26455.0,14758.0,11697.0,N/A,N/A
+Paris-Lille-3D,held-out,A3,independent backbones,w/o Re-weighting,2027,2027,voxel,gate,254549.0,277941,50741,45618.0,149726.0,14758.0,26455.0,63610.0,26455.0,14758.0,11697.0,N/A,N/A
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,42,42,raw point,scene,21222580.0,277941,43497,96457.0,20822605.0,50731.0,39054.0,310190.0,39054.0,50731.0,-11677.0,-0.05502158549997027,-0.0550215854999722
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,42,42,raw point,gate,669995.0,277941,43497,96457.0,384729.0,50731.0,39054.0,195481.0,39054.0,50731.0,-11677.0,N/A,N/A
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,42,42,voxel,scene,5500872.0,277941,43497,39065.0,5360326.0,19379.0,16643.0,104524.0,16643.0,19379.0,-2736.0,N/A,N/A
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,42,42,voxel,gate,253434.0,277941,43497,39065.0,145327.0,19379.0,16643.0,72085.0,16643.0,19379.0,-2736.0,N/A,N/A
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,123,123,raw point,scene,21222580.0,277941,49897,118624.0,20847600.0,59492.0,51597.0,263891.0,51597.0,59492.0,-7895.0,-0.03720094352335224,-0.037200943523360494
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,123,123,raw point,gate,680499.0,277941,49897,118624.0,391629.0,59492.0,51597.0,177781.0,51597.0,59492.0,-7895.0,N/A,N/A
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,123,123,voxel,scene,5500872.0,277941,49897,44789.0,5365081.0,21248.0,19956.0,94587.0,19956.0,21248.0,-1292.0,N/A,N/A
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,123,123,voxel,gate,254363.0,277941,49897,44789.0,145904.0,21248.0,19956.0,67255.0,19956.0,21248.0,-1292.0,N/A,N/A
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,2027,2027,raw point,scene,21222580.0,277941,26288,55381.0,20870072.0,25155.0,24807.0,302546.0,24807.0,25155.0,-348.0,-0.0016397629317488338,-0.0016397629317453392
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,2027,2027,raw point,gate,686133.0,277941,26288,55381.0,420412.0,25155.0,24807.0,215759.0,24807.0,25155.0,-348.0,N/A,N/A
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,2027,2027,voxel,scene,5500872.0,277941,26288,23088.0,5373559.0,9894.0,10618.0,106801.0,10618.0,9894.0,724.0,N/A,N/A
+Paris-Lille-3D,held-out,A4,independent backbones,w/o Context Branch,2027,2027,voxel,gate,254549.0,277941,26288,23088.0,154590.0,9894.0,10618.0,79447.0,10618.0,9894.0,724.0,N/A,N/A
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,42,42,raw point,scene,21222580.0,5558814,59850,144892.0,20810116.0,63220.0,69381.0,279863.0,69381.0,63220.0,6161.0,0.029030400639318277,0.029030400639319064
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,42,42,raw point,gate,21222580.0,5558814,59850,144892.0,20810116.0,63220.0,69381.0,279863.0,69381.0,63220.0,6161.0,N/A,N/A
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,42,42,voxel,scene,5500872.0,5558814,59850,53747.0,5357218.0,22487.0,25783.0,95384.0,25783.0,22487.0,3296.0,N/A,N/A
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,42,42,voxel,gate,5500872.0,5558814,59850,53747.0,5357218.0,22487.0,25783.0,95384.0,25783.0,22487.0,3296.0,N/A,N/A
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,123,123,raw point,scene,21222580.0,5558814,64794,145975.0,20849312.0,57780.0,76923.0,238565.0,76923.0,57780.0,19143.0,0.09020109713333557,0.09020109713333628
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,123,123,raw point,gate,21222580.0,5558814,64794,145975.0,20849312.0,57780.0,76923.0,238565.0,76923.0,57780.0,19143.0,N/A,N/A
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,123,123,voxel,scene,5500872.0,5558814,64794,57580.0,5364247.0,22082.0,29610.0,84933.0,29610.0,22082.0,7528.0,N/A,N/A
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,123,123,voxel,gate,5500872.0,5558814,64794,57580.0,5364247.0,22082.0,29610.0,84933.0,29610.0,22082.0,7528.0,N/A,N/A
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,2027,2027,raw point,scene,21222580.0,5558814,52078,117204.0,20852857.0,42370.0,64976.0,262377.0,64976.0,42370.0,22606.0,0.10651862308918014,0.10651862308918143
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,2027,2027,raw point,gate,21222580.0,5558814,52078,117204.0,20852857.0,42370.0,64976.0,262377.0,64976.0,42370.0,22606.0,N/A,N/A
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,2027,2027,voxel,scene,5500872.0,5558814,52078,46223.0,5366557.0,16896.0,25123.0,92296.0,25123.0,16896.0,8227.0,N/A,N/A
+Paris-Lille-3D,held-out,A5,independent backbones,w/o Selective Refinement,2027,2027,voxel,gate,5500872.0,5558814,52078,46223.0,5366557.0,16896.0,25123.0,92296.0,25123.0,16896.0,8227.0,N/A,N/A
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,42,42,raw point,scene,21222580.0,277941,51327,119143.0,20825283.0,48053.0,60331.0,288913.0,60331.0,48053.0,12278.0,0.057853474930946724,0.05785347493094619
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,42,42,raw point,gate,669995.0,277941,51327,119143.0,387407.0,48053.0,60331.0,174204.0,60331.0,48053.0,12278.0,N/A,N/A
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,42,42,voxel,scene,5500872.0,277941,51327,46164.0,5361394.0,18311.0,23097.0,98070.0,23097.0,18311.0,4786.0,N/A,N/A
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,42,42,voxel,gate,253434.0,277941,51327,46164.0,146395.0,18311.0,23097.0,65631.0,23097.0,18311.0,4786.0,N/A,N/A
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,123,123,raw point,scene,21222580.0,277941,61281,148946.0,20842848.0,64244.0,70553.0,244935.0,70553.0,64244.0,6309.0,0.029727771081555776,0.02972777108155559
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,123,123,raw point,gate,680499.0,277941,61281,148946.0,386877.0,64244.0,70553.0,158825.0,70553.0,64244.0,6309.0,N/A,N/A
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,123,123,voxel,scene,5500872.0,277941,61281,54689.0,5364020.0,22309.0,26098.0,88445.0,26098.0,22309.0,3789.0,N/A,N/A
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,123,123,voxel,gate,254363.0,277941,61281,54689.0,144843.0,22309.0,26098.0,61113.0,26098.0,22309.0,3789.0,N/A,N/A
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,2027,2027,raw point,scene,21222580.0,277941,48721,113006.0,20850679.0,44548.0,58796.0,268557.0,58796.0,44548.0,14248.0,0.06713604095260894,0.06713604095260803
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,2027,2027,raw point,gate,686133.0,277941,48721,113006.0,401019.0,44548.0,58796.0,181770.0,58796.0,44548.0,14248.0,N/A,N/A
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,2027,2027,voxel,scene,5500872.0,277941,48721,44074.0,5367057.0,16396.0,23538.0,93881.0,23538.0,16396.0,7142.0,N/A,N/A
+Paris-Lille-3D,held-out,A6,independent backbones,w/o Geometric Context,2027,2027,voxel,gate,254549.0,277941,48721,44074.0,148088.0,16396.0,23538.0,66527.0,23538.0,16396.0,7142.0,N/A,N/A
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,raw point,scene,21222580.0,277941,46083,101774.0,20832527.0,40809.0,51296.0,297948.0,51296.0,40809.0,10487.0,0.049414350187393374,0.04941435018739475
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,raw point,gate,669995.0,277941,46083,101774.0,394651.0,40809.0,51296.0,183239.0,51296.0,40809.0,10487.0,N/A,N/A
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,voxel,scene,5500872.0,277941,46083,41093.0,5362664.0,17041.0,19852.0,101315.0,19852.0,17041.0,2811.0,N/A,N/A
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,42,42,voxel,gate,253434.0,277941,46083,41093.0,147665.0,17041.0,19852.0,68876.0,19852.0,17041.0,2811.0,N/A,N/A
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,raw point,scene,21222580.0,277941,48827,110441.0,20864159.0,42933.0,59632.0,255856.0,59632.0,42933.0,16699.0,0.07868506091154304,0.07868506091153855
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,raw point,gate,680499.0,277941,48827,110441.0,408188.0,42933.0,59632.0,169746.0,59632.0,42933.0,16699.0,N/A,N/A
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,voxel,scene,5500872.0,277941,48827,44376.0,5369146.0,17183.0,23083.0,91460.0,23083.0,17183.0,5900.0,N/A,N/A
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,123,123,voxel,gate,254363.0,277941,48827,44376.0,149969.0,17183.0,23083.0,64128.0,23083.0,17183.0,5900.0,N/A,N/A
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,raw point,scene,21222580.0,277941,51682,117542.0,20853054.0,42173.0,64745.0,262608.0,64745.0,42173.0,22572.0,0.10635841636595922,0.10635841636596494
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,raw point,gate,686133.0,277941,51682,117542.0,403394.0,42173.0,64745.0,175821.0,64745.0,42173.0,22572.0,N/A,N/A
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,voxel,scene,5500872.0,277941,51682,47012.0,5365904.0,17549.0,24983.0,92436.0,24983.0,17549.0,7434.0,N/A,N/A
+Paris-Lille-3D,held-out,A7,independent backbones,w/o Neighborhood Semantic Context,2027,2027,voxel,gate,254549.0,277941,51682,47012.0,146935.0,17549.0,24983.0,65082.0,24983.0,17549.0,7434.0,N/A,N/A
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,42,42,raw point,scene,21222580.0,277941,48331,113754.0,20832603.0,40733.0,63223.0,286021.0,63223.0,40733.0,22490.0,0.10597203544526757,0.10597203544526632
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,42,42,raw point,gate,669995.0,277941,48331,113754.0,394727.0,40733.0,63223.0,171312.0,63223.0,40733.0,22490.0,N/A,N/A
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,42,42,voxel,scene,5500872.0,277941,48331,43058.0,5364590.0,15115.0,23620.0,97547.0,23620.0,15115.0,8505.0,N/A,N/A
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,42,42,voxel,gate,253434.0,277941,48331,43058.0,149591.0,15115.0,23620.0,65108.0,23620.0,15115.0,8505.0,N/A,N/A
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,123,123,raw point,scene,21222580.0,277941,56509,126948.0,20860857.0,46235.0,69752.0,245736.0,69752.0,46235.0,23517.0,0.1108112208789036,0.11081122087889408
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,123,123,raw point,gate,680499.0,277941,56509,126948.0,404886.0,46235.0,69752.0,159626.0,69752.0,46235.0,23517.0,N/A,N/A
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,123,123,voxel,scene,5500872.0,277941,56509,50532.0,5368274.0,18055.0,26802.0,87741.0,26802.0,18055.0,8747.0,N/A,N/A
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,123,123,voxel,gate,254363.0,277941,56509,50532.0,149097.0,18055.0,26802.0,60409.0,26802.0,18055.0,8747.0,N/A,N/A
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,2027,2027,raw point,scene,21222580.0,277941,51555,115154.0,20852962.0,42265.0,63392.0,263961.0,63392.0,42265.0,21127.0,0.0995496306292587,0.09954963062926374
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,2027,2027,raw point,gate,686133.0,277941,51555,115154.0,403302.0,42265.0,63392.0,177174.0,63392.0,42265.0,21127.0,N/A,N/A
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,2027,2027,voxel,scene,5500872.0,277941,51555,46244.0,5366341.0,17112.0,24905.0,92514.0,24905.0,17112.0,7793.0,N/A,N/A
+Paris-Lille-3D,held-out,A8,independent backbones,Shuffled Prior,2027,2027,voxel,gate,254549.0,277941,51555,46244.0,147372.0,17112.0,24905.0,65160.0,24905.0,17112.0,7793.0,N/A,N/A
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,raw point,scene,21222580.0,5558814,50840,117358.0,20822683.0,50653.0,56861.0,292383.0,56861.0,50653.0,6208.0,0.02925186287435766,0.029251862874353638
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,raw point,gate,21222580.0,5558814,50840,117358.0,20822683.0,50653.0,56861.0,292383.0,56861.0,50653.0,6208.0,N/A,N/A
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,voxel,scene,5500872.0,5558814,50840,45330.0,5361364.0,18341.0,22349.0,98818.0,22349.0,18341.0,4008.0,N/A,N/A
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,42,voxel,gate,5500872.0,5558814,50840,45330.0,5361364.0,18341.0,22349.0,98818.0,22349.0,18341.0,4008.0,N/A,N/A
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,raw point,scene,21222580.0,5558814,53823,128164.0,20820635.0,52701.0,65899.0,283345.0,65899.0,52701.0,13198.0,0.06218848038268554,0.06218848038268674
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,raw point,gate,21222580.0,5558814,53823,128164.0,20820635.0,52701.0,65899.0,283345.0,65899.0,52701.0,13198.0,N/A,N/A
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,voxel,scene,5500872.0,5558814,53823,48118.0,5361141.0,18564.0,25217.0,95950.0,25217.0,18564.0,6653.0,N/A,N/A
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,123,voxel,gate,5500872.0,5558814,53823,48118.0,5361141.0,18564.0,25217.0,95950.0,25217.0,18564.0,6653.0,N/A,N/A
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,raw point,scene,21222580.0,5558814,43409,106507.0,20833796.0,39540.0,59403.0,289841.0,59403.0,39540.0,19863.0,0.09359371009556305,0.09359371009556802
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,raw point,gate,21222580.0,5558814,43409,106507.0,20833796.0,39540.0,59403.0,289841.0,59403.0,39540.0,19863.0,N/A,N/A
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,voxel,scene,5500872.0,5558814,43409,38665.0,5366363.0,13342.0,22241.0,98926.0,22241.0,13342.0,8899.0,N/A,N/A
+Paris-Lille-3D,held-out,E1,fixed backbone (seed 42),E1 - Context Refinement (Without LLM),42,2027,voxel,gate,5500872.0,5558814,43409,38665.0,5366363.0,13342.0,22241.0,98926.0,22241.0,13342.0,8899.0,N/A,N/A
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,raw point,scene,21222580.0,277941,58815,139751.0,20816473.0,56863.0,71395.0,277849.0,71395.0,56863.0,14532.0,0.06847423828770793,0.06847423828771054
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,raw point,gate,669995.0,277941,58815,139751.0,378597.0,56863.0,71395.0,163140.0,71395.0,56863.0,14532.0,N/A,N/A
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,voxel,scene,5500872.0,277941,58815,53304.0,5358987.0,20718.0,27339.0,93828.0,27339.0,20718.0,6621.0,N/A,N/A
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,42,voxel,gate,253434.0,277941,58815,53304.0,143988.0,20718.0,27339.0,61389.0,27339.0,20718.0,6621.0,N/A,N/A
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,raw point,scene,21222580.0,277941,53317,128609.0,20817482.0,55854.0,62986.0,286258.0,62986.0,55854.0,7132.0,0.03360571617588848,0.03360571617588436
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,raw point,gate,669995.0,277941,53317,128609.0,379606.0,55854.0,62986.0,171549.0,62986.0,55854.0,7132.0,N/A,N/A
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,voxel,scene,5500872.0,277941,53317,48106.0,5360026.0,19679.0,24065.0,97102.0,24065.0,19679.0,4386.0,N/A,N/A
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,123,voxel,gate,253434.0,277941,53317,48106.0,145027.0,19679.0,24065.0,64663.0,24065.0,19679.0,4386.0,N/A,N/A
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,raw point,scene,21222580.0,277941,55194,124594.0,20824774.0,48562.0,64888.0,284356.0,64888.0,48562.0,16326.0,0.07692749891859973,0.07692749891860462
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,raw point,gate,669995.0,277941,55194,124594.0,386898.0,48562.0,64888.0,169647.0,64888.0,48562.0,16326.0,N/A,N/A
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,voxel,scene,5500872.0,277941,55194,49931.0,5360095.0,19610.0,25207.0,95960.0,25207.0,19610.0,5597.0,N/A,N/A
+Paris-Lille-3D,held-out,E2,fixed backbone (seed 42),E2 - Uncertainty-Guided,42,2027,voxel,gate,253434.0,277941,55194,49931.0,145096.0,19610.0,25207.0,63521.0,25207.0,19610.0,5597.0,N/A,N/A
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,raw point,scene,21222580.0,277941,46510,111463.0,20829095.0,44241.0,58060.0,291184.0,58060.0,44241.0,13819.0,0.0651146090626109,0.06511460906261161
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,raw point,gate,669995.0,277941,46510,111463.0,391219.0,44241.0,58060.0,176475.0,58060.0,44241.0,13819.0,N/A,N/A
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,voxel,scene,5500872.0,277941,46510,41430.0,5364177.0,15528.0,22128.0,99039.0,22128.0,15528.0,6600.0,N/A,N/A
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,42,voxel,gate,253434.0,277941,46510,41430.0,149178.0,15528.0,22128.0,66600.0,22128.0,15528.0,6600.0,N/A,N/A
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,raw point,scene,21222580.0,277941,49983,116720.0,20828555.0,44781.0,61809.0,287435.0,61809.0,44781.0,17028.0,0.08023529655678541,0.08023529655678056
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,raw point,gate,669995.0,277941,49983,116720.0,390679.0,44781.0,61809.0,172726.0,61809.0,44781.0,17028.0,N/A,N/A
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,voxel,scene,5500872.0,277941,49983,44386.0,5363554.0,16151.0,23737.0,97430.0,23737.0,16151.0,7586.0,N/A,N/A
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,123,voxel,gate,253434.0,277941,49983,44386.0,148555.0,16151.0,23737.0,64991.0,23737.0,16151.0,7586.0,N/A,N/A
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,raw point,scene,21222580.0,277941,43630,105761.0,20835471.0,37865.0,58372.0,290872.0,58372.0,37865.0,20507.0,0.09662821391178689,0.09662821391178641
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,raw point,gate,669995.0,277941,43630,105761.0,397595.0,37865.0,58372.0,176163.0,58372.0,37865.0,20507.0,N/A,N/A
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,voxel,scene,5500872.0,277941,43630,38987.0,5366604.0,13101.0,21838.0,99329.0,21838.0,13101.0,8737.0,N/A,N/A
+Paris-Lille-3D,held-out,E3_CPAR,fixed backbone (seed 42),LG-CPAR w/o LLM Prior,42,2027,voxel,gate,253434.0,277941,43630,38987.0,151605.0,13101.0,21838.0,66890.0,21838.0,13101.0,8737.0,N/A,N/A
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,raw point,scene,21222580.0,277941,56691,136687.0,20815749.0,57587.0,67357.0,281887.0,67357.0,57587.0,9770.0,0.046035873112504344,0.04603587311250564
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,raw point,gate,669995.0,277941,56691,136687.0,377873.0,57587.0,67357.0,167178.0,67357.0,57587.0,9770.0,N/A,N/A
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,voxel,scene,5500872.0,277941,56691,51083.0,5358950.0,20755.0,25041.0,96126.0,25041.0,20755.0,4286.0,N/A,N/A
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,42,voxel,gate,253434.0,277941,56691,51083.0,143951.0,20755.0,25041.0,63687.0,25041.0,20755.0,4286.0,N/A,N/A
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,raw point,scene,21222580.0,277941,53988,125682.0,20824259.0,49077.0,65456.0,283788.0,65456.0,49077.0,16379.0,0.07717723292832712,0.07717723292832446
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,raw point,gate,669995.0,277941,53988,125682.0,386383.0,49077.0,65456.0,169079.0,65456.0,49077.0,16379.0,N/A,N/A
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,voxel,scene,5500872.0,277941,53988,48565.0,5361156.0,18549.0,25079.0,96088.0,25079.0,18549.0,6530.0,N/A,N/A
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,123,voxel,gate,253434.0,277941,53988,48565.0,146157.0,18549.0,25079.0,63649.0,25079.0,18549.0,6530.0,N/A,N/A
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,raw point,scene,21222580.0,277941,53962,124004.0,20825337.0,47999.0,65594.0,283650.0,65594.0,47999.0,17595.0,0.08290697926454094,0.08290697926453805
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,raw point,gate,669995.0,277941,53962,124004.0,387461.0,47999.0,65594.0,168941.0,65594.0,47999.0,17595.0,N/A,N/A
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,voxel,scene,5500872.0,277941,53962,48694.0,5360700.0,19005.0,24845.0,96322.0,24845.0,19005.0,5840.0,N/A,N/A
+Paris-Lille-3D,held-out,LG,fixed backbone (seed 42),LG-CPAR Full,42,2027,voxel,gate,253434.0,277941,53962,48694.0,145701.0,19005.0,24845.0,63883.0,24845.0,19005.0,5840.0,N/A,N/A
